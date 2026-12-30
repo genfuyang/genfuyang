@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 国家社科基金后期资助 · 专著专题</title>
+<meta name="description" content="国家社科基金后期资助项目专题：《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》选题分析、内容目录、导论初稿与逐篇可核验的参考文献。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.78;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Site nav */
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11px;color:#8b95a5}
+
+.wrap{max-width:1160px;margin:0 auto;padding:26px 24px 100px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#5a3c4a 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.14);padding:5px 13px;border-radius:20px;margin-bottom:14px}
+.hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffd88a;display:inline-block}
+.hero h1{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin-bottom:6px}
+.hero .sub{font-size:15px;color:rgba(255,255,255,.82);margin-bottom:14px}
+.hero .sign{font-size:12px;color:rgba(255,255,255,.6);letter-spacing:.08em;margin-top:4px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero-meta span{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:8px 14px;font-size:12.5px}
+.hero-meta b{color:#ffd88a}
+
+/* TL;DR */
+.tldr{border-left:4px solid var(--cinnabar);background:#fdf6f4;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15px;line-height:1.8}
+.tldr .k{display:inline-block;background:var(--cinnabar);color:#fff;font-size:11px;padding:2px 9px;border-radius:5px;margin-right:9px;font-weight:700}
+
+/* Section */
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line2);padding-bottom:10px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:800;color:var(--cinnabar);background:var(--cinnabar-soft);padding:3px 9px;border-radius:6px;letter-spacing:.05em}
+.sec-head h2{font-family:var(--serif);font-size:21px;font-weight:800}
+.sec-head .hint{font-size:12.5px;color:var(--muted);margin-left:auto}
+.sub-h{font-family:var(--serif);font-size:16.5px;font-weight:750;color:var(--indigo);margin:22px 0 10px;padding-left:11px;border-left:3px solid var(--indigo)}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:20px 22px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.stat{text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--cinnabar);line-height:1.2}
+.stat .l{font-size:12.5px;color:var(--sub);margin-top:5px}
+.stat .n{font-size:11.5px;color:var(--muted);margin-top:3px}
+
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f4f1ea;color:var(--sub);font-weight:700;font-size:13px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:700;white-space:nowrap}
+.pill.done{background:var(--moss-soft);color:var(--moss)}
+.pill.part{background:var(--gold-soft);color:var(--gold)}
+.pill.skel{background:var(--indigo-soft);color:var(--indigo)}
+.pill.p0{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.pill.p1{background:var(--ochre-soft);color:var(--ochre)}
+.pill.p2{background:var(--teal-soft);color:var(--teal)}
+
+.concept{border:1px solid var(--line);border-radius:11px;padding:15px 17px;background:var(--paper)}
+.concept .t{font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--cinnabar);margin-bottom:4px}
+.concept .t small{font-family:var(--sans);font-weight:500;color:var(--muted);font-size:11.5px;margin-left:5px}
+.concept p{font-size:14px;color:var(--sub);line-height:1.75}
+.concept .op{font-size:12.5px;color:var(--muted);margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+
+/* TOC */
+.chap{border:1px solid var(--line);border-radius:12px;background:var(--paper);margin-bottom:11px;overflow:hidden;box-shadow:var(--shadow)}
+.chap summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.chap summary::-webkit-details-marker{display:none}
+.chap .cn{font-family:var(--serif);font-size:13px;font-weight:800;color:#fff;background:var(--indigo);padding:4px 10px;border-radius:7px;white-space:nowrap}
+.chap .ct{font-family:var(--serif);font-size:16px;font-weight:750;flex:1;min-width:220px}
+.chap .cw{font-size:12px;color:var(--muted);font-family:var(--sans);white-space:nowrap}
+.chap .body{padding:0 18px 16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--sub);line-height:1.8}
+.chap .body p{margin-top:10px}
+.chap .body .k{font-weight:750;color:var(--ink)}
+.chap .body .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:9px 13px;border-radius:0 8px 8px 0;margin-top:10px;font-size:13.5px;color:#7a3228}
+.chap[open] summary{background:#faf8f4}
+
+/* Intro draft */
+.intro-box{background:var(--paper);border:1px solid var(--line2);border-radius:14px;padding:28px 34px;box-shadow:var(--shadow)}
+.intro-box h3{font-family:var(--serif);font-size:19px;font-weight:800;margin:24px 0 12px;color:var(--ink)}
+.intro-box h4{font-size:15.5px;font-weight:750;margin:16px 0 7px;color:var(--indigo)}
+.intro-box p{font-size:15px;line-height:1.9;margin-bottom:11px;text-align:justify}
+.intro-box ul,.intro-box ol{margin:8px 0 12px 22px;font-size:15px;line-height:1.85}
+.intro-box li{margin-bottom:6px}
+.intro-note{background:var(--gold-soft);border-left:3px solid var(--gold);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#6b5426;margin:14px 0}
+.intro-tip{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#7a3228;margin:14px 0}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--cinnabar);color:#fff;font-size:13.5px;font-weight:700;padding:10px 18px;border-radius:9px;transition:.18s}
+.btn:hover{background:#862f24;transform:translateY(-1px)}
+.btn.ghost{background:var(--paper);color:var(--cinnabar);border:1px solid var(--cinnabar)}
+.btn.ghost:hover{background:var(--cinnabar-soft)}
+.btn-row{display:flex;gap:11px;flex-wrap:wrap;margin:14px 0}
+
+/* References */
+.ref-group{margin-bottom:22px}
+.ref-group .gt{font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--cinnabar);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.ref-group .gt span{font-family:var(--sans);font-size:11.5px;font-weight:600;color:var(--muted)}
+.ref{display:grid;grid-template-columns:34px 1fr;gap:13px;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.ref .ri{font-family:var(--serif);font-size:14px;font-weight:800;color:#fff;background:var(--indigo-soft);color:var(--indigo);width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.ref .cite{font-size:14.5px;font-weight:700;line-height:1.65}
+.ref .cite em{color:var(--indigo);font-style:italic}
+.ref .link{display:inline-block;font-size:12px;color:var(--teal);border:1px solid #c9dedc;background:var(--teal-soft);padding:2px 9px;border-radius:6px;margin:6px 8px 0 0;word-break:break-all;transition:.15s}
+.ref .link:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.ref .desc{font-size:14px;color:var(--sub);line-height:1.78;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.ref .desc b{color:var(--ink)}
+.ref .role{font-size:12.5px;color:var(--cinnabar);margin-top:5px}
+
+/* Chart */
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 20px;box-shadow:var(--shadow)}
+.chart{width:100%;height:400px}
+
+.foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+.foot b{color:var(--sub)}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <span class="brand">🧭 木铎 · 2027 知行历</span>
+  <a class="nav-link" href="index.html">2027 知行历</a>
+  <a class="nav-link" href="books.html">木铎读书馆</a>
+  <a class="nav-link active" href="nsfc.html">国社科后期资助</a>
+  <span class="spacer"></span>
+  <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-eyebrow"><i></i>国家社科基金后期资助项目 · 专著专题</div>
+    <h1>人智协同学习的失效机制与修复</h1>
+    <div class="sub">代理权让渡 · 认知卸载 · 协同断裂 —— 从增益范式到失效范式的教育学专著</div>
+    <div class="sign">全书拟定 30 万字 · 导论 + 9 章 + 结语 · 丁未年 · 木铎 署</div>
+    <div class="hero-meta">
+      <span>申报资格线 <b>≥ 24 万字（80%）</b></span>
+      <span>受理窗口 <b>约 2027 年 7 月（以当年公告为准）</b></span>
+      <span>成果形式 <b>原则上独著 · 重复率 ≤ 10%</b></span>
+      <span>当前进度 <b>理论章先行 · 实证章待补</b></span>
+    </div>
+  </header>
+
+  <div class="tldr">
+    <span class="k">结论先行</span>
+    <b>选题已坐实，非空想：</b>《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》。立论缺口精确——正向协同研究已密集，而把「代理权让渡—认知卸载—协同断裂」串成可检验因果链、并给出修复机制的教育学理论仍是空白。首批已交付导论、第一、二、六（核心创新）章的完整理论正文，其余六章为「骨架 + 数据占位」，<b>不虚构任何访谈引文与编码统计</b>。按后期资助「完成 80% 以上、原则上独著、与已出版专著重复率 ≤ 10%」硬门槛，<b>必补三块硬数据：真停用者对照深访、认知卸载客观测量、修复机制一轮干预验证</b>。下方依次给出选题分析、内容目录、导论初稿与逐篇可核验的参考文献。
+  </div>
+
+  <!-- 00 概览指标 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">00</span><h2>项目速览</h2><span class="hint">数据底盘：COMP26 / HZ32 / 六套爬虫语料</span></div>
+    <div class="grid g4">
+      <div class="card stat"><div class="v">30.0 万</div><div class="l">成书目标字数</div><div class="n">导论 + 9 章 + 结语</div></div>
+      <div class="card stat"><div class="v">≥ 80%</div><div class="l">后期资助申报线</div><div class="n">约 24 万字 / 原则上独著</div></div>
+      <div class="card stat"><div class="v">≈ 1.1 万</div><div class="l">首批理论正文</div><div class="n">4 章完整成文 · 0 处虚构数据</div></div>
+      <div class="card stat"><div class="v">6 + 3</div><div class="l">可析出论文</div><div class="n">6 篇 CSSCI + 3 篇 SSCI</div></div>
+    </div>
+  </section>
+
+  <!-- 01 选题分析 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>选题分析</h2><span class="hint">立论缺口 · 核心概念 · 理论支点 · 资格与补证</span></div>
+
+    <h3 class="sub-h">一、问题提出与立论缺口</h3>
+    <div class="card">
+      <p>生成式人工智能进入学习场域后，教育学研究几乎形成了一个未经反思的共识：人与智能体的关系应当被设计为「协同」，而协同总是带来增益。但真实学习现场不断给出反例——学习者在新奇与效率红利之后减少使用、间断使用，内心「不再把 AI 当作学习伙伴」，行为上却仍保留打开对话框的习惯；也有人明知判断力被替代、写作能力退化，却因作业流程、评价规则与同伴实践已把 AI 嵌入为默认环节而无法干脆停用。本书把这类「从增益转为损耗、从 1+1&gt;2 滑向 1+1&lt;2」的现象统称为<b>人智协同学习的失效</b>，并回答三个递进问题：协同为何失灵？在什么临界点上断裂？断裂之后又如何修复？</p>
+      <p style="margin-top:10px">既有研究可归为四条主线，<b>均未把「失效」作为独立理论对象</b>：① 采纳与持续使用主线（ECM、推拉—留驻），长于解释「留下」却把「持续减量却不彻底停用」当作噪声；② 协同机制与效果评价主线，默认协同为正向变量；③ 素养与伦理治理主线，敏于风险但多为规范思辨，缺过程性实证与阈值刻画；④ 国际前沿负向证据（有界主体互补、绩效悖论、认知卸载、去技能化），提供了支点却<b>尚无人系统整合为一门教育学专著</b>。由此，立论缺口精确定位为：把「代理权让渡—认知卸载—协同断裂」串成可检验的因果链、并给出修复机制的教育学理论仍是空白。</p>
+    </div>
+
+    <h3 class="sub-h">二、五个核心概念与操作化</h3>
+    <div class="grid g3">
+      <div class="concept"><div class="t">代理权让渡<small>delegation of agency</small></div><p>目标设定、判断裁量或决策权沿任务链条逐级交由智能体代为执行，非一次性开关，而是连续体。</p><div class="op">指标：提示词指令权重变化、是否采纳未核验结论、关键决策点是否交由 AI 定夺</div></div>
+      <div class="concept"><div class="t">认知卸载<small>cognitive offloading</small></div><p>把记忆、检索、推演、组织等认知加工转移给智能体；适度有适应性，过度则削弱元认知监控。</p><div class="op">指标：不检索即采信、跳过草稿直接成文、放弃自我校验的比例与主观理由</div></div>
+      <div class="concept"><div class="t">协同断裂<small>collaborative rupture</small></div><p>核心理论对象：协作仍在继续、但单位投入净收益已由正转负的临界状态，区别于「停用」与「故障」。</p><div class="op">指标：收益感知下降与损耗感知上升的交叉点、负协同任务表现、合作感瓦解</div></div>
+      <div class="concept"><div class="t">不对称阈值<small>asymmetric threshold</small></div><p>收益衰减与损耗累积不同步；损耗越过阈值而收益回落尚未被充分察觉时协同即断裂，解释「明知不好却仍在用」。</p><div class="op">指标：减量行为出现时收益—损耗自评差值、失望累积到行为收缩的滞后时长</div></div>
+      <div class="concept"><div class="t">缓冲性退出与失望吸收<small>buffered exit &amp; disappointment absorption</small></div><p>反复体验幻觉、错答、空洞反馈后不直接终止，而是先吸收失望、逐步收缩介入范围，形成「减而不停」的过渡态。</p><div class="op">指标：使用频次/深度/场景收缩轨迹、停用意向反复出现但未执行的次数</div></div>
+      <div class="concept" style="background:var(--cinnabar-soft);border-color:#e6c7c0"><div class="t">全书核心主张</div><p>失效不是使用技术的意外，而是代理权、认知负荷与协同收益失衡的系统性后果；它遵循可识别机理与临界规律，因而可被设计、预警与修复。教育者的任务应从「教会协同」扩展到「识别失效、保留认知主权、体面退出」。</p></div>
+    </div>
+
+    <h3 class="sub-h">三、三层机制模型与三个理论支点</h3>
+    <div class="card">
+      <p><b>机制链：</b>代理权让渡（决策层，交出决定权）→ 认知卸载（加工层，交出加工权）→ 协同断裂（系统层，交出协作有效性）。反直觉的教育结论是：<b>协同的失效不能靠「加强协同」来修复</b>，增加提示词培训、使用频次与协同支架只会加速让渡与卸载；修复方向是重建边界与保留退出能力（代理权回授、认知支架重建、阈值管理）。</p>
+      <div class="grid g3" style="margin-top:14px">
+        <div class="concept"><div class="t">支点一 · 有界主体互补与绩效悖论</div><p>Wang 等（2026）指出人与 AI 互补有赖能力边界的主动管理；判断/决策类任务引入 AI 反而出现负协同（performance paradox）。解释断裂为何集中爆发于判断类任务。</p></div>
+        <div class="concept"><div class="t">支点二 · 认知卸载与去技能化</div><p>Risko 与 Gilbert（2016）的经典梳理：外包加工是适应性策略，但学习情境中被卸载的恰是「应被训练的能力」，形成「能力—监控双弱化」正反馈。</p></div>
+        <div class="concept"><div class="t">支点三 · 采纳后行为与期望确认</div><p>Bhattacherjee（2001）ECM 假定「使用—收益」稳定，难以容纳「收益已转损耗、行为仍延续」；推拉—留驻把退出当作一次性迁移。「缓冲性退出」正是对这一空白的回应。</p></div>
+      </div>
+    </div>
+
+    <h3 class="sub-h">四、申报资格、红线与必须补充的数据</h3>
+    <div class="card" style="margin-bottom:14px">
+      <p><b>硬门槛：</b>成果须完成 <b>80% 以上、原则上独著</b>，与已出版专著重复率 &gt;10% 不得申报，在研国家级项目未结项不得申报；按 2026 年公告集中受理 7/25–30，2027 以当年公告为准。<b>两条不能碰的红线：</b>① COMP26 与 HZ32、W26 <b>无共同 ID，绝不可合并人数</b>报总数；② 组合 D 与《去痕与求真之间》属另一主线，应作为并行论文，不整段并入本书以免冲淡「失效机制」主线并推高自我重复风险。</p>
+    </div>
+    <div class="card">
+      <table>
+        <thead><tr><th>优先级</th><th>补证项</th><th>具体方案</th><th>对应章节</th><th>时间</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill p0">P0 必补</span></td><td><b>真停用者对照深访</b></td><td>补 10—12 名真正停用/彻底退出者半结构化深访，与 COMP26「想弃用却仍在用」对照，检验「三重约束」中哪一约束解除促成彻底停用。<b>全书最致命的方法论短板</b></td><td>第六章（兼四、七章）</td><td>6—10 周</td></tr>
+          <tr><td><span class="pill p0">P0 必补</span></td><td><b>授权与编码信度</b></td><td>取得 COMP26 用于专著/论文的授权；双人独立编码，Cohen's Kappa ≥ 0.75；补伦理审查与脱敏说明</td><td>第三章（合规底座）</td><td>2—4 周</td></tr>
+          <tr><td><span class="pill p1">P1 强补</span></td><td><b>认知卸载客观测量</b></td><td>30—50 人小样本：任务前后测 + 交互日志（提示词轮次、核验行为、采信未校验结论比例）+ 认知负荷量表（NASA-TLX 或 Paas）</td><td>第五章（兼四、八章）</td><td>8—12 周</td></tr>
+          <tr><td><span class="pill p1">P1 强补</span></td><td><b>跨任务 / 跨群体对照</b></td><td>按「判断/创作/检索」× 本科生/研究生，补 60—100 份情境访谈或 n≥300 问卷，支撑失效类型矩阵</td><td>第七章</td><td>8—12 周</td></tr>
+          <tr><td><span class="pill p1">P1 强补</span></td><td><b>修复机制干预验证</b></td><td>一轮设计型研究（DBR）或准实验：设「代理权回授 + 阈值预警」干预组与对照组，补齐「失效→修复」闭环</td><td>第八章</td><td>一学期</td></tr>
+          <tr><td><span class="pill p2">P2 增益</span></td><td><b>教师 / 管理者与规范文本</b></td><td>15—20 名教师/教学管理者访谈 + 高校 AI 使用规范/检测政策文本库</td><td>第九章</td><td>4—8 周</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-h">五、逐章数据充分度诊断</h3>
+    <div class="chart-box">
+      <div id="chartGap" class="chart"></div>
+      <p style="font-size:12.5px;color:var(--muted);margin-top:8px">图：各章「成书目标字数」与「存量可扎实支撑字数」对比（单位：万字）。存量可撑约 18—20 万字，达申报线（≥24 万字）须补齐 P0/P1 硬数据。 gap 即需补证或扩写的部分。</p>
+    </div>
+
+    <h3 class="sub-h">六、可析出的 CSSCI / SSCI 论文矩阵</h3>
+    <div class="grid g2">
+      <div class="card">
+        <div style="font-family:var(--serif);font-weight:800;color:var(--indigo);margin-bottom:10px">CSSCI · 6 篇</div>
+        <table style="font-size:13.5px">
+          <thead><tr><th>编号</th><th>拟题</th><th>目标刊</th><th>成稿条件</th></tr></thead>
+          <tbody>
+            <tr><td>C1</td><td>从增益到失效：人智协同学习的负向机制研究议程</td><td>电化教育研究 / 开放教育研究</td><td>立即可写</td></tr>
+            <tr><td>C2</td><td>代理权让渡：判断权的逐级滑移与阈值</td><td>中国电化教育 / 中国远程教育</td><td>需补编码</td></tr>
+            <tr><td>C3</td><td>失望吸收与缓冲性退出：采纳后行为新类型</td><td>组合 A 既定目标刊</td><td>需补真停用者</td></tr>
+            <tr><td>C4</td><td>认知卸载的隐性累积：去技能化与元认知失效</td><td>电化教育研究 / 现代远距离教育</td><td>需补客观测量</td></tr>
+            <tr><td>C5</td><td>人智协同学习失效的类型学</td><td>开放教育研究 / 现代教育技术</td><td>需补样本</td></tr>
+            <tr><td>C6</td><td>面向「可退出的人智协同」的修复机制与教育回应</td><td>中国远程教育 / 学位与研究生教育</td><td>需补干预</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <div style="font-family:var(--serif);font-weight:800;color:var(--cinnabar);margin-bottom:10px">SSCI · 3 篇</div>
+        <table style="font-size:13.5px">
+          <thead><tr><th>编号</th><th>拟题（英文）</th><th>差异化定位</th></tr></thead>
+          <tbody>
+            <tr><td>S1</td><td>Buffered exit and asymmetric thresholds: Rethinking post-adoption behavior in human–AI collaborative learning</td><td>对话国际 ECM/EDT 文献，主打理论模型与量化/混合验证；与 C3 须做中英分工</td></tr>
+            <tr><td>S2</td><td>Delegation of agency and cognitive offloading: Unpacking the performance paradox in human–AI collaborative learning</td><td>直接对话 performance paradox、deskilling、bounded complementary agency 英文前沿</td></tr>
+            <tr><td>S3</td><td>When collaboration ruptures: A typology and repair mechanism of human–AI learning failure</td><td>类型学 + 干预验证，填补国际「协同失效修复」实证空白</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:12.5px;color:var(--muted);margin-top:10px">须严防 C3 与 S1 自我重复，以及与在投《去痕与求真之间》的构念撞车。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 内容目录 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>内容目录</h2><span class="hint">导论 + 9 章 + 结语 · 点击展开各章论点、结构与数据占位</span></div>
+    <p style="font-size:14.5px;color:var(--sub);margin-bottom:14px">成书 30.0 万字。首批「理论建构先行」：<span class="pill done">完整正文</span> 导论、第一、二、六章已写成不依赖一手数据的理论正文；其余六章为 <span class="pill skel">骨架 + 数据占位</span>，凡需填入真实编码与访谈引文处一律标 <b>【待补】</b>，不代笔数据。</p>
+
+    <details class="chap" open>
+      <summary><span class="cn">导论</span><span class="ct">问题提出：为什么研究「协同的失效」</span><span class="cw">2.0 万字</span><span class="pill done">完整正文</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>把「1+1&lt;2」的协同质变确立为独立研究对象，回答协同为何失灵、在哪断裂、如何修复；定位「从增益范式到失效范式」的研究缺口，界定五个核心概念与全书主张。</p><p><span class="k">结构：</span>一、一个被系统性忽视的事实；二、研究缺口：四条主线均未把「失效」作为理论对象；三、核心概念与全书主张；四、研究设计与证据来源；五、全书结构。</p><p style="color:var(--cinnabar)"><b>→ 导论初稿全文见下方第 03 节，或</b> <a href="nsfc-intro.html" style="text-decoration:underline;font-weight:700">单独打开导论初稿页</a>。</p></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第一章</span><span class="ct">概念界定与理论谱系：从增益范式到失效范式</span><span class="cw">3.0 万字</span><span class="pill done">完整正文</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>正名「人机协同」与「人智协同」——只有当智能体具备相当自主性且过程不可穿透，代理权让渡、认知卸载与协同断裂才成为系统性问题；论证开辟「失效范式」的三条理由，建立三个理论支点与五概念操作化表。</p><p><span class="k">结构：</span>一、不是同义词；二、从增益范式到失效范式；三、三个理论支点；四、本书对概念的界定与操作化。</p></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第二章</span><span class="ct">分析框架：代理权—认知卸载—协同断裂三层机制模型</span><span class="cw">3.5 万字</span><span class="pill done">完整正文</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>三层对应三种「交出」（决定权／加工权／协作有效性），组织为可检验因果链；提出「不对称阈值」与「从净收益转负到行为收缩之间存在滞后」的经验命题；推出「失效不能靠加强协同修复」的教育含义。</p><p><span class="k">结构：</span>一、框架建构的逻辑；二、第一层代理权让渡；三、第二层认知卸载与元认知失效；四、第三层协同断裂与不对称阈值；五、模型的教育含义；六、框架与研究问题的对应。</p></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第三章</span><span class="ct">研究设计与证据来源</span><span class="cw">3.0 万字</span><span class="pill part">基本够 · 缺授权信度</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>以多源三角互证支撑机制模型的可复核性。</p><p><span class="k">结构：</span>3.1 研究问题与总体设计；3.2 质性访谈样本（COMP26、HZ32、W26 是否纳入）；3.3 六套爬虫语料；3.4 编码方案与信度检验；3.5 伦理、脱敏与授权；3.6 效度威胁与反例处理。</p><div class="ph"><b>【待补】</b>COMP26 授权、双人独立编码 Cohen's Kappa、伦理审查与脱敏说明。<b>硬约束：</b>COMP26 与 HZ32、W26 无共同 ID，不可合并人数，统计口径须分样本陈述。</div></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第四章</span><span class="ct">代理权让渡：从「人定目标」到「机定目标」的滑移</span><span class="cw">3.2 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>代理权沿「工具性调用→辅助性裁量→委托性判断→让渡性决策」阶梯逐级滑移，短期增益掩盖长期代价。</p><p><span class="k">结构：</span>4.1 概念与层级；4.2 代理权阶梯的建构；4.3 判断/决策任务的负协同证据；4.4 让渡阈值的经验刻画。</p><div class="ph"><b>【待补】</b>COMP26/HZ32 中「从自己做到让 AI 定」的转向序列、典型个案与编码频次；拟补代理权行为日志或提示词分析。</div></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第五章</span><span class="ct">认知卸载与技能退化：外包、去技能化与元认知失效</span><span class="cw">3.2 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>卸载对象恰是应被训练的能力，形成「能力—监控双弱化」正反馈。</p><p><span class="k">结构：</span>5.1 认知卸载的适应性面；5.2 学习情境中的去技能化机理；5.3 元认知监控失效；5.4 卸载的隐性累积与制动缺失。</p><div class="ph"><b>【待补】</b>HZ32 中「任务周期回落」与「卸载代价迟滞显现」的区分编码；认知负荷量表、任务前后测、交互日志。<b>本章是现有数据最薄弱、最需补证的一章。</b></div></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第六章</span><span class="ct">协同断裂的临界点：不对称阈值、失望吸收与缓冲性退出（核心创新章）</span><span class="cw">3.2 万字</span><span class="pill done">理论正文 · 实证待补</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>全书理论原创最集中之章，也是组合 A 的主体承载。把「协同断裂」确立为独立于停用与故障的理论对象，以不对称阈值解释发生时点、失望吸收解释滞后、缓冲性退出刻画过渡形态；修正 ECM「确认对称」与推拉—留驻「一次性退出」的隐含假设。</p><p><span class="k">结构：</span>一、为何需单独概念化；二、不对称阈值；三、失望吸收；四、缓冲性退出（三重约束：流程嵌入／能力依赖／沉没投入）；五、三类判据；六、小结：从断裂到修复。</p><div class="ph"><b>【待补】</b>COMP26「26/26 继续使用、24 人中 20 人想过弃用」张力的真实编码统计与脱敏引文；10—12 名真停用者对照；HZ32「任务周期回落」反例判据。<b>务必划清「失效」与「自然回落」边界。</b></div></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第七章</span><span class="ct">失效的类型学：任务、学习者与协同层次的交互效应</span><span class="cw">2.8 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>失效并非单一形态，而是任务类型 × 学习者特质 × 协同层次的交互结果。</p><p><span class="k">结构：</span>7.1 建构依据；7.2 任务维度（判断/创作/检索）；7.3 学习者特质维度；7.4 协同层次维度；7.5 类型矩阵与「何时该退出」的适配规则。</p><div class="ph"><b>【待补】</b>跨任务/跨学科对照样本，或大样本问卷（n≥300）支撑类型矩阵的经验分布。</div></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第八章</span><span class="ct">协同修复的机制设计：代理权回授、支架重建与阈值管理</span><span class="cw">2.8 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>修复方向不是「加强协同」，而是重建边界与保留退出能力。</p><p><span class="k">结构：</span>8.1 修复第一原则；8.2 代理权回授机制（保留最终裁量、强制核验点）；8.3 认知支架重建（不可外包的核心练习）；8.4 阈值管理与断裂预警（可退出的交互原则）。</p><div class="ph"><b>【待补】</b>设计型研究（DBR）或准实验验证数据；若申报前无法完成，本章定位为「机制设计 + 专家论证」，并在结语说明待后续实证检验。</div></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">第九章</span><span class="ct">教育回应：面向「可退出的人智协同」的课程、评价与治理</span><span class="cw">2.3 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>把修复机制落到课程、评价与学校治理三个层面。</p><p><span class="k">结构：</span>9.1 课程层面：设计「可控使用/可退出」的学习任务；9.2 评价层面：从使用率转向协同质量与过程证据；9.3 治理层面：学校 AI 使用规范的边界条款。</p><div class="ph"><b>【待补】</b>教师/管理者访谈、高校 AI 使用规范文本；与组合 D 的 AI 率治理话语分析呼应但须改写，避免重复率超 10%。</div></div>
+    </details>
+
+    <details class="chap">
+      <summary><span class="cn">结语</span><span class="ct">理论贡献、局限与研究展望</span><span class="cw">1.0 万字</span><span class="pill skel">要点</span></summary>
+      <div class="body"><p>提炼「失效—断裂—修复」理论闭环；说明对正向协同理论的补充；交代样本局限与后续纵向/实验研究议程。</p></div>
+    </details>
+  </section>
+
+  <!-- 03 导论初稿 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>导论初稿 · 问题提出</h2><span class="hint">可改写底稿 · 全文约 0.20 万字（成书目标 2.0 万字）</span></div>
+    <div class="btn-row">
+      <a class="btn" href="nsfc-intro.html">单独打开导论初稿页（便于阅读与打印） →</a>
+      <a class="btn ghost" href="#refs">跳到参考文献 ↓</a>
+    </div>
+    <div class="intro-note"><b>使用说明：</b>以下为导论初稿全文，供在底稿上用自己的语言重写。凡需替换成个人表达、补充一手材料、调整判断处，均以 <b>【待补：…】</b> 或 <b>【改写提示：…】</b> 标出；引文均为可核验的真实文献，涉及尚未发表的数据与观点一律留占位。</div>
+
+    <div class="intro-box">
+      <h3>导论　问题提出：为什么研究「协同的失效」</h3>
+
+      <h4>一、一个被系统性忽视的事实</h4>
+      <p>生成式人工智能进入学习场域之后，教育学研究几乎形成了一个未经反思的共识：人与智能体的关系应当被设计为「协同」，而协同总是带来增益。从「人机协同」到「人智协同」，从协同教学模式、协同学习评价到协同素养框架，近两年的国家社科基金项目与 CSSCI 文献沿着一条清晰的正向轨道展开——如何协同得更有效、如何评价协同的质量、如何培育协同的能力。这条轨道本身无可厚非，但它共享一个隐含前提：<b>协同是一个可以持续优化、且优化必然收敛于正收益的过程</b>。</p>
+      <p>然而，真实的学习现场不断给出反例。学习者在最初的新奇与效率红利之后，开始减少使用、间断使用，乃至在内心「不再把 AI 当作学习伙伴」，却在行为上仍保留着打开对话框的习惯；也有人明明感到判断力被替代、写作能力在退化，却无法干脆停用，因为作业流程、评价规则与同伴实践已经把 AI 嵌入为默认环节。这些现象既不是「不会用」，也不是「用得不够好」，而是协同关系本身发生了质变：它从增益转为损耗，从助力转为牵制，从「1+1&gt;2」滑向「1+1&lt;2」。</p>
+      <p>本书把这一类现象统称为<b>人智协同学习的失效（failure of human-AI collaborative learning）</b>，并试图回答三个层层递进的问题：协同为何会失灵？它在什么临界点上断裂？断裂之后又如何修复？</p>
+
+      <h4>二、研究缺口：从增益范式到失效范式</h4>
+      <p>既有研究可以归为四条主线，但均未把「失效」作为独立理论对象。</p>
+      <p>第一，<b>采纳与持续使用主线</b>。以期望确认理论（ECM）、推拉—留驻（Push-Pull-Mooring）等为代表，关注学习者为何接受并持续使用 AI 工具。这一脉络长于解释「留下」，却把「减少使用」当作噪声或归因于外部任务周期变化，缺乏对「持续减量却不彻底停用」这一中间态的概念化。</p>
+      <p>第二，<b>协同机制与效果评价主线</b>。近年教育学 AI 立项与此方向高度重合，聚焦协同教学的模式建构、深层认知促进、协同问题解决能力指标体系等。它们默认协同为正向变量，测量的是「协同带来多少提升」，而非「协同何时转为损耗」。</p>
+      <p>第三，<b>素养与伦理治理主线</b>。从智能素养、智慧学习力到认知主权、算法责任，这一支敏锐地捕捉到主体性弱化、认知外包、学术诚信等风险，但多以规范论证或概念思辨呈现，缺少对失效发生机理的过程性实证与可操作的阈值刻画。</p>
+      <p>第四，<b>国际前沿的负向证据</b>。英文文献已积累起一组关键发现：有界主体互补理论指出人与 AI 的能力边界需要主动管理而非自然吻合（Wang et al., 2026）；「绩效悖论」显示在判断与决策类任务上人机协同反而出现负协同（performance paradox）；认知卸载（cognitive offloading）、去技能化（deskilling）与算法厌恶被反复证实。中文学界亦提出「三重降智」风险。这些成果为本书提供了理论支点，但<b>尚无人把它们系统整合为一门关于「协同为何失灵、在哪断裂、如何修复」的教育学专著</b>。</p>
+      <p>由此，本书的立论缺口可以精确定位：正向协同研究已相当密集，而协同的<b>失效面</b>——尤其是把「代理权让渡—认知卸载—协同断裂」串成一条可检验的因果链、并给出修复机制的教育学理论——仍是空白。</p>
+
+      <h4>三、核心概念与全书主张</h4>
+      <p>本书提出并界定五个相互咬合的核心概念：</p>
+      <ul>
+        <li><b>代理权让渡（delegation of agency）</b>：学习者在协同过程中，把原本由自身承担的目标设定、判断裁量或决策权，逐步交由智能体代为执行的过程。它并非一次性开关，而是沿任务链条逐级滑移的连续体。</li>
+        <li><b>认知卸载（cognitive offloading）</b>：学习者把记忆、检索、推演、组织等认知加工环节转移给智能体，以节省认知资源；适度卸载具有适应性，过度卸载则削弱元认知监控与独立加工能力。</li>
+        <li><b>协同断裂（collaborative rupture）</b>：协同关系从净增益转为净损耗的临界状态，是本书的核心理论对象。它区别于「停用」与「故障」，指的是<b>协作仍在继续、但收益结构已经反转</b>。</li>
+        <li><b>不对称阈值（asymmetric threshold）</b>：增益衰减与损耗累积并非同步。学习者的收益感知与损耗感知存在临界差，当损耗越过某一阈值、而收益回落尚未被充分察觉时，协同即发生断裂。这一不对称性解释了「为什么明知不好却仍在用」。</li>
+        <li><b>缓冲性退出与失望吸收（buffered exit &amp; disappointment absorption）</b>：学习者在反复体验幻觉、错答、空洞反馈之后，并不直接终止协同，而是先吸收失望、逐步收缩 AI 的介入范围与依赖深度，形成「不彻底停用却持续减量」的过渡态。</li>
+      </ul>
+      <p>全书的核心主张是：<b>人智协同学习的失效不是使用技术的意外，而是代理权、认知负荷与协同收益三者失衡的系统性后果；它遵循可识别的机理与临界规律，因而也可以被设计、被预警、被修复。</b> 教育者的任务不应止于「教会学生更好地协同」，而应扩展到「教会学生识别协同何时失效、如何保留认知主权、以及在必要时体面地退出」。</p>
+
+      <h4>四、研究设计与证据来源</h4>
+      <p>本书采用「理论建构—机制建模—质性实证—类型分析—修复设计」的递进设计。一手证据来自三组互补材料：<b>【待补：按你的实际授权与脱敏情况填写 COMP26、HZ32、六套爬虫语料的样本构成、采集时间、编码方案与伦理审查说明；注意 COMP26 与 HZ32、W26 无共同 ID，不可合并人数，且组合 A 尚需 COMP26 授权】</b>。方法上以质性访谈与话语/语料分析为主，辅以 <b>【待补：是否补充问卷、前后测或教学干预实验，见配套研报的数据补充清单】</b>。全书坚持可复核原则，编码信度、抽样逻辑与反例处理均须在第三章交代清楚。</p>
+
+      <h4>五、全书结构</h4>
+      <p>导论之后，第一章厘清概念谱系并确立「失效」为理论对象；第二章建立「代理权—认知卸载—协同断裂」三层机制模型；第三章交代研究设计；第四至六章分别展开代理权让渡、认知卸载、协同断裂三条机理，其中第六章为全书核心创新章；第七章建构失效类型学；第八章提出协同修复的机制设计；第九章落到课程、评价与治理的教育回应；结语总结「失效—断裂—修复」理论闭环。</p>
+
+      <div class="intro-tip"><b>【改写提示】</b>导论是全书的「立论门面」，后期资助评审首先读这一部分。建议在重写时，把第一段「一个被系统性忽视的事实」换成自己最触动的一个真实观察（可来自 COMP26 访谈中的某个具体瞬间，经脱敏后使用），以一手经验开场，比抽象议论更有说服力。</div>
+    </div>
+  </section>
+
+  <!-- 04 参考文献 -->
+  <section id="refs">
+    <div class="sec-head"><span class="sec-num">04</span><h2>参考文献与内容提要</h2><span class="hint">逐篇附可核验链接（DOI / 期刊 / 官方文本）与内容说明</span></div>
+    <p style="font-size:14.5px;color:var(--sub);margin-bottom:16px">下列文献均为可核验的真实来源，按「理论支点 → 概念史与政策 → 中文增益范式对话 → 国际负向证据」分组。每篇给出<b>著录、直达链接、内容提要与在本书中的位置</b>；付费墙文献需机构权限获取全文。</p>
+
+    <div class="ref-group">
+      <div class="gt">A · 理论支点 <span>直接支撑三层机制模型与采纳后行为对话</span></div>
+
+      <div class="ref"><div class="ri">A1</div><div>
+        <div class="cite">Bhattacherjee, A. (2001). Understanding Information Systems Continuance: An Expectation-Confirmation Model. <em>MIS Quarterly</em>, 25(3), 351–370.</div>
+        <a class="link" href="https://doi.org/10.2307/3250921" target="_blank" rel="noopener">DOI: 10.2307/3250921 ↗</a>
+        <div class="desc"><b>内容：</b>将消费者行为中的期望确认理论引入信息系统，提出持续使用意向由满意度与采纳后感知有用性决定，而满意度由「实际绩效—预期」的确认程度驱动；以网上银行用户的实地调查验证五项假设，并解释「采纳—停用悖论」。<b>在本书中：</b>作为「采纳后行为与期望确认」支点，其「绩效可准确感知」的隐含前提正是「不对称阈值」要修正的对象。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">A2</div><div>
+        <div class="cite">Bansal, H. S., Taylor, S. F., &amp; James, Y. S. (2005). "Migrating" to new service providers: Toward a unifying framework of consumers' switching behaviors. <em>Journal of the Academy of Marketing Science</em>, 33(1), 96–115.</div>
+        <a class="link" href="https://doi.org/10.1177/0092070304267928" target="_blank" rel="noopener">DOI: 10.1177/0092070304267928 ↗</a>
+        <div class="desc"><b>内容：</b>整合人口迁移理论，提出推拉—留驻（Push-Pull-Mooring）框架，把用户转换行为解释为推力（不满）、拉力（替代吸引力）与系泊因素（转换成本、习惯、社会影响）共同作用的结果。<b>在本书中：</b>其「把退出当作一次性迁移决策」的设定，反衬出「缓冲性退出」所刻画的「减而不停」过渡态之理论空白。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">A3</div><div>
+        <div class="cite">Risko, E. F., &amp; Gilbert, S. J. (2016). Cognitive Offloading. <em>Trends in Cognitive Sciences</em>, 20(9), 676–688.</div>
+        <a class="link" href="https://doi.org/10.1016/j.tics.2016.07.002" target="_blank" rel="noopener">DOI: 10.1016/j.tics.2016.07.002 ↗</a>
+        <div class="desc"><b>内容：</b>系统梳理认知卸载，将其定义为「以物理行动改变任务信息处理要求以降低认知需求」，围绕「什么机制触发卸载」与「卸载的认知后果」两大问题提出元认知框架。卸载由任务难度与元认知评估共同触发，是适应性策略。<b>在本书中：</b>作为「认知卸载与去技能化」支点——学习情境中被卸载的恰是应被训练的能力，适应性策略由此转为去技能化风险，并因监控失去对象而形成正反馈。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">A4</div><div>
+        <div class="cite">Wang, P., Liu, H., Zou, L., &amp; Paas, F. (2026). Overloaded minds and machines: a cognitive load framework for human-AI symbiosis. <em>Artificial Intelligence Review</em>, 59(3), Article 109.</div>
+        <a class="link" href="https://doi.org/10.1007/s10462-026-11510-z" target="_blank" rel="noopener">DOI: 10.1007/s10462-026-11510-z ↗</a>
+        <div class="desc"><b>内容：</b>以认知负荷理论统一刻画人与 AI 的「有界工作空间」：人受工作记忆限制、模型受上下文窗口与模型坍塌限制；提出「有界主体互补（bounded agent complementarity）」模型，主张通过动态负载均衡、共享工作空间与交叉监控把过载阈值转化为协同线索。<b>在本书中：</b>导论「有界主体互补理论」与第一章「支点一」的直接出处，支撑「互补须主动管理、边界模糊即转为替代」的论断。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">A5</div><div>
+        <div class="cite">Raisch, S., &amp; Krakowski, S. (2021). Artificial Intelligence and Management: The Automation–Augmentation Paradox. <em>Academy of Management Review</em>, 46(1), 192–210.</div>
+        <a class="link" href="https://doi.org/10.5465/amr.2018.0072" target="_blank" rel="noopener">DOI: 10.5465/amr.2018.0072 ↗</a>
+        <div class="desc"><b>内容：</b>以悖论理论重新审视自动化（机器接管任务）与增强（人机协作），指出二者在时空上相互依存、彼此驱动，过度偏重任一端都会引发强化的负面循环；主张以「既自动化又增强」的整体视角管理张力。<b>在本书中：</b>为「增益与失效并非同一连续体两端、而是两套机制」提供组织管理层面的理论呼应。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">A6</div><div>
+        <div class="cite">Dell'Acqua, F., McFowland III, E., Mollick, E., et al. (2023). Falling Asleep at the Wheel: Human/AI Collaboration in a Field Experiment on HR Recruiters. Harvard Business School Working Paper 23-024.</div>
+        <a class="link" href="https://d3.harvard.edu/?p=30560" target="_blank" rel="noopener">HBS 数字创新实验室解读 ↗</a>
+        <div class="desc"><b>内容：</b>181 名专业招聘人员评审 44 份简历的田野实验：使用高质量 AI 的受试者反而评估更不准确、投入更少、盲目跟随 AI 建议，且随时间不改善；使用「较差 AI」者更警觉、更独立、绩效反而提升。作者称之为「在方向盘上睡着」。<b>在本书中：</b>「绩效悖论」与「代理权让渡」的关键实证支撑，也是判断/决策类任务负协同的典型证据。</div>
+      </div></div>
+    </div>
+
+    <div class="ref-group">
+      <div class="gt">B · 概念史与政策文本 <span>「人机协同 → 人智协同」正名与国家战略语境</span></div>
+
+      <div class="ref"><div class="ri">B1</div><div>
+        <div class="cite">Licklider, J. C. R. (1960). Man–Computer Symbiosis. <em>IRE Transactions on Human Factors in Electronics</em>, HFE-1, 4–11.</div>
+        <a class="link" href="https://doi.org/10.1109/THFE2.1960.4503259" target="_blank" rel="noopener">DOI: 10.1109/THFE2.1960.4503259 ↗</a>
+        <div class="desc"><b>内容：</b>提出「人机共生」愿景：人设定目标、形成假设、确定标准并做评价，计算机承担例行化的准备工作，二者紧密耦合以完成单方无法胜任的智力操作。被视为人机交互与「人在回路」分工的思想源头。<b>在本书中：</b>第一章概念史起点，也是「人定目标、机做执行」这一经典分工假定在后 AI 时代被逐步瓦解的对照基线。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">B2</div><div>
+        <div class="cite">Engelbart, D. C. (1962). Augmenting Human Intellect: A Conceptual Framework. SRI Summary Report AFOSR-3223.</div>
+        <a class="link" href="https://en.wikipedia.org/wiki/Augmenting_Human_Intellect" target="_blank" rel="noopener">报告词条与出处 ↗</a>
+        <div class="desc"><b>内容：</b>提出「智能增强（Intelligent Augmentation）」与 H-LAM/T 框架（人 + 语言 + 人工制品 + 方法 + 训练），主张技术应放大人的心智能力而非取代人，并以「引导程序（Bootstrapping）」强调人与工具共同演化。<b>在本书中：</b>确立「增强」与「替代」两条技术路线之分，为「修复应重建人的边界与能力」提供思想谱系。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">B3</div><div>
+        <div class="cite">李凯, 胡方舟. (2025). 从人机协作到人智协作：概念辨析与未来议题. 《南开管理评论》, 28(12), 21–60.</div>
+        <a class="link" href="https://nbr.nankai.edu.cn/nkglpl/article/abstract/250422952" target="_blank" rel="noopener">期刊摘要页 ↗</a>
+        <div class="desc"><b>内容：</b>明确提出「人智协作」概念，梳理从人机协作到人智协作的发展路径并识别六大未来议题；指出 AI 智能体具有「泛化实用性、社会自主性、可见不可知性」三重特征，其中「可见不可知性」（结果可见而过程不可知）最具挑战性。<b>在本书中：</b>第一章「人机协同 vs 人智协同」概念正名的核心中文对话对象，解释代理权为何在过程不可穿透时成为系统性问题。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">B4</div><div>
+        <div class="cite">国务院. (2017). 《新一代人工智能发展规划》（国发〔2017〕35 号）.</div>
+        <a class="link" href="https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm" target="_blank" rel="noopener">中国政府网原文 ↗</a>
+        <div class="desc"><b>内容：</b>将「人机协同」上升为国家智能形态，部署「混合增强智能理论」，明确研究「人在回路」的混合增强智能、人机智能共生的行为增强与脑机协同，并提出「人机协同增强智能」为发展重点。<b>在本书中：</b>第一章概念史的国家政策节点；第九章治理回应以「人在回路」的政策语言为落点。</div>
+      </div></div>
+    </div>
+
+    <div class="ref-group">
+      <div class="gt">C · 中文增益范式与本土对话 <span>构成本书「失效范式」的对称面与本土经验</span></div>
+
+      <div class="ref"><div class="ri">C1</div><div>
+        <div class="cite">刘革平, 刘玉娟, 张丽. (2026). 面向深度认知的「师—智」协同教学模式研究. 《电化教育研究》, 47(2), 78–86.</div>
+        <a class="link" href="https://doi.org/10.13811/j.cnki.eer.2026.02.010" target="_blank" rel="noopener">DOI: 10.13811/j.cnki.eer.2026.02.010 ↗</a>
+        <div class="desc"><b>内容：</b>针对生成式 AI 教学中的浅层认知问题，构建「三阶八步」师—智协同教学模式，以准实验（七年级语文 13 周）验证其显著提升学习参与、认知投入、深度认知方略与 SOLO 认知层级。文章同时提及「师生主体弱化、思维惰化、学习能力退化」等风险。<b>在本书中：</b>第一章「增益范式」的典型代表——测量「协同带来多少提升」，与本书追问「协同何时转为损耗」形成对照。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">C2</div><div>
+        <div class="cite">王一岩, 郑宁, 郑永和. (2022). 智慧学习力：概念内涵与结构模型. 《电化教育研究》, 43(7), 19–26.</div>
+        <a class="link" href="https://doi.org/10.13811/j.cnki.eer.2022.07.003" target="_blank" rel="noopener">DOI: 10.13811/j.cnki.eer.2022.07.003 ↗</a>
+        <div class="desc"><b>内容：</b>提出「智慧学习力」概念，警惕智能环境下的「认知迷航」——学生习惯「全盘接受」机器方案、丧失对学习过程的掌控，导致探索精神弱化与自我意识缺失；从适应力、辨别力、自省力、调控力、探索力五方面建构结构模型。<b>在本书中：</b>第一章「素养与伦理治理主线」代表，虽敏锐捕捉主体性弱化，但仍以能力建构为归宿，未把「失效」理论化。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">C3</div><div>
+        <div class="cite">宋小伟, 杜亚楠, 汪琼. (2026). 「人机共育，向善而为」：AI 时代教育变革的价值主张与行动逻辑. 《现代教育技术》, 36(3), 5–13.</div>
+        <a class="link" href="https://doi.org/10.3969/j.issn.1009-8097.2026.03.001" target="_blank" rel="noopener">DOI: 10.3969/j.issn.1009-8097.2026.03.001 ↗</a>
+        <div class="desc"><b>内容：</b>基于北大与腾讯研究院联合报告，把生成式 AI 定位为「有条件的认知伙伴」；揭示青少年学习的三重「降智」风险——元认知懒惰、流畅即真偏误、数字亲密依赖，警示「教师用 AI 备课、学生用 AI 写作业、教师再用 AI 批改」的「人工智能死亡之轮」，并提出 No-AI / Co-AI / Pro-AI 分层任务与「立规矩、育自律、促反思」路径。<b>在本书中：</b>导论「中文学界三重降智风险」与第九章课程/治理回应的重要本土对话对象。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">C4</div><div>
+        <div class="cite">伍红林. (2026). 《规训与解放：「生命·实践」教育学的技术研究——人工智能时代教育与教育学对技术逻辑的回应》. 广西师范大学出版社.</div>
+        <a class="link" href="https://item.kongfz.com/item/book/23614391" target="_blank" rel="noopener">书目信息 ↗</a>
+        <div class="desc"><b>内容：</b>从技术视角回顾教育与教育学史，揭示藏匿其中的技术逻辑由「硬」向「软」、由「物」向「人」的渗透；主张人工智能时代教育须警惕技术的「谋算」与「统治」，推动「第二次启蒙」，教人「御物、觉己」，培育不可替代的元能力。<b>在本书中：</b>导论与第九章「规训与解放」张力的主要对话对象，为「保留人的判断与退出主动权」提供教育学原理支撑。</div>
+      </div></div>
+    </div>
+
+    <div class="ref-group">
+      <div class="gt">D · 国际负向证据与集体层面后果 <span>「协同的失效面」的国际前沿支撑</span></div>
+
+      <div class="ref"><div class="ri">D1</div><div>
+        <div class="cite">Science Advances (2024-07-12). AI-assisted writing and the "social dilemma" of collective creativity (293 writers). [[G12]↗]</div>
+        <a class="link" href="https://doi.org/10.1126/sciadv.adn5290" target="_blank" rel="noopener">DOI: 10.1126/sciadv.adn5290 ↗</a>
+        <div class="desc"><b>内容：</b>293 名写作者实验：AI 辅助使单篇作品更具创意、更好读，尤其惠及原本较弱的写作者，但不同参与者的作品彼此显著更相似——每个人都从 AI 获益，当所有人都依赖它时，群体创意空间却向均值收缩，作者称之为「社会困境」。<b>在本书中：</b>为「个体增益与集体损耗方向相反」提供关键前驱证据，支撑失效不止于个体的论断。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">D2</div><div>
+        <div class="cite">Nature Human Behaviour (2025-12-23). Human vs. LLM divergent creativity at scale (~10,000 humans, 9 LLMs, ~200,000 tasks). [[G13]↗]</div>
+        <a class="link" href="https://doi.org/10.1038/s41562-025-02331-1" target="_blank" rel="noopener">DOI: 10.1038/s41562-025-02331-1 ↗</a>
+        <div class="desc"><b>内容：</b>近万名人类与 9 个主流 LLM 约 20 万次发散性思维任务对照：平均创造力几乎打平（≈79 分），但最顶尖人类远超最顶尖模型，人类创意呈长尾多样化而 AI 输出趋于同质；提示词工程效果参差甚至适得其反。<b>在本书中：</b>支撑「认知外包压缩多样性」与「能力边界须主动管理」的负向证据。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">D3</div><div>
+        <div class="cite">Nature Human Behaviour (2026-08-24). Language diversity erosion after ChatGPT (>880,000 real texts). [[G14]↗]</div>
+        <a class="link" href="https://doi.org/10.1038/s41562-026-02550-0" target="_blank" rel="noopener">DOI: 10.1038/s41562-026-02550-0 ↗</a>
+        <div class="desc"><b>内容：</b>横跨三项实验、七个数据集、逾 88 万篇真实文本：ChatGPT 发布后写作复杂度方差持续下滑，受控改写实验中方差收窄 21%–50%、作者个人特质预测准确率平均降约 6%；格兰杰因果检验支持 AI 使用量在时间上领先于风格趋同。<b>在本书中：</b>从语言层面佐证「去技能化与同质化」的累积性后果，为不对称阈值的损耗曲线提供宏观证据。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">D4</div><div>
+        <div class="cite">Nature (2019-04-24). Machine behaviour. [[G05]↗] &amp; Nature Human Behaviour (2024-10-22). 人机新社会学：H–M 社会系统. [[G07]↗]</div>
+        <a class="link" href="https://doi.org/10.1038/s41586-019-1138-y" target="_blank" rel="noopener">Machine behaviour DOI ↗</a>
+        <a class="link" href="https://doi.org/10.1038/s41562-024-02001-8" target="_blank" rel="noopener">H–M 社会系统 DOI ↗</a>
+        <div class="desc"><b>内容：</b>前者主张把 AI 当作有自身行为规律的研究对象，提出跨学科议程（被引 2,475）；后者提出人—机器（H–M）社会系统，归纳竞争、协调、合作、传染、集体决策五类动态，发现混合智慧可打破羊群效应，但过于陌生的建议难被采纳。<b>在本书中：</b>为「人智协同是一种新的关系形态而非工具使用」提供关系层面的理论坐标。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">D5</div><div>
+        <div class="cite">Dell'Acqua, F., et al. Hybrid Intelligence / PNAS Nexus (2026-02-19). 人—AI 团队决策的互补性框架. [[G06][G10]↗]</div>
+        <a class="link" href="https://doi.org/10.1007/s12599-019-00595-2" target="_blank" rel="noopener">Hybrid Intelligence DOI ↗</a>
+        <a class="link" href="https://doi.org/10.1093/pnasnexus/pgag030" target="_blank" rel="noopener">PNAS Nexus 互补性框架 DOI ↗</a>
+        <div class="desc"><b>内容：</b>Hybrid Intelligence 概念框架主张人机互补以解决任一方无法单独解决的问题（被引 1,668）；PNAS Nexus 进一步提出人—AI 团队决策的互补性框架，呼吁建立「人—AI 组队科学」。<b>在本书中：</b>与 Wang 等（2026）共同构成「互补有条件」的国际脉络，反衬本书对「互补何时滑向替代」的追问。</div>
+      </div></div>
+
+      <div class="ref"><div class="ri">D6</div><div>
+        <div class="cite">Woolley, A. W., et al. (2010). Evidence for a Collective Intelligence Factor in the Performance of Human Groups. <em>Science</em>; Hong, L. &amp; Page, S. E. (2004). Groups of diverse problem solvers can outperform groups of high-ability problem solvers. <em>PNAS</em>. [[G01][G02]↗]</div>
+        <a class="link" href="https://doi.org/10.1126/science.1193147" target="_blank" rel="noopener">Science c 因子 DOI ↗</a>
+        <a class="link" href="https://doi.org/10.1073/pnas.0403723101" target="_blank" rel="noopener">PNAS 多样性红利 DOI ↗</a>
+        <div class="desc"><b>内容：</b>Science 以 699 人小组跨异质任务收敛出单一集体智能因子 c，与成员平均/最高智商几乎无关，而与社会敏感度、发言均等度相关（被引 3,695）；PNAS 以形式定理证明多样问题解者群体可胜过由最优个体组成的群体。<b>在本书中：</b>为「差异如何被组织」提供集体层面基线，用以理解 AI 介入如何改变多样性结构（呼应 D1–D3）。</div>
+      </div></div>
+    </div>
+
+    <div class="intro-note" style="margin-top:16px"><b>引用口径说明：</b>上列 D 组部分英文文献的题名为资料库《生成式 AI 人文社科研究综述（季度版）》按期刊、日期与 DOI 核验后的编号条目（[Gxx]），正式列入书稿参考文献表前，请以 DOI 指向的出版版本核对完整题名、作者与卷期页码。CSSCI 刊名经 2025—2026 年真实目录核验；SSCI 目标刊为领域通行主流刊，投稿前请核对最新分区与当期选题。</div>
+  </section>
+
+  <footer class="foot">
+    <span><b>木铎的 2027 知行历</b> · 国家社科基金后期资助项目专题</span>
+    <span>丁未年 · 木铎 署 · 内容以正式申报公告与原始文献为准</span>
+  </footer>
+
+</div>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+<script>
+(function(){
+  var el=document.getElementById("chartGap");
+  if(!el || typeof echarts==="undefined") return;
+  var c=echarts.init(el);
+  var ch=["导论","第一章","第二章","第三章","第四章","第五章","第六章","第七章","第八章","第九章","结语"];
+  var goal=[2.0,3.0,3.5,3.0,3.2,3.2,3.2,2.8,2.8,2.3,1.0];
+  var have=[2.0,3.0,3.5,2.5,1.8,1.0,2.5,0.8,1.5,1.5,0];
+  c.setOption({
+    tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
+    legend:{data:["成书目标","存量可撑"],top:0,textStyle:{fontSize:12}},
+    grid:{left:48,right:20,top:36,bottom:56},
+    xAxis:{type:"category",data:ch,axisLabel:{fontSize:11,rotate:32,color:"#5C625D"}},
+    yAxis:{type:"value",name:"万字",nameTextStyle:{fontSize:11},axisLabel:{fontSize:11},splitLine:{lineStyle:{color:"#EFEAE0"}}},
+    series:[
+      {name:"成书目标",type:"bar",data:goal,itemStyle:{color:"#3B4C8C",borderRadius:[4,4,0,0]},barMaxWidth:22},
+      {name:"存量可撑",type:"bar",data:have,itemStyle:{color:"#9E3B2E",borderRadius:[4,4,0,0]},barMaxWidth:22}
+    ]
+  });
+  window.addEventListener("resize",function(){c.resize()});
+})();
+</script>
+
+</body>
+</html>

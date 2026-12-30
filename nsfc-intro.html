@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 导论初稿 · 人智协同学习的失效机制与修复</title>
+<meta name="description" content="国家社科基金后期资助专著《人智协同学习的失效机制与修复》导论初稿全文：问题提出、研究缺口、核心概念与全书主张、研究设计与全书结构。">
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.78;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Site nav */
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11px;color:#8b95a5}
+
+.wrap{max-width:1160px;margin:0 auto;padding:26px 24px 100px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#5a3c4a 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.14);padding:5px 13px;border-radius:20px;margin-bottom:14px}
+.hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffd88a;display:inline-block}
+.hero h1{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin-bottom:6px}
+.hero .sub{font-size:15px;color:rgba(255,255,255,.82);margin-bottom:14px}
+.hero .sign{font-size:12px;color:rgba(255,255,255,.6);letter-spacing:.08em;margin-top:4px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero-meta span{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:8px 14px;font-size:12.5px}
+.hero-meta b{color:#ffd88a}
+
+/* TL;DR */
+.tldr{border-left:4px solid var(--cinnabar);background:#fdf6f4;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15px;line-height:1.8}
+.tldr .k{display:inline-block;background:var(--cinnabar);color:#fff;font-size:11px;padding:2px 9px;border-radius:5px;margin-right:9px;font-weight:700}
+
+/* Section */
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line2);padding-bottom:10px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:800;color:var(--cinnabar);background:var(--cinnabar-soft);padding:3px 9px;border-radius:6px;letter-spacing:.05em}
+.sec-head h2{font-family:var(--serif);font-size:21px;font-weight:800}
+.sec-head .hint{font-size:12.5px;color:var(--muted);margin-left:auto}
+.sub-h{font-family:var(--serif);font-size:16.5px;font-weight:750;color:var(--indigo);margin:22px 0 10px;padding-left:11px;border-left:3px solid var(--indigo)}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:20px 22px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.stat{text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--cinnabar);line-height:1.2}
+.stat .l{font-size:12.5px;color:var(--sub);margin-top:5px}
+.stat .n{font-size:11.5px;color:var(--muted);margin-top:3px}
+
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f4f1ea;color:var(--sub);font-weight:700;font-size:13px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:700;white-space:nowrap}
+.pill.done{background:var(--moss-soft);color:var(--moss)}
+.pill.part{background:var(--gold-soft);color:var(--gold)}
+.pill.skel{background:var(--indigo-soft);color:var(--indigo)}
+.pill.p0{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.pill.p1{background:var(--ochre-soft);color:var(--ochre)}
+.pill.p2{background:var(--teal-soft);color:var(--teal)}
+
+.concept{border:1px solid var(--line);border-radius:11px;padding:15px 17px;background:var(--paper)}
+.concept .t{font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--cinnabar);margin-bottom:4px}
+.concept .t small{font-family:var(--sans);font-weight:500;color:var(--muted);font-size:11.5px;margin-left:5px}
+.concept p{font-size:14px;color:var(--sub);line-height:1.75}
+.concept .op{font-size:12.5px;color:var(--muted);margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+
+/* TOC */
+.chap{border:1px solid var(--line);border-radius:12px;background:var(--paper);margin-bottom:11px;overflow:hidden;box-shadow:var(--shadow)}
+.chap summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.chap summary::-webkit-details-marker{display:none}
+.chap .cn{font-family:var(--serif);font-size:13px;font-weight:800;color:#fff;background:var(--indigo);padding:4px 10px;border-radius:7px;white-space:nowrap}
+.chap .ct{font-family:var(--serif);font-size:16px;font-weight:750;flex:1;min-width:220px}
+.chap .cw{font-size:12px;color:var(--muted);font-family:var(--sans);white-space:nowrap}
+.chap .body{padding:0 18px 16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--sub);line-height:1.8}
+.chap .body p{margin-top:10px}
+.chap .body .k{font-weight:750;color:var(--ink)}
+.chap .body .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:9px 13px;border-radius:0 8px 8px 0;margin-top:10px;font-size:13.5px;color:#7a3228}
+.chap[open] summary{background:#faf8f4}
+
+/* Intro draft */
+.intro-box{background:var(--paper);border:1px solid var(--line2);border-radius:14px;padding:28px 34px;box-shadow:var(--shadow)}
+.intro-box h3{font-family:var(--serif);font-size:19px;font-weight:800;margin:24px 0 12px;color:var(--ink)}
+.intro-box h4{font-size:15.5px;font-weight:750;margin:16px 0 7px;color:var(--indigo)}
+.intro-box p{font-size:15px;line-height:1.9;margin-bottom:11px;text-align:justify}
+.intro-box ul,.intro-box ol{margin:8px 0 12px 22px;font-size:15px;line-height:1.85}
+.intro-box li{margin-bottom:6px}
+.intro-note{background:var(--gold-soft);border-left:3px solid var(--gold);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#6b5426;margin:14px 0}
+.intro-tip{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#7a3228;margin:14px 0}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--cinnabar);color:#fff;font-size:13.5px;font-weight:700;padding:10px 18px;border-radius:9px;transition:.18s}
+.btn:hover{background:#862f24;transform:translateY(-1px)}
+.btn.ghost{background:var(--paper);color:var(--cinnabar);border:1px solid var(--cinnabar)}
+.btn.ghost:hover{background:var(--cinnabar-soft)}
+.btn-row{display:flex;gap:11px;flex-wrap:wrap;margin:14px 0}
+
+/* References */
+.ref-group{margin-bottom:22px}
+.ref-group .gt{font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--cinnabar);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.ref-group .gt span{font-family:var(--sans);font-size:11.5px;font-weight:600;color:var(--muted)}
+.ref{display:grid;grid-template-columns:34px 1fr;gap:13px;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.ref .ri{font-family:var(--serif);font-size:14px;font-weight:800;color:#fff;background:var(--indigo-soft);color:var(--indigo);width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.ref .cite{font-size:14.5px;font-weight:700;line-height:1.65}
+.ref .cite em{color:var(--indigo);font-style:italic}
+.ref .link{display:inline-block;font-size:12px;color:var(--teal);border:1px solid #c9dedc;background:var(--teal-soft);padding:2px 9px;border-radius:6px;margin:6px 8px 0 0;word-break:break-all;transition:.15s}
+.ref .link:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.ref .desc{font-size:14px;color:var(--sub);line-height:1.78;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.ref .desc b{color:var(--ink)}
+.ref .role{font-size:12.5px;color:var(--cinnabar);margin-top:5px}
+
+/* Chart */
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 20px;box-shadow:var(--shadow)}
+.chart{width:100%;height:400px}
+
+.foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+.foot b{color:var(--sub)}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">🧭 木铎 · 2027 知行历</span>
+  <a class="nav-link" href="index.html">2027 知行历</a>
+  <a class="nav-link" href="books.html">木铎读书馆</a>
+  <a class="nav-link active" href="nsfc.html">国社科后期资助</a>
+  <span class="spacer"></span>
+  <span class="badge">导论初稿 · 木铎 署</span>
+</nav>
+<div class="wrap">
+  <div class="btn-row" style="margin-top:4px;margin-bottom:18px">
+    <a class="btn ghost" href="nsfc.html">← 返回国社科后期资助专题</a>
+    <a class="btn ghost" href="nsfc.html#refs">查看参考文献</a>
+    <button class="btn" type="button" onclick="window.print()">打印 / 存为 PDF</button>
+  </div>
+  <div class="intro-note"><b>导论初稿 · 可改写底稿：</b>《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》。供在底稿上用自己的语言重写；<b>【待补：…】</b> 为须填的真实数据与编码，<b>【改写提示：…】</b> 为重写建议。引文均为可核验的真实文献。</div>
+<div class="intro-box">
+      <h3>导论　问题提出：为什么研究「协同的失效」</h3>
+
+      <h4>一、一个被系统性忽视的事实</h4>
+      <p>生成式人工智能进入学习场域之后，教育学研究几乎形成了一个未经反思的共识：人与智能体的关系应当被设计为「协同」，而协同总是带来增益。从「人机协同」到「人智协同」，从协同教学模式、协同学习评价到协同素养框架，近两年的国家社科基金项目与 CSSCI 文献沿着一条清晰的正向轨道展开——如何协同得更有效、如何评价协同的质量、如何培育协同的能力。这条轨道本身无可厚非，但它共享一个隐含前提：<b>协同是一个可以持续优化、且优化必然收敛于正收益的过程</b>。</p>
+      <p>然而，真实的学习现场不断给出反例。学习者在最初的新奇与效率红利之后，开始减少使用、间断使用，乃至在内心「不再把 AI 当作学习伙伴」，却在行为上仍保留着打开对话框的习惯；也有人明明感到判断力被替代、写作能力在退化，却无法干脆停用，因为作业流程、评价规则与同伴实践已经把 AI 嵌入为默认环节。这些现象既不是「不会用」，也不是「用得不够好」，而是协同关系本身发生了质变：它从增益转为损耗，从助力转为牵制，从「1+1&gt;2」滑向「1+1&lt;2」。</p>
+      <p>本书把这一类现象统称为<b>人智协同学习的失效（failure of human-AI collaborative learning）</b>，并试图回答三个层层递进的问题：协同为何会失灵？它在什么临界点上断裂？断裂之后又如何修复？</p>
+
+      <h4>二、研究缺口：从增益范式到失效范式</h4>
+      <p>既有研究可以归为四条主线，但均未把「失效」作为独立理论对象。</p>
+      <p>第一，<b>采纳与持续使用主线</b>。以期望确认理论（ECM）、推拉—留驻（Push-Pull-Mooring）等为代表，关注学习者为何接受并持续使用 AI 工具。这一脉络长于解释「留下」，却把「减少使用」当作噪声或归因于外部任务周期变化，缺乏对「持续减量却不彻底停用」这一中间态的概念化。</p>
+      <p>第二，<b>协同机制与效果评价主线</b>。近年教育学 AI 立项与此方向高度重合，聚焦协同教学的模式建构、深层认知促进、协同问题解决能力指标体系等。它们默认协同为正向变量，测量的是「协同带来多少提升」，而非「协同何时转为损耗」。</p>
+      <p>第三，<b>素养与伦理治理主线</b>。从智能素养、智慧学习力到认知主权、算法责任，这一支敏锐地捕捉到主体性弱化、认知外包、学术诚信等风险，但多以规范论证或概念思辨呈现，缺少对失效发生机理的过程性实证与可操作的阈值刻画。</p>
+      <p>第四，<b>国际前沿的负向证据</b>。英文文献已积累起一组关键发现：有界主体互补理论指出人与 AI 的能力边界需要主动管理而非自然吻合（Wang et al., 2026）；「绩效悖论」显示在判断与决策类任务上人机协同反而出现负协同（performance paradox）；认知卸载（cognitive offloading）、去技能化（deskilling）与算法厌恶被反复证实。中文学界亦提出「三重降智」风险。这些成果为本书提供了理论支点，但<b>尚无人把它们系统整合为一门关于「协同为何失灵、在哪断裂、如何修复」的教育学专著</b>。</p>
+      <p>由此，本书的立论缺口可以精确定位：正向协同研究已相当密集，而协同的<b>失效面</b>——尤其是把「代理权让渡—认知卸载—协同断裂」串成一条可检验的因果链、并给出修复机制的教育学理论——仍是空白。</p>
+
+      <h4>三、核心概念与全书主张</h4>
+      <p>本书提出并界定五个相互咬合的核心概念：</p>
+      <ul>
+        <li><b>代理权让渡（delegation of agency）</b>：学习者在协同过程中，把原本由自身承担的目标设定、判断裁量或决策权，逐步交由智能体代为执行的过程。它并非一次性开关，而是沿任务链条逐级滑移的连续体。</li>
+        <li><b>认知卸载（cognitive offloading）</b>：学习者把记忆、检索、推演、组织等认知加工环节转移给智能体，以节省认知资源；适度卸载具有适应性，过度卸载则削弱元认知监控与独立加工能力。</li>
+        <li><b>协同断裂（collaborative rupture）</b>：协同关系从净增益转为净损耗的临界状态，是本书的核心理论对象。它区别于「停用」与「故障」，指的是<b>协作仍在继续、但收益结构已经反转</b>。</li>
+        <li><b>不对称阈值（asymmetric threshold）</b>：增益衰减与损耗累积并非同步。学习者的收益感知与损耗感知存在临界差，当损耗越过某一阈值、而收益回落尚未被充分察觉时，协同即发生断裂。这一不对称性解释了「为什么明知不好却仍在用」。</li>
+        <li><b>缓冲性退出与失望吸收（buffered exit &amp; disappointment absorption）</b>：学习者在反复体验幻觉、错答、空洞反馈之后，并不直接终止协同，而是先吸收失望、逐步收缩 AI 的介入范围与依赖深度，形成「不彻底停用却持续减量」的过渡态。</li>
+      </ul>
+      <p>全书的核心主张是：<b>人智协同学习的失效不是使用技术的意外，而是代理权、认知负荷与协同收益三者失衡的系统性后果；它遵循可识别的机理与临界规律，因而也可以被设计、被预警、被修复。</b> 教育者的任务不应止于「教会学生更好地协同」，而应扩展到「教会学生识别协同何时失效、如何保留认知主权、以及在必要时体面地退出」。</p>
+
+      <h4>四、研究设计与证据来源</h4>
+      <p>本书采用「理论建构—机制建模—质性实证—类型分析—修复设计」的递进设计。一手证据来自三组互补材料：<b>【待补：按你的实际授权与脱敏情况填写 COMP26、HZ32、六套爬虫语料的样本构成、采集时间、编码方案与伦理审查说明；注意 COMP26 与 HZ32、W26 无共同 ID，不可合并人数，且组合 A 尚需 COMP26 授权】</b>。方法上以质性访谈与话语/语料分析为主，辅以 <b>【待补：是否补充问卷、前后测或教学干预实验，见配套研报的数据补充清单】</b>。全书坚持可复核原则，编码信度、抽样逻辑与反例处理均须在第三章交代清楚。</p>
+
+      <h4>五、全书结构</h4>
+      <p>导论之后，第一章厘清概念谱系并确立「失效」为理论对象；第二章建立「代理权—认知卸载—协同断裂」三层机制模型；第三章交代研究设计；第四至六章分别展开代理权让渡、认知卸载、协同断裂三条机理，其中第六章为全书核心创新章；第七章建构失效类型学；第八章提出协同修复的机制设计；第九章落到课程、评价与治理的教育回应；结语总结「失效—断裂—修复」理论闭环。</p>
+
+      <div class="intro-tip"><b>【改写提示】</b>导论是全书的「立论门面」，后期资助评审首先读这一部分。建议在重写时，把第一段「一个被系统性忽视的事实」换成自己最触动的一个真实观察（可来自 COMP26 访谈中的某个具体瞬间，经脱敏后使用），以一手经验开场，比抽象议论更有说服力。</div>
+    </div>
+  <footer class="foot">
+    <span><b>木铎的 2027 知行历</b> · 国家社科基金后期资助 · 导论初稿</span>
+    <span>丁未年 · 木铎 署</span>
+  </footer>
+</div>
+
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+@media print{.site-nav,.btn-row,.bt-btn{display:none!important}.wrap{padding-top:0}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){var b=document.getElementById("backTop");if(!b)return;
+function onScroll(){if(window.scrollY>360)b.classList.add("show");else b.classList.remove("show");}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+b.addEventListener("click",function(){if("scrollBehavior" in document.documentElement.style)window.scrollTo({top:0,behavior:"smooth"});else window.scrollTo(0,0);});})();
+</script>
+
+</body>
+</html>
