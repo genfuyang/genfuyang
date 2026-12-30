@@ -8,19 +8,19 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
-  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
-  --line:#E6E0D6; --line2:#D8D0C4;
-  --azure:#B25A28; --azure-soft:#F9ECE2;
-  --steel:#C97C4A; --steel-soft:#FAF0E8;
-  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
-  --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --red:#B34032; --red-soft:#F8EAE7;
-  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
-  --moss:#3E6B52; --moss-soft:#E7F0EA;
-  --umber:#6E4A33; --umber-soft:#F3ECE5;
-  --plum:#6A3D6E; --plum-soft:#F4ECF4;
-  --slate:#4B5B6B; --slate-soft:#EAEFF3;
-  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#C2410C; --azure-soft:#FFF7ED;
+  --steel:#F59E0B; --steel-soft:#FEF3C7;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -53,7 +53,7 @@ a{color:inherit;text-decoration:none}
 .side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
 .side-links a span.ar{font-size:11px;opacity:.6}
 
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F7E9DE 0%,#FAF8F4 55%,#FAF1E9 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
@@ -138,7 +138,7 @@ a{color:inherit;text-decoration:none}
 .tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
 table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
 th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
-th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
 tr:last-child td{border-bottom:none}
 td b{color:var(--ink)}
 .tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
@@ -199,14 +199,14 @@ td b{color:var(--ink)}
 .q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
 .q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
 .q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
-.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
 .q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
 .q-exp.show{display:block}
 .q-exp b{color:var(--ink)}
 .qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
 .qScore.show{display:block}
 
-.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
 .foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
 .foot b{color:var(--ink)}
 .foot a{color:var(--azure);font-weight:700}
@@ -226,13 +226,13 @@ td b{color:var(--ink)}
   .flow-tag{flex-basis:100px}
 }
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
   .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
-  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8b95a5}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
 
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
@@ -245,6 +245,56 @@ td b{color:var(--ink)}
 .nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
 @media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
 </style>
+
+
+
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  /* 中性色阶：纯白阅读纸面 + 高对比深 slate 文字（全部 >= 5.4:1） */
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  /* 主色 Primary：藏青 + 学术蓝 */
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  /* 相反色 Complement：琥珀金（与蓝 180° 互补） */
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  /* 辅助色 Secondary：青蓝 / 天蓝 / 松绿 / 靛蓝 / 蓝紫 */
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  /* 原朱砂/砖红/酒红语义统一收归主色学术蓝 */
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+  /* 首页警示/进度语义 */
+  --up:#C2410C; --down:#1D4ED8; --warn:#B45309; --warn-soft:#FFFBEB;
+}
+:root{ --azure:#0E7490 !important; --azure-soft:#ECFEFF !important; }
+
+/* 顶部导航统一主色 */
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+/* 正文强调、编号、按钮主色 */
+.sec-num{color:#1D4ED8!important;background:#EFF6FF!important}
+.btn.primary{background:#1D4ED8!important;border-color:#1D4ED8!important;color:#FFFFFF!important}
+.btn.primary:hover{background:#1B365D!important;border-color:#1B365D!important}
+/* 金句 / 引用块使用互补琥珀浅底 + 深琥珀字，冷暖平衡 */
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;color:#1E293B}
+/* 回顶按钮 */
+.bt-btn{color:#1D4ED8!important;border-color:#CBD5E1!important;background:#FFFFFF}
+.bt-btn:hover{background:#1D4ED8!important;color:#FFFFFF!important;border-color:#1D4ED8!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+.brand-mark{color:#FFFFFF!important}
+</style>
+<!-- /木铎配色体系 -->
 </head>
 <body>
 
@@ -372,40 +422,40 @@ td b{color:var(--ink)}
         <div class="cs">据第 1、3、8、10 章整理的概念示意 · 非书中原图</div>
         <svg viewBox="0 0 760 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="标准叙事与本书图景对比示意图">
           <rect x="0" y="0" width="760" height="236" fill="#FCFAF7"/>
-          <text x="20" y="26" fill="#5C625D" font-size="12" font-weight="700" font-family="sans-serif">流行的「标准叙事」——一条单向阶梯</text>
-          <rect x="20" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
-          <text x="90" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">平等小游群</text>
+          <text x="20" y="26" fill="#475569" font-size="12" font-weight="700" font-family="sans-serif">流行的「标准叙事」——一条单向阶梯</text>
+          <rect x="20" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#CBD5E1"/>
+          <text x="90" y="70" text-anchor="middle" fill="#1E293B" font-size="12" font-family="sans-serif">平等小游群</text>
           <path d="M160 65 L186 65" stroke="#9AA3AD" stroke-width="2" marker-end="url(#ar1)"/>
-          <rect x="188" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
-          <text x="258" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">农业革命</text>
+          <rect x="188" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#CBD5E1"/>
+          <text x="258" y="70" text-anchor="middle" fill="#1E293B" font-size="12" font-family="sans-serif">农业革命</text>
           <path d="M328 65 L354 65" stroke="#9AA3AD" stroke-width="2" marker-end="url(#ar1)"/>
-          <rect x="356" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
-          <text x="426" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">城市与分工</text>
+          <rect x="356" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#CBD5E1"/>
+          <text x="426" y="70" text-anchor="middle" fill="#1E293B" font-size="12" font-family="sans-serif">城市与分工</text>
           <path d="M496 65 L522 65" stroke="#9AA3AD" stroke-width="2" marker-end="url(#ar1)"/>
-          <rect x="524" y="40" width="150" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
-          <text x="599" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">国家与不平等</text>
-          <text x="700" y="70" fill="#8B918B" font-size="11" font-family="sans-serif">（？）</text>
-          <text x="20" y="128" fill="#B25A28" font-size="12" font-weight="700" font-family="sans-serif">本书的图景——一片可以来回走的原野</text>
-          <rect x="20" y="142" width="130" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
-          <text x="85" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">季节轮换的社会</text>
-          <text x="85" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">夏散冬聚 · 可逆</text>
-          <rect x="162" y="142" width="130" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
-          <text x="227" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">明知农业而不务农</text>
-          <text x="227" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">拒绝 · 部分采纳</text>
-          <rect x="304" y="142" width="130" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
-          <text x="369" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">无王之城</text>
-          <text x="369" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">规模大 · 无王宫</text>
-          <rect x="446" y="142" width="140" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
-          <text x="516" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">主权 / 官僚 / 政治</text>
-          <text x="516" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">可以彼此分离</text>
-          <rect x="598" y="142" width="142" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
-          <text x="669" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">三种自由</text>
-          <text x="669" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">迁徙 · 不服从 · 创造</text>
-          <path d="M85 196 C85 226 669 226 669 196" fill="none" stroke="#B25A28" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ar2)"/>
-          <text x="380" y="228" text-anchor="middle" fill="#8C5A3C" font-size="10.5" font-family="sans-serif">可前进、可后退、可另选一条：历史不是台阶，而是分岔与回路</text>
+          <rect x="524" y="40" width="150" height="50" rx="9" fill="#EDE7DC" stroke="#CBD5E1"/>
+          <text x="599" y="70" text-anchor="middle" fill="#1E293B" font-size="12" font-family="sans-serif">国家与不平等</text>
+          <text x="700" y="70" fill="#5B6B7F" font-size="11" font-family="sans-serif">（？）</text>
+          <text x="20" y="128" fill="#C2410C" font-size="12" font-weight="700" font-family="sans-serif">本书的图景——一片可以来回走的原野</text>
+          <rect x="20" y="142" width="130" height="46" rx="9" fill="#FFF7ED" stroke="#F59E0B"/>
+          <text x="85" y="164" text-anchor="middle" fill="#1E293B" font-size="11.5" font-family="sans-serif">季节轮换的社会</text>
+          <text x="85" y="180" text-anchor="middle" fill="#475569" font-size="10" font-family="sans-serif">夏散冬聚 · 可逆</text>
+          <rect x="162" y="142" width="130" height="46" rx="9" fill="#FFF7ED" stroke="#F59E0B"/>
+          <text x="227" y="164" text-anchor="middle" fill="#1E293B" font-size="11.5" font-family="sans-serif">明知农业而不务农</text>
+          <text x="227" y="180" text-anchor="middle" fill="#475569" font-size="10" font-family="sans-serif">拒绝 · 部分采纳</text>
+          <rect x="304" y="142" width="130" height="46" rx="9" fill="#FFF7ED" stroke="#F59E0B"/>
+          <text x="369" y="164" text-anchor="middle" fill="#1E293B" font-size="11.5" font-family="sans-serif">无王之城</text>
+          <text x="369" y="180" text-anchor="middle" fill="#475569" font-size="10" font-family="sans-serif">规模大 · 无王宫</text>
+          <rect x="446" y="142" width="140" height="46" rx="9" fill="#FFF7ED" stroke="#F59E0B"/>
+          <text x="516" y="164" text-anchor="middle" fill="#1E293B" font-size="11.5" font-family="sans-serif">主权 / 官僚 / 政治</text>
+          <text x="516" y="180" text-anchor="middle" fill="#475569" font-size="10" font-family="sans-serif">可以彼此分离</text>
+          <rect x="598" y="142" width="142" height="46" rx="9" fill="#FFF7ED" stroke="#F59E0B"/>
+          <text x="669" y="164" text-anchor="middle" fill="#1E293B" font-size="11.5" font-family="sans-serif">三种自由</text>
+          <text x="669" y="180" text-anchor="middle" fill="#475569" font-size="10" font-family="sans-serif">迁徙 · 不服从 · 创造</text>
+          <path d="M85 196 C85 226 669 226 669 196" fill="none" stroke="#C2410C" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ar2)"/>
+          <text x="380" y="228" text-anchor="middle" fill="#B45309" font-size="10.5" font-family="sans-serif">可前进、可后退、可另选一条：历史不是台阶，而是分岔与回路</text>
           <defs>
             <marker id="ar1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#9AA3AD"/></marker>
-            <marker id="ar2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#B25A28"/></marker>
+            <marker id="ar2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#C2410C"/></marker>
           </defs>
         </svg>
         <div class="note">图示为编者据全书论点整理的概念示意，非书中原图；各色块仅示「多种可能并存」，不按时间先后排列。</div>
@@ -444,8 +494,8 @@ td b{color:var(--ink)}
       <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
       <p class="sec-sub">两幅图：一幅把书中反复引用的关键遗址放到同一条时间轴上，一幅展示 12 章的结构。遗址年代为考古通行的近似值，用于定位，不用于「证明」任何论点。离线时自动降级为条形图。</p>
       <div class="chart-grid">
-<div class="chart-box"><h3>关键遗址距今年代（约，年）</h3><div class="cs">遗址为书中讨论的案例；具体年代为考古通行的近似区间（<span class="tag s">书外</span>），以放射性碳测年与地层学为准</div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">哥贝克力石阵</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#B25A28"></span></span><span class="fb-v">约 1.1 万年</span></div><div class="fb-row"><span class="fb-l">恰塔霍裕克</span><span class="fb-t"><span class="fb-b" style="width:86%;background:#C97C4A"></span></span><span class="fb-v">约 0.95 万年</span></div><div class="fb-row"><span class="fb-l">乌克兰巨型聚落</span><span class="fb-t"><span class="fb-b" style="width:55%;background:#2D6A6A"></span></span><span class="fb-v">约 0.6 万年</span></div><div class="fb-row"><span class="fb-l">乌鲁克</span><span class="fb-t"><span class="fb-b" style="width:47%;background:#A6843C"></span></span><span class="fb-v">约 0.52 万年</span></div><div class="fb-row"><span class="fb-l">摩亨佐-达罗</span><span class="fb-t"><span class="fb-b" style="width:42%;background:#8C5A3C"></span></span><span class="fb-v">约 0.46 万年</span></div><div class="fb-row"><span class="fb-l">卡霍基亚</span><span class="fb-t"><span class="fb-b" style="width:9%;background:#3B4C8C"></span></span><span class="fb-v">约 0.1 万年</span></div></div></div></div>
-<div class="chart-box"><h3>全书 12 章 · 三个主题组的章数</h3><div class="cs">原书 12 章不设分部，按编者主题分组统计（第 1–3 / 4–9 / 10–12 章）<span class="tag s">编者整理</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">Ⅰ 神话与原住民批判 (1–3)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#B25A28"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅱ 农业、城市与自由 (4–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2D6A6A"></span></span><span class="fb-v">6 章</span></div><div class="fb-row"><span class="fb-l">Ⅲ 国家没有起源与结论 (10–12)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#A6843C"></span></span><span class="fb-v">3 章</span></div></div></div></div>
+<div class="chart-box"><h3>关键遗址距今年代（约，年）</h3><div class="cs">遗址为书中讨论的案例；具体年代为考古通行的近似区间（<span class="tag s">书外</span>），以放射性碳测年与地层学为准</div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">哥贝克力石阵</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#C2410C"></span></span><span class="fb-v">约 1.1 万年</span></div><div class="fb-row"><span class="fb-l">恰塔霍裕克</span><span class="fb-t"><span class="fb-b" style="width:86%;background:#F59E0B"></span></span><span class="fb-v">约 0.95 万年</span></div><div class="fb-row"><span class="fb-l">乌克兰巨型聚落</span><span class="fb-t"><span class="fb-b" style="width:55%;background:#0E7490"></span></span><span class="fb-v">约 0.6 万年</span></div><div class="fb-row"><span class="fb-l">乌鲁克</span><span class="fb-t"><span class="fb-b" style="width:47%;background:#B45309"></span></span><span class="fb-v">约 0.52 万年</span></div><div class="fb-row"><span class="fb-l">摩亨佐-达罗</span><span class="fb-t"><span class="fb-b" style="width:42%;background:#B45309"></span></span><span class="fb-v">约 0.46 万年</span></div><div class="fb-row"><span class="fb-l">卡霍基亚</span><span class="fb-t"><span class="fb-b" style="width:9%;background:#4338CA"></span></span><span class="fb-v">约 0.1 万年</span></div></div></div></div>
+<div class="chart-box"><h3>全书 12 章 · 三个主题组的章数</h3><div class="cs">原书 12 章不设分部，按编者主题分组统计（第 1–3 / 4–9 / 10–12 章）<span class="tag s">编者整理</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">Ⅰ 神话与原住民批判 (1–3)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#C2410C"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅱ 农业、城市与自由 (4–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#0E7490"></span></span><span class="fb-v">6 章</span></div><div class="fb-row"><span class="fb-l">Ⅲ 国家没有起源与结论 (10–12)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#B45309"></span></span><span class="fb-v">3 章</span></div></div></div></div>
       </div>
     </section>
 
@@ -471,14 +521,14 @@ td b{color:var(--ink)}
       <div class="sec-h"><span class="k">联</span><h2>在合集里的位置 · 与其余各书的关系</h2></div>
       <p class="sec-sub">《人类新史》是合集里<b>最直接唱反调</b>的一本：它不提供另一条大历史主线，而是专门拆解「单线大历史」本身。和戴蒙德、赫拉利、莫里斯放在一起读，才见得出它的分量。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容对照，不冒充作者互评。</p>
       <div class="booklinks">
-<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德给出一条<b>环境决定</b>的因果链；本书则质疑「农业—国家」这条阶梯本身——两书对读，正是「结构解释」与「选择叙事」的交锋。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#B34032">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利以「农业骗局」写同一段历史；本书更进一步：不是「骗局」与否，而是——<b>本来有别的选法</b>。</p></div><span class="go">→</span></a><a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>克里斯蒂安把农业与文明写成「复杂化的台阶」；本书提醒：台阶是回头看才像台阶的，当时的人走在原野上。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯有一条清晰的「社会发展指数」曲线；格雷伯与温格罗恰恰反对用单一指标给社会排队。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇解释人为何能累积文化；本书则追问：为什么我们说「人类演化只有一条路」？——机制的确定性与历史的多歧性可以共存。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>平克说国家（利维坦）让暴力下降；本书冷冷提醒：<b>国家并非一开始就存在，也未必只有一种样子</b>。</p></div><span class="go">→</span></a>
+<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#0E7490">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德给出一条<b>环境决定</b>的因果链；本书则质疑「农业—国家」这条阶梯本身——两书对读，正是「结构解释」与「选择叙事」的交锋。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#1D4ED8">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利以「农业骗局」写同一段历史；本书更进一步：不是「骗局」与否，而是——<b>本来有别的选法</b>。</p></div><span class="go">→</span></a><a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1B365D">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>克里斯蒂安把农业与文明写成「复杂化的台阶」；本书提醒：台阶是回头看才像台阶的，当时的人走在原野上。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#1E40AF">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯有一条清晰的「社会发展指数」曲线；格雷伯与温格罗恰恰反对用单一指标给社会排队。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#0F766E">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇解释人为何能累积文化；本书则追问：为什么我们说「人类演化只有一条路」？——机制的确定性与历史的多歧性可以共存。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#4338CA">善</div><div><h4>人性中的善良天使 · 平克</h4><p>平克说国家（利维坦）让暴力下降；本书冷冷提醒：<b>国家并非一开始就存在，也未必只有一种样子</b>。</p></div><span class="go">→</span></a>
       
-<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德称农业是「人类最大的错误」；格雷伯与温格罗把话推得更远：农业、城市与国家之间从来没有必然链条，人们曾在多种生活方式之间来回摆荡。</p></div><span class="go">→</span></a>
-<a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>未来简史 · 赫拉利</h4><p>未来简史问「人类还有别的故事可讲吗」；人类新史回答：过去的社会形态远比教科书多样，重新设计秩序的自由一直存在。</p></div><span class="go">→</span></a>
-<a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>今日简史 · 赫拉利</h4><p>今日简史关心「意义与认同」；人类新史追溯意义的多元——原住民思想家早就提出过关于自由、平等与个人权利的另一种论述。</p></div><span class="go">→</span></a>
-<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#6E4A33">尼</div><div><h4>尼安德特人 · 帕博</h4><p>古 DNA 显示人群混融不清；人类新史显示社会形态同样混融不清——两者都在反对「纯种」与「单线」的神话。</p></div><span class="go">→</span></a>
-<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#6A3D6E">基</div><div><h4>自私的基因 · 道金斯</h4><p>道金斯解释人为何难以摆脱自利倾向；人类新史解释人如何能在大尺度上改写规则——基因给了底色，制度的选择给出了空间。</p></div><span class="go">→</span></a>
-<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2C5A72">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克用古 DNA 拆掉「纯血人群」，格雷伯与温格罗用考古与人类学拆掉「纯正秩序」：没有哪个群体或社会形态是被天生写定的。</p></div><span class="go">→</span></a>
+<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#B45309">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德称农业是「人类最大的错误」；格雷伯与温格罗把话推得更远：农业、城市与国家之间从来没有必然链条，人们曾在多种生活方式之间来回摆荡。</p></div><span class="go">→</span></a>
+<a class="blink" href="future.html"><div class="blink-ic" style="background:#4338CA">未</div><div><h4>未来简史 · 赫拉利</h4><p>未来简史问「人类还有别的故事可讲吗」；人类新史回答：过去的社会形态远比教科书多样，重新设计秩序的自由一直存在。</p></div><span class="go">→</span></a>
+<a class="blink" href="today.html"><div class="blink-ic" style="background:#047857">今</div><div><h4>今日简史 · 赫拉利</h4><p>今日简史关心「意义与认同」；人类新史追溯意义的多元——原住民思想家早就提出过关于自由、平等与个人权利的另一种论述。</p></div><span class="go">→</span></a>
+<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#92400E">尼</div><div><h4>尼安德特人 · 帕博</h4><p>古 DNA 显示人群混融不清；人类新史显示社会形态同样混融不清——两者都在反对「纯种」与「单线」的神话。</p></div><span class="go">→</span></a>
+<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#4338CA">基</div><div><h4>自私的基因 · 道金斯</h4><p>道金斯解释人为何难以摆脱自利倾向；人类新史解释人如何能在大尺度上改写规则——基因给了底色，制度的选择给出了空间。</p></div><span class="go">→</span></a>
+<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#0369A1">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克用古 DNA 拆掉「纯血人群」，格雷伯与温格罗用考古与人类学拆掉「纯正秩序」：没有哪个群体或社会形态是被天生写定的。</p></div><span class="go">→</span></a>
       </div>
     </section>
 
@@ -493,7 +543,7 @@ td b{color:var(--ink)}
         <div>本页为大卫·格雷伯、大卫·温格罗《人类新史：一次改写人类命运的尝试》（The Dawn of Everything: A New History of Humanity；九州出版社 2024 年版，后浪·智慧宫，张帆、张雨欣译；英文原版 2021 年）的内容结构化梳理与学习导览，依据「致中国读者」+ 前言 + 12 章，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为九州出版社中文版（经豆瓣读书 book.douban.com 获取）。第 4–9 章的主题分组为编者所加；遗址年代、学界批评与跨书连接为书外编者补充。版权归原权利人所有，仅用于学习导览。</div>
         <div><a href="index.html">返回书目总览 ↗</a></div>
       </div>
-    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:13.5px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
   </footer>
 
   </main>
@@ -548,9 +598,9 @@ td b{color:var(--ink)}
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}

@@ -7,14 +7,14 @@
 <meta name="description" content="国家社科基金后期资助专著《人智协同学习的失效机制与修复》第二章初稿：分析框架：代理权—认知卸载—协同断裂三层机制模型。可改写底稿，引文均为可核验真实文献，实证数据留占位。">
 <style>
 :root{
-  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
-  --line:#E6E0D6; --line2:#D8D0C4;
-  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
-  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
-  --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
-  --moss:#3E6B52; --moss-soft:#E7F0EA;
-  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --gold:#B45309; --gold-soft:#FFFBEB;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -25,18 +25,18 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1
 a{color:inherit;text-decoration:none}
 
 /* Site nav */
-.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
-.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
 .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
-.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav a.nav-link.active{background:#1B365D;color:#fff}
 .site-nav .spacer{flex:1}
-.site-nav .badge{font-size:11px;color:#8b95a5}
+.site-nav .badge{font-size:11px;color:#5B6B7F}
 
 .wrap{max-width:1160px;margin:0 auto;padding:26px 24px 100px}
 
 /* Hero */
-.hero{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#5a3c4a 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.14);padding:5px 13px;border-radius:20px;margin-bottom:14px}
 .hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffd88a;display:inline-block}
@@ -48,7 +48,7 @@ a{color:inherit;text-decoration:none}
 .hero-meta b{color:#ffd88a}
 
 /* TL;DR */
-.tldr{border-left:4px solid var(--cinnabar);background:#fdf6f4;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15px;line-height:1.8}
+.tldr{border-left:4px solid var(--cinnabar);background:#EFF6FF;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15px;line-height:1.8}
 .tldr .k{display:inline-block;background:var(--cinnabar);color:#fff;font-size:11px;padding:2px 9px;border-radius:5px;margin-right:9px;font-weight:700}
 
 /* Section */
@@ -98,8 +98,8 @@ tr:last-child td{border-bottom:none}
 .chap .body{padding:0 18px 16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--sub);line-height:1.8}
 .chap .body p{margin-top:10px}
 .chap .body .k{font-weight:750;color:var(--ink)}
-.chap .body .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:9px 13px;border-radius:0 8px 8px 0;margin-top:10px;font-size:13.5px;color:#7a3228}
-.chap[open] summary{background:#faf8f4}
+.chap .body .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:9px 13px;border-radius:0 8px 8px 0;margin-top:10px;font-size:13.5px;color:#1E40AF}
+.chap[open] summary{background:#F4F7FB}
 
 /* Intro draft */
 .intro-box{background:var(--paper);border:1px solid var(--line2);border-radius:14px;padding:28px 34px;box-shadow:var(--shadow)}
@@ -109,9 +109,9 @@ tr:last-child td{border-bottom:none}
 .intro-box ul,.intro-box ol{margin:8px 0 12px 22px;font-size:15px;line-height:1.85}
 .intro-box li{margin-bottom:6px}
 .intro-note{background:var(--gold-soft);border-left:3px solid var(--gold);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#6b5426;margin:14px 0}
-.intro-tip{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#7a3228;margin:14px 0}
+.intro-tip{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#1E40AF;margin:14px 0}
 .btn{display:inline-flex;align-items:center;gap:7px;background:var(--cinnabar);color:#fff;font-size:13.5px;font-weight:700;padding:10px 18px;border-radius:9px;transition:.18s}
-.btn:hover{background:#862f24;transform:translateY(-1px)}
+.btn:hover{background:#1B365D;transform:translateY(-1px)}
 .btn.ghost{background:var(--paper);color:var(--cinnabar);border:1px solid var(--cinnabar)}
 .btn.ghost:hover{background:var(--cinnabar-soft)}
 .btn-row{display:flex;gap:11px;flex-wrap:wrap;margin:14px 0}
@@ -139,22 +139,22 @@ tr:last-child td{border-bottom:none}
 
 
 /* 章节独立页专用 */
-.chapter-head{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#5a3c4a 100%);color:#fff;border-radius:16px;padding:26px 32px;box-shadow:var(--shadow);margin-bottom:16px}
+.chapter-head{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:16px;padding:26px 32px;box-shadow:var(--shadow);margin-bottom:16px}
 .chapter-head .eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.1em;background:rgba(255,255,255,.14);padding:4px 12px;border-radius:20px;margin-bottom:12px}
 .chapter-head h1{font-family:var(--serif);font-size:25px;font-weight:800;line-height:1.4;margin-bottom:12px}
 .chapter-head h1 .cno{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.28);font-size:15px;padding:3px 11px;border-radius:8px;margin-right:10px;vertical-align:middle}
 .chapter-head .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:rgba(255,255,255,.8)}
 .chapter-head .meta .pill{background:rgba(255,255,255,.16);color:#fff}
-.ph-inline{background:var(--cinnabar-soft);color:#9E3B2E;padding:1px 5px;border-radius:4px;font-size:.94em}
+.ph-inline{background:var(--cinnabar-soft);color:#1D4ED8;padding:1px 5px;border-radius:4px;font-size:.94em}
 .intro-box h3,.intro-box h4{scroll-margin-top:70px}
 .intro-box table{margin:10px 0 14px}
-.intro-box .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:11px 15px;border-radius:0 8px 8px 0;margin:12px 0;font-size:14.5px;color:#7a3228}
+.intro-box .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:11px 15px;border-radius:0 8px 8px 0;margin:12px 0;font-size:14.5px;color:#1E40AF}
 .chapter-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:26px}
 .chapter-nav a{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line2);border-radius:10px;padding:11px 16px;font-size:13.5px;font-weight:700;color:var(--indigo);box-shadow:var(--shadow);transition:.15s;max-width:48%}
 .chapter-nav a:hover{background:var(--indigo-soft);border-color:var(--indigo)}
 .chapter-nav a small{display:block;font-size:11px;color:var(--muted);font-weight:500;margin-top:2px}
 .chapter-nav .sp{flex:1}
-@media print{.site-nav,.btn-row,.chapter-nav,.bt-btn{display:none!important}.wrap{padding-top:0}.chapter-head{background:#25314e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{.site-nav,.btn-row,.chapter-nav,.bt-btn{display:none!important}.wrap{padding-top:0}.chapter-head{background:#1B365D!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
@@ -167,6 +167,58 @@ tr:last-child td{border-bottom:none}
 .nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
 @media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
 </style>
+
+
+
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  /* 中性色阶：纯白阅读纸面 + 高对比深 slate 文字（全部 >= 5.4:1） */
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  /* 主色 Primary：藏青 + 学术蓝 */
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  /* 相反色 Complement：琥珀金（与蓝 180° 互补） */
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  /* 辅助色 Secondary：青蓝 / 天蓝 / 松绿 / 靛蓝 / 蓝紫 */
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  /* 原朱砂/砖红/酒红语义统一收归主色学术蓝 */
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+  /* 首页警示/进度语义 */
+  --up:#C2410C; --down:#1D4ED8; --warn:#B45309; --warn-soft:#FFFBEB;
+}
+
+/* 顶部导航统一主色 */
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+/* 正文强调、编号、按钮主色 */
+.sec-num{color:#1D4ED8!important;background:#EFF6FF!important}
+.btn.primary{background:#1D4ED8!important;border-color:#1D4ED8!important;color:#FFFFFF!important}
+.btn.primary:hover{background:#1B365D!important;border-color:#1B365D!important}
+/* 金句 / 引用块使用互补琥珀浅底 + 深琥珀字，冷暖平衡 */
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;color:#1E293B}
+/* 回顶按钮 */
+.bt-btn{color:#1D4ED8!important;border-color:#CBD5E1!important;background:#FFFFFF}
+.bt-btn:hover{background:#1D4ED8!important;color:#FFFFFF!important;border-color:#1D4ED8!important}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important;color:#FFFFFF}
+.hero .lead,.hero .sub{color:rgba(255,255,255,.88)!important}
+.hero .creed,.hero .gold{color:#FCD34D!important}
+.cd.urgent{background:rgba(217,119,6,.26)!important;border-color:rgba(252,211,77,.55)!important}
+.chapter-head{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
 </head>
 <body>
 <nav class="site-nav">
@@ -244,9 +296,9 @@ tr:last-child td{border-bottom:none}
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}

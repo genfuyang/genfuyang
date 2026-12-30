@@ -7,10 +7,10 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
 <style>
   :root{
-    --bg:#f4f6f9; --card:#ffffff; --ink:#1a1f2b; --sub:#5b6575; --mute:#8b95a5;
-    --line:#e4e8ef; --brand:#1e3a5f; --accent:#2563eb; --accent-soft:#eaf1ff;
-    --up:#d92b2b; --down:#0f9d58; --warn:#d97706; --warn-soft:#fff7e6;
-    --shadow:0 1px 3px rgba(20,30,50,.05),0 6px 20px rgba(20,30,50,.04);
+    --bg:#F4F7FB; --card:#ffffff; --ink:#1E293B; --sub:#475569; --mute:#5B6B7F;
+    --line:#E2E8F0; --brand:#1B365D; --accent:#2563eb; --accent-soft:#EFF6FF;
+    --up:#C2410C; --down:#1D4ED8; --warn:#D97706; --warn-soft:#FFFBEB;
+    --shadow:0 1px 3px rgba(20,41,75,.05),0 6px 20px rgba(20,41,75,.04);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.62;font-size:15.5px;-webkit-font-smoothing:antialiased}
@@ -18,7 +18,7 @@
   .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-variant-numeric:tabular-nums}
   .up{color:var(--up)} .down{color:var(--down)} .muted{color:var(--mute)} .sub{color:var(--sub)}
 
-  .hero{background:linear-gradient(135deg,#162c4a 0%,#1e3a5f 55%,#244a78 100%);color:#fff;border-radius:16px;padding:28px 32px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:16px;padding:28px 32px;box-shadow:var(--shadow);position:relative;overflow:hidden}
   .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
   .hero-tag{display:inline-block;font-size:11px;letter-spacing:.1em;background:rgba(255,255,255,.14);padding:4px 10px;border-radius:20px;margin-bottom:10px}
   .hero h1{font-size:28px;font-weight:750;letter-spacing:-.02em;margin-bottom:7px}
@@ -49,10 +49,10 @@
   th{background:#f8fafc;color:var(--sub);font-weight:650;font-size:13px;white-space:nowrap}
   tr:last-child td{border-bottom:none}
   .pill{display:inline-block;font-size:10.5px;padding:2px 7px;border-radius:20px;font-weight:650;white-space:nowrap}
-  .pill.teach{background:#eaf1ff;color:#2563eb}.pill.paper{background:#f3ebff;color:#7c3aed}
-  .pill.book{background:#eef0ff;color:#4338ca}.pill.patent{background:#e3f7fb;color:#0891b2}
-  .pill.contest{background:#fff0e6;color:#ea580c}.pill.read{background:#e6f8f0;color:#059669}
-  .pill.sport{background:#fdeaf3;color:#db2777}.pill.fde{background:#fef3c7;color:#b45309}
+  .pill.teach{background:#EFF6FF;color:#2563eb}.pill.paper{background:#f3ebff;color:#7c3aed}
+  .pill.book{background:#eef0ff;color:#4338ca}.pill.patent{background:#e3f7fb;color:#0E7490}
+  .pill.contest{background:#FFF7ED;color:#C2410C}.pill.read{background:#ECFDF5;color:#047857}
+  .pill.sport{background:#EEF2FF;color:#4338CA}.pill.fde{background:#fef3c7;color:#b45309}
 
   /* 今日作战 */
   .today-hero{background:linear-gradient(120deg,#fff 0%,#f8fbff 100%);border:1px solid #d6e4ff;border-radius:14px;padding:20px 22px;box-shadow:var(--shadow)}
@@ -60,7 +60,7 @@
   .today-date{font-size:20px;font-weight:760}
   .today-date .wk{font-size:12px;color:var(--sub);font-weight:500;margin-left:8px}
   .streak{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-  .streak .s{background:#fff7e6;border:1px solid #f3d9a8;border-radius:9px;padding:6px 12px;font-size:12px}
+  .streak .s{background:#FFFBEB;border:1px solid #f3d9a8;border-radius:9px;padding:6px 12px;font-size:12px}
   .streak .s b{font-size:18px;color:var(--warn)}
   .weekbar{display:flex;gap:6px;margin-bottom:16px}
   .wday{flex:1;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:7px 4px;text-align:center;font-size:11px;color:var(--sub)}
@@ -84,7 +84,7 @@
   .btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 13px;font-size:12px;font-weight:600;color:var(--sub);cursor:pointer}
   .btn:hover{border-color:var(--accent);color:var(--accent)}
   .btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
-  .btn.primary:hover{background:#244a78;color:#fff}
+  .btn.primary:hover{background:#23508C;color:#fff}
   .slot{font-size:11px;color:var(--mute);background:#f6f8fb;border:1px solid var(--line);border-radius:5px;padding:1px 6px;margin-right:6px}
 
   /* 周模板 */
@@ -116,8 +116,8 @@
   .msrow .tx{font-size:14px;line-height:1.5}
   .msrow.done .tx{text-decoration:line-through;color:var(--mute)}
   .msrow .flag{font-size:10px;padding:1px 5px;border-radius:4px;margin-left:5px;font-weight:650}
-  .msrow .flag.late{background:#fdeeee;color:var(--up)}
-  .msrow .flag.soon{background:#fff7e6;color:var(--warn)}
+  .msrow .flag.late{background:#FFF7ED;color:var(--up)}
+  .msrow .flag.soon{background:#FFFBEB;color:var(--warn)}
 
   .chart{width:100%;height:250px}
   .chart-sm{width:100%;height:220px}
@@ -134,7 +134,7 @@
   .agent .cmd{font-size:11px;background:#f6f8fb;border:1px solid var(--line);border-radius:6px;padding:5px 8px;color:var(--brand);font-family:Consolas,monospace}
 
   .redline{background:var(--warn-soft);border:1px solid #f3d9a8;border-radius:12px;padding:16px 18px}
-  .redline h3{font-size:13.5px;color:#9a5b00;margin-bottom:10px}
+  .redline h3{font-size:13.5px;color:#B45309;margin-bottom:10px}
   .rl{font-size:14px;display:flex;gap:8px;align-items:flex-start;margin-bottom:7px}
   .rl .x{color:var(--up);font-weight:800;flex:none}
 
@@ -155,7 +155,7 @@
   .embed-book .body li{margin:3px 0}
   .embed-book .body b{color:var(--ink)}
   .read-cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-size:12px;font-weight:650;padding:7px 14px;border-radius:8px;margin:6px 0 10px}
-  .read-cta:hover{background:#244a78;color:#fff}
+  .read-cta:hover{background:#23508C;color:#fff}
 
 
   .start-banner{margin:0 0 14px;padding:11px 14px;border:1px solid #bfdbfe;border-left:4px solid var(--accent);border-radius:8px;background:#eff6ff;color:var(--brand);font-size:12.5px;line-height:1.7}
@@ -181,6 +181,67 @@
 .nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
 @media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
 </style>
+
+
+
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  /* 中性色阶：纯白阅读纸面 + 高对比深 slate 文字（全部 >= 5.4:1） */
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  /* 主色 Primary：藏青 + 学术蓝 */
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  /* 相反色 Complement：琥珀金（与蓝 180° 互补） */
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  /* 辅助色 Secondary：青蓝 / 天蓝 / 松绿 / 靛蓝 / 蓝紫 */
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  /* 原朱砂/砖红/酒红语义统一收归主色学术蓝 */
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+  /* 首页警示/进度语义 */
+  --up:#C2410C; --down:#1D4ED8; --warn:#B45309; --warn-soft:#FFFBEB;
+}
+
+/* 顶部导航统一主色 */
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+/* 正文强调、编号、按钮主色 */
+.sec-num{color:#1D4ED8!important;background:#EFF6FF!important}
+.btn.primary{background:#1D4ED8!important;border-color:#1D4ED8!important;color:#FFFFFF!important}
+.btn.primary:hover{background:#1B365D!important;border-color:#1B365D!important}
+/* 金句 / 引用块使用互补琥珀浅底 + 深琥珀字，冷暖平衡 */
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;color:#1E293B}
+/* 回顶按钮 */
+.bt-btn{color:#1D4ED8!important;border-color:#CBD5E1!important;background:#FFFFFF}
+.bt-btn:hover{background:#1D4ED8!important;color:#FFFFFF!important;border-color:#1D4ED8!important}
+.pill.teach{background:#EFF6FF!important;color:#1D4ED8!important}
+.pill.paper{background:#ECFEFF!important;color:#0E7490!important}
+.pill.book{background:#FEF3C7!important;color:#B45309!important}
+.pill.patent{background:#ECFDF5!important;color:#047857!important}
+.pill.contest{background:#EEF2FF!important;color:#4338CA!important}
+.pill.read{background:#EEF2FF!important;color:#4F46E5!important}
+.pill.sport{background:#FFF7ED!important;color:#C2410C!important}
+.pill.fde{background:#F0FDFA!important;color:#0F766E!important}
+.hero .creed{color:#FCD34D!important}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important;color:#FFFFFF}
+.hero .lead,.hero .sub{color:rgba(255,255,255,.88)!important}
+.hero .creed,.hero .gold{color:#FCD34D!important}
+.cd.urgent{background:rgba(217,119,6,.26)!important;border-color:rgba(252,211,77,.55)!important}
+.chapter-head{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
 </head>
 <body>
 
@@ -232,11 +293,11 @@
         <div style="font-size:13px;color:var(--sub);line-height:1.7">国家社科基金后期资助、论文、专利分标签呈现，含导论与各章全文卡片。</div>
         <a href="nsfc.html" style="display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--accent)">打开木铎研究 →</a>
       </div>
-      <div class="card" style="border-color:#9E3B2E;background:linear-gradient(135deg,#fff 0%,#fdf6f4 100%)">
-        <div style="font-size:12px;color:#9E3B2E;font-weight:750">全网证据综述 · 41 条可核验来源</div>
+      <div class="card" style="border-color:#1D4ED8;background:linear-gradient(135deg,#FFFFFF 0%,#F5F9FF 100%)">
+        <div style="font-size:12px;color:#1D4ED8;font-weight:750">全网证据综述 · 41 条可核验来源</div>
         <div style="font-size:18px;font-weight:750;margin:4px 0 6px">人工智能对人类的影响 · 综合评估</div>
         <div style="font-size:13px;color:var(--sub);line-height:1.7">学术论文、研究报告、政府与国际组织、企业公告、新闻与公众调查，九大维度正反对照评估。</div>
-        <a href="ai-impact.html" style="display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:#9E3B2E">打开 AI 影响评估 →</a>
+        <a href="ai-impact.html" style="display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:#1D4ED8">打开 AI 影响评估 →</a>
       </div>
     </div>
   </section>
@@ -380,8 +441,8 @@
             <tr><td><b>健身</b></td><td>每周 2 次（力量 + 核心）</td><td>与跑步互补，防伤、提升耐力与体态</td></tr>
           </tbody>
         </table>
-        <div class="redline" style="margin-top:12px;background:#fdeaf3;border-color:#f6c9df">
-          <div style="font-size:13.5px;color:#9d174d;line-height:1.7"><b>督促逻辑：</b>运动不占决策带宽——写进周模板按天打卡即可。半马报名日期确定后，把「长距离训练」倒排进周六，其余自动顺延。</div>
+        <div class="redline" style="margin-top:12px;background:#EEF2FF;border-color:#C7D2FE">
+          <div style="font-size:13.5px;color:#4338CA;line-height:1.7"><b>督促逻辑：</b>运动不占决策带宽——写进周模板按天打卡即可。半马报名日期确定后，把「长距离训练」倒排进周六，其余自动顺延。</div>
         </div>
       </div>
     </div>
@@ -488,14 +549,14 @@
 <script>
 /* ============ 基础数据 ============ */
 var LINES = {
-  teach:{name:"教学",cls:"teach",color:"#2563eb"},
-  paper:{name:"论文",cls:"paper",color:"#7c3aed"},
-  book:{name:"国社科专著",cls:"book",color:"#4338ca"},
-  patent:{name:"发明专利",cls:"patent",color:"#0891b2"},
-  contest:{name:"带学生竞赛",cls:"contest",color:"#ea580c"},
-  read:{name:"课外阅读",cls:"read",color:"#059669"},
-  sport:{name:"运动",cls:"sport",color:"#db2777"},
-  fde:{name:"FDE 成长",cls:"fde",color:"#d97706"}
+  teach:{name:"教学",cls:"teach",color:"#1D4ED8"},
+  paper:{name:"论文",cls:"paper",color:"#0E7490"},
+  book:{name:"国社科专著",cls:"book",color:"#B45309"},
+  patent:{name:"发明专利",cls:"patent",color:"#047857"},
+  contest:{name:"带学生竞赛",cls:"contest",color:"#4338CA"},
+  read:{name:"课外阅读",cls:"read",color:"#4F46E5"},
+  sport:{name:"运动",cls:"sport",color:"#C2410C"},
+  fde:{name:"FDE 成长",cls:"fde",color:"#0F766E"}
 };
 var LINE_ORDER = ["teach","paper","book","patent","contest","read","sport","fde"];
 
@@ -822,10 +883,10 @@ function renderRhythm(){
   });
   echarts.init(document.getElementById("chartRhythm")).setOption({
     tooltip:{trigger:"axis"},
-    legend:{data:LINE_ORDER.map(function(k){return LINES[k].name;}),top:0,textStyle:{fontSize:10,color:"#5b6575"}},
+    legend:{data:LINE_ORDER.map(function(k){return LINES[k].name;}),top:0,textStyle:{fontSize:10,color:"#475569"}},
     grid:{left:30,right:10,top:38,bottom:22},
-    xAxis:{type:"category",data:months,axisLine:{lineStyle:{color:"#e4e8ef"}},axisLabel:{fontSize:10,color:"#5b6575"}},
-    yAxis:{type:"value",minInterval:1,axisLine:{show:false},axisLabel:{fontSize:10,color:"#8b95a5"},splitLine:{lineStyle:{color:"#f0f2f6"}}},
+    xAxis:{type:"category",data:months,axisLine:{lineStyle:{color:"#E2E8F0"}},axisLabel:{fontSize:10,color:"#475569"}},
+    yAxis:{type:"value",minInterval:1,axisLine:{show:false},axisLabel:{fontSize:10,color:"#5B6B7F"},splitLine:{lineStyle:{color:"#f0f2f6"}}},
     series:series
   });
 }
@@ -841,9 +902,9 @@ function renderProgress(){
   ch.setOption({
     tooltip:{trigger:"axis",axisPointer:{type:"shadow"},formatter:function(p){var o=data[p[0].dataIndex];return o.name+"："+o.d+"/"+o.tot+" 个节点（"+o.value+"%）";}},
     grid:{left:74,right:46,top:8,bottom:20},
-    xAxis:{type:"value",max:100,axisLabel:{formatter:"{value}%",fontSize:10,color:"#8b95a5"},splitLine:{lineStyle:{color:"#f0f2f6"}}},
-    yAxis:{type:"category",data:data.map(function(x){return x.name;}),axisLine:{show:false},axisLabel:{fontSize:11,color:"#1a1f2b"}},
-    series:[{type:"bar",barWidth:15,data:data,label:{show:true,position:"right",formatter:"{c}%",fontSize:10,color:"#5b6575"}}]
+    xAxis:{type:"value",max:100,axisLabel:{formatter:"{value}%",fontSize:10,color:"#5B6B7F"},splitLine:{lineStyle:{color:"#f0f2f6"}}},
+    yAxis:{type:"category",data:data.map(function(x){return x.name;}),axisLine:{show:false},axisLabel:{fontSize:11,color:"#1E293B"}},
+    series:[{type:"bar",barWidth:15,data:data,label:{show:true,position:"right",formatter:"{c}%",fontSize:10,color:"#475569"}}]
   });
 }
 
@@ -878,9 +939,9 @@ window.addEventListener("resize",function(){
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}

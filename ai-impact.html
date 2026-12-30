@@ -8,14 +8,14 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
-  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
-  --line:#E6E0D6; --line2:#D8D0C4;
-  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
-  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
-  --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
-  --moss:#3E6B52; --moss-soft:#E7F0EA;
-  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --gold:#B45309; --gold-soft:#FFFBEB;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -24,15 +24,15 @@
 html{scroll-behavior:smooth;scroll-padding-top:148px}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.78;font-size:16.5px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
-.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
 .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
-.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav a.nav-link.active{background:#1B365D;color:#fff}
 .site-nav .spacer{flex:1}
-.site-nav .badge{font-size:11px;color:#8b95a5}
+.site-nav .badge{font-size:11px;color:#5B6B7F}
 .wrap{max-width:1160px;margin:0 auto;padding:26px 24px 100px}
-.hero{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#2d6a6a 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.14);padding:5px 13px;border-radius:20px;margin-bottom:14px}
 .hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffd88a;display:inline-block}
@@ -42,7 +42,7 @@ a{color:inherit;text-decoration:none}
 .hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .hero-meta span{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:8px 14px;font-size:12.5px}
 .hero-meta b{color:#ffd88a}
-.tldr{border-left:4px solid var(--cinnabar);background:#fdf6f4;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15.4px;line-height:1.85}
+.tldr{border-left:4px solid var(--cinnabar);background:#EFF6FF;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15.4px;line-height:1.85}
 .tldr .k{display:inline-block;background:var(--cinnabar);color:#fff;font-size:11px;padding:2px 9px;border-radius:5px;margin-right:9px;font-weight:700}
 section{margin-top:34px}
 .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line2);padding-bottom:10px;flex-wrap:wrap}
@@ -114,7 +114,7 @@ tr:last-child td{border-bottom:none}
 .ref-sum{font-size:13.6px;color:var(--sub);line-height:1.78;margin-bottom:10px}
 .ref-link{display:inline-block;font-size:12.5px;font-weight:750;color:var(--teal);border:1px solid #c9dedc;background:var(--teal-soft);padding:4px 11px;border-radius:7px;transition:.15s}
 .ref-link:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
-.verdict{background:linear-gradient(135deg,#fdf6f4,#f4f1ea);border:1px solid var(--line2);border-left:4px solid var(--cinnabar);border-radius:0 13px 13px 0;padding:20px 24px}
+.verdict{background:linear-gradient(135deg,#F5F9FF,#FFFBEB);border:1px solid var(--line2);border-left:4px solid var(--cinnabar);border-radius:0 13px 13px 0;padding:20px 24px}
 .verdict h3{font-family:var(--serif);font-size:18px;font-weight:800;margin-bottom:10px;color:var(--cinnabar)}
 .verdict p{font-size:15px;line-height:1.88;margin-bottom:10px}
 .verdict .mu{font-size:13px;color:var(--muted);margin-top:6px}
@@ -133,6 +133,59 @@ tr:last-child td{border-bottom:none}
 .nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
 @media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
 </style>
+
+
+
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  /* 中性色阶：纯白阅读纸面 + 高对比深 slate 文字（全部 >= 5.4:1） */
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  /* 主色 Primary：藏青 + 学术蓝 */
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  /* 相反色 Complement：琥珀金（与蓝 180° 互补） */
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  /* 辅助色 Secondary：青蓝 / 天蓝 / 松绿 / 靛蓝 / 蓝紫 */
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  /* 原朱砂/砖红/酒红语义统一收归主色学术蓝 */
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+  /* 首页警示/进度语义 */
+  --up:#C2410C; --down:#1D4ED8; --warn:#B45309; --warn-soft:#FFFBEB;
+}
+
+/* 顶部导航统一主色 */
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+/* 正文强调、编号、按钮主色 */
+.sec-num{color:#1D4ED8!important;background:#EFF6FF!important}
+.btn.primary{background:#1D4ED8!important;border-color:#1D4ED8!important;color:#FFFFFF!important}
+.btn.primary:hover{background:#1B365D!important;border-color:#1B365D!important}
+/* 金句 / 引用块使用互补琥珀浅底 + 深琥珀字，冷暖平衡 */
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;color:#1E293B}
+/* 回顶按钮 */
+.bt-btn{color:#1D4ED8!important;border-color:#CBD5E1!important;background:#FFFFFF}
+.bt-btn:hover{background:#1D4ED8!important;color:#FFFFFF!important;border-color:#1D4ED8!important}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important;color:#FFFFFF}
+.hero .lead,.hero .sub{color:rgba(255,255,255,.88)!important}
+.hero .creed,.hero .gold{color:#FCD34D!important}
+.cd.urgent{background:rgba(217,119,6,.26)!important;border-color:rgba(252,211,77,.55)!important}
+.chapter-head{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+.risk-neg{color:#C2410C!important}
+</style>
+<!-- /木铎配色体系 -->
 </head>
 <body>
 
@@ -230,7 +283,7 @@ tr:last-child td{border-bottom:none}
         <thead><tr><th>等级</th><th>议题</th><th>判断依据</th><th>关键缓冲</th></tr></thead>
         <tbody>
           <tr><td><span class="pill" style="background:var(--moss-soft);color:var(--moss)">高确定 · 正向</span></td><td>医疗诊断、蛋白结构、科学计算辅助</td><td>多中心随机试验、诺奖级成果、2 亿+ 蛋白结构开放库 [27][32][39]</td><td>保留临床验证闭环与人工监督</td></tr>
-          <tr><td><span class="pill" style="background:var(--cinnabar-soft);color:var(--cinnabar)">高确定 · 负向</span></td><td>入门级岗位挤压、认知卸载、能耗上升</td><td>青年开发者 −20%、90% 教师忧批判性思维、用电翻倍 [01][24][07]</td><td> Career 缓冲、元认知加载设计、绿色算力</td></tr>
+          <tr><td><span class="pill" style="background:var(--cinnabar-soft);color:#C2410C">高确定 · 负向</span></td><td>入门级岗位挤压、认知卸载、能耗上升</td><td>青年开发者 −20%、90% 教师忧批判性思维、用电翻倍 [01][24][07]</td><td> Career 缓冲、元认知加载设计、绿色算力</td></tr>
           <tr><td><span class="pill" style="background:var(--gold-soft);color:var(--gold)">中确定 · 分化</span></td><td>企业 ROI、智能体治理、深度伪造</td><td>仅 37% 报 EBIT 贡献、仅 1/5 有成熟智能体治理、第 50 条生效 [04][06][17]</td><td>重构流程而非套用、透明标识、分级监管</td></tr>
           <tr><td><span class="pill" style="background:var(--indigo-soft);color:var(--indigo)">前瞻 · 待观察</span></td><td>AI 自主科研归责、通用智能体失控、智能鸿沟</td><td>25 位菲尔兹奖得主声明、国际 AI 安全报告、UNDP 大分流 [40][12][15]</td><td>国际协调、验证机制、公共算力</td></tr>
         </tbody>
@@ -319,9 +372,9 @@ tr:last-child td{border-bottom:none}
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
@@ -368,7 +421,7 @@ tr:last-child td{border-bottom:none}
 <script>
 (function(){
   if(typeof echarts==="undefined") return;
-  var ax={axisLabel:{fontSize:11,color:"#5C625D"},axisLine:{lineStyle:{color:"#D8D0C4"}}};
+  var ax={axisLabel:{fontSize:11,color:"#475569"},axisLine:{lineStyle:{color:"#CBD5E1"}}};
   function init(id,opt){
     var el=document.getElementById(id); if(!el) return;
     var c=echarts.init(el); c.setOption(opt);
@@ -377,25 +430,25 @@ tr:last-child td{border-bottom:none}
   init("cAdopt",{
     tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
     grid:{left:130,right:34,top:12,bottom:24},
-    xAxis:Object.assign({type:"value",max:100,name:"%",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+    xAxis:Object.assign({type:"value",max:100,name:"%",splitLine:{lineStyle:{color:"#EDF2F7"}}},ax),
     yAxis:Object.assign({type:"category",data:["低收入国家 AI 使用","美国聊天机器人","中国生成式 AI","全球生成式 AI","高收入国家 AI 使用","美国大学生用 AI","组织级 AI 采用"]},ax),
-    series:[{type:"bar",barMaxWidth:18,itemStyle:{color:"#3B4C8C",borderRadius:[0,5,5,0]},
-      label:{show:true,position:"right",fontSize:11,color:"#1F2421",formatter:"{c}%"},
+    series:[{type:"bar",barMaxWidth:18,itemStyle:{color:"#4338CA",borderRadius:[0,5,5,0]},
+      label:{show:true,position:"right",fontSize:11,color:"#1E293B",formatter:"{c}%"},
       data:[5,49,50.6,53,67,80,88]}]
   });
   init("cJobs",{
     tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
     grid:{left:130,right:40,top:12,bottom:24},
-    xAxis:Object.assign({type:"value",name:"%",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+    xAxis:Object.assign({type:"value",name:"%",splitLine:{lineStyle:{color:"#EDF2F7"}}},ax),
     yAxis:Object.assign({type:"category",data:["入门级招聘变化","22–25 岁开发者就业","过去一年实际裁员","预计未来一年裁员","IMF 受冲击岗位占比"]},ax),
     series:[{type:"bar",barMaxWidth:20,
-      label:{show:true,position:"right",fontSize:11,color:"#1F2421",formatter:"{c}%"},
+      label:{show:true,position:"right",fontSize:11,color:"#1E293B",formatter:"{c}%"},
       data:[
-        {value:-29,itemStyle:{color:"#9E3B2E",borderRadius:[5,0,0,5]}},
-        {value:-20,itemStyle:{color:"#9E3B2E",borderRadius:[5,0,0,5]}},
-        {value:14,itemStyle:{color:"#3E6B52",borderRadius:[0,5,5,0]}},
-        {value:39,itemStyle:{color:"#A6843C",borderRadius:[0,5,5,0]}},
-        {value:40,itemStyle:{color:"#9E3B2E",borderRadius:[0,5,5,0]}}
+        {value:-29,itemStyle:{color:"#2563EB",borderRadius:[5,0,0,5]}},
+        {value:-20,itemStyle:{color:"#2563EB",borderRadius:[5,0,0,5]}},
+        {value:14,itemStyle:{color:"#D97706",borderRadius:[0,5,5,0]}},
+        {value:39,itemStyle:{color:"#D97706",borderRadius:[0,5,5,0]}},
+        {value:40,itemStyle:{color:"#D97706",borderRadius:[0,5,5,0]}}
       ]}]
   });
   init("cEnergy",{
@@ -403,20 +456,20 @@ tr:last-child td{border-bottom:none}
     legend:{data:["数据中心用电(TWh)","用电相关 CO2(亿吨)"],top:0,textStyle:{fontSize:11}},
     grid:{left:48,right:48,top:36,bottom:26},
     xAxis:Object.assign({type:"category",data:["2025","2030(预测)","2035(预测)"]},ax),
-    yAxis:[Object.assign({type:"value",name:"TWh",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+    yAxis:[Object.assign({type:"value",name:"TWh",splitLine:{lineStyle:{color:"#EDF2F7"}}},ax),
            Object.assign({type:"value",name:"亿吨",splitLine:{show:false}},ax)],
     series:[
-      {name:"数据中心用电(TWh)",type:"bar",barMaxWidth:44,itemStyle:{color:"#8C5A3C",borderRadius:[5,5,0,0]},data:[485,950,null],label:{show:true,position:"top",fontSize:11}},
-      {name:"用电相关 CO2(亿吨)",type:"line",yAxisIndex:1,smooth:true,symbolSize:9,itemStyle:{color:"#9E3B2E"},lineStyle:{width:3},data:[1.5,null,3.5],label:{show:true,position:"top",fontSize:11,formatter:"{c}"}}
+      {name:"数据中心用电(TWh)",type:"bar",barMaxWidth:44,itemStyle:{color:"#B45309",borderRadius:[5,5,0,0]},data:[485,950,null],label:{show:true,position:"top",fontSize:11}},
+      {name:"用电相关 CO2(亿吨)",type:"line",yAxisIndex:1,smooth:true,symbolSize:9,itemStyle:{color:"#1D4ED8"},lineStyle:{width:3},data:[1.5,null,3.5],label:{show:true,position:"top",fontSize:11,formatter:"{c}"}}
     ]
   });
   init("cTrust",{
     tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
     grid:{left:130,right:38,top:12,bottom:24},
-    xAxis:Object.assign({type:"value",max:100,name:"%",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+    xAxis:Object.assign({type:"value",max:100,name:"%",splitLine:{lineStyle:{color:"#EDF2F7"}}},ax),
     yAxis:Object.assign({type:"category",data:["信任企业负责任使用 AI(美)","高度信任 AI 准确性(中位)","认为 AI 发展过快(美)","37 国正面情绪(中位)","专家看好 AI 对就业影响","中国认为 AI 惠及本国"]},ax),
-    series:[{type:"bar",barMaxWidth:18,itemStyle:{color:"#2D6A6A",borderRadius:[0,5,5,0]},
-      label:{show:true,position:"right",fontSize:11,color:"#1F2421",formatter:"{c}%"},
+    series:[{type:"bar",barMaxWidth:18,itemStyle:{color:"#0E7490",borderRadius:[0,5,5,0]},
+      label:{show:true,position:"right",fontSize:11,color:"#1E293B",formatter:"{c}%"},
       data:[27,36,67,72,73,93]}]
   });
 })();
