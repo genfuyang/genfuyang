@@ -158,6 +158,9 @@
   .read-cta:hover{background:#244a78;color:#fff}
 
 
+  .start-banner{margin:0 0 14px;padding:11px 14px;border:1px solid #bfdbfe;border-left:4px solid var(--accent);border-radius:8px;background:#eff6ff;color:var(--brand);font-size:12.5px;line-height:1.7}
+  .start-banner b{color:var(--accent)}
+  .wday.pre{opacity:.55;background:#fafbfc}
   .read-portal{margin:10px 0 14px;padding:14px 16px;border:1px solid #c7d9f5;border-radius:10px;background:linear-gradient(135deg,#f0f6ff,#f8fbff)}
   .rp-tag{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.04em}
   .rp-title{font-size:15px;font-weight:760;color:var(--brand);margin:4px 0}
@@ -198,13 +201,14 @@
   </div>
 
   <div class="tldr">
-    <span class="k">结论先行</span><b>2027 有两个硬死线决定全年节奏：</b>① 国家社科后期资助要求<b>专著完成 80% 以上</b>，2026 年集中受理 7/25–30，2027 按同期倒推——<b>上半年必须把专著写到 80%</b>；② <b>11 月底前 2 篇 CSSCI/SSCI 见刊或投稿到位</b>。其余教学、专利（每 2 月 1 件）、竞赛（3 月组队、7–12 月出成果）、阅读与运动，全部拆进下方「今日清单」，每天勾完即打卡。
+    <span class="k">结论先行</span><b>2027 有两个硬死线决定全年节奏：</b>① 国家社科后期资助要求<b>专著完成 80% 以上</b>，2026 年集中受理 7/25–30，2027 按同期倒推——<b>上半年必须把专著写到 80%</b>；② <b>11 月底前 2 篇 CSSCI/SSCI 见刊或投稿到位</b>。其余教学、专利（每 2 月 1 件）、竞赛（3 月组队、7–12 月出成果）、阅读与运动，全部拆进下方「今日清单」，每天勾完即打卡。<b>12/30 为计划制定日，全部执行任务自 12/31 正式启动。</b>
   </div>
 
   <!-- 0 今日作战 -->
   <section>
     <div class="sec-head"><span class="sec-num">00</span><h2>今日作战 · 每天做什么</h2><span class="hint">按星期自动生成固定动作 + 可增删自定义任务，按日期保存</span></div>
     <div class="today-hero">
+      <div id="startBanner" class="start-banner" style="display:none"></div>
       <div class="today-top">
         <div class="today-date mono" id="todayDate">--<span class="wk" id="todayWk"></span></div>
         <div class="streak">
@@ -216,7 +220,7 @@
       <div class="weekbar" id="weekbar"></div>
       <div class="grid g2">
         <div>
-          <div class="chart-title">今日任务清单 <span class="muted" style="font-weight:400">（灰色为周模板自动排定，可勾选/删除）</span></div>
+          <div class="chart-title">今日任务清单 <span class="muted" style="font-weight:400">（计划制定日清单；12/31 起按周模板自动排定）</span></div>
           <div id="dailyList"></div>
           <div class="addrow">
             <select id="addLine"></select>
@@ -448,6 +452,15 @@ function dstr(d){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDa
 function parseD(s){ var a=s.split("-"); return new Date(+a[0],+a[1]-1,+a[2]); }
 var TODAY = new Date(); TODAY.setHours(0,0,0,0);
 var TODAY_S = dstr(TODAY);
+var START_S = "2026-12-31";              /* 正式执行启动日：12/30 制定计划，12/31 起实施 */
+var IS_PRESTART = TODAY_S < START_S;     /* 计划制定期开关，到启动日后自动切换为执行模式 */
+var PLAN_DAY_TASKS = [
+  ["teach","定稿 2027 全年计划：七条主线 + 44 个里程碑","上午"],
+  ["paper","核对两个硬死线与季度排期，确认无冲突","上午"],
+  ["book","确认专著 80% 倒推节点与国社科后期资助窗口","下午"],
+  ["contest","敲定主攻竞赛与带赛学生分组","下午"],
+  ["read","设好每日打卡与阅读计划，明日 12/31 正式启动","晚间"]
+];
 function dayKey(d){ return "d_"+dstr(d); }
 function ensureDay(d){ var k=dayKey(d); if(!state.days[k]) state.days[k]={done:{},custom:[],note:""}; return state.days[k]; }
 
@@ -470,14 +483,16 @@ function renderWeekbar(){
   var names=["一","二","三","四","五","六","日"];
   for(var i=0;i<7;i++){
     var d=new Date(ws); d.setDate(ws.getDate()+i);
-    var dd=ensureDay(d);
-    var tot=DAY_PLAN[i].length + dd.custom.length;
+    var dd=ensureDay(d), ds=dstr(d), pre=ds<START_S;
+    var tot=pre?0:(DAY_PLAN[i].length + dd.custom.length);
     var done=0;
-    DAY_PLAN[i].forEach(function(_,j){ if(dd.done["t"+i+"_"+j]) done++; });
-    dd.custom.forEach(function(c,idx){ if(dd.done["c"+idx]) done++; });
+    if(!pre){
+      DAY_PLAN[i].forEach(function(_,j){ if(dd.done["t"+i+"_"+j]) done++; });
+      dd.custom.forEach(function(c,idx){ if(dd.done["c"+idx]) done++; });
+    }
     var pct=tot? Math.round(done/tot*100):0;
     var el=document.createElement("div");
-    el.className="wday"+(dstr(d)===TODAY_S?" today":"")+(done===0?" none":"");
+    el.className="wday"+(ds===TODAY_S?" today":"")+(done===0?" none":"")+(pre?" pre":"");
     el.innerHTML='<span class="wn">周'+names[i]+'</span>'+(d.getMonth()+1)+"/"+d.getDate()+
       '<div class="bar"><i style="width:'+pct+'%"></i></div>';
     box.appendChild(el);
@@ -503,10 +518,10 @@ var DAY_PLAN = [
 
 function renderDaily(){
   var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
-  var plan=DAY_PLAN[d];
+  var plan=IS_PRESTART?PLAN_DAY_TASKS:DAY_PLAN[d];
   var box=document.getElementById("dailyList"); box.innerHTML="";
   plan.forEach(function(item,i){
-    var key="t"+d+"_"+i;
+    var key=IS_PRESTART?("p_"+i):("t"+d+"_"+i);
     var done=!!dd.done[key];
     var row=document.createElement("div");
     row.className="dtask"+(done?" done":"");
@@ -534,7 +549,7 @@ function renderDaily(){
       dd.custom.splice(i,1);
       var nd={}; for(var k in dd.done){ if(k.indexOf("c")===0){ /* 重建自定义勾选 */ } }
       // 重建自定义勾选索引
-      var kept={}; for(var k in dd.done){ if(k.charAt(0)==="t") kept[k]=dd.done[k]; }
+      var kept={}; for(var k in dd.done){ if(k.charAt(0)==="t"||k.indexOf("p_")===0) kept[k]=dd.done[k]; }
       dd.done=kept; save(); renderDaily(); renderWeekbar(); renderStreak();
     };
     box.appendChild(row);
@@ -544,8 +559,9 @@ function renderDaily(){
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
 function todayStat(){
   var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
-  var tot=DAY_PLAN[d].length+dd.custom.length, done=0;
-  DAY_PLAN[d].forEach(function(_,i){ if(dd.done["t"+d+"_"+i]) done++; });
+  var plan=IS_PRESTART?PLAN_DAY_TASKS:DAY_PLAN[d];
+  var tot=plan.length+dd.custom.length, done=0;
+  plan.forEach(function(_,i){ var k=IS_PRESTART?("p_"+i):("t"+d+"_"+i); if(dd.done[k]) done++; });
   dd.custom.forEach(function(_,i){ if(dd.done["c"+i]) done++; });
   return {tot:tot,done:done,pct:tot?Math.round(done/tot*100):0};
 }
@@ -554,7 +570,7 @@ function renderStreak(){
   document.getElementById("todayPct").textContent=st.pct+"%";
   // 连续打卡：当天或昨天起往前，完成率>=60% 算打卡
   var streak=0, cur=new Date(TODAY);
-  function checked(d){ var dd=ensureDay(d), wk=weekdayMon0(d), tot=DAY_PLAN[wk].length+dd.custom.length, done=0;
+  function checked(d){ if(dstr(d)<START_S) return false; var dd=ensureDay(d), wk=weekdayMon0(d), tot=DAY_PLAN[wk].length+dd.custom.length, done=0;
     DAY_PLAN[wk].forEach(function(_,i){if(dd.done["t"+wk+"_"+i])done++;});
     dd.custom.forEach(function(_,i){if(dd.done["c"+i])done++;});
     return tot>0 && done/tot>=0.6; }
@@ -568,8 +584,17 @@ function renderStreak(){
 function renderTodayHead(){
   var wkNames=["周一","周二","周三","周四","周五","周六","周日"];
   var ws=weekStart(TODAY), wno=Math.floor((TODAY-ws)/604800000)+1;
-  document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
-    '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+' · 2027 第 '+wno+' 周（当前日期 '+TODAY.getFullYear()+' 年）</span>';
+  var banner=document.getElementById("startBanner");
+  if(IS_PRESTART){
+    document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
+      '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+' · 计划制定日（正式执行 12/31 启动）</span>';
+    banner.style.display="block";
+    banner.innerHTML="<b>📅 计划制定日</b>：今天只做全年规划与确认，不排执行任务；<b>七条主线全部工作计划自明日 12/31 正式启动</b>，届时按星期自动排定每日清单并开始打卡。";
+  }else{
+    document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
+      '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+' · 2027 第 '+wno+' 周（当前日期 '+TODAY.getFullYear()+' 年）</span>';
+    banner.style.display="none";
+  }
   var sel=document.getElementById("addLine"); sel.innerHTML="";
   LINE_ORDER.forEach(function(k){ var o=document.createElement("option"); o.value=k; o.textContent=LINES[k].name; sel.appendChild(o); });
   document.getElementById("todayNote").value=ensureDay(TODAY).note||"";
@@ -588,8 +613,9 @@ function renderWkgrid(){
   var names=["周一","周二","周三","周四","周五","周六","周日"];
   DAY_PLAN.forEach(function(items,i){
     var col=document.createElement("div");
-    col.className="wkcol"+(i===weekdayMon0(TODAY)?" hd":"");
-    var h='<div class="d">'+names[i]+(i===weekdayMon0(TODAY)?' <small>今天</small>':'')+'</div>';
+    var isTodayCol=!IS_PRESTART && i===weekdayMon0(TODAY);
+    col.className="wkcol"+(isTodayCol?" hd":"");
+    var h='<div class="d">'+names[i]+(isTodayCol?' <small>今天</small>':'')+'</div>';
     items.forEach(function(it){
       h+='<div class="wkitem"><span class="slot">'+it[2]+'</span><b>'+LINES[it[0]].name+'</b> · '+it[1]+'</div>';
     });
