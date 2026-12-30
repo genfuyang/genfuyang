@@ -53,6 +53,7 @@
   --berry:#8C3A63; --berry-soft:#F5E8EE;
 
   --orange:#B25A28; --orange-soft:#F9ECE2;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
 
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
 
@@ -694,6 +695,40 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
 
 @media(max-width:900px){.acards{grid-template-columns:1fr}}
 
+/* Content categories */
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 24px}
+.cat-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;border-top:3px solid var(--ochre);box-shadow:var(--shadow)}
+.cat-card.cn{border-top-color:var(--cinnabar)}
+.cat-h{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.cat-k{font-size:10px;font-weight:700;letter-spacing:1px;color:var(--ochre);background:var(--ochre-soft);padding:3px 9px;border-radius:5px}
+.cat-card.cn .cat-k{color:var(--cinnabar);background:var(--cinnabar-soft)}
+.cat-h h3{font-family:var(--serif);font-size:17px;font-weight:800}
+.cat-card>p{font-size:12.3px;color:var(--sub);line-height:1.7;margin-bottom:12px}
+.cat-links{display:flex;flex-wrap:wrap;gap:6px}
+.cat-links a{font-size:11.5px;color:var(--sub);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 9px;transition:.15s}
+.cat-links a:hover{border-color:var(--ochre);color:var(--ochre);background:var(--ochre-soft)}
+.cat-card.cn .cat-links a:hover{border-color:var(--cinnabar);color:var(--cinnabar);background:var(--cinnabar-soft)}
+@media(max-width:820px){.cats{grid-template-columns:1fr}}
+
+/* Book b14: Chinese politics */
+.book.b14 .book-band{background:linear-gradient(90deg,var(--cinnabar),#C25A46)}
+.book.b14{grid-column:1/-1}
+.book.b14 .book-in{display:flex;flex-direction:row;align-items:center;gap:24px;padding:20px 22px}
+.book.b14 .book-top{flex:0 0 270px;margin-bottom:0;gap:14px}
+.book.b14 .book-cover{width:64px;height:92px;flex:0 0 64px}
+.book-cover .bp-mini{width:100%;height:100%;background:linear-gradient(160deg,var(--cinnabar),#6E241B);color:#F7F1E1;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:28px;font-weight:800;letter-spacing:1px}
+.book.b14 .book-main{flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:0 26px;align-items:center}
+.book.b14 .book-tag{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.book.b14 .bs .v{color:var(--cinnabar)}
+.book.b14 .book-points li:before{background:var(--cinnabar)}
+.book.b14 .book-cta{background:var(--cinnabar);color:#fff}
+@media(max-width:1000px){
+  .book.b14 .book-in{flex-direction:column;align-items:stretch}
+  .book.b14 .book-top{flex:none}
+  .book.b14 .book-main{grid-template-columns:1fr;gap:0}
+}
+
+
 
   /* 知行历统一站点导航 */
   .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -732,6 +767,7 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
 
       <a href="#timeline">发展时间线</a>
 
+      <a href="#cats">内容分类</a>
       <a href="#books">各书</a>
 
       <a href="#author-diamond">戴蒙德</a>
@@ -772,7 +808,7 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
 
         <span>开放书单 · <b>持续增补中</b></span>
 
-        <span>涵盖 <b>演化生物学 · 古基因组学 · 大历史 · 文明比较 · 人类学等多学科视角</b></span>
+        <span>涵盖 <b>人类大历史与演化 · 中国制度与治理 两大类</b></span>
 
         <span>时间跨度 <b>1976 → 2021</b></span>
 
@@ -912,7 +948,36 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
 
     <div class="sec-h"><span class="k">02</span><h2>各部著作 · 分册精读</h2></div>
 
-    <p class="sec-sub">点击任一本书的卡片，进入对应的完整精读网页（含逐章要点、数据可视化、核心概念、争议与自测）。前六部为「经典六书」：戴蒙德两部、赫拉利「简史三部曲」、帕博的古基因组学回忆录；第七、八部是道金斯的「基因视角」与赖克用古 DNA 重写人群史的《我们是谁，我们从哪里来》；后五部是互补的五个新维度——克里斯蒂安《时间地图》（深时）、莫里斯《西方将主宰多久》（量化比较）、亨里奇《人类成功统治地球的秘密》（文化学习机制）、平克《人性中的善良天使》（暴力统计）、格雷伯与温格罗《人类新史》（重审文明叙事）。</p>
+    <p class="sec-sub">点击任一本书的卡片，进入对应的完整精读网页（含逐章要点、数据可视化、核心概念、争议与自测）。前六部为「经典六书」：戴蒙德两部、赫拉利「简史三部曲」、帕博的古基因组学回忆录；第七、八部是道金斯的「基因视角」与赖克用古 DNA 重写人群史的《我们是谁，我们从哪里来》；后五部是互补的五个新维度——克里斯蒂安《时间地图》（深时）、莫里斯《西方将主宰多久》（量化比较）、亨里奇《人类成功统治地球的秘密》（文化学习机制）、平克《人性中的善良天使》（暴力统计）、格雷伯与温格罗《人类新史》（重审文明叙事）。下方先按<b>内容分类</b>分成两支——「人类大历史与演化」与「中国制度与治理」，再逐册进入深读。</p>
+
+    <div class="cats" id="cats">
+      <div class="cat-card">
+        <div class="cat-h"><span class="cat-k">类一</span><h3>人类大历史与演化</h3></div>
+        <p>从宇宙深时、基因与古 DNA，到大陆轴线、文明比较、暴力下降与文明的重写——以跨学科实证回答「我们是谁、世界为何如此、又将走向何处」。</p>
+        <div class="cat-links">
+          <a href="third-chimpanzee.html">第三种黑猩猩</a>
+          <a href="guns-germs-steel.html">枪炮、病菌与钢铁</a>
+          <a href="sapiens.html">人类简史</a>
+          <a href="future.html">未来简史</a>
+          <a href="today.html">今日简史</a>
+          <a href="neanderthal.html">尼安德特人</a>
+          <a href="selfish-gene.html">自私的基因</a>
+          <a href="who-we-are.html">我们是谁，我们从哪里来</a>
+          <a href="maps-of-time.html">时间地图</a>
+          <a href="why-west-rules.html">西方将主宰多久</a>
+          <a href="secret-of-our-success.html">人类成功统治地球的秘密</a>
+          <a href="better-angels.html">人性中的善良天使</a>
+          <a href="dawn-of-everything.html">人类新史</a>
+        </div>
+      </div>
+      <div class="cat-card cn">
+        <div class="cat-h"><span class="cat-k">类二</span><h3>中国制度与治理</h3></div>
+        <p>中国本土视角：从历代政制的沿革得失，看大一统国家如何自根自生、士人政府如何运转——回答「中国何以绵延」，与类一的宏观演化叙事互为参照。</p>
+        <div class="cat-links">
+          <a href="chinese-politics.html">中国历代政治得失 · 钱穆</a>
+        </div>
+      </div>
+    </div>
 
     <div class="books">
 
@@ -1546,6 +1611,61 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
 
       </a>
 
+
+
+      <a class="book b14" href="chinese-politics.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><div class="bp-mini">政</div></div>
+
+            <div><span class="book-tag">钱穆 · 1952</span><h3>中国历代政治得失</h3><div class="sub">中国制度与治理 · 汉唐宋明清五代</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">以汉、唐、宋、明、清五代为镜，剖开<b>政府组织、选举考试、赋税、兵役</b>四大制度，推翻「古代政治即专制」的扁平化认知。核心史观：<b>制度自根自生、必附丽于人事</b>，评制度先求「历史意见」再下「时代意见」。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">5 代</div><div class="l">汉 · 唐 · 宋 · 明 · 清</div></div>
+
+                <div class="bs"><div class="v">4 制</div><div class="l">政府 / 选举 / 赋税 / 兵役</div></div>
+
+                <div class="bs"><div class="v">1952</div><div class="l">演讲成书</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>主线</b>：皇权上升 · 相权下落，从丞相到军机处</li>
+
+                <li><b>概念</b>：历史意见 / 时代意见 · 士人政府 · 法术 vs 制度</li>
+
+                <li><b>深读</b>：五代得失 · 四大制度沿革 · 与《西方将主宰多久》对读</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
 
 
     </div>
@@ -2610,9 +2730,9 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
 
   <footer class="foot">
 
-    <div>本合集为理查德·道金斯、大卫·赖克、贾雷德·戴蒙德、尤瓦尔·赫拉利、斯万特·帕博、大卫·克里斯蒂安、伊恩·莫里斯、约瑟夫·亨里奇、斯蒂芬·平克、大卫·格雷伯与大卫·温格罗各部著作的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：道金斯《自私的基因》封面为中信出版集团 40 周年增订版（经豆瓣读书获取）、肖像为 David Shankbone 摄于 2010 年库珀联盟的 CC BY 3.0 照片；赖克《我们是谁，我们从哪里来》封面为浙江人民出版社／湛庐文化《人类起源的故事》中文版、肖像取自 Harvard Gazette（Stephanie Mitchell 摄）；戴蒙德两书封面为上海译文版、肖像由用户提供；赫拉利三部曲封面经豆瓣读书（中信出版集团版）获取，肖像取自其官网 ynharari.com；帕博《尼安德特人》封面经豆瓣读书获取，肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）；新增五书封面均经豆瓣读书获取（中信出版集团／九州出版社版）；莫里斯肖像取自斯坦福大学官网、亨里奇肖像取自 Harvard Gazette（Stephanie Mitchell 摄）、平克肖像取自其官网 stevenpinker.com（Rose Lincoln／Harvard University 摄）；克里斯蒂安、格雷伯与温格罗未取得可用授权肖像，以书名字样色块代示。版权归原权利人所有，仅用于学习导览。</div>
+    <div>本合集为理查德·道金斯、大卫·赖克、贾雷德·戴蒙德、尤瓦尔·赫拉利、斯万特·帕博、大卫·克里斯蒂安、伊恩·莫里斯、约瑟夫·亨里奇、斯蒂芬·平克、大卫·格雷伯与大卫·温格罗各部著作的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：道金斯《自私的基因》封面为中信出版集团 40 周年增订版（经豆瓣读书获取）、肖像为 David Shankbone 摄于 2010 年库珀联盟的 CC BY 3.0 照片；赖克《我们是谁，我们从哪里来》封面为浙江人民出版社／湛庐文化《人类起源的故事》中文版、肖像取自 Harvard Gazette（Stephanie Mitchell 摄）；戴蒙德两书封面为上海译文版、肖像由用户提供；赫拉利三部曲封面经豆瓣读书（中信出版集团版）获取，肖像取自其官网 ynharari.com；帕博《尼安德特人》封面经豆瓣读书获取，肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）；新增五书封面均经豆瓣读书获取（中信出版集团／九州出版社版）；莫里斯肖像取自斯坦福大学官网、亨里奇肖像取自 Harvard Gazette（Stephanie Mitchell 摄）、平克肖像取自其官网 stevenpinker.com（Rose Lincoln／Harvard University 摄）；克里斯蒂安、格雷伯与温格罗未取得可用授权肖像，以书名字样色块代示。钱穆《中国历代政治得失》为 1952 年演讲稿整理本，本页以书名色块代示、未使用受版权保护封面。版权归原权利人所有，仅用于学习导览。</div>
 
-    <div><a href="maps-of-time.html">时间地图 ↗</a><a href="why-west-rules.html">西方将主宰多久 ↗</a><a href="secret-of-our-success.html">人类成功统治地球的秘密 ↗</a><a href="better-angels.html">人性中的善良天使 ↗</a><a href="dawn-of-everything.html">人类新史 ↗</a><a href="selfish-gene.html">自私的基因 ↗</a><a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a></div>
+    <div><a href="maps-of-time.html">时间地图 ↗</a><a href="why-west-rules.html">西方将主宰多久 ↗</a><a href="secret-of-our-success.html">人类成功统治地球的秘密 ↗</a><a href="better-angels.html">人性中的善良天使 ↗</a><a href="dawn-of-everything.html">人类新史 ↗</a><a href="selfish-gene.html">自私的基因 ↗</a><a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a><a href="chinese-politics.html">中国历代政治得失 ↗</a></div>
 
   <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
   </footer>

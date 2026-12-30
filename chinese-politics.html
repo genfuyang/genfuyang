@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 中国历代政治得失 · 全书精读</title>
+<meta name="description" content="钱穆《中国历代政治得失》全书结构化精读：汉、唐、宋、明、清五代，政府组织、选举考试、赋税、兵役四大制度，历史意见与时代意见、制度附丽于人事、士人政府与信托政治，含核心概念、争议与读法。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Site nav */
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11px;color:#8b95a5}
+
+/* Layout */
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F4F5F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+/* Sidebar */
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--cinnabar);display:flex;align-items:center;justify-content:center;flex:0 0 38px;font-family:var(--serif);font-size:20px;font-weight:800;color:#fff}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.nav a.on{background:var(--cinnabar);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--cinnabar);color:var(--cinnabar);background:var(--cinnabar-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+/* Hero */
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F6EAE7 0%,#FAF8F4 55%,#F7F1E1 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#9E3B2E,#6E241B);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#F7F1E1;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.4;letter-spacing:3px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--cinnabar);background:rgba(158,59,46,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--cinnabar);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,5vw,62px);line-height:1.14;letter-spacing:1px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(16px,2vw,22px);font-weight:400;color:var(--sub);letter-spacing:3px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--cinnabar);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:17px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+/* Sec */
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--cinnabar)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:760px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--cinnabar)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--cinnabar);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--cinnabar)}
+.stat .l{font-size:11.5px;color:var(--muted);margin-top:4px}
+
+/* Dynasty cards */
+.dyn{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin-bottom:16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.dyn:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--cinnabar)}
+.dyn-h{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.dyn-h .era{font-family:var(--serif);font-size:22px;font-weight:800;color:var(--cinnabar)}
+.dyn-h .yrs{font-size:12px;color:var(--muted)}
+.dyn-h .tag{font-size:11px;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--cinnabar-soft);color:var(--cinnabar);margin-left:auto}
+.dyn .gist{font-size:13.5px;color:var(--sub);line-height:1.75;margin-bottom:14px}
+.dyn .gist b{color:var(--ink)}
+.dgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dcell{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:12px 14px}
+.dcell .dt{font-size:12px;font-weight:700;color:var(--ink);margin-bottom:4px;display:flex;align-items:center;gap:6px}
+.dcell .dt i{width:6px;height:6px;border-radius:50%;background:var(--cinnabar);display:inline-block}
+.dcell p{font-size:12.3px;color:var(--sub);line-height:1.65}
+.dcell p b{color:var(--ink)}
+.dyn .loss{margin-top:12px;padding:11px 14px;border-radius:9px;background:var(--cinnabar-soft);font-size:12.6px;color:var(--sub);line-height:1.7}
+.dyn .loss b{color:var(--cinnabar)}
+
+/* Concept & table */
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.concept{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow)}
+.concept h4{font-family:var(--serif);font-size:16px;margin-bottom:6px;color:var(--cinnabar)}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.75}
+.concept p b{color:var(--ink)}
+.tbl-wrap{overflow-x:auto;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:12.5px}
+th,td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.65}
+th{background:var(--cinnabar-soft);color:var(--cinnabar);font-weight:700;white-space:nowrap}
+td{color:var(--sub)}
+td b{color:var(--ink)}
+th.c1{color:var(--ochre)}th.c2{color:var(--teal)}th.c3{color:var(--indigo)}th.c4{color:var(--moss)}th.c5{color:var(--cinnabar)}
+.tbl-note{margin-top:14px;padding:14px 18px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:12.8px;color:var(--sub);line-height:1.8}
+.tbl-note b{color:var(--ink)}
+
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+.chart-box h4{font-family:var(--serif);font-size:16px;margin-bottom:4px}
+.chart-box .cs{font-size:12px;color:var(--muted);margin-bottom:10px}
+.chart{width:100%;height:300px}
+.fallback{display:none;color:var(--muted);font-size:12px}
+
+.crit{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.crit-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:var(--shadow);border-top:3px solid var(--ochre)}
+.crit-card b{color:var(--ink)}
+.crit-card p{font-size:12.8px;color:var(--sub);line-height:1.75;margin-top:6px}
+.crit-card.r{border-top-color:var(--cinnabar)}
+.rel-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.rel{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 17px}
+.rel h4{font-size:14px;margin-bottom:5px;color:var(--ink)}
+.rel p{font-size:12.5px;color:var(--sub);line-height:1.7}
+.rel p b{color:var(--cinnabar)}
+.foot{padding:34px 64px;max-width:1120px;font-size:12px;color:var(--muted);line-height:1.85;border-top:1px solid var(--line)}
+.foot a{color:var(--cinnabar);font-weight:600;margin-right:14px}
+.foot .sign{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+@media(max-width:1000px){
+  .side{display:none}
+  .hero{padding:40px 26px;flex-direction:column;gap:28px;align-items:flex-start}
+  .sec,.foot{padding:36px 26px}
+  .tldr-grid,.dgrid,.concepts,.crit,.rel-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link active" href="books.html">精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+<div class="wrap">
+<!-- SIDEBAR -->
+<aside class="side">
+  <div class="brand">
+    <div class="brand-mark">政</div>
+    <div><div class="brand-t">中国历代政治得失</div><div class="brand-s">中国制度史 · 全书精读</div></div>
+  </div>
+  <nav class="nav">
+    <div class="nav-lbl">导览</div>
+    <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+    <a href="#method" data-t="method"><span class="num">01</span>方法与史观</a>
+    <a href="#dynasties" data-t="dynasties"><span class="num">02</span>五代得失</a>
+    <a href="#institutions" data-t="institutions"><span class="num">03</span>四大制度沿革</a>
+    <div class="nav-lbl">概念与思辨</div>
+    <a href="#concepts" data-t="concepts"><span class="num">◎</span>核心概念</a>
+    <a href="#charts" data-t="charts"><span class="num">◈</span>皇权与相权消长</a>
+    <a href="#critique" data-t="critique"><span class="num">↻</span>争议与读法</a>
+    <a href="#related" data-t="related"><span class="num">▤</span>与大历史合集的对话</a>
+  </nav>
+  <div class="side-foot">
+    <b>阅读提示</b><br>依据钱穆 1952 年演讲稿整理本（汉、唐、宋、明、清五讲）梳理，聚焦政府组织、选举考试、赋税、兵役四大制度。
+    <div class="side-links">
+      <a href="books.html">精读合集总览 <span class="ar">↗</span></a>
+      <a href="why-west-rules.html">《西方将主宰多久》 <span class="ar">↗</span></a>
+      <a href="guns-germs-steel.html">《枪炮、病菌与钢铁》 <span class="ar">↗</span></a>
+      <a href="sapiens.html">《人类简史》 <span class="ar">↗</span></a>
+      <a href="dawn-of-everything.html">《人类新史》 <span class="ar">↗</span></a>
+      <a href="index.html">2027 知行历 <span class="ar">↗</span></a>
+    </div>
+  </div>
+</aside>
+<main class="main">
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow"><i></i>中国制度史 · 分类「中国治理」首本 · 全书精读</div>
+    <h1>中国历代政治得失<span class="thin">汉 · 唐 · 宋 · 明 · 清 · 四大制度沿革</span></h1>
+    <div class="hero-meta">
+      <span>作者 <b>钱穆</b></span>
+      <span>成书 <b>1952 年演讲 · 同年成书</b></span>
+      <span>框架 <b>五代 × 四大制度</b></span>
+      <span>归类 <b>中国制度与治理</b></span>
+    </div>
+    <div class="hero-quote">
+      「政治制度，必然得自根自生。纵使有些可以从国外移来，也必然先与其本国传统有一番融合沟通，才能真实发生相当的作用。」
+      <em>—— 钱穆，《中国历代政治得失》前言</em>
+    </div>
+  </div>
+  <div class="hero-cover">
+    <div class="bookplate"><div class="bp-v">钱 穆 著</div><div class="bp-t">中国历代<br>政治得失</div><div class="bp-r">汉唐宋明清 · 制度得失</div></div>
+    <div class="cap">书名色块代示 · 未使用受版权保护封面</div>
+  </div>
+</header>
+
+<!-- TLDR -->
+<section class="sec" id="tldr">
+  <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+  <div class="tldr">
+    <h3>一句话：中国历代制度不是「皇帝一人专制」四个字能概括的，要进到具体朝代、具体制度里，看它怎么生长、怎么失衡、怎么被人事败坏。</h3>
+    <p>钱穆用不到两百页，把汉、唐、宋、明、清五代的<strong>政府组织、选举与考试、赋税、国防与兵役</strong>四条线依次剖开。他反对拿今天的标准（「时代意见」）去一笔抹杀古人，主张先还原当时人怎么想、为什么这么设（「历史意见」），再谈得失。全书最锋利的两个判断：<strong>制度必附丽于人事</strong>（好制度离开相应的人事会空转），以及<strong>制度自根自生</strong>（照搬外来政制而脱离本国传统，往往「水土不服」）。</p>
+    <div class="tldr-grid">
+      <div class="tldr-card"><div class="n">01 · 方法</div><h4>历史意见 vs 时代意见</h4><p>先懂当时人为何这样设制，再以今人眼光评长短；不以「专制」一词笼统盖过两千年。</p></div>
+      <div class="tldr-card"><div class="n">02 · 主线</div><h4>皇权上升 · 相权下落</h4><p>从汉丞相、唐三省、宋二府三司，到明废相、清军机处，政府重心一步步向君主集中。</p></div>
+      <div class="tldr-card"><div class="n">03 · 史观</div><h4>士人政府 · 制度附丽于人事</h4><p>士人经选举/科举进入政府形成「贤人政治」；制度之弊，多因人事与时代脱节而非设计本意。</p></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="v">5</div><div class="l">汉 · 唐 · 宋 · 明 · 清</div></div>
+    <div class="stat"><div class="v">4</div><div class="l">政府 / 选举 / 赋税 / 兵役</div></div>
+    <div class="stat"><div class="v">1952</div><div class="l">演讲成书</div></div>
+    <div class="stat"><div class="v">2</div><div class="l">历史意见 / 时代意见</div></div>
+    <div class="stat"><div class="v">1</div><div class="l">核心命题：制度自根自生</div></div>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section class="sec" id="method">
+  <div class="sec-h"><span class="k">01</span><h2>方法与史观 · 怎么读这本书</h2></div>
+  <p class="sec-sub">钱穆写此书有一个明确的对话对象：近代以来「中国传统政治即专制、一切皆糟」的扁平论断。他不是为传统辩护到底，而是要求把判断放回历史现场。</p>
+  <div class="concepts">
+    <div class="concept"><h4>历史意见 vs 时代意见</h4><p><b>历史意见</b>是当年亲身参与制度的人对该制度的评价，<b>时代意见</b>是后人站在今日标准下的评判。钱穆提醒：不该拿后代的「时代意见」全盘否定当年制度设计的苦心——「政治制度不是凭空产生，必有其当时的需要」。</p></div>
+    <div class="concept"><h4>制度必附丽于人事</h4><p>制度与人事相互依存：<b>有制度无人事，制度空转；有人事无制度，人治泛滥</b>。同一套制度，在不同人事与时代下会结出不同果实，故不能只看条文、不看运行。</p></div>
+    <div class="concept"><h4>制度自根自生</h4><p>任何制度都从本国历史传统、地理与经济里长出来。从外国搬来的制度，须与本国传统「融合沟通」才能生效；这也是全书前言最著名的一句人参警告。</p></div>
+    <div class="concept"><h4>士人政府与「信托政治」</h4><p>汉以后政权逐步向平民开放，经察举、科举选拔读书人组成政府，形成<b>士人政治</b>。钱穆认为皇权之外尚有相权与文官系统制衡，政府合法性来自「天下为公、选贤与能」的信托，而非单纯君主命令行使。</p></div>
+  </div>
+</section>
+
+<!-- DYNASTIES -->
+<section class="sec" id="dynasties">
+  <div class="sec-h"><span class="k">02</span><h2>五代得失 · 逐朝拆解</h2></div>
+  <p class="sec-sub">每代均按「政府组织 / 选举考试 / 赋税 / 兵役」四条线展开，末尾标出钱穆所指的核心病灶。</p>
+
+  <div class="dyn">
+    <div class="dyn-h"><span class="era">汉</span><span class="yrs">前 206 — 220</span><span class="tag">奠基 · 最有生气</span></div>
+    <p class="gist">汉代是中国大一统制度的奠基期，钱穆评其「<b>古拙之美</b>」：官阶不多、规则简单、选人直白、全民皆兵，是五代中最有生气的一代。</p>
+    <div class="dgrid">
+      <div class="dcell"><div class="dt"><i></i>政府组织</div><p>三公九卿，<b>丞相总揽政务</b>为外朝核心；汉武帝设<b>尚书台</b>制衡相权，开内廷决策先河；地方郡国并行，后以「推恩令」削诸侯。</p></div>
+      <div class="dcell"><div class="dt"><i></i>选举考试</div><p><b>察举孝廉贤良</b>打破贵族垄断，太学养士、学而优则仕，开启「士人政府」；但后期被豪强操纵，渐生门阀。</p></div>
+      <div class="dcell"><div class="dt"><i></i>赋税</div><p>轻徭薄赋（<b>三十税一</b>）、允许土地买卖，汉武帝时行<b>盐铁官营</b>；只知限富、未顾贫，土地兼并渐烈。</p></div>
+      <div class="dcell"><div class="dt"><i></i>兵役</div><p>兵农合一与职业骑兵并行，男子二十三岁起服役（兼顾农时与家庭）；后期<b>外戚掌兵</b>，军权私属化。</p></div>
+    </div>
+    <div class="loss"><b>病灶：</b>权力垄断与土地分配失衡埋下隐患，王莽改制脱离实际而失败，恰证制度调节功能之失效。</div>
+  </div>
+
+  <div class="dyn">
+    <div class="dyn-h"><span class="era">唐</span><span class="yrs">618 — 907</span><span class="tag">鼎盛 · 制度创新</span></div>
+    <p class="gist">唐代承上启下，四大制度全面翻新：<b>三省六部代三公九卿、科举代乡举里选、两税法代分项征收、募兵代全民兵役</b>。</p>
+    <div class="dgrid">
+      <div class="dcell"><div class="dt"><i></i>政府组织</div><p><b>三省六部</b>：中书拟诏、门下审核、尚书执行，政事堂合议以制约皇权，是权力制衡典范；后宦官膨胀、节度使坐大。</p></div>
+      <div class="dcell"><div class="dt"><i></i>选举考试</div><p><b>科举制</b>打破门阀垄断，寒门入仕比例大增，却也引发新旧势力党争（牛李党争）。</p></div>
+      <div class="dcell"><div class="dt"><i></i>赋税</div><p>前期<b>租庸调</b>（有田始有租、有身始有庸、有家始有调），依托均田与户籍；安史之乱后改<b>两税法</b>，缓解财政却加速土地兼并。</p></div>
+      <div class="dcell"><div class="dt"><i></i>兵役</div><p>均田崩溃致<b>府兵制</b>转为<b>募兵制</b>，边将拥兵自重，终成藩镇割据。</p></div>
+    </div>
+    <div class="loss"><b>病灶：</b>过度放权造成中央与地方失衡，精心的制度设计被人事（宦官、藩镇）掏空，盛世由内部分裂吞噬。</div>
+  </div>
+
+  <div class="dyn">
+    <div class="dyn-h"><span class="era">宋</span><span class="yrs">960 — 1279</span><span class="tag">集权 · 积贫积弱</span></div>
+    <p class="gist">宋代制度的核心动机是<b>防内乱</b>，把相权、兵权、财权层层拆散，中央集权达于极致；代价是行政效率低下与应变能力僵化。</p>
+    <div class="dgrid">
+      <div class="dcell"><div class="dt"><i></i>政府组织</div><p><b>二府三司</b>：枢密院掌军、三司掌财、中书掌政，相权被拆解；地方设通判监察知州，帅漕宪仓四监司叠床架屋。</p></div>
+      <div class="dcell"><div class="dt"><i></i>选举考试</div><p>科举大规模扩招、行<b>糊名誊录</b>，寒门进士占比大增；「重文抑武」却滋生冗官与空谈之风。</p></div>
+      <div class="dcell"><div class="dt"><i></i>赋税</div><p>对土地兼并放任，<b>王安石变法</b>以青苗、方田均税等重构财政秩序，遭既得利益反对而失败。</p></div>
+      <div class="dcell"><div class="dt"><i></i>兵役</div><p><b>募兵制</b>养兵耗财巨大而战力薄弱，对外屡败，形成「积弱」；以文治世、伦理纲常成熟，是宋能绵延数百年的原因。</p></div>
+    </div>
+    <div class="loss"><b>病灶：</b>为防内乱层层设限，冗官冗兵冗费拖垮财政，制度反而束缚了国家应对外患的能力。</div>
+  </div>
+
+  <div class="dyn">
+    <div class="dyn-h"><span class="era">明</span><span class="yrs">1368 — 1644</span><span class="tag">废相 · 皇权独揽</span></div>
+    <p class="gist">明代是中国政治制度的一个大转折：<b>朱元璋废宰相</b>，此后再无统摄政务的政府领袖，皇权直接面对百官。</p>
+    <div class="dgrid">
+      <div class="dcell"><div class="dt"><i></i>政府组织</div><p>废丞相后<b>内阁</b>始终只是临时咨询机构，非法定的政务中枢；宦官借司礼监批红与厂卫掌握实权。</p></div>
+      <div class="dcell"><div class="dt"><i></i>选举考试</div><p><b>八股文</b>严重禁锢思想与选拔，捐纳制使官僚体系混入庸碌之吏。</p></div>
+      <div class="dcell"><div class="dt"><i></i>赋税</div><p>张居正推行<b>一条鞭法</b>，赋役合并折银征收，是税制货币化的重要一步；江南重税激化社会矛盾。</p></div>
+      <div class="dcell"><div class="dt"><i></i>兵役</div><p><b>卫所制</b>衰败后，戚继光等将领自募私兵（戚家军），中央军权实际旁落。</p></div>
+    </div>
+    <div class="loss"><b>病灶：</b>极端皇权下，文官系统陷入党争与腐败的恶性循环；钱穆亦指出明代言官虽「发言盈庭」而难贯彻，尚存一点言论自由。</div>
+  </div>
+
+  <div class="dyn">
+    <div class="dyn-h"><span class="era">清</span><span class="yrs">1644 — 1912</span><span class="tag">军机处 · 法术化</span></div>
+    <p class="gist">清代把皇权推到顶峰，却也是最被钱穆严厉批评的一代——他认为满洲以部族<b>私心</b>立制，许多举措只能叫「法术」而非「制度」。</p>
+    <div class="dgrid">
+      <div class="dcell"><div class="dt"><i></i>政府组织</div><p>雍正设<b>军机处</b>取代内阁、行<b>密折</b>监控百官，君主集权登峰造极；<b>满汉分治</b>，六部满汉双轨、人人可单独密奏，相互牵制。</p></div>
+      <div class="dcell"><div class="dt"><i></i>选举考试</div><p>科举沦为形式、捐官泛滥；生员不得言事、不得结社、不得刊刻，配文字狱，摧残人才。</p></div>
+      <div class="dcell"><div class="dt"><i></i>赋税</div><p><b>摊丁入亩</b>并入丁税、减轻平民负担；但闭关锁国使经济停滞于前近代。</p></div>
+      <div class="dcell"><div class="dt"><i></i>兵役</div><p><b>八旗</b>战力衰退，湘军、淮军等汉族武装崛起，中央丧失军事主导权。</p></div>
+    </div>
+    <div class="loss"><b>病灶：</b>制度完全异化为部族特权工具，拒绝变革，在近代化浪潮中轰然倒塌；钱穆以「法术 vs 制度」点破其私心根底。</div>
+  </div>
+</section>
+
+<!-- INSTITUTIONS -->
+<section class="sec" id="institutions">
+  <div class="sec-h"><span class="k">03</span><h2>四大制度 · 纵向沿革</h2></div>
+  <p class="sec-sub">把五代横着读完之后，再按制度竖着串一遍，最能看清「得」与「失」的演变逻辑。</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>制度线</th><th class="c1">汉</th><th class="c2">唐</th><th class="c3">宋</th><th class="c4">明</th><th class="c5">清</th></tr>
+    <tr><td><b>政府组织<br>（相权）</b></td><td>三公九卿 · 丞相开府，尚书台初设</td><td>三省六部 · 政事堂，相权三分而制衡</td><td>二府三司 · 相权再拆，集权于君主</td><td><b>废丞相</b> · 内阁仅顾问，宦官专权</td><td>军机处 · 密折，皇权达顶峰</td></tr>
+    <tr><td><b>选举考试</b></td><td>察举孝廉 · 太学养士，士人政府成型</td><td><b>科举</b>确立 · 寒门上升，党争起</td><td>科举扩招 · 糊名誊录，重文抑武</td><td>八股取士 · 捐纳渐滥</td><td>科举形式化 · 捐官、文字狱</td></tr>
+    <tr><td><b>赋税</b></td><td>三十税一 · 盐铁官营，土地兼并</td><td>租庸调 → <b>两税法</b>（两税并征）</td><td>放任兼并 · 王安石变法失败</td><td><b>一条鞭法</b> · 赋役折银</td><td><b>摊丁入亩</b> · 丁税并入地亩</td></tr>
+    <tr><td><b>兵役</b></td><td>兵农合一 ＋ 职业骑兵，外戚掌兵</td><td>府兵制 → <b>募兵制</b>，藩镇割据</td><td>募兵养兵 · 积弱，以文治世</td><td>卫所制衰 · 将领自募私兵</td><td>八旗衰 · 湘淮军崛起</td></tr>
+  </table></div>
+  <div class="tbl-note"><b>一条总趋势：</b>相权持续被削、皇权持续上扬；选官由「推荐」走向「考试」再走向「僵化」；赋税由「人头／实物」走向「财产／货币」（两税 → 一条鞭 → 摊丁入亩，是中国税制从「税人」到「税地」的长线）；兵役由「兵农合一」走向「职业募兵」，中央渐失对武力的直接掌控。钱穆的判断是：这些变化都不是偶然，而是各自时代人事与形势逼出来的，须「知其然，更知其所以然」。</div>
+</section>
+
+<!-- CONCEPTS -->
+<section class="sec" id="concepts">
+  <div class="sec-h"><span class="k">04</span><h2>核心概念速查</h2></div>
+  <div class="concepts">
+    <div class="concept"><h4>历史意见 / 时代意见</h4><p>评价制度的两把尺。<b>历史意见</b>是当事人身处其境的看法，<b>时代意见</b>是后人以今律古的判断；钱穆主张先求历史意见，再下时代意见，避免以今非古的轻率。</p></div>
+    <div class="concept"><h4>制度附丽于人事</h4><p>制度不能脱离运行它的人而独立奏效。<b>「徒法不足以自行」</b>，制度得失要连同人事一起看，这是全书反复回到的方法论。</p></div>
+    <div class="concept"><h4>士人政府 / 贤人政治</h4><p>经由察举与科举，读书人构成政府主体，政权向全社会开放；钱穆以此回应「中国政治即君主专制」的论断，强调<b>选贤与能</b>的公共性。</p></div>
+    <div class="concept"><h4>信托政治（vs 契约政治）</h4><p>钱穆认为中国政权带有「信托」性格：民众信任贤能代为治理，政府负担道义责任；与西方以权力制衡为核心的「契约」路径有别（此说学界争议较大，见「争议」）。</p></div>
+    <div class="concept"><h4>相权与皇权</h4><p>理解中国政治史的主轴之一。汉唐相权尚能与皇权分庭抗礼，宋以后逐步被拆解，明清废相设军机，<b>政府重心彻底并入君主</b>。</p></div>
+    <div class="concept"><h4>法术 vs 制度</h4><p>钱穆用来区分清与汉唐的判据：制度为公而设、有历史因承；<b>法术</b>则出于一族一姓之私心、以驾驭为目的。这是全书最重的价值判断。</p></div>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section class="sec" id="charts">
+  <div class="sec-h"><span class="k">05</span><h2>皇权与相权 · 消长示意</h2></div>
+  <p class="sec-sub">定性示意（非精确量化），用来直观呈现全书「皇权上升、相权下落」的主线；数值为相对强弱的阅读辅助，不代表可考史料数据。</p>
+  <div class="chart-box">
+    <h4>五代政府重心迁移：相权 vs 皇权</h4>
+    <div class="cs">汉丞相开府 → 唐三省分权 → 宋二府三司 → 明废相 → 清军机处</div>
+    <div id="cPower" class="chart"></div>
+    <div id="fbPower" class="fallback">图表库离线，详见上表「四大制度沿革」。</div>
+  </div>
+</section>
+
+<!-- CRITIQUE -->
+<section class="sec" id="critique">
+  <div class="sec-h"><span class="k">06</span><h2>争议与读法 · 别当成定论</h2></div>
+  <p class="sec-sub">钱穆此书洞见锋利，但「非专制论」与「信托政治」在学界争议不小。读的时候，把洞见和争议一起收下。</p>
+  <div class="crit">
+    <div class="crit-card r"><b>「非专制论」的争议</b><p>钱穆强调相权、文官、科举对皇权的制衡，反驳「中国传统政治全为专制」。批评者认为他把帝制政府「美化得过于民主」，相权再强仍在皇权之下，明清尤甚；他自己也承认明以后有「政体专制之弊」。</p></div>
+    <div class="crit-card r"><b>「信托政治」与「直接民权」</b><p>以「贤能代表」对接现代民主的主张，被指偏离史实：古代士人政府并不等同于现代意义上的民意代表，选贤与能也未必能保障民权。宜视作一种政治理想，而非历史实况。</p></div>
+    <div class="crit-card"><b>西装与旧根：时代的张力</b><p>成书于 1952 年，正面回应「全盘西化」论。钱穆主张「不当尽伐旧根、全面移植」，在当时的语境里有其针对性；读时需区分「对近代激进主义的纠偏」与「对传统制度的整体评价」。</p></div>
+    <div class="crit-card"><b>正确的用法：当一把手术刀</b><p>此书最强处不是结论，而是方法——把「专制」这种大词拆回到具体制度、具体人事、具体时代里逐一检视。「知其然，更知其所以然」这句，比任何单条论断都更值得带走。</p></div>
+  </div>
+</section>
+
+<!-- RELATED -->
+<section class="sec" id="related" style="border-bottom:none">
+  <div class="sec-h"><span class="k">07</span><h2>与大历史合集的对话</h2></div>
+  <p class="sec-sub">本书归入「中国制度与治理」一类，与合集里「人类大历史与演化」那一支恰成对照：一边是从宇宙深时到全球文明的宏观演化，一边是中国两千年制度的内生逻辑。对读，能看到「大一统」命题的几个不同解释层。</p>
+  <div class="rel-list">
+    <div class="rel"><h4>↔ 《西方将主宰多久》莫里斯</h4><p>莫里斯用「社会发展指数」量化东西方，给出东方领先约 1200 年、<b>1773 年</b>西方反超的曲线；钱穆则从<b>政制内生</b>解释中国何以「同体绵延」而罗马之后无罗马。一个量外显，一个溯内在。</p></div>
+    <div class="rel"><h4>↔ 《枪炮、病菌与钢铁》戴蒙德</h4><p>戴蒙德把东西方分途归于<b>地理与可驯化物种</b>；钱穆强调中国政制「自根自生」、由四方辐辏凝成大一统。地理决定论与制度文化论，恰可互为参照。</p></div>
+    <div class="rel"><h4>↔ 《人类简史》赫拉利</h4><p>赫拉利以<b>虚构故事</b>解释大规模协作，钱穆以<b>士人政府与文治精神</b>解释大一统的凝聚；两者都在回答「中国/人类凭什么组织起如此庞大的共同体」。</p></div>
+    <div class="rel"><h4>↔ 《人类新史》格雷伯 &amp; 温格罗</h4><p>《人类新史》拆掉「国家必然起源」的单线叙事；钱穆则正面解析秦汉以来国家与政府的双重构造。一破一立，读来张力十足。</p></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div>本页为钱穆《中国历代政治得失》（1952 年演讲稿整理本）的内容结构化梳理与学习导览，聚焦汉、唐、宋、明、清五代与政府组织、选举考试、赋税、兵役四大制度，用于扼要呈现核心论点与沿革脉络，不替代原著阅读。未使用受版权保护的封面或肖像，以书名色块代示。</div>
+  <div style="margin-top:12px"><a href="books.html">← 返回精读合集</a><a href="why-west-rules.html">西方将主宰多久 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="dawn-of-everything.html">人类新史 ↗</a><a href="index.html">2027 知行历 ↗</a></div>
+  <div class="sign">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+</footer>
+
+</main>
+</div>
+
+<script>
+(function(){
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', cin='#9E3B2E', ochre='#8C5A3C';
+  function render(id,opt){
+    var el=document.getElementById(id); if(!el||typeof echarts==='undefined'){ var f=document.getElementById('fb'+id.slice(1)); if(f) f.style.display='block'; return; }
+    var chart=echarts.init(el); chart.setOption(opt);
+    window.addEventListener('resize',function(){chart.resize();});
+  }
+  render('cPower',{
+    grid:{left:56,right:24,top:30,bottom:34},
+    tooltip:{trigger:'axis',formatter:function(p){return p[0].name+'<br/>'+p.map(function(x){return x.marker+x.seriesName+'：'+x.value+'（示意）';}).join('<br/>');}},
+    legend:{data:['皇权集中度','相权/政府自主度'],top:0,textStyle:{color:sub,fontSize:11.5}},
+    xAxis:{type:'category',data:['汉','唐','宋','明','清'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:13,fontFamily:'serif'}},
+    yAxis:{type:'value',max:100,min:0,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+    series:[
+      {name:'皇权集中度',type:'line',smooth:true,symbolSize:8,data:[55,58,72,92,98],lineStyle:{width:3,color:cin},itemStyle:{color:cin},label:{show:true,position:'top',color:cin,fontSize:11,fontWeight:'bold'}},
+      {name:'相权/政府自主度',type:'line',smooth:true,symbolSize:8,data:[82,74,52,22,12],lineStyle:{width:3,color:ochre},itemStyle:{color:ochre},label:{show:true,position:'bottom',color:ochre,fontSize:11,fontWeight:'bold'}}
+    ]
+  });
+  // 侧栏滚动高亮
+  var links=[].slice.call(document.querySelectorAll('.nav a[data-t]'));
+  var secs=links.map(function(a){return document.getElementById(a.getAttribute('data-t'));});
+  function onScroll(){
+    var y=window.scrollY+120, idx=0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop<=y) idx=i; });
+    links.forEach(function(a,i){ a.classList.toggle('on',i===idx); });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+})();
+</script>
+</body>
+</html>
