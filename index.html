@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>杨根福老师的 2027 工作台 · 每日作战与督促系统</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+  :root{
+    --bg:#f4f6f9; --card:#ffffff; --ink:#1a1f2b; --sub:#5b6575; --mute:#8b95a5;
+    --line:#e4e8ef; --brand:#1e3a5f; --accent:#2563eb; --accent-soft:#eaf1ff;
+    --up:#d92b2b; --down:#0f9d58; --warn:#d97706; --warn-soft:#fff7e6;
+    --shadow:0 1px 3px rgba(20,30,50,.05),0 6px 20px rgba(20,30,50,.04);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.62;font-size:14px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1200px;margin:0 auto;padding:26px 20px 90px}
+  .mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",Menlo,monospace;font-variant-numeric:tabular-nums}
+  .up{color:var(--up)} .down{color:var(--down)} .muted{color:var(--mute)} .sub{color:var(--sub)}
+
+  .hero{background:linear-gradient(135deg,#162c4a 0%,#1e3a5f 55%,#244a78 100%);color:#fff;border-radius:16px;padding:28px 32px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-60px;top:-60px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
+  .hero-tag{display:inline-block;font-size:11px;letter-spacing:.1em;background:rgba(255,255,255,.14);padding:4px 10px;border-radius:20px;margin-bottom:10px}
+  .hero h1{font-size:28px;font-weight:750;letter-spacing:-.02em;margin-bottom:7px}
+  .hero .lead{font-size:13.5px;color:rgba(255,255,255,.82);max-width:820px}
+  .hero .creed{margin-top:14px;font-size:14px;font-weight:600;color:#ffd88a}
+  .countdown{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .cd{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:9px 15px;min-width:126px}
+  .cd .n{font-size:22px;font-weight:750;line-height:1.1}
+  .cd .l{font-size:11px;color:rgba(255,255,255,.72);margin-top:3px}
+  .cd.urgent{background:rgba(217,43,43,.28);border-color:rgba(255,180,180,.45)}
+
+  section{margin-top:28px}
+  .sec-head{display:flex;align-items:baseline;gap:11px;margin-bottom:13px;border-bottom:1px solid var(--line);padding-bottom:9px}
+  .sec-num{font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:6px;letter-spacing:.05em}
+  .sec-head h2{font-size:18px;font-weight:720;letter-spacing:-.01em}
+  .sec-head .hint{font-size:12px;color:var(--mute);margin-left:auto}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:18px 20px}
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  @media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .tldr{border-left:4px solid var(--accent);background:#f8faff;border-radius:0 10px 10px 0;padding:13px 17px;margin-top:16px}
+  .tldr .k{display:inline-block;background:var(--brand);color:#fff;font-size:11px;padding:1px 7px;border-radius:4px;margin-right:8px}
+
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f8fafc;color:var(--sub);font-weight:650;font-size:11.5px;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  .pill{display:inline-block;font-size:10.5px;padding:2px 7px;border-radius:20px;font-weight:650;white-space:nowrap}
+  .pill.teach{background:#eaf1ff;color:#2563eb}.pill.paper{background:#f3ebff;color:#7c3aed}
+  .pill.book{background:#eef0ff;color:#4338ca}.pill.patent{background:#e3f7fb;color:#0891b2}
+  .pill.contest{background:#fff0e6;color:#ea580c}.pill.read{background:#e6f8f0;color:#059669}
+  .pill.sport{background:#fdeaf3;color:#db2777}
+
+  /* 今日作战 */
+  .today-hero{background:linear-gradient(120deg,#fff 0%,#f8fbff 100%);border:1px solid #d6e4ff;border-radius:14px;padding:20px 22px;box-shadow:var(--shadow)}
+  .today-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+  .today-date{font-size:20px;font-weight:760}
+  .today-date .wk{font-size:12px;color:var(--sub);font-weight:500;margin-left:8px}
+  .streak{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .streak .s{background:#fff7e6;border:1px solid #f3d9a8;border-radius:9px;padding:6px 12px;font-size:12px}
+  .streak .s b{font-size:18px;color:var(--warn)}
+  .weekbar{display:flex;gap:6px;margin-bottom:16px}
+  .wday{flex:1;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:7px 4px;text-align:center;font-size:11px;color:var(--sub)}
+  .wday .wn{font-weight:700;display:block;color:var(--ink)}
+  .wday .bar{height:5px;background:#e8ecf3;border-radius:3px;margin-top:6px;overflow:hidden}
+  .wday .bar i{display:block;height:100%;background:var(--down);border-radius:3px}
+  .wday.today{border-color:var(--accent);background:#f0f6ff}
+  .wday.none .bar i{width:0}
+
+  .dtask{display:flex;gap:10px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed var(--line)}
+  .dtask:last-child{border-bottom:none}
+  .dtask input{margin-top:4px;accent-color:var(--accent);cursor:pointer;flex:none}
+  .dtask .m{font-size:11px;font-weight:700;color:var(--brand);min-width:52px;padding-top:2px}
+  .dtask .tx{flex:1;font-size:13px}
+  .dtask.done .tx{text-decoration:line-through;color:var(--mute)}
+  .dtask .del{border:none;background:none;color:var(--mute);cursor:pointer;font-size:15px;padding:0 4px;line-height:1}
+  .dtask .del:hover{color:var(--up)}
+  .addrow{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .addrow input[type=text]{flex:1;min-width:200px;border:1px solid var(--line);border-radius:7px;padding:7px 10px;font:inherit;font-size:12.5px}
+  .addrow select{border:1px solid var(--line);border-radius:7px;padding:7px 8px;font:inherit;font-size:12px;color:var(--ink);background:#fff}
+  .btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 13px;font-size:12px;font-weight:600;color:var(--sub);cursor:pointer}
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .btn.primary:hover{background:#244a78;color:#fff}
+  .slot{font-size:11px;color:var(--mute);background:#f6f8fb;border:1px solid var(--line);border-radius:5px;padding:1px 6px;margin-right:6px}
+
+  /* 周模板 */
+  .wkgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+  @media(max-width:1050px){.wkgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .wkcol{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+  .wkcol.hd{border-color:var(--accent);background:#f4f8ff}
+  .wkcol .d{font-size:13px;font-weight:720;margin-bottom:8px;display:flex;justify-content:space-between}
+  .wkcol .d small{color:var(--mute);font-size:10.5px;font-weight:500}
+  .wkitem{font-size:11.5px;padding:5px 0;border-top:1px dashed var(--line);color:var(--sub)}
+  .wkitem b{color:var(--ink)}
+
+  /* 里程碑 */
+  .filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px}
+  .fbtn{border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:20px;padding:5px 13px;font-size:12px;cursor:pointer;font-weight:600}
+  .fbtn:hover{border-color:var(--accent);color:var(--accent)}
+  .fbtn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .ms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  @media(max-width:800px){.ms{grid-template-columns:1fr}}
+  .mscard{background:var(--card);border:1px solid var(--line);border-radius:11px;box-shadow:var(--shadow);overflow:hidden}
+  .mscard .mh{padding:11px 14px;background:#f8fafc;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  .mscard .mh b{font-size:14px}
+  .mscard .mh .pg{font-size:11px;color:var(--sub)}
+  .mslist{padding:6px 12px}
+  .msrow{display:flex;gap:9px;align-items:flex-start;padding:8px 2px;border-bottom:1px dashed var(--line);cursor:pointer}
+  .msrow:last-child{border-bottom:none}
+  .msrow input{margin-top:3px;accent-color:var(--accent);flex:none;cursor:pointer}
+  .msrow .dt{font-size:11px;font-weight:700;color:var(--brand);min-width:56px;padding-top:1px}
+  .msrow .tx{font-size:12.5px;line-height:1.5}
+  .msrow.done .tx{text-decoration:line-through;color:var(--mute)}
+  .msrow .flag{font-size:10px;padding:1px 5px;border-radius:4px;margin-left:5px;font-weight:650}
+  .msrow .flag.late{background:#fdeeee;color:var(--up)}
+  .msrow .flag.soon{background:#fff7e6;color:var(--warn)}
+
+  .chart{width:100%;height:250px}
+  .chart-sm{width:100%;height:220px}
+  .chart-title{font-size:13px;font-weight:680;margin-bottom:2px}
+  .chart-sub{font-size:11px;color:var(--mute);margin-bottom:9px}
+  .fallback{display:none;font-size:12px;color:var(--sub);padding:10px;background:#f8fafc;border-radius:8px}
+
+  .agent{border:1px solid var(--line);border-radius:11px;background:var(--card);box-shadow:var(--shadow);padding:15px 17px;display:flex;flex-direction:column;gap:7px}
+  .agent .ah{display:flex;align-items:center;gap:9px}
+  .agent .av{width:32px;height:32px;border-radius:8px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;flex:none}
+  .agent .an{font-size:13.5px;font-weight:720}
+  .agent .ar{font-size:10.5px;color:var(--accent);font-weight:600}
+  .agent .ad{font-size:11.5px;color:var(--sub)}
+  .agent .cmd{font-size:11px;background:#f6f8fb;border:1px solid var(--line);border-radius:6px;padding:5px 8px;color:var(--brand);font-family:Consolas,monospace}
+
+  .redline{background:var(--warn-soft);border:1px solid #f3d9a8;border-radius:12px;padding:16px 18px}
+  .redline h3{font-size:13.5px;color:#9a5b00;margin-bottom:10px}
+  .rl{font-size:12.5px;display:flex;gap:8px;align-items:flex-start;margin-bottom:7px}
+  .rl .x{color:var(--up);font-weight:800;flex:none}
+
+  .site-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:-26px -20px 20px;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:var(--brand);font-size:14px;margin-right:14px;letter-spacing:.01em}
+  .site-nav a.nav-link{text-decoration:none;color:var(--sub);font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px;border:1px solid transparent}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:var(--accent)}
+  .site-nav a.nav-link.active{background:var(--brand);color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:var(--mute)}
+  .embed-book{border:1px solid var(--line);border-radius:8px;margin-bottom:8px;overflow:hidden;background:#fff}
+  .embed-book summary{cursor:pointer;padding:8px 12px;font-size:12.5px;font-weight:650;color:var(--brand);list-style:none;display:flex;align-items:center;gap:8px}
+  .embed-book summary::-webkit-details-marker{display:none}
+  .embed-book summary::before{content:'▸';color:var(--accent);transition:.15s}
+  .embed-book[open] summary::before{content:'▾'}
+  .embed-book .body{padding:2px 14px 10px 26px;font-size:12px;color:var(--sub);line-height:1.7}
+  .embed-book .body ul{margin:4px 0 0;padding-left:16px}
+  .embed-book .body li{margin:3px 0}
+  .embed-book .body b{color:var(--ink)}
+  .read-cta{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-size:12px;font-weight:650;padding:7px 14px;border-radius:8px;margin:6px 0 10px}
+  .read-cta:hover{background:#244a78;color:#fff}
+
+  .foot{margin-top:32px;border-top:1px solid var(--line);padding-top:14px;font-size:11.5px;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 杨根福老师的 2027</span>
+    <a class="nav-link active" href="index.html">2027 工作台</a>
+    <a class="nav-link " href="reading.html">人类发展阅读</a>
+    <span class="spacer"></span>
+    <span class="badge">数据仅存本地浏览器</span>
+  </nav>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="hero-tag">2027 · 个人年度作战与督促系统 · 迁建自罗振宇「时间的朋友」WorkBuddy 工作台</div>
+    <h1>杨根福老师的 2027 工作台</h1>
+    <div class="lead">七条主线全面落地：教学 · 论文（2篇CSSCI/SSCI）· 国家社科专著与后期资助 · ≥6件发明专利 · 带学生竞赛 · 人类发展主题阅读 · 跑步/网球/健身。重心从「年度计划」下沉到「每天做什么、做完没有」，所有勾选与打卡本地保存。</div>
+    <div class="creed">底层契约：把具体、可计算、可重复的工作交给 AI，把判断与决策留给自己。</div>
+    <div class="countdown">
+      <div class="cd"><div class="n mono" id="cdNow">--</div><div class="l">今日日期</div></div>
+      <div class="cd"><div class="n mono" id="cdPaper">--</div><div class="l">距论文死线 11/30</div></div>
+      <div class="cd urgent"><div class="n mono" id="cdFund">--</div><div class="l">距国社科后期资助(约7/25)</div></div>
+      <div class="cd"><div class="n mono" id="cdPatent">--</div><div class="l">距专利公开目标</div></div>
+      <div class="cd"><div class="n mono" id="cdMs">--</div><div class="l">年度里程碑完成度</div></div>
+    </div>
+  </div>
+
+  <div class="tldr">
+    <span class="k">结论先行</span><b>2027 有两个硬死线决定全年节奏：</b>① 国家社科后期资助要求<b>专著完成 80% 以上</b>，2026 年集中受理 7/25–30，2027 按同期倒推——<b>上半年必须把专著写到 80%</b>；② <b>11 月底前 2 篇 CSSCI/SSCI 见刊或投稿到位</b>。其余教学、专利（每 2 月 1 件）、竞赛（3 月组队、7–12 月出成果）、阅读与运动，全部拆进下方「今日清单」，每天勾完即打卡。
+  </div>
+
+  <!-- 0 今日作战 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">00</span><h2>今日作战 · 每天做什么</h2><span class="hint">按星期自动生成固定动作 + 可增删自定义任务，按日期保存</span></div>
+    <div class="today-hero">
+      <div class="today-top">
+        <div class="today-date mono" id="todayDate">--<span class="wk" id="todayWk"></span></div>
+        <div class="streak">
+          <div class="s">连续打卡 <b class="mono" id="streakN">0</b> 天</div>
+          <div class="s">今日完成 <b class="mono" id="todayPct">0%</b></div>
+          <div class="s">本周打卡 <b class="mono" id="weekDays">0/7</b></div>
+        </div>
+      </div>
+      <div class="weekbar" id="weekbar"></div>
+      <div class="grid g2">
+        <div>
+          <div class="chart-title">今日任务清单 <span class="muted" style="font-weight:400">（灰色为周模板自动排定，可勾选/删除）</span></div>
+          <div id="dailyList"></div>
+          <div class="addrow">
+            <select id="addLine"></select>
+            <input type="text" id="addText" placeholder="临时加一件今天要做的事……">
+            <button class="btn primary" id="btnAdd">加入今日</button>
+          </div>
+        </div>
+        <div>
+          <div class="chart-title">今日焦点 / 明日预告</div>
+          <div class="chart-sub">每日 21:30「进度管家」汇总勾选结果并推送次日三件要事</div>
+          <textarea id="todayNote" style="width:100%;min-height:88px;border:1px solid var(--line);border-radius:8px;padding:9px 11px;font:inherit;font-size:13px;resize:vertical" placeholder="写下今天最重要的一件事……（自动保存）"></textarea>
+          <div style="margin-top:12px" class="card">
+            <div class="chart-title" style="font-size:12px">本周主线时间分配建议</div>
+            <div style="font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.9">
+              <b>论文 + 专著</b>：每工作日固定 2–3 小时深写（上午脑力峰值）<br>
+              <b>教学 + 竞赛 + 专利</b>：下午与课程/带赛时段合并<br>
+              <b>阅读</b>：早 20 分钟或睡前 20 分钟，日拱一卒<br>
+              <b>运动</b>：跑 3 次 + 网球 1 次 + 健身 2 次 / 周
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1 周节奏模板 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>每周固定节奏模板</h2><span class="hint">周一到周日排定，自动生成每日清单，避免每天重新决策</span></div>
+    <div class="wkgrid" id="wkgrid"></div>
+  </section>
+
+  <!-- 2 七条主线总览 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">02</span><h2>七条主线 · 年度总览</h2><span class="hint">北极星指标 + 月度节奏 + 完成度联动</span></div>
+    <div class="grid g4">
+      <div class="card"><div class="sub" style="font-size:12px">教学 · 5门课程</div><div class="val" style="font-size:20px;font-weight:750;margin:5px 0">网页前端/生产实习<br>课设/Web服务器/创新实践</div><div class="muted" style="font-size:11px">以赛促教，课程作品直接转化竞赛</div></div>
+      <div class="card"><div class="sub" style="font-size:12px">论文 · 11/30 死线</div><div class="val up mono" style="font-size:24px;font-weight:750;margin:5px 0">2 篇 CSSCI/SSCI</div><div class="muted" style="font-size:11px">CSSCI 轨 + SSCI 轨并行推进</div></div>
+      <div class="card"><div class="sub" style="font-size:12px">国家社科 · 后期资助</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">专著 ≥80%</div><div class="muted" style="font-size:11px">7 月前达申报门槛 · 独著</div></div>
+      <div class="card"><div class="sub" style="font-size:12px">专利 · 并公开</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">≥ 6 件</div><div class="muted" style="font-size:11px">每 2 月 1 件，从课程/竞赛/课题挖掘</div></div>
+    </div>
+    <div class="grid g2" style="margin-top:14px">
+      <div class="card"><div class="chart-title">七条主线 · 2027 月度推进节奏</div><div class="chart-sub">按关键里程碑密度排布</div><div id="chartRhythm" class="chart"></div><div id="fbRhythm" class="fallback">图表库离线，详见下方里程碑。</div></div>
+      <div class="card"><div class="chart-title">主线完成度 · 随里程碑勾选实时联动</div><div class="chart-sub">完成度 = 已勾选里程碑 / 该主线总数</div><div id="chartProgress" class="chart"></div><div id="fbProgress" class="fallback">图表库离线，详见下方里程碑。</div></div>
+    </div>
+  </section>
+
+  <!-- 3 年度里程碑 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">03</span><h2>年度关键节点 · 逐条督促</h2><span class="hint">逾期红色标注、临期黄色提醒；勾选保存并联动进度</span></div>
+    <div class="filters" id="filters"></div>
+    <div class="ms" id="milestones"></div>
+  </section>
+
+  <!-- 4 AI 助手编制 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">04</span><h2>AI 助手编制 · 把具体工作交出去</h2><span class="hint">复刻罗振宇「掐秒表的刀哥 + 多立场专家」机制，贴合你的七条主线</span></div>
+    <div class="grid g3" id="agents"></div>
+  </section>
+
+  <!-- 5 竞赛选型 + 阅读 + 运动 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">05</span><h2>竞赛选型 · 从学院业绩库筛出的对口赛事</h2><span class="hint">依据 B教学业绩分1229.xls 全表 191 条 + 你的前端/Web 方向筛定</span></div>
+    <div class="card">
+      <table>
+        <thead><tr><th>推荐赛事</th><th>对口赛道 / 为什么适合你</th><th>时间节点（参考 2026）</th><th>优先级</th></tr></thead>
+        <tbody>
+          <tr><td><b>中国大学生计算机设计大赛（4C）</b></td><td>软件应用与开发 / 信息可视化设计 / 人工智能应用 / 微课与AI辅助教学——直击网页前端、Web服务器、文本可视化；<b>浙江省赛由杭电承办</b>，主场优势</td><td>3月省赛通知 · 4–5月校省赛 · 7–8月国赛</td><td><span class="pill teach">主攻 A</span></td></tr>
+          <tr><td><b>全国高校商业精英挑战赛·文旅与会展创新创业实践竞赛</b></td><td>你点名的赛事；文旅数字方案、网站/展陈、IP 数字化，适合「前端+AI+文旅」学生团队，学院已有大量获奖范例</td><td>6月报名 · 7–9月省赛 · 10–11月国赛</td><td><span class="pill contest">主攻 B</span></td></tr>
+          <tr><td><b>浙江省大学生多媒体作品设计竞赛</b></td><td>你本人带过并获奖（「贝贝古诗：基于MLLM的个性化古诗学习伙伴」），可直接延续选题与指导经验</td><td>8–12月</td><td><span class="pill contest">主攻 C</span></td></tr>
+          <tr><td><b>未来设计师·全国高校数字艺术设计大赛</b></td><td>交互设计 / 网页与数字作品，学院 2026 年 20 项获奖，评审体系成熟，适合课程设计优秀作品二次打磨</td><td>上年11月启动 · 次年8月截止</td><td><span class="pill contest">备选</span></td></tr>
+          <tr><td><b>浙江省大学生人工智能竞赛</b></td><td>AI 应用类，与你的生成式AI研究、MLLM 教学案例天然结合</td><td>5月</td><td><span class="pill contest">备选</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid g2" style="margin-top:14px">
+      <div class="card">
+        <div class="chart-title">课外阅读 · 从「人类发展」开始的书单</div>
+        <div class="chart-sub">每月 1 本 + 每日 20 分钟核心内容阅读，<a href="reading.html" target="_blank">打开独立阅读网页 →</a></div>
+        <table>
+          <thead><tr><th>阶段</th><th>书目</th><th>核心内容落点</th></tr></thead>
+          <tbody>
+            <tr><td>1月</td><td>《人类简史》赫拉利</td><td>认知/农业/科学三次革命，人类协作与秩序的起源</td></tr>
+            <tr><td>2月</td><td>《自私的基因》道金斯</td><td>基因视角的利他、合作与「觅母」文化传播</td></tr>
+            <tr><td>3月</td><td>《枪炮、病菌与钢铁》戴蒙德</td><td>地理生态如何塑造文明差异，破除种族决定论</td></tr>
+            <tr><td>4月</td><td>《规模》韦斯特</td><td>生物/城市/公司的标度律与增长极限</td></tr>
+            <tr><td>5–6月</td><td>《人类发展》(毕生发展) Arnett</td><td>从胚胎到老年的身心、认知与社会性发展全周期</td></tr>
+            <tr><td>7–8月</td><td>《思考，快与慢》卡尼曼</td><td>系统1/系统2、启发式偏差与决策</td></tr>
+            <tr><td>9–10月</td><td>《社会性动物》阿伦森</td><td>个体在社会情境中的态度、从众与归因</td></tr>
+            <tr><td>11–12月</td><td>《未来简史》赫拉利 / 复盘</td><td>AI 与人类发展的下一个议题，回扣论文与课程思政</td></tr>
+          </tbody>
+        </table>
+          <div style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px">
+            <div class="chart-title">核心内容速览（点开即读，与阅读专页同步）</div>
+            <div class="chart-sub">8 本书逐本核心 5 点，配合每日 20 分钟阅读；勾选进度见 <a href="reading.html">阅读专页 →</a></div>
+            <a class="read-cta" href="reading.html" target="_blank">打开完整阅读网页（含与论文/教学的连接点） →</a>
+<details class="embed-book"><summary><span class="pill read">1月</span> 《人类简史》赫拉利</summary><div class="body"><b>核心内容</b><ul><li>认知革命：智人靠共同相信「虚构故事」实现大规模陌生人协作</li><li>农业革命：小麦驯化人类，定居与等级制度随之而来</li><li>融合统一：金钱、帝国、宗教推动全球共同体</li><li>科学革命：承认无知 + 观察数学，催生复合增长</li><li>主线追问：能力暴涨是否等于更幸福</li></ul></div></details>
+<details class="embed-book"><summary><span class="pill read">2月</span> 《自私的基因》道金斯</summary><div class="body"><b>核心内容</b><ul><li>基因中心视角：自然选择的单位是复制子，个体是生存机器</li><li>利他机制：亲缘选择（汉密尔顿法则）与互惠利他</li><li>觅母 meme：文化信息作为第二类复制子</li><li>合作与冲突边界：合作本身是高收益策略</li><li>延伸表现型：基因影响可越过个体边界</li></ul></div></details>
+<details class="embed-book"><summary><span class="pill read">3月</span> 《枪炮、病菌与钢铁》戴蒙德</summary><div class="body"><b>核心内容</b><ul><li>核心问题：为何欧亚支配近代世界？答案是地理生态而非种族</li><li>可驯化动植物分布不均，东西向气候带利传播</li><li>病菌与免疫力成为征服中的隐形武器</li><li>粮食盈余养活工匠与官僚，催生枪炮文字</li><li>方法：分层归因 + 反种族决定论</li></ul></div></details>
+<details class="embed-book"><summary><span class="pill read">4月</span> 《规模》韦斯特</summary><div class="body"><b>核心内容</b><ul><li>亚线性标度（生物）：3/4 幂律，生长趋极限</li><li>超线性标度（城市）：规模翻倍，创新与 GDP 超线性增长</li><li>公司呈线性并趋向官僚化消亡</li><li>超线性增长终撞资源极限，需范式级创新</li><li>统一框架比较生物/城市/公司/网络</li></ul></div></details>
+<details class="embed-book"><summary><span class="pill read">5–6月</span> 《人类发展》(毕生发展) Arnett</summary><div class="body"><b>核心内容</b><ul><li>毕生视角：发展贯穿从胚胎到老年</li><li>三大发展域：生理、认知、社会情绪交织</li><li>理论坐标：皮亚杰、埃里克森、科尔伯格、维果茨基</li><li>新兴成年期 18–25 岁单列为身份探索阶段</li><li>发展嵌入家庭、学校与数字技术情境</li></ul></div></details>
+<details class="embed-book"><summary><span class="pill read">7–8月</span> 《思考，快与慢》卡尼曼</summary><div class="body"><b>核心内容</b><ul><li>系统1/系统2：直觉快系统 vs 审慎慢系统</li><li>前景理论：损失厌恶约 2 倍、参照点依赖</li><li>启发式与偏差：可得性、代表性、锚定</li><li>体验自我 vs 记忆自我（峰终定律）</li><li>决策卫生：结构化清单 + 事前验尸</li></ul></div></details>
+<details class="embed-book"><summary><span class="pill read">9–10月</span> 《社会性动物》阿伦森</summary><div class="body"><b>核心内容</b><ul><li>情境力量：从众（阿希）与服从（米尔格拉姆）</li><li>认知失调：改态度以合理化行为</li><li>归因与偏见：基本归因错误、内群体偏爱</li><li>说服双路径：中枢 vs 边缘</li><li>亲密、互惠与减少偏见的条件</li></ul></div></details>
+<details class="embed-book"><summary><span class="pill read">11–12月</span> 《未来简史》赫拉利</summary><div class="body"><b>核心内容</b><ul><li>新议题：永生、幸福、神性</li><li>数据主义：信息自由流动成为最高价值</li><li>算法与自由意志：决策外包的重构</li><li>无用阶层：结构性失业与意义危机</li><li>收束：智能与意识分离时，人不可替代的是什么</li></ul></div></details>
+          </div>
+
+      </div>
+      <div class="card">
+        <div class="chart-title">运动 · 每周配速与训练结构</div>
+        <div class="chart-sub">跑步以平时训练 + 半马为主，网球每周 1 次，健身 2 次</div>
+        <table>
+          <thead><tr><th>项目</th><th>频次</th><th>2027 目标</th></tr></thead>
+          <tbody>
+            <tr><td><b>跑步</b></td><td>每周 3 次（2 次 5km 轻松跑 + 1 次节奏/长距离）</td><td>半马备赛周期 16 周，完成 1 场半程马拉松（21.0975km）</td></tr>
+            <tr><td><b>网球</b></td><td>每周 1 次（固定 1.5h）</td><td>稳定对拉、发球与网前，全年不断档</td></tr>
+            <tr><td><b>健身</b></td><td>每周 2 次（力量 + 核心）</td><td>与跑步互补，防伤、提升耐力与体态</td></tr>
+          </tbody>
+        </table>
+        <div class="redline" style="margin-top:12px;background:#fdeaf3;border-color:#f6c9df">
+          <div style="font-size:12px;color:#9d174d;line-height:1.7"><b>督促逻辑：</b>运动不占决策带宽——写进周模板按天打卡即可。半马报名日期确定后，把「长距离训练」倒排进周六，其余自动顺延。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 红线 -->
+  <section>
+    <div class="sec-head"><span class="sec-num">06</span><h2>科研合规红线 · 提醒自己别踩</h2><span class="hint">论文圆桌「投稿合规岗」每次成稿前强制核对</span></div>
+    <div class="redline">
+      <div class="rl"><span class="x">✕</span><span><b>国家社科后期资助硬门槛</b>：成果须完成 <b>80% 以上、原则上独著</b>，与已出版专著重复率 &gt;10% 不得申报；在研国家级项目未结项不得申报。按 2026 年公告，集中受理 7/25–30（2027 以当年公告为准）。</span></div>
+      <div class="rl"><span class="x">✕</span><span><b>论文 AI 披露</b>：《电化教育研究》等禁 AI 直接生成正文/核心观点/图表，须作者独立立论执笔 + AI 数据整理核验并按规范披露；SSCI 期刊按 COPE / 期刊 AI 政策标注。</span></div>
+      <div class="rl"><span class="x">✕</span><span><b>语料与数据口径</b>：微博时间趋势永久禁用（仅横断面）、Paperdog 软广剔除；W26 与 COMP26/HZ32 无共同 ID 不可合并；禁用历史 TTM 股息率等过期口径。</span></div>
+      <div class="rl"><span class="x">✕</span><span><b>竞赛用 AI 工具</b>：4C 等赛事若用 AI，须用组委会指定国产工具清单或自主知识产权工具，提交时如实声明。</span></div>
+    </div>
+  </section>
+
+  <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+    <button class="btn" id="btnExport">导出进度 JSON</button>
+    <button class="btn" id="btnReset">重置本地数据</button>
+  </div>
+  <div class="foot">
+    <span>杨根福老师的 2027 工作台 · 迁建自罗振宇 WorkBuddy 个人工作台机制</span>
+    <span>数据仅存本浏览器 localStorage ｜ 节点、书单、日程为排期建议，按实际调整</span>
+  </div>
+</div>
+
+<script>
+/* ============ 基础数据 ============ */
+var LINES = {
+  teach:{name:"教学",cls:"teach",color:"#2563eb"},
+  paper:{name:"论文",cls:"paper",color:"#7c3aed"},
+  book:{name:"国社科专著",cls:"book",color:"#4338ca"},
+  patent:{name:"发明专利",cls:"patent",color:"#0891b2"},
+  contest:{name:"带学生竞赛",cls:"contest",color:"#ea580c"},
+  read:{name:"课外阅读",cls:"read",color:"#059669"},
+  sport:{name:"运动",cls:"sport",color:"#db2777"}
+};
+var LINE_ORDER = ["teach","paper","book","patent","contest","read","sport"];
+
+/* 年度里程碑（id, line, date 用于逾期判断, mon 用于月度节奏, t 文本, hard 硬约束标记） */
+var MS = [
+  /* 教学 */
+  {id:"t1",line:"teach",date:"2027-02-28",mon:2,t:"春季《网页前端技术》《Web服务器编程》开课，大纲与课程思政定稿"},
+  {id:"t2",line:"teach",date:"2027-04-30",mon:4,t:"专业课程设计（网站）选题、中期检查，优秀作品入库"},
+  {id:"t3",line:"teach",date:"2027-06-30",mon:6,t:"生产实习带队与总结、课程设计答辩、期末教学材料归档"},
+  {id:"t4",line:"teach",date:"2027-07-31",mon:7,t:"创新实践项目立项，对接 4C / 文旅会展竞赛选题"},
+  {id:"t5",line:"teach",date:"2027-09-30",mon:9,t:"秋季学期开课，未来课堂/AI 辅助教学案例试运行"},
+  {id:"t6",line:"teach",date:"2027-12-31",mon:12,t:"五门课程教学业绩、竞赛指导与成果材料归档"},
+  /* 论文 */
+  {id:"p1",line:"paper",date:"2027-01-31",mon:1,t:"CSSCI 轨选题与数据锁定（生成式AI议题结构/情感回应分化）"},
+  {id:"p2",line:"paper",date:"2027-03-31",mon:3,t:"CSSCI 第 1 篇初稿完成，论文圆桌多立场审稿"},
+  {id:"p3",line:"paper",date:"2027-05-31",mon:5,t:"CSSCI 第 1 篇投稿；SSCI 轨（JOLIS/SAGE Open）数据重做启动"},
+  {id:"p4",line:"paper",date:"2027-07-31",mon:7,t:"SSCI 第 1 篇初稿完成并按期刊 AI 政策合规标注"},
+  {id:"p5",line:"paper",date:"2027-09-30",mon:9,t:"CSSCI 第 2 篇 / SSCI 第 1 篇投稿，处理审稿意见"},
+  {id:"p6",line:"paper",date:"2027-11-30",mon:11,t:"【硬死线】2 篇 CSSCI 和 SSCI 期刊论文全部投稿/见刊到位",hard:true},
+  /* 国家社科专著与后期资助 */
+  {id:"b1",line:"book",date:"2027-02-28",mon:2,t:"专著整体框架、章节提纲与核心文献盘点"},
+  {id:"b2",line:"book",date:"2027-04-30",mon:4,t:"专著初稿完成 40%（前 1/2 章节）"},
+  {id:"b3",line:"book",date:"2027-06-30",mon:6,t:"【硬门槛】专著完成 ≥80%，独著、重复率自检 <10%",hard:true},
+  {id:"b4",line:"book",date:"2027-07-30",mon:7,t:"【硬死线】提交 2027 国家社科基金后期资助项目申请（以当年公告为准）",hard:true},
+  {id:"b5",line:"book",date:"2027-10-31",mon:10,t:"对接指定出版社出版意向 / 根据评审意见修订"},
+  {id:"b6",line:"book",date:"2027-12-31",mon:12,t:"专著定稿与出版合同推进，2028 申报预案"},
+  /* 发明专利 */
+  {id:"a1",line:"patent",date:"2027-02-28",mon:2,t:"第 1 件发明专利提交（前端/可视化/AI 教学方向）"},
+  {id:"a2",line:"patent",date:"2027-04-30",mon:4,t:"第 2 件发明专利提交"},
+  {id:"a3",line:"patent",date:"2027-06-30",mon:6,t:"第 3 件发明专利提交 + 前 3 件请求提前公开"},
+  {id:"a4",line:"patent",date:"2027-08-31",mon:8,t:"第 4 件发明专利提交"},
+  {id:"a5",line:"patent",date:"2027-10-31",mon:10,t:"第 5 件发明专利提交"},
+  {id:"a6",line:"patent",date:"2027-12-31",mon:12,t:"第 6 件发明专利提交，全年 ≥6 件并推动公开",hard:true},
+  /* 带学生竞赛 */
+  {id:"c1",line:"contest",date:"2027-03-31",mon:3,t:"4C 计算机设计大赛 + 文旅会展竞赛组队、选题、立项"},
+  {id:"c2",line:"contest",date:"2027-05-31",mon:5,t:"4C 浙江省赛（杭电承办）+ 省人工智能竞赛提交"},
+  {id:"c3",line:"contest",date:"2027-06-30",mon:6,t:"文旅与会展竞赛报名截止前完成作品定稿"},
+  {id:"c4",line:"contest",date:"2027-08-31",mon:8,t:"4C 国赛答辩 + 未来设计师大赛提交"},
+  {id:"c5",line:"contest",date:"2027-10-31",mon:10,t:"文旅与会展竞赛国赛 / 省多媒体作品设计竞赛打磨"},
+  {id:"c6",line:"contest",date:"2027-12-31",mon:12,t:"省多媒体作品设计竞赛提交，年度获奖与业绩归档"},
+  /* 阅读 */
+  {id:"r1",line:"read",date:"2027-01-31",mon:1,t:"《人类简史》+ 核心内容笔记"},
+  {id:"r2",line:"read",date:"2027-02-28",mon:2,t:"《自私的基因》+ 核心内容笔记"},
+  {id:"r3",line:"read",date:"2027-03-31",mon:3,t:"《枪炮、病菌与钢铁》+ 核心内容笔记"},
+  {id:"r4",line:"read",date:"2027-04-30",mon:4,t:"《规模》+ 核心内容笔记"},
+  {id:"r5",line:"read",date:"2027-06-30",mon:5,t:"《人类发展》(毕生发展) 上下两月读完"},
+  {id:"r6",line:"read",date:"2027-08-31",mon:7,t:"《思考，快与慢》+ 核心内容笔记"},
+  {id:"r7",line:"read",date:"2027-10-31",mon:9,t:"《社会性动物》+ 核心内容笔记"},
+  {id:"r8",line:"read",date:"2027-12-31",mon:11,t:"《未来简史》+ 全年阅读复盘，回扣论文与课程思政"},
+  /* 运动 */
+  {id:"s1",line:"sport",date:"2027-03-31",mon:3,t:"建立周训练节奏：跑3 + 网球1 + 健身2，完成 10km 测试"},
+  {id:"s2",line:"sport",date:"2027-06-30",mon:6,t:"半马备赛 16 周启动，长距离拉至 15km"},
+  {id:"s3",line:"sport",date:"2027-10-31",mon:10,t:"完成 1 场半程马拉松（21.0975km）"},
+  {id:"s4",line:"sport",date:"2027-12-31",mon:12,t:"全年运动打卡复盘，保持不断档"}
+];
+
+var AGENTS = [
+  {icon:"管",name:"进度管家",role:"对应「关键节点提醒」",desc:"每日 21:30 汇总今日勾选、算连续打卡、标红逾期节点，推送次日三件要事。",cmd:"21:30 汇总今日 → 明日三件事 + 逾期预警"},
+  {icon:"论",name:"论文圆桌（4角色）",role:"对应「多立场专家审稿」",desc:"主论手 / 反方辩手 / 方法审稿 / 投稿合规，双轨盯 CSSCI 与 SSCI，拦截前后矛盾。",cmd:"圆桌审：当前稿 → 论据漏洞 + 反方质疑 + AI披露核对"},
+  {icon:"著",name:"专著与申报官",role:"盯死 80% 门槛",desc:"按章节核算专著完成度，核对独著/重复率/在研项目限制，清单式准备后期资助材料。",cmd:"体检：专著完成度 X% → 距80%还差几章 + 申报清单"},
+  {icon:"利",name:"专利挖掘官",role:"每 2 月 1 件",desc:"从网页前端、可视化、AI 教学与竞赛作品中挖可申报技术方案，起草交底书与权利要求。",cmd:"挖掘：本周课程/竞赛素材 → 3 个可申报发明专利点"},
+  {icon:"赛",name:"竞赛教练助理",role:"含「掐秒表的刀哥」",desc:"赛道匹配、作品打磨、答辩计时与模拟质询（对应罗振宇掐秒表助手）。",cmd:"模拟答辩：给 8 分钟 → 计时 + 评委可能追问"},
+  {icon:"读",name:"阅读伴读官",role:"人类发展书单",desc:"生成每本书核心内容提要与思维导图，晨读 20 分钟打卡，串联论文与课程思政。",cmd:"伴读：本月书目 → 核心 5 点 + 1 个可写进论文/课堂的论点"}
+];
+
+/* ============ 本地存储 ============ */
+var KEY = "wb_yang_2027_v2";
+var state = { ms:{}, days:{}, today:"" };
+try{ var raw=localStorage.getItem(KEY); if(raw){ var p=JSON.parse(raw); for(var k in p) state[k]=p[k]; } }catch(e){}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+function pad(n){ return n<10?"0"+n:""+n; }
+function dstr(d){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); }
+function parseD(s){ var a=s.split("-"); return new Date(+a[0],+a[1]-1,+a[2]); }
+var TODAY = new Date(); TODAY.setHours(0,0,0,0);
+var TODAY_S = dstr(TODAY);
+function dayKey(d){ return "d_"+dstr(d); }
+function ensureDay(d){ var k=dayKey(d); if(!state.days[k]) state.days[k]={done:{},custom:[],note:""}; return state.days[k]; }
+
+/* ============ 倒计时 ============ */
+function daysTo(s){ return Math.ceil((parseD(s)-TODAY)/86400000); }
+function initCountdown(){
+  document.getElementById("cdNow").textContent = (TODAY.getMonth()+1)+"/"+TODAY.getDate();
+  document.getElementById("cdPaper").textContent = daysTo("2027-11-30")+"天";
+  document.getElementById("cdFund").textContent = daysTo("2027-07-25")+"天";
+  document.getElementById("cdPatent").textContent = daysTo("2027-12-31")+"天";
+  var dn=0; for(var i=0;i<MS.length;i++) if(state.ms[MS[i].id]) dn++;
+  document.getElementById("cdMs").textContent = dn+"/"+MS.length;
+}
+
+/* ============ 每日作战 ============ */
+function weekdayMon0(d){ return (d.getDay()+6)%7; }
+function weekStart(d){ var w=weekdayMon0(d); var s=new Date(d); s.setDate(d.getDate()-w); return s; }
+function renderWeekbar(){
+  var ws=weekStart(TODAY), box=document.getElementById("weekbar"); box.innerHTML="";
+  var names=["一","二","三","四","五","六","日"];
+  for(var i=0;i<7;i++){
+    var d=new Date(ws); d.setDate(ws.getDate()+i);
+    var dd=ensureDay(d);
+    var tot=DAY_PLAN[i].length + dd.custom.length;
+    var done=0;
+    DAY_PLAN[i].forEach(function(_,j){ if(dd.done["t"+i+"_"+j]) done++; });
+    dd.custom.forEach(function(c,idx){ if(dd.done["c"+idx]) done++; });
+    var pct=tot? Math.round(done/tot*100):0;
+    var el=document.createElement("div");
+    el.className="wday"+(dstr(d)===TODAY_S?" today":"")+(done===0?" none":"");
+    el.innerHTML='<span class="wn">周'+names[i]+'</span>'+(d.getMonth()+1)+"/"+d.getDate()+
+      '<div class="bar"><i style="width:'+pct+'%"></i></div>';
+    box.appendChild(el);
+  }
+}
+/* 显式每日模板（周一到周日，每条：[主线, 动作, 时段]） */
+var DAY_PLAN = [
+  /* 周一 */
+  [["teach","备课：网页前端技术 / Web服务器编程 课件与实验","上午"],["paper","论文深写 2h（CSSCI/SSCI 双轨之一）","上午"],["book","专著推进 1h（章节起草）","晚间"],["sport","跑步 5km 轻松跑","傍晚"]],
+  /* 周二 */
+  [["book","专著深写 2h（冲 80% 门槛）","上午"],["patent","发明专利交底书 / 撰写（每 2 月 1 件）","下午"],["sport","健身：力量 + 核心","傍晚"],["read","人类发展主题阅读 20 分钟 + 核心笔记","睡前"]],
+  /* 周三 */
+  [["paper","论文深写 2h + 数据/文献核验","上午"],["contest","竞赛指导：学生组队 / 选题 / 作品打磨","下午"],["sport","网球 1.5h（每周固定）","傍晚"]],
+  /* 周四 */
+  [["teach","生产实习 / 专业课程设计（网站）指导与检查","上午"],["book","专著推进 1.5h","下午"],["sport","跑步 5km 轻松跑","傍晚"]],
+  /* 周五 */
+  [["patent","专利检索与权利要求打磨","上午"],["contest","竞赛作品评审与修改清单","下午"],["read","人类发展主题阅读 20 分钟","睡前"],["sport","健身：力量 + 核心","傍晚"]],
+  /* 周六 */
+  [["sport","半马长距离 / 节奏跑（本周重点课）","清晨"],["paper","论文整块写作 2.5h（一周主攻）","上午"],["teach","课程设计（网站）优秀作品沉淀为竞赛素材","下午"],["read","人类发展主题阅读 + 周读书笔记","晚间"]],
+  /* 周日 */
+  [["paper","周复盘：本周论文字数与下周选题","上午"],["book","周复盘：专著完成度 vs 80% 门槛","上午"],["sport","轻松跑 / 拉伸恢复","傍晚"],["contest","下周竞赛与教学任务排期","晚间"]]
+];
+
+function renderDaily(){
+  var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
+  var plan=DAY_PLAN[d];
+  var box=document.getElementById("dailyList"); box.innerHTML="";
+  plan.forEach(function(item,i){
+    var key="t"+d+"_"+i;
+    var done=!!dd.done[key];
+    var row=document.createElement("div");
+    row.className="dtask"+(done?" done":"");
+    row.innerHTML='<input type="checkbox" '+(done?"checked":"")+'>'+
+      '<span class="m"><span class="pill '+LINES[item[0]].cls+'">'+LINES[item[0]].name+'</span></span>'+
+      '<span class="tx"><span class="slot">'+item[2]+'</span>'+item[1]+'</span>';
+    row.querySelector("input").onchange=function(){
+      if(this.checked) dd.done[key]=true; else delete dd.done[key];
+      save(); renderDaily(); renderWeekbar(); renderStreak();
+    };
+    box.appendChild(row);
+  });
+  dd.custom.forEach(function(c,i){
+    var key="c"+i, done=!!dd.done[key];
+    var row=document.createElement("div");
+    row.className="dtask"+(done?" done":"");
+    row.innerHTML='<input type="checkbox" '+(done?"checked":"")+'>'+
+      '<span class="m"><span class="pill '+(LINES[c.line]?LINES[c.line].cls:"read")+'">'+(LINES[c.line]?LINES[c.line].name:"自定义")+'</span></span>'+
+      '<span class="tx">'+esc(c.text)+'</span><button class="del" title="删除">✕</button>';
+    row.querySelector("input").onchange=function(){
+      if(this.checked) dd.done[key]=true; else delete dd.done[key];
+      save(); renderDaily(); renderWeekbar(); renderStreak();
+    };
+    row.querySelector(".del").onclick=function(){
+      dd.custom.splice(i,1);
+      var nd={}; for(var k in dd.done){ if(k.indexOf("c")===0){ /* 重建自定义勾选 */ } }
+      // 重建自定义勾选索引
+      var kept={}; for(var k in dd.done){ if(k.charAt(0)==="t") kept[k]=dd.done[k]; }
+      dd.done=kept; save(); renderDaily(); renderWeekbar(); renderStreak();
+    };
+    box.appendChild(row);
+  });
+  renderStreak();
+}
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+function todayStat(){
+  var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
+  var tot=DAY_PLAN[d].length+dd.custom.length, done=0;
+  DAY_PLAN[d].forEach(function(_,i){ if(dd.done["t"+d+"_"+i]) done++; });
+  dd.custom.forEach(function(_,i){ if(dd.done["c"+i]) done++; });
+  return {tot:tot,done:done,pct:tot?Math.round(done/tot*100):0};
+}
+function renderStreak(){
+  var st=todayStat();
+  document.getElementById("todayPct").textContent=st.pct+"%";
+  // 连续打卡：当天或昨天起往前，完成率>=60% 算打卡
+  var streak=0, cur=new Date(TODAY);
+  function checked(d){ var dd=ensureDay(d), wk=weekdayMon0(d), tot=DAY_PLAN[wk].length+dd.custom.length, done=0;
+    DAY_PLAN[wk].forEach(function(_,i){if(dd.done["t"+wk+"_"+i])done++;});
+    dd.custom.forEach(function(_,i){if(dd.done["c"+i])done++;});
+    return tot>0 && done/tot>=0.6; }
+  if(!checked(cur)) cur.setDate(cur.getDate()-1);
+  while(checked(cur)){ streak++; cur.setDate(cur.getDate()-1); }
+  document.getElementById("streakN").textContent=streak;
+  var ws=weekStart(TODAY), wd=0;
+  for(var i=0;i<7;i++){ var d=new Date(ws); d.setDate(ws.getDate()+i); if(checked(d)) wd++; }
+  document.getElementById("weekDays").textContent=wd+"/7";
+}
+function renderTodayHead(){
+  var wkNames=["周一","周二","周三","周四","周五","周六","周日"];
+  var ws=weekStart(TODAY), wno=Math.floor((TODAY-ws)/604800000)+1;
+  document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
+    '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+' · 2027 第 '+wno+' 周（当前日期 '+TODAY.getFullYear()+' 年）</span>';
+  var sel=document.getElementById("addLine"); sel.innerHTML="";
+  LINE_ORDER.forEach(function(k){ var o=document.createElement("option"); o.value=k; o.textContent=LINES[k].name; sel.appendChild(o); });
+  document.getElementById("todayNote").value=ensureDay(TODAY).note||"";
+  document.getElementById("todayNote").oninput=function(){ var dd=ensureDay(TODAY); dd.note=this.value; save(); };
+  document.getElementById("btnAdd").onclick=function(){
+    var tx=document.getElementById("addText").value.trim(); if(!tx) return;
+    var dd=ensureDay(TODAY); dd.custom.push({line:sel.value,text:tx});
+    document.getElementById("addText").value=""; save(); renderDaily(); renderWeekbar();
+  };
+  document.getElementById("addText").addEventListener("keydown",function(e){ if(e.key==="Enter") document.getElementById("btnAdd").click(); });
+}
+
+/* ============ 周模板渲染 ============ */
+function renderWkgrid(){
+  var box=document.getElementById("wkgrid"); box.innerHTML="";
+  var names=["周一","周二","周三","周四","周五","周六","周日"];
+  DAY_PLAN.forEach(function(items,i){
+    var col=document.createElement("div");
+    col.className="wkcol"+(i===weekdayMon0(TODAY)?" hd":"");
+    var h='<div class="d">'+names[i]+(i===weekdayMon0(TODAY)?' <small>今天</small>':'')+'</div>';
+    items.forEach(function(it){
+      h+='<div class="wkitem"><span class="slot">'+it[2]+'</span><b>'+LINES[it[0]].name+'</b> · '+it[1]+'</div>';
+    });
+    col.innerHTML=h; box.appendChild(col);
+  });
+}
+
+/* ============ 里程碑 ============ */
+function initFilters(){
+  var ft=document.getElementById("filters"); ft.innerHTML="";
+  var all=document.createElement("button"); all.className="fbtn on"; all.textContent="全部主线";
+  all.onclick=function(){ setFilter("all"); }; ft.appendChild(all);
+  LINE_ORDER.forEach(function(k){
+    var b=document.createElement("button"); b.className="fbtn"; b.textContent=LINES[k].name;
+    b.onclick=function(){ setFilter(k); }; ft.appendChild(b);
+  });
+}
+function setFilter(f){
+  var btns=document.getElementById("filters").querySelectorAll(".fbtn");
+  for(var i=0;i<btns.length;i++) btns[i].classList.remove("on");
+  btns[f==="all"?0:LINE_ORDER.indexOf(f)+1].classList.add("on");
+  renderMS(f);
+}
+function renderMS(filter){
+  var box=document.getElementById("milestones"); box.innerHTML="";
+  LINE_ORDER.forEach(function(k){
+    if(filter!=="all" && filter!==k) return;
+    var list=MS.filter(function(x){return x.line===k;});
+    var done=list.filter(function(x){return !!state.ms[x.id];}).length;
+    var card=document.createElement("div"); card.className="mscard";
+    card.innerHTML='<div class="mh"><b><span class="pill '+LINES[k].cls+'">'+LINES[k].name+'</span> · 关键节点</b><span class="pg mono">'+done+'/'+list.length+'</span></div>';
+    var ul=document.createElement("div"); ul.className="mslist";
+    list.forEach(function(m){
+      var isDone=!!state.ms[m.id];
+      var dt=parseD(m.date), diff=daysTo(m.date);
+      var flag="";
+      if(!isDone && diff<0) flag='<span class="flag late">逾期'+(-diff)+'天</span>';
+      else if(!isDone && diff>=0 && diff<=30) flag='<span class="flag soon">'+diff+'天内</span>';
+      var row=document.createElement("label"); row.className="msrow"+(isDone?" done":"");
+      row.innerHTML='<input type="checkbox" '+(isDone?"checked":"")+'>'+
+        '<span class="dt mono">'+m.date.slice(5)+'</span>'+
+        '<span class="tx">'+m.t+flag+(m.hard?' <span class="pill contest">硬约束</span>':'')+'</span>';
+      var inp=row.querySelector("input");
+      inp.onchange=function(){
+        if(inp.checked) state.ms[m.id]=true; else delete state.ms[m.id];
+        save(); renderMS(filter); renderProgress(); initCountdown();
+      };
+      ul.appendChild(row);
+    });
+    card.appendChild(ul); box.appendChild(card);
+  });
+}
+
+/* ============ 助手 ============ */
+function renderAgents(){
+  var box=document.getElementById("agents"); box.innerHTML="";
+  AGENTS.forEach(function(a){
+    var d=document.createElement("div"); d.className="agent";
+    d.innerHTML='<div class="ah"><div class="av">'+a.icon+'</div><div><div class="an">'+a.name+'</div><div class="ar">'+a.role+'</div></div></div>'+
+      '<div class="ad">'+a.desc+'</div><div class="cmd">'+a.cmd+'</div>';
+    box.appendChild(d);
+  });
+}
+
+/* ============ 图表 ============ */
+var hasEC = (typeof echarts!=="undefined");
+function renderRhythm(){
+  if(!hasEC){ document.getElementById("fbRhythm").style.display="block"; return; }
+  var months=["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"];
+  var series=LINE_ORDER.map(function(k){
+    var data=[];
+    for(var m=1;m<=12;m++){
+      var c=0; MS.forEach(function(x){ if(x.line===k && x.mon===m) c++; }); data.push(c);
+    }
+    return {name:LINES[k].name,type:"bar",stack:"x",data:data,itemStyle:{color:LINES[k].color}};
+  });
+  echarts.init(document.getElementById("chartRhythm")).setOption({
+    tooltip:{trigger:"axis"},
+    legend:{data:LINE_ORDER.map(function(k){return LINES[k].name;}),top:0,textStyle:{fontSize:10,color:"#5b6575"}},
+    grid:{left:30,right:10,top:38,bottom:22},
+    xAxis:{type:"category",data:months,axisLine:{lineStyle:{color:"#e4e8ef"}},axisLabel:{fontSize:10,color:"#5b6575"}},
+    yAxis:{type:"value",minInterval:1,axisLine:{show:false},axisLabel:{fontSize:10,color:"#8b95a5"},splitLine:{lineStyle:{color:"#f0f2f6"}}},
+    series:series
+  });
+}
+function renderProgress(){
+  if(!hasEC){ document.getElementById("fbProgress").style.display="block"; return; }
+  var el=document.getElementById("chartProgress");
+  var ch=echarts.getInstanceByDom(el)||echarts.init(el);
+  var data=LINE_ORDER.map(function(k){
+    var l=MS.filter(function(x){return x.line===k;});
+    var d=l.filter(function(x){return !!state.ms[x.id];}).length;
+    return {name:LINES[k].name,value:l.length?Math.round(d/l.length*100):0,itemStyle:{color:LINES[k].color},d:d,tot:l.length};
+  }).reverse();
+  ch.setOption({
+    tooltip:{trigger:"axis",axisPointer:{type:"shadow"},formatter:function(p){var o=data[p[0].dataIndex];return o.name+"："+o.d+"/"+o.tot+" 个节点（"+o.value+"%）";}},
+    grid:{left:74,right:46,top:8,bottom:20},
+    xAxis:{type:"value",max:100,axisLabel:{formatter:"{value}%",fontSize:10,color:"#8b95a5"},splitLine:{lineStyle:{color:"#f0f2f6"}}},
+    yAxis:{type:"category",data:data.map(function(x){return x.name;}),axisLine:{show:false},axisLabel:{fontSize:11,color:"#1a1f2b"}},
+    series:[{type:"bar",barWidth:15,data:data,label:{show:true,position:"right",formatter:"{c}%",fontSize:10,color:"#5b6575"}}]
+  });
+}
+
+/* ============ 导出/重置 ============ */
+function initTools(){
+  document.getElementById("btnExport").onclick=function(){
+    var blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"});
+    var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="2027工作台进度.json"; a.click();
+  };
+  document.getElementById("btnReset").onclick=function(){
+    if(!confirm("确定清空全部本地打卡与勾选？")) return;
+    state={ms:{},days:{},today:""}; save(); location.reload();
+  };
+}
+
+initCountdown();
+renderTodayHead();
+renderWeekbar();
+renderDaily();
+renderWkgrid();
+initFilters();
+renderMS("all");
+renderAgents();
+renderRhythm();
+renderProgress();
+initTools();
+window.addEventListener("resize",function(){
+  if(!hasEC) return;
+  ["chartRhythm","chartProgress"].forEach(function(id){var ins=echarts.getInstanceByDom(document.getElementById(id)); if(ins) ins.resize();});
+});
+</script>
+</body>
+</html>
