@@ -13,10 +13,10 @@
   --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
   --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
   --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --indigo:#8C5A3C; --indigo-soft:#F4EBE4;
   --moss:#3E6B52; --moss-soft:#E7F0EA;
   --gold:#A6843C; --gold-soft:#F7F1E1;
-  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --slate:#6E5F52; --slate-soft:#F1ECE4;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -27,17 +27,17 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1
 a{color:inherit;text-decoration:none}
 
 /* Site nav */
-.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
-.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-.site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
-.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E6E0D6;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#9E3B2E;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#5C625D;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav a.nav-link:hover{background:#F6EAE7;color:#9E3B2E}
+.site-nav a.nav-link.active{background:#9E3B2E;color:#fff}
 .site-nav .spacer{flex:1}
-.site-nav .badge{font-size:11px;color:#8b95a5}
+.site-nav .badge{font-size:11px;color:#8B918B}
 
 /* Layout */
 .wrap{display:flex;max-width:1440px;margin:0 auto}
-.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F4F5F0}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F2F4EC}
 .side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
 .main{flex:1;min-width:0;padding:0 0 100px}
 
@@ -163,11 +163,89 @@ th.c1{color:var(--ochre)}th.c2{color:var(--teal)}th.c3{color:var(--indigo)}th.c4
   .stats{grid-template-columns:repeat(2,1fr)}
 }
 </style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<meta name="theme-color" content="#9E3B2E">
+
+
+<!-- 木铎统一主题 -->
+<style id="muduo-brand-theme">
+/* ===== 木铎统一视觉体系（朱砂 · 宣纸 · 古铜 · 松青） ===== */
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1F2421;
+  --sub:#5C625D; --muted:#8B918B; --mute:#8B918B; --line:#E6E0D6; --line2:#D8D0C4;
+  --brand:#9E3B2E; --brand-dark:#6E241B; --accent:#9E3B2E; --accent-soft:#F6EAE7;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7; --red:#A63D2E; --red-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4; --umber:#8C5A3C; --umber-soft:#F4EBE4;
+  --gold:#A6843C; --gold-soft:#F7F1E1; --amber:#A6843C; --amber-soft:#F7F1E1;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF; --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --indigo:#8C5A3C; --indigo-soft:#F4EBE4; --slate:#6E5F52; --slate-soft:#F1ECE4;
+  --up:#9E3B2E; --down:#3E6B52; --warn:#B37B24; --warn-soft:#FBF5E6;
+  /* 原各书/各栏目的紫、蓝、品红主题色统一收敛到同一矿物色板 */
+  --azure:#9E3B2E; --azure-soft:#F6EAE7; --steel:#8C5A3C; --steel-soft:#F4EBE4;
+  --plum:#8F3E36; --plum-soft:#F6ECE7; --violet:#B06A3B; --violet-soft:#F4EBE4;
+  --cosmos:#6E241B; --cosmos-soft:#F6EAE7; --wine:#862F24; --wine-soft:#F6EAE7;
+  --olive:#5F6F3A; --olive-soft:#EFF2E4; --berry:#9E3B2E; --berry-soft:#F6EAE7;
+  --orange:#B25A28; --orange-soft:#F8EFE6;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 24px rgba(74,29,23,.05);
+}
+::selection{background:#F1D5CE;color:#4A1D17}
+a{outline-color:#9E3B2E}
+/* 顶部统一导航 */
+.site-nav{
+  background:rgba(255,253,249,.95)!important;
+  border-bottom:1px solid #E6E0D6!important;
+  box-shadow:0 2px 10px rgba(74,29,23,.04);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.site-nav .brand.nav-brand{
+  display:inline-flex!important;align-items:center;gap:9px;
+  margin-right:12px;padding:2px 0;border-bottom:none;
+  font-family:var(--serif);font-size:16px;font-weight:800;color:#8F2F23!important;
+  letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
+}
+.site-nav .brand.nav-brand:hover{background:transparent!important;color:#7A2A20!important}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(74,29,23,.22)}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#8F2F23}
+.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#8C5A3C;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2D8C8}
+.site-nav a.nav-link{color:#5C625D;border-radius:8px}
+.site-nav a.nav-link:hover{background:#F6EAE7!important;color:#9E3B2E!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#9E3B2E!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#8C6A2E;background:#F7F1E1;border:1px solid #EBE0C3;padding:3px 9px;border-radius:999px;white-space:nowrap}
+/* 页头 Hero 统一 */
+.hero{background-color:#FAF8F4!important;background-image:linear-gradient(135deg,#F6EAE7 0%,#FAF8F4 58%,#F7F1E1 100%)!important;}
+.chapter-head{background:linear-gradient(135deg,#4A1D17 0%,#8A2E23 56%,#B04833 100%)!important}
+.btn.primary:hover{background:#862F24!important;border-color:#862F24!important;color:#fff}
+/* 内容区小方章统一朱砂底 */
+.brand-mark{background:#9E3B2E!important;color:#FFFFFF!important;border:1px solid rgba(214,160,96,.35)}
+/* 回顶按钮统一 */
+.bt-btn{color:#9E3B2E!important;border-color:#D8CFC0!important}
+.bt-btn:hover{background:#9E3B2E!important;color:#FFFFFF!important;border-color:#9E3B2E!important}
+/* 首页分类胶囊统一矿物色 */
+.pill.teach{background:#F6EAE7!important;color:#9E3B2E!important}
+.pill.paper{background:#E7F0EF!important;color:#2D6A6A!important}
+.pill.book{background:#F4EBE4!important;color:#6E4A33!important}
+.pill.patent{background:#E7F0EA!important;color:#4A7352!important}
+.pill.contest{background:#F7F1E1!important;color:#9A6A1B!important}
+.pill.read{background:#F4ECEF!important;color:#7A4B62!important}
+.pill.sport{background:#E9EEF2!important;color:#4C6478!important}
+.pill.fde{background:#F8ECE7!important;color:#B04D30!important}
+@media(max-width:760px){
+  .site-nav{padding:8px 12px!important;gap:5px!important}
+  .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
+  .nav-brand-sub{display:none}
+  .site-nav a.nav-link{padding:5px 9px;font-size:12px}
+  .site-nav .badge{display:none}
+}
+/* ===== 木铎统一视觉体系结束 ===== */
+</style>
+<!-- /木铎统一主题 -->
 </head>
 <body>
 
   <nav class="site-nav">
-    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
     <a class="nav-link" href="index.html">2027 知行历</a>
     <a class="nav-link active" href="books.html">木铎读书馆</a>
     <a class="nav-link" href="nsfc.html">木铎研究</a>

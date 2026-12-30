@@ -12,9 +12,9 @@
   --line:#E6E0D6; --line2:#D8D0C4;
   --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
   --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --red:#B34032; --red-soft:#F8EAE7;
+  --red:#A63D2E; --red-soft:#F6EAE7;
   --gold:#A6843C; --gold-soft:#F7F1E1;
-  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --slate:#6E5F52; --slate-soft:#F1ECE4;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -46,7 +46,7 @@ a{color:inherit;text-decoration:none}
 .side-foot b{color:var(--ink)}
 
 /* Hero */
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F3ECE2 0%,#FAF8F4 55%,#EEF2F0 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F3ECE2 0%,#FAF8F4 55%,#EEF2EC 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
@@ -116,7 +116,7 @@ a{color:inherit;text-decoration:none}
 
 .casebox{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .case{background:var(--ochre-soft);border:1px solid #EADBCF;border-radius:10px;padding:14px 16px}
-.case.teal{background:var(--teal-soft);border-color:#D3E4E2}
+.case.teal{background:var(--teal-soft);border-color:#D5E5E2}
 .case.red{background:var(--red-soft);border-color:#F0D7D2}
 .case.gold{background:var(--gold-soft);border-color:#EBE0C3}
 .case .ct{font-size:11px;font-weight:700;letter-spacing:1px;color:var(--ochre);margin-bottom:5px}
@@ -194,7 +194,7 @@ td b{color:var(--ink)}
 /* Molecular deep-dive */
 .src{display:inline-block;font-size:10px;font-weight:700;font-style:normal;padding:1px 7px;border-radius:4px;vertical-align:middle;white-space:nowrap;margin-left:5px;letter-spacing:.2px}
 .src.book{background:var(--ochre-soft);color:var(--ochre);border:1px solid #EADBCF}
-.src.ext{background:var(--teal-soft);color:var(--teal);border:1px solid #D3E4E2}
+.src.ext{background:var(--teal-soft);color:var(--teal);border:1px solid #D5E5E2}
 .mol-lead{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:22px 26px;box-shadow:var(--shadow);margin-bottom:22px}
 .mol-lead h3{font-family:var(--serif);font-size:18px;margin-bottom:10px}
 .mol-lead p{color:var(--sub);font-size:13.5px;margin-bottom:10px}
@@ -244,20 +244,98 @@ td b{color:var(--ink)}
 @media(max-width:760px){.booklinks{grid-template-columns:1fr}}
 
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
-  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E6E0D6;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#9E3B2E;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5C625D;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#F6EAE7;color:#9E3B2E}
+  .site-nav a.nav-link.active{background:#9E3B2E;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8b95a5}
+  .site-nav .badge{font-size:11px;color:#8B918B}
 
 </style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<meta name="theme-color" content="#9E3B2E">
+
+
+<!-- 木铎统一主题 -->
+<style id="muduo-brand-theme">
+/* ===== 木铎统一视觉体系（朱砂 · 宣纸 · 古铜 · 松青） ===== */
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1F2421;
+  --sub:#5C625D; --muted:#8B918B; --mute:#8B918B; --line:#E6E0D6; --line2:#D8D0C4;
+  --brand:#9E3B2E; --brand-dark:#6E241B; --accent:#9E3B2E; --accent-soft:#F6EAE7;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7; --red:#A63D2E; --red-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4; --umber:#8C5A3C; --umber-soft:#F4EBE4;
+  --gold:#A6843C; --gold-soft:#F7F1E1; --amber:#A6843C; --amber-soft:#F7F1E1;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF; --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --indigo:#8C5A3C; --indigo-soft:#F4EBE4; --slate:#6E5F52; --slate-soft:#F1ECE4;
+  --up:#9E3B2E; --down:#3E6B52; --warn:#B37B24; --warn-soft:#FBF5E6;
+  /* 原各书/各栏目的紫、蓝、品红主题色统一收敛到同一矿物色板 */
+  --azure:#9E3B2E; --azure-soft:#F6EAE7; --steel:#8C5A3C; --steel-soft:#F4EBE4;
+  --plum:#8F3E36; --plum-soft:#F6ECE7; --violet:#B06A3B; --violet-soft:#F4EBE4;
+  --cosmos:#6E241B; --cosmos-soft:#F6EAE7; --wine:#862F24; --wine-soft:#F6EAE7;
+  --olive:#5F6F3A; --olive-soft:#EFF2E4; --berry:#9E3B2E; --berry-soft:#F6EAE7;
+  --orange:#B25A28; --orange-soft:#F8EFE6;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 24px rgba(74,29,23,.05);
+}
+::selection{background:#F1D5CE;color:#4A1D17}
+a{outline-color:#9E3B2E}
+/* 顶部统一导航 */
+.site-nav{
+  background:rgba(255,253,249,.95)!important;
+  border-bottom:1px solid #E6E0D6!important;
+  box-shadow:0 2px 10px rgba(74,29,23,.04);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.site-nav .brand.nav-brand{
+  display:inline-flex!important;align-items:center;gap:9px;
+  margin-right:12px;padding:2px 0;border-bottom:none;
+  font-family:var(--serif);font-size:16px;font-weight:800;color:#8F2F23!important;
+  letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
+}
+.site-nav .brand.nav-brand:hover{background:transparent!important;color:#7A2A20!important}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(74,29,23,.22)}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#8F2F23}
+.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#8C5A3C;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2D8C8}
+.site-nav a.nav-link{color:#5C625D;border-radius:8px}
+.site-nav a.nav-link:hover{background:#F6EAE7!important;color:#9E3B2E!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#9E3B2E!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#8C6A2E;background:#F7F1E1;border:1px solid #EBE0C3;padding:3px 9px;border-radius:999px;white-space:nowrap}
+/* 页头 Hero 统一 */
+.hero{background-color:#FAF8F4!important;background-image:linear-gradient(135deg,#F6EAE7 0%,#FAF8F4 58%,#F7F1E1 100%)!important;}
+.chapter-head{background:linear-gradient(135deg,#4A1D17 0%,#8A2E23 56%,#B04833 100%)!important}
+.btn.primary:hover{background:#862F24!important;border-color:#862F24!important;color:#fff}
+/* 内容区小方章统一朱砂底 */
+.brand-mark{background:#9E3B2E!important;color:#FFFFFF!important;border:1px solid rgba(214,160,96,.35)}
+/* 回顶按钮统一 */
+.bt-btn{color:#9E3B2E!important;border-color:#D8CFC0!important}
+.bt-btn:hover{background:#9E3B2E!important;color:#FFFFFF!important;border-color:#9E3B2E!important}
+/* 首页分类胶囊统一矿物色 */
+.pill.teach{background:#F6EAE7!important;color:#9E3B2E!important}
+.pill.paper{background:#E7F0EF!important;color:#2D6A6A!important}
+.pill.book{background:#F4EBE4!important;color:#6E4A33!important}
+.pill.patent{background:#E7F0EA!important;color:#4A7352!important}
+.pill.contest{background:#F7F1E1!important;color:#9A6A1B!important}
+.pill.read{background:#F4ECEF!important;color:#7A4B62!important}
+.pill.sport{background:#E9EEF2!important;color:#4C6478!important}
+.pill.fde{background:#F8ECE7!important;color:#B04D30!important}
+@media(max-width:760px){
+  .site-nav{padding:8px 12px!important;gap:5px!important}
+  .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
+  .nav-brand-sub{display:none}
+  .site-nav a.nav-link{padding:5px 9px;font-size:12px}
+  .site-nav .badge{display:none}
+}
+/* ===== 木铎统一视觉体系结束 ===== */
+</style>
+<!-- /木铎统一主题 -->
 </head>
 <body>
 
   <nav class="site-nav">
-    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
     <a class="nav-link" href="index.html">2027 知行历</a>
     <a class="nav-link active" href="books.html">木铎读书馆</a>
     <a class="nav-link" href="nsfc.html">木铎研究</a>
@@ -796,10 +874,10 @@ td b{color:var(--ink)}
   <p class="sec-sub">《第三种黑猩猩》是合集里最早的一部（1991），它提出的问题——人类凭什么独特、代价是什么——此后被十二部著作从不同方向接手。以下五部为 2026 年增补的新书，其余七部见页脚与左侧链接。<span class="tag s">书外跨书连接</span></p>
   <p class="sec-sub">2026 年增补五部：<b>《时间地图》</b>（大历史尺度）·<b>《西方将主宰多久》</b>（社会发展指数）·<b>《人类成功统治地球的秘密》</b>（文化演化）·<b>《人性中的善良天使》</b>（暴力长趋势）·<b>《人类新史》</b>（社会自由）。五部与本书构成「深时 — 制度 — 文化 — 暴力 — 自由」的互补，卡片列于下方。</p>
   <div class="booklinks">
-        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>把「1.6% 的基因差异」放进 130 亿年：克里斯蒂安用<b>集体学习</b>解释戴蒙德笔下语言、艺术与工具的跃迁——文化累积才是人类跨过门槛的机制。</p></div><span class="go">→</span></a>
-        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>同属反种族论：戴蒙德把差异归于大陆与环境，莫里斯把它量化为<b>社会发展指数</b>，并指出东西方曾多次轮流领先——成就不是血统决定的。</p></div><span class="go">→</span></a>
-        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>戴蒙德强调人类独特的生物学装备；亨里奇指出关键在<b>「文化物种」</b>：高保真模仿与累积传承，正好补上「大跃进」发生的机制。</p></div><span class="go">→</span></a>
-        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>戴蒙德写人类的部落本能与暴力倾向；平克追踪同一批本能在数百年间被<b>国家、商业、女性化与理性</b>层层驯服的长时段曲线。</p></div><span class="go">→</span></a>
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#6E241B">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>把「1.6% 的基因差异」放进 130 亿年：克里斯蒂安用<b>集体学习</b>解释戴蒙德笔下语言、艺术与工具的跃迁——文化累积才是人类跨过门槛的机制。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#862F24">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>同属反种族论：戴蒙德把差异归于大陆与环境，莫里斯把它量化为<b>社会发展指数</b>，并指出东西方曾多次轮流领先——成就不是血统决定的。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#5F6F3A">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>戴蒙德强调人类独特的生物学装备；亨里奇指出关键在<b>「文化物种」</b>：高保真模仿与累积传承，正好补上「大跃进」发生的机制。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#9E3B2E">善</div><div><h4>人性中的善良天使 · 平克</h4><p>戴蒙德写人类的部落本能与暴力倾向；平克追踪同一批本能在数百年间被<b>国家、商业、女性化与理性</b>层层驯服的长时段曲线。</p></div><span class="go">→</span></a>
         <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>戴蒙德称农业是「人类最大的错误」；格雷伯与温格罗反问：农业、城市与国家本无必然链条，人类曾长期<b>知晓农业却选择不务农</b>。</p></div><span class="go">→</span></a>
   </div>
 </section>
@@ -872,7 +950,7 @@ td b{color:var(--ink)}
 
   // ECharts (only if CDN loaded)
   if(typeof echarts === 'undefined') return;
-  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', ochre='#8C5A3C', teal='#2D6A6A', red='#B34032', gold='#A6843C', slate='#4B5B6B';
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', ochre='#8C5A3C', teal='#2D6A6A', red='#A63D2E', gold='#A6843C', slate='#6E5F52';
   function render(id,option){
     var el=document.getElementById(id); if(!el) return;
     var ch=echarts.init(el);

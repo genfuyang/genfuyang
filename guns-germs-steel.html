@@ -12,9 +12,9 @@
   --line:#E6E0D6; --line2:#D8D0C4;
   --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
   --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --red:#B34032; --red-soft:#F8EAE7;
+  --red:#A63D2E; --red-soft:#F6EAE7;
   --gold:#A6843C; --gold-soft:#F7F1E1;
-  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --slate:#6E5F52; --slate-soft:#F1ECE4;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
 .side-links a span.ar{font-size:11px;opacity:.6}
 
 /* Hero */
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#EEF2F0 0%,#FAF8F4 55%,#F3ECE2 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#EEF2EC 0%,#FAF8F4 55%,#F3ECE2 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
@@ -119,7 +119,7 @@ a{color:inherit;text-decoration:none}
 .chap-b li b{color:var(--ink)}
 
 .casebox{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
-.case{background:var(--teal-soft);border:1px solid #D3E4E2;border-radius:10px;padding:14px 16px}
+.case{background:var(--teal-soft);border:1px solid #D5E5E2;border-radius:10px;padding:14px 16px}
 .case.ochre{background:var(--ochre-soft);border-color:#EADBCF}
 .case.red{background:var(--red-soft);border-color:#F0D7D2}
 .case.gold{background:var(--gold-soft);border-color:#EBE0C3}
@@ -191,14 +191,14 @@ td b{color:var(--ink)}
 
 /* Deep dive: East Asia lead & stagnation */
 .src{display:inline-block;font-size:10px;font-weight:700;padding:1px 7px;border-radius:4px;vertical-align:middle;white-space:nowrap;margin:0 3px;letter-spacing:.2px}
-.src.s-book{background:var(--teal-soft);color:var(--teal);border:1px solid #C8DEDC}
+.src.s-book{background:var(--teal-soft);color:var(--teal);border:1px solid #CFE0DD}
 .src.s-ext{background:var(--ochre-soft);color:var(--ochre);border:1px solid #EADBCF}
 .srcnote{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
 .srcnote-h{font-family:var(--serif);font-size:14px;font-weight:800;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .srcnote-c{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:12px 15px}
 .srcnote-c p{font-size:12.5px;color:var(--sub);line-height:1.7;margin-top:7px}
 .srcnote-c p b{color:var(--ink)}
-.deep-lead{margin-top:18px;background:linear-gradient(135deg,var(--teal-soft),var(--paper) 70%);border:1px solid #D3E4E2;border-left:4px solid var(--teal);border-radius:11px;padding:18px 22px}
+.deep-lead{margin-top:18px;background:linear-gradient(135deg,var(--teal-soft),var(--paper) 70%);border:1px solid #D5E5E2;border-left:4px solid var(--teal);border-radius:11px;padding:18px 22px}
 .deep-lead .dl-k{font-size:11px;font-weight:700;letter-spacing:1.4px;color:var(--teal);margin-bottom:6px}
 .deep-lead p{font-size:13.8px;color:var(--ink);line-height:1.8}
 .deep-lead p b{color:var(--teal)}
@@ -228,7 +228,7 @@ td b{color:var(--ink)}
 .q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
 .q-opt:hover{border-color:var(--teal);background:var(--teal-soft)}
-.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.right{background:#E7F0EA;border-color:#B7D2BF;color:#3E6B52;font-weight:700}
 .q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
 .q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
 .q-exp.show{display:block}
@@ -256,20 +256,98 @@ td b{color:var(--ink)}
   .hero-cover{order:2;flex:0 0 auto;width:172px;margin:0 auto}
 }
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
-  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E6E0D6;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#9E3B2E;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5C625D;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#F6EAE7;color:#9E3B2E}
+  .site-nav a.nav-link.active{background:#9E3B2E;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8b95a5}
+  .site-nav .badge{font-size:11px;color:#8B918B}
 
 </style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<meta name="theme-color" content="#9E3B2E">
+
+
+<!-- 木铎统一主题 -->
+<style id="muduo-brand-theme">
+/* ===== 木铎统一视觉体系（朱砂 · 宣纸 · 古铜 · 松青） ===== */
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1F2421;
+  --sub:#5C625D; --muted:#8B918B; --mute:#8B918B; --line:#E6E0D6; --line2:#D8D0C4;
+  --brand:#9E3B2E; --brand-dark:#6E241B; --accent:#9E3B2E; --accent-soft:#F6EAE7;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7; --red:#A63D2E; --red-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4; --umber:#8C5A3C; --umber-soft:#F4EBE4;
+  --gold:#A6843C; --gold-soft:#F7F1E1; --amber:#A6843C; --amber-soft:#F7F1E1;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF; --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --indigo:#8C5A3C; --indigo-soft:#F4EBE4; --slate:#6E5F52; --slate-soft:#F1ECE4;
+  --up:#9E3B2E; --down:#3E6B52; --warn:#B37B24; --warn-soft:#FBF5E6;
+  /* 原各书/各栏目的紫、蓝、品红主题色统一收敛到同一矿物色板 */
+  --azure:#9E3B2E; --azure-soft:#F6EAE7; --steel:#8C5A3C; --steel-soft:#F4EBE4;
+  --plum:#8F3E36; --plum-soft:#F6ECE7; --violet:#B06A3B; --violet-soft:#F4EBE4;
+  --cosmos:#6E241B; --cosmos-soft:#F6EAE7; --wine:#862F24; --wine-soft:#F6EAE7;
+  --olive:#5F6F3A; --olive-soft:#EFF2E4; --berry:#9E3B2E; --berry-soft:#F6EAE7;
+  --orange:#B25A28; --orange-soft:#F8EFE6;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 24px rgba(74,29,23,.05);
+}
+::selection{background:#F1D5CE;color:#4A1D17}
+a{outline-color:#9E3B2E}
+/* 顶部统一导航 */
+.site-nav{
+  background:rgba(255,253,249,.95)!important;
+  border-bottom:1px solid #E6E0D6!important;
+  box-shadow:0 2px 10px rgba(74,29,23,.04);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.site-nav .brand.nav-brand{
+  display:inline-flex!important;align-items:center;gap:9px;
+  margin-right:12px;padding:2px 0;border-bottom:none;
+  font-family:var(--serif);font-size:16px;font-weight:800;color:#8F2F23!important;
+  letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
+}
+.site-nav .brand.nav-brand:hover{background:transparent!important;color:#7A2A20!important}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(74,29,23,.22)}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#8F2F23}
+.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#8C5A3C;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2D8C8}
+.site-nav a.nav-link{color:#5C625D;border-radius:8px}
+.site-nav a.nav-link:hover{background:#F6EAE7!important;color:#9E3B2E!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#9E3B2E!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#8C6A2E;background:#F7F1E1;border:1px solid #EBE0C3;padding:3px 9px;border-radius:999px;white-space:nowrap}
+/* 页头 Hero 统一 */
+.hero{background-color:#FAF8F4!important;background-image:linear-gradient(135deg,#F6EAE7 0%,#FAF8F4 58%,#F7F1E1 100%)!important;}
+.chapter-head{background:linear-gradient(135deg,#4A1D17 0%,#8A2E23 56%,#B04833 100%)!important}
+.btn.primary:hover{background:#862F24!important;border-color:#862F24!important;color:#fff}
+/* 内容区小方章统一朱砂底 */
+.brand-mark{background:#9E3B2E!important;color:#FFFFFF!important;border:1px solid rgba(214,160,96,.35)}
+/* 回顶按钮统一 */
+.bt-btn{color:#9E3B2E!important;border-color:#D8CFC0!important}
+.bt-btn:hover{background:#9E3B2E!important;color:#FFFFFF!important;border-color:#9E3B2E!important}
+/* 首页分类胶囊统一矿物色 */
+.pill.teach{background:#F6EAE7!important;color:#9E3B2E!important}
+.pill.paper{background:#E7F0EF!important;color:#2D6A6A!important}
+.pill.book{background:#F4EBE4!important;color:#6E4A33!important}
+.pill.patent{background:#E7F0EA!important;color:#4A7352!important}
+.pill.contest{background:#F7F1E1!important;color:#9A6A1B!important}
+.pill.read{background:#F4ECEF!important;color:#7A4B62!important}
+.pill.sport{background:#E9EEF2!important;color:#4C6478!important}
+.pill.fde{background:#F8ECE7!important;color:#B04D30!important}
+@media(max-width:760px){
+  .site-nav{padding:8px 12px!important;gap:5px!important}
+  .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
+  .nav-brand-sub{display:none}
+  .site-nav a.nav-link{padding:5px 9px;font-size:12px}
+  .site-nav .badge{display:none}
+}
+/* ===== 木铎统一视觉体系结束 ===== */
+</style>
+<!-- /木铎统一主题 -->
 </head>
 <body>
 
   <nav class="site-nav">
-    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
     <a class="nav-link" href="index.html">2027 知行历</a>
     <a class="nav-link active" href="books.html">木铎读书馆</a>
     <a class="nav-link" href="nsfc.html">木铎研究</a>
@@ -633,7 +711,7 @@ td b{color:var(--ink)}
       <rect x="0" y="0" width="920" height="430" fill="#FFFFFF"/>
       <!-- 图例：气候带色 -->
       <text x="18" y="26" font-size="13" font-weight="700" fill="#1F2421" font-family="sans-serif">纬度气候带（由北向南）</text>
-      <rect x="230" y="13" width="14" height="14" rx="3" fill="#DCE7EC"/>
+      <rect x="230" y="13" width="14" height="14" rx="3" fill="#D8D0C4"/>
       <text x="250" y="25" font-size="11" fill="#5C625D" font-family="sans-serif">寒温带</text>
       <rect x="330" y="13" width="14" height="14" rx="3" fill="#E7F0EF"/>
       <text x="350" y="25" font-size="11" fill="#5C625D" font-family="sans-serif">温带 / 地中海</text>
@@ -644,7 +722,7 @@ td b{color:var(--ink)}
 
       <!-- 上半：东西向 -->
       <text x="18" y="66" font-size="14" font-weight="800" fill="#2D6A6A" font-family="sans-serif">A · 欧亚：东西向主轴 —— 沿同一气候带「平移」</text>
-      <rect x="18" y="80" width="884" height="30" rx="4" fill="#E7F0EF" stroke="#D3E4E2"/>
+      <rect x="18" y="80" width="884" height="30" rx="4" fill="#E7F0EF" stroke="#D5E5E2"/>
       <text x="28" y="100" font-size="11" fill="#2D6A6A" font-family="sans-serif">北纬 ~30–45°　温带 / 地中海气候带（日照长度、季节变化一致）</text>
       <!-- 三个同纬度城市点 -->
       <circle cx="130" cy="95" r="6" fill="#2D6A6A"/>
@@ -664,29 +742,29 @@ td b{color:var(--ink)}
       <line x1="18" y1="208" x2="902" y2="208" stroke="#E6E0D6" stroke-dasharray="5 4"/>
 
       <!-- 下半：南北向 -->
-      <text x="18" y="238" font-size="14" font-weight="800" fill="#B34032" font-family="sans-serif">B · 美洲 / 非洲：南北向主轴 —— 连穿多个气候带「换关卡」</text>
-      <rect x="120" y="252" width="420" height="24" rx="3" fill="#DCE7EC"/>
+      <text x="18" y="238" font-size="14" font-weight="800" fill="#A63D2E" font-family="sans-serif">B · 美洲 / 非洲：南北向主轴 —— 连穿多个气候带「换关卡」</text>
+      <rect x="120" y="252" width="420" height="24" rx="3" fill="#D8D0C4"/>
       <rect x="120" y="280" width="420" height="24" rx="3" fill="#E7F0EF"/>
       <rect x="120" y="308" width="420" height="24" rx="3" fill="#F7F1E1"/>
       <rect x="120" y="336" width="420" height="24" rx="3" fill="#F4EBE4"/>
       <rect x="120" y="364" width="420" height="24" rx="3" fill="#E7F0EF"/>
-      <text x="130" y="269" font-size="10.5" fill="#4B5B6B" font-family="sans-serif">寒温带 · 日照长</text>
+      <text x="130" y="269" font-size="10.5" fill="#6E5F52" font-family="sans-serif">寒温带 · 日照长</text>
       <text x="130" y="297" font-size="10.5" fill="#2D6A6A" font-family="sans-serif">温带 · 四季分明</text>
       <text x="130" y="325" font-size="10.5" fill="#A6843C" font-family="sans-serif">亚热带</text>
       <text x="130" y="353" font-size="10.5" fill="#8C5A3C" font-family="sans-serif">热带 · 日照全年均匀</text>
       <text x="130" y="381" font-size="10.5" fill="#2D6A6A" font-family="sans-serif">南温带</text>
       <!-- 竖直贯穿箭头 -->
-      <line x1="450" y1="258" x2="450" y2="376" stroke="#B34032" stroke-width="4" marker-end="url(#arrRed)"/>
+      <line x1="450" y1="258" x2="450" y2="376" stroke="#A63D2E" stroke-width="4" marker-end="url(#arrRed)"/>
       <text x="560" y="278" font-size="11.5" font-weight="700" fill="#1F2421" font-family="sans-serif">每跨一条纬度带：</text>
       <text x="560" y="300" font-size="11" fill="#5C625D" font-family="sans-serif">· 日照长度与季节信号改变</text>
       <text x="560" y="320" font-size="11" fill="#5C625D" font-family="sans-serif">· 温度、降水、病害谱系改变</text>
       <text x="560" y="340" font-size="11" fill="#5C625D" font-family="sans-serif">· 作物需重新适应 → 传播变慢</text>
-      <rect x="560" y="356" width="300" height="30" rx="15" fill="#B34032"/>
+      <rect x="560" y="356" width="300" height="30" rx="15" fill="#A63D2E"/>
       <text x="710" y="376" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="sans-serif">跨气候带 → 反复重开适应关卡 ✕</text>
 
       <defs>
         <marker id="arrTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2D6A6A"/></marker>
-        <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#B34032"/></marker>
+        <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#A63D2E"/></marker>
       </defs>
     </svg>
     <div class="fg-cap">读图要点：欧亚的东西向让「小麦、牛羊、轮子、文字」能沿着北纬 30–45° 一路平移；美洲、非洲的南北向则逼着同一作物连闯热带雨林、草原、温带多道气候关。</div>
@@ -809,9 +887,9 @@ td b{color:var(--ink)}
       <div class="chart" id="c1"><div class="fallback">
         <div class="fb-row"><span class="fb-l">欧亚大陆 + 北非</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2D6A6A"></span></span><span class="fb-v">13 种</span></div>
         <div class="fb-row"><span class="fb-l">南美洲</span><span class="fb-t"><span class="fb-b" style="width:8%;background:#A6843C"></span></span><span class="fb-v">1 种</span></div>
-        <div class="fb-row"><span class="fb-l">撒哈拉以南非洲</span><span class="fb-t"><span class="fb-b" style="width:2%;background:#B34032"></span></span><span class="fb-v">0 种</span></div>
-        <div class="fb-row"><span class="fb-l">北美洲</span><span class="fb-t"><span class="fb-b" style="width:2%;background:#B34032"></span></span><span class="fb-v">0 种</span></div>
-        <div class="fb-row"><span class="fb-l">澳大利亚</span><span class="fb-t"><span class="fb-b" style="width:2%;background:#B34032"></span></span><span class="fb-v">0 种</span></div>
+        <div class="fb-row"><span class="fb-l">撒哈拉以南非洲</span><span class="fb-t"><span class="fb-b" style="width:2%;background:#A63D2E"></span></span><span class="fb-v">0 种</span></div>
+        <div class="fb-row"><span class="fb-l">北美洲</span><span class="fb-t"><span class="fb-b" style="width:2%;background:#A63D2E"></span></span><span class="fb-v">0 种</span></div>
+        <div class="fb-row"><span class="fb-l">澳大利亚</span><span class="fb-t"><span class="fb-b" style="width:2%;background:#A63D2E"></span></span><span class="fb-v">0 种</span></div>
       </div></div>
     </div>
     <div class="chart-box"><h3>56 种大种子野生谷物的地理分布</h3><div class="cs">引自布卢姆勒（Blumler）统计，单位：种</div>
@@ -819,7 +897,7 @@ td b{color:var(--ink)}
         <div class="fb-row"><span class="fb-l">新月沃地 / 地中海</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2D6A6A"></span></span><span class="fb-v">32 种</span></div>
         <div class="fb-row"><span class="fb-l">美洲</span><span class="fb-t"><span class="fb-b" style="width:34%;background:#8C5A3C"></span></span><span class="fb-v">11 种</span></div>
         <div class="fb-row"><span class="fb-l">撒哈拉以南非洲</span><span class="fb-t"><span class="fb-b" style="width:13%;background:#A6843C"></span></span><span class="fb-v">4 种</span></div>
-        <div class="fb-row"><span class="fb-l">澳大利亚</span><span class="fb-t"><span class="fb-b" style="width:6%;background:#B34032"></span></span><span class="fb-v">2 种</span></div>
+        <div class="fb-row"><span class="fb-l">澳大利亚</span><span class="fb-t"><span class="fb-b" style="width:6%;background:#A63D2E"></span></span><span class="fb-v">2 种</span></div>
       </div></div>
     </div>
     <div class="chart-box wide"><h3>大陆轴线与传播速度（东西向 vs 南北向）</h3><div class="cs">粮食生产沿轴线的平均扩散速度，示意原书所引约 0.7 与 &lt;0.5 英里/年的对比</div>
@@ -833,7 +911,7 @@ td b{color:var(--ink)}
       <div class="chart" id="c4" style="height:270px"><div class="fallback">
         <div class="fb-row"><span class="fb-l">Ⅰ 从伊甸园到卡哈马卡</span><span class="fb-t"><span class="fb-b" style="width:43%;background:#2D6A6A"></span></span><span class="fb-v">3 章</span></div>
         <div class="fb-row"><span class="fb-l">Ⅱ 粮食生产</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C5A3C"></span></span><span class="fb-v">7 章</span></div>
-        <div class="fb-row"><span class="fb-l">Ⅲ 粮食到枪炮病菌钢铁</span><span class="fb-t"><span class="fb-b" style="width:57%;background:#B34032"></span></span><span class="fb-v">4 章</span></div>
+        <div class="fb-row"><span class="fb-l">Ⅲ 粮食到枪炮病菌钢铁</span><span class="fb-t"><span class="fb-b" style="width:57%;background:#A63D2E"></span></span><span class="fb-v">4 章</span></div>
         <div class="fb-row"><span class="fb-l">Ⅳ 环游世界</span><span class="fb-t"><span class="fb-b" style="width:71%;background:#A6843C"></span></span><span class="fb-v">5 章</span></div>
       </div></div>
     </div>
@@ -886,10 +964,10 @@ td b{color:var(--ink)}
     <a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:var(--ochre)">Ⅲ</div><div><h4>《第三种黑猩猩》</h4><p>人类的身世与未来 · 五部 19 章</p></div><span class="go">前往精读 →</span></a>
     <a class="blink" href="index.html"><div class="blink-ic" style="background:var(--ink)">◎</div><div><h4>书目总览页</h4><p>在同一页对照阅读多位作者、多部作品</p></div><span class="go">查看总览 →</span></a>
   
-        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>戴蒙德从 1.3 万年前的农业讲起，克里斯蒂安把起点推到 130 亿年前——同一问题的两个尺度，环境禀赋只是大历史中的一章。</p></div><span class="go">→</span></a>
-        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>都在回答「为何是欧洲而非他处」：戴蒙德给<b>大陆轴线与可驯化物种清单</b>，莫里斯给<b>四维指数与莫里斯定律</b>，并指出 1773 年东西方指数交叉、领先曾经易手。</p></div><span class="go">→</span></a>
-        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>戴蒙德解释「有什么可传播」；亨里奇解释「为什么能被高保真学走」——<b>过度模仿与声望偏倚</b>，让欧亚的技术一旦出现就不易丢失。</p></div><span class="go">→</span></a>
-        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>戴蒙德写国家、文字与金属如何扩大战争规模；平克统计这些能力在长时段里也把暴力死亡率压了下来——国家既是暴力的制造者，也是暴力的垄断者。</p></div><span class="go">→</span></a>
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#6E241B">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>戴蒙德从 1.3 万年前的农业讲起，克里斯蒂安把起点推到 130 亿年前——同一问题的两个尺度，环境禀赋只是大历史中的一章。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#862F24">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>都在回答「为何是欧洲而非他处」：戴蒙德给<b>大陆轴线与可驯化物种清单</b>，莫里斯给<b>四维指数与莫里斯定律</b>，并指出 1773 年东西方指数交叉、领先曾经易手。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#5F6F3A">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>戴蒙德解释「有什么可传播」；亨里奇解释「为什么能被高保真学走」——<b>过度模仿与声望偏倚</b>，让欧亚的技术一旦出现就不易丢失。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#9E3B2E">善</div><div><h4>人性中的善良天使 · 平克</h4><p>戴蒙德写国家、文字与金属如何扩大战争规模；平克统计这些能力在长时段里也把暴力死亡率压了下来——国家既是暴力的制造者，也是暴力的垄断者。</p></div><span class="go">→</span></a>
         <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>对「农业→剩余→国家→不平等」这一戴蒙德式链条的正面质疑：<b>乌克兰巨型聚落、卡霍基亚与无王之城</b>说明规模不等于等级。</p></div><span class="go">→</span></a>
       </div>
 </section>
@@ -989,7 +1067,7 @@ td b{color:var(--ink)}
 
   // ECharts (only if CDN loaded)
   if(typeof echarts === 'undefined') return;
-  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', ochre='#8C5A3C', teal='#2D6A6A', red='#B34032', gold='#A6843C', slate='#4B5B6B';
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', ochre='#8C5A3C', teal='#2D6A6A', red='#A63D2E', gold='#A6843C', slate='#6E5F52';
   function render(id,option){
     var el=document.getElementById(id); if(!el) return;
     var ch=echarts.init(el);

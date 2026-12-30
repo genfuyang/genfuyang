@@ -10,16 +10,16 @@
 :root{
   --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
   --line:#E6E0D6; --line2:#D8D0C4;
-  --azure:#7D2A3E; --azure-soft:#F5E7EB;
-  --steel:#A04B5E; --steel-soft:#F7ECEF;
+  --azure:#862F24; --azure-soft:#F7ECE8;
+  --steel:#B85A44; --steel-soft:#F8F0EC;
   --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
   --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --red:#B34032; --red-soft:#F8EAE7;
-  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --red:#A63D2E; --red-soft:#F6EAE7;
+  --indigo:#8C5A3C; --indigo-soft:#F4EBE4;
   --moss:#3E6B52; --moss-soft:#E7F0EA;
-  --umber:#6E4A33; --umber-soft:#F3ECE5;
-  --plum:#6A3D6E; --plum-soft:#F4ECF4;
-  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --umber:#6E4A33; --umber-soft:#F4EBE4;
+  --plum:#8F3E36; --plum-soft:#F6ECE7;
+  --slate:#6E5F52; --slate-soft:#F1ECE4;
   --gold:#A6843C; --gold-soft:#F7F1E1;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
@@ -53,7 +53,7 @@ a{color:inherit;text-decoration:none}
 .side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
 .side-links a span.ar{font-size:11px;opacity:.6}
 
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F5E7EB 0%,#FAF8F4 55%,#F8EEF1 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F7ECE8 0%,#FAF8F4 55%,#F9F2EE 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
@@ -198,7 +198,7 @@ td b{color:var(--ink)}
 .q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
 .q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
-.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.right{background:#E7F0EA;border-color:#B7D2BF;color:#3E6B52;font-weight:700}
 .q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
 .q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
 .q-exp.show{display:block}
@@ -226,20 +226,98 @@ td b{color:var(--ink)}
   .flow-tag{flex-basis:100px}
 }
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
-  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E6E0D6;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#9E3B2E;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5C625D;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#F6EAE7;color:#9E3B2E}
+  .site-nav a.nav-link.active{background:#9E3B2E;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8b95a5}
+  .site-nav .badge{font-size:11px;color:#8B918B}
 
 </style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<meta name="theme-color" content="#9E3B2E">
+
+
+<!-- 木铎统一主题 -->
+<style id="muduo-brand-theme">
+/* ===== 木铎统一视觉体系（朱砂 · 宣纸 · 古铜 · 松青） ===== */
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1F2421;
+  --sub:#5C625D; --muted:#8B918B; --mute:#8B918B; --line:#E6E0D6; --line2:#D8D0C4;
+  --brand:#9E3B2E; --brand-dark:#6E241B; --accent:#9E3B2E; --accent-soft:#F6EAE7;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7; --red:#A63D2E; --red-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4; --umber:#8C5A3C; --umber-soft:#F4EBE4;
+  --gold:#A6843C; --gold-soft:#F7F1E1; --amber:#A6843C; --amber-soft:#F7F1E1;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF; --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --indigo:#8C5A3C; --indigo-soft:#F4EBE4; --slate:#6E5F52; --slate-soft:#F1ECE4;
+  --up:#9E3B2E; --down:#3E6B52; --warn:#B37B24; --warn-soft:#FBF5E6;
+  /* 原各书/各栏目的紫、蓝、品红主题色统一收敛到同一矿物色板 */
+  --azure:#9E3B2E; --azure-soft:#F6EAE7; --steel:#8C5A3C; --steel-soft:#F4EBE4;
+  --plum:#8F3E36; --plum-soft:#F6ECE7; --violet:#B06A3B; --violet-soft:#F4EBE4;
+  --cosmos:#6E241B; --cosmos-soft:#F6EAE7; --wine:#862F24; --wine-soft:#F6EAE7;
+  --olive:#5F6F3A; --olive-soft:#EFF2E4; --berry:#9E3B2E; --berry-soft:#F6EAE7;
+  --orange:#B25A28; --orange-soft:#F8EFE6;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 24px rgba(74,29,23,.05);
+}
+::selection{background:#F1D5CE;color:#4A1D17}
+a{outline-color:#9E3B2E}
+/* 顶部统一导航 */
+.site-nav{
+  background:rgba(255,253,249,.95)!important;
+  border-bottom:1px solid #E6E0D6!important;
+  box-shadow:0 2px 10px rgba(74,29,23,.04);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.site-nav .brand.nav-brand{
+  display:inline-flex!important;align-items:center;gap:9px;
+  margin-right:12px;padding:2px 0;border-bottom:none;
+  font-family:var(--serif);font-size:16px;font-weight:800;color:#8F2F23!important;
+  letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
+}
+.site-nav .brand.nav-brand:hover{background:transparent!important;color:#7A2A20!important}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(74,29,23,.22)}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#8F2F23}
+.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#8C5A3C;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2D8C8}
+.site-nav a.nav-link{color:#5C625D;border-radius:8px}
+.site-nav a.nav-link:hover{background:#F6EAE7!important;color:#9E3B2E!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#9E3B2E!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#8C6A2E;background:#F7F1E1;border:1px solid #EBE0C3;padding:3px 9px;border-radius:999px;white-space:nowrap}
+/* 页头 Hero 统一 */
+.hero{background-color:#FAF8F4!important;background-image:linear-gradient(135deg,#F6EAE7 0%,#FAF8F4 58%,#F7F1E1 100%)!important;}
+.chapter-head{background:linear-gradient(135deg,#4A1D17 0%,#8A2E23 56%,#B04833 100%)!important}
+.btn.primary:hover{background:#862F24!important;border-color:#862F24!important;color:#fff}
+/* 内容区小方章统一朱砂底 */
+.brand-mark{background:#9E3B2E!important;color:#FFFFFF!important;border:1px solid rgba(214,160,96,.35)}
+/* 回顶按钮统一 */
+.bt-btn{color:#9E3B2E!important;border-color:#D8CFC0!important}
+.bt-btn:hover{background:#9E3B2E!important;color:#FFFFFF!important;border-color:#9E3B2E!important}
+/* 首页分类胶囊统一矿物色 */
+.pill.teach{background:#F6EAE7!important;color:#9E3B2E!important}
+.pill.paper{background:#E7F0EF!important;color:#2D6A6A!important}
+.pill.book{background:#F4EBE4!important;color:#6E4A33!important}
+.pill.patent{background:#E7F0EA!important;color:#4A7352!important}
+.pill.contest{background:#F7F1E1!important;color:#9A6A1B!important}
+.pill.read{background:#F4ECEF!important;color:#7A4B62!important}
+.pill.sport{background:#E9EEF2!important;color:#4C6478!important}
+.pill.fde{background:#F8ECE7!important;color:#B04D30!important}
+@media(max-width:760px){
+  .site-nav{padding:8px 12px!important;gap:5px!important}
+  .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
+  .nav-brand-sub{display:none}
+  .site-nav a.nav-link{padding:5px 9px;font-size:12px}
+  .site-nav .badge{display:none}
+}
+/* ===== 木铎统一视觉体系结束 ===== */
+</style>
+<!-- /木铎统一主题 -->
 </head>
 <body>
 
   <nav class="site-nav">
-    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
     <a class="nav-link" href="index.html">2027 知行历</a>
     <a class="nav-link active" href="books.html">木铎读书馆</a>
     <a class="nav-link" href="nsfc.html">木铎研究</a>
@@ -361,26 +439,26 @@ td b{color:var(--ink)}
         <h4>社会发展指数：一把四维的尺子（概念示意）</h4>
         <div class="cs">据第 3 章与附录整理 · 四项各占四分之一，等权平均</div>
         <svg viewBox="0 0 760 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="社会发展指数四维度示意图">
-          <rect x="0" y="0" width="760" height="200" fill="#FCFAF7"/>
-          <circle cx="110" cy="100" r="62" fill="#7D2A3E"/>
+          <rect x="0" y="0" width="760" height="200" fill="#FCFAF6"/>
+          <circle cx="110" cy="100" r="62" fill="#862F24"/>
           <text x="110" y="94" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">社会发展</text>
           <text x="110" y="114" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">指数</text>
-          <path d="M110 38 L110 22 L200 22" fill="none" stroke="#A04B5E" stroke-width="2"/>
-          <path d="M110 162 L110 178 L200 178" fill="none" stroke="#A04B5E" stroke-width="2"/>
-          <rect x="222" y="58" width="160" height="62" rx="10" fill="#F5E7EB" stroke="#D9B4BE"/>
+          <path d="M110 38 L110 22 L200 22" fill="none" stroke="#B85A44" stroke-width="2"/>
+          <path d="M110 162 L110 178 L200 178" fill="none" stroke="#B85A44" stroke-width="2"/>
+          <rect x="222" y="58" width="160" height="62" rx="10" fill="#F7ECE8" stroke="#E5BEB5"/>
           <text x="302" y="84" text-anchor="middle" fill="#1F2421" font-size="13.5" font-weight="700" font-family="sans-serif">能量获取</text>
           <text x="302" y="105" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">每人每天消耗的能量</text>
-          <rect x="402" y="58" width="160" height="62" rx="10" fill="#F5E7EB" stroke="#D9B4BE"/>
+          <rect x="402" y="58" width="160" height="62" rx="10" fill="#F7ECE8" stroke="#E5BEB5"/>
           <text x="482" y="84" text-anchor="middle" fill="#1F2421" font-size="13.5" font-weight="700" font-family="sans-serif">组织能力</text>
           <text x="482" y="105" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">最大城市规模</text>
-          <rect x="222" y="138" width="160" height="52" rx="10" fill="#F5E7EB" stroke="#D9B4BE"/>
+          <rect x="222" y="138" width="160" height="52" rx="10" fill="#F7ECE8" stroke="#E5BEB5"/>
           <text x="302" y="160" text-anchor="middle" fill="#1F2421" font-size="13.5" font-weight="700" font-family="sans-serif">作战能力</text>
           <text x="302" y="179" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">武器与军事组织</text>
-          <rect x="402" y="138" width="160" height="52" rx="10" fill="#F5E7EB" stroke="#D9B4BE"/>
+          <rect x="402" y="138" width="160" height="52" rx="10" fill="#F7ECE8" stroke="#E5BEB5"/>
           <text x="482" y="160" text-anchor="middle" fill="#1F2421" font-size="13.5" font-weight="700" font-family="sans-serif">信息技术</text>
           <text x="482" y="179" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">文字、印刷、通信</text>
           <rect x="592" y="58" width="150" height="132" rx="10" fill="#fff" stroke="#E6E0D6"/>
-          <text x="667" y="88" text-anchor="middle" fill="#7D2A3E" font-size="12.5" font-weight="700" font-family="sans-serif">只量「能力」</text>
+          <text x="667" y="88" text-anchor="middle" fill="#862F24" font-size="12.5" font-weight="700" font-family="sans-serif">只量「能力」</text>
           <text x="667" y="112" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">不量幸福、自由</text>
           <text x="667" y="130" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">不量生态代价</text>
           <text x="667" y="156" text-anchor="middle" fill="#8B918B" font-size="10.5" font-family="sans-serif">这是尺子的长处</text>
@@ -422,8 +500,8 @@ td b{color:var(--ink)}
       <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
       <p class="sec-sub">两幅图：一幅看清「谁在什么时候领先」的整体走势（定性示意），一幅看清那把尺子由什么构成。离线时自动降级为条形图。</p>
       <div class="chart-grid">
-<div class="chart-box"><h3>东西方社会发展走势 · 定性示意</h3><div class="cs">纵向为相对发展水平（不分刻度），横轴为公元纪年；仅示意书中的「轮流领跑」结构，非原书附录数值 <span class="tag u">第 3–12 章论点</span></div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">公元 1 年：汉≈罗马</span><span class="fb-t"><span class="fb-b" style="width:42%;background:#7D2A3E"></span></span><span class="fb-v">持平</span></div><div class="fb-row"><span class="fb-l">公元 500 年：东方反超</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2D6A6A"></span></span><span class="fb-v">东方略高</span></div><div class="fb-row"><span class="fb-l">公元 1000 年：宋</span><span class="fb-t"><span class="fb-b" style="width:78%;background:#A0412E"></span></span><span class="fb-v">东方领先</span></div><div class="fb-row"><span class="fb-l">1773 年：乾隆</span><span class="fb-t"><span class="fb-b" style="width:92%;background:#A04B5E"></span></span><span class="fb-v">西部反超</span></div><div class="fb-row"><span class="fb-l">1900 年：工业西方</span><span class="fb-t"><span class="fb-b" style="width:97%;background:#3B4C8C"></span></span><span class="fb-v">西方峰顶</span></div><div class="fb-row"><span class="fb-l">2000 年：追赶</span><span class="fb-t"><span class="fb-b" style="width:68%;background:#4B5B6B"></span></span><span class="fb-v">差距缩小</span></div></div></div></div>
-<div class="chart-box"><h3>社会发展指数 · 四个维度等权相加</h3><div class="cs">每项各占四分之一；衡量的是「能力」而非幸福、自由或生态代价 <span class="tag u">第 3 章、附录</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">能量获取</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#7D2A3E"></span></span><span class="fb-v">25%</span></div><div class="fb-row"><span class="fb-l">组织能力</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#A04B5E"></span></span><span class="fb-v">25%</span></div><div class="fb-row"><span class="fb-l">作战能力</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2D6A6A"></span></span><span class="fb-v">25%</span></div><div class="fb-row"><span class="fb-l">信息技术</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#A6843C"></span></span><span class="fb-v">25%</span></div></div></div></div>
+<div class="chart-box"><h3>东西方社会发展走势 · 定性示意</h3><div class="cs">纵向为相对发展水平（不分刻度），横轴为公元纪年；仅示意书中的「轮流领跑」结构，非原书附录数值 <span class="tag u">第 3–12 章论点</span></div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">公元 1 年：汉≈罗马</span><span class="fb-t"><span class="fb-b" style="width:42%;background:#862F24"></span></span><span class="fb-v">持平</span></div><div class="fb-row"><span class="fb-l">公元 500 年：东方反超</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2D6A6A"></span></span><span class="fb-v">东方略高</span></div><div class="fb-row"><span class="fb-l">公元 1000 年：宋</span><span class="fb-t"><span class="fb-b" style="width:78%;background:#A63D2E"></span></span><span class="fb-v">东方领先</span></div><div class="fb-row"><span class="fb-l">1773 年：乾隆</span><span class="fb-t"><span class="fb-b" style="width:92%;background:#B85A44"></span></span><span class="fb-v">西部反超</span></div><div class="fb-row"><span class="fb-l">1900 年：工业西方</span><span class="fb-t"><span class="fb-b" style="width:97%;background:#8C5A3C"></span></span><span class="fb-v">西方峰顶</span></div><div class="fb-row"><span class="fb-l">2000 年：追赶</span><span class="fb-t"><span class="fb-b" style="width:68%;background:#6E5F52"></span></span><span class="fb-v">差距缩小</span></div></div></div></div>
+<div class="chart-box"><h3>社会发展指数 · 四个维度等权相加</h3><div class="cs">每项各占四分之一；衡量的是「能力」而非幸福、自由或生态代价 <span class="tag u">第 3 章、附录</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">能量获取</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#862F24"></span></span><span class="fb-v">25%</span></div><div class="fb-row"><span class="fb-l">组织能力</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#B85A44"></span></span><span class="fb-v">25%</span></div><div class="fb-row"><span class="fb-l">作战能力</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2D6A6A"></span></span><span class="fb-v">25%</span></div><div class="fb-row"><span class="fb-l">信息技术</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#A6843C"></span></span><span class="fb-v">25%</span></div></div></div></div>
       </div>
     </section>
 
@@ -449,14 +527,14 @@ td b{color:var(--ink)}
       <div class="sec-h"><span class="k">联</span><h2>在合集里的位置 · 与其余各书的关系</h2></div>
       <p class="sec-sub">《西方将主宰多久》是合集里<b>唯一定量比较东西方</b>的一本：它把戴蒙德的地理问题拉长到 5 万年，又用一把尺子把「谁领先」变成可检验的曲线。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容对照，不冒充作者互评。</p>
       <div class="booklinks">
-<a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>同为大历史：克里斯蒂安从 130 亿年讲到今天，莫里斯把镜头收回到 5 万年与东西方两条线——<b>一个铺尺度，一个做量化</b>。</p></div><span class="go">→</span></a><a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德讲 1.3 万年的「地理禀赋」如何造成大陆分野；莫里斯把时间拉到 5 万年，并追问「为什么领先会轮换」——可互相对照。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#B34032">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利以「虚构故事」串起人类史；莫里斯用「社会发展指数」和「懒惰、贪婪、恐惧」解释同一段历史——两种解释框架的正面比拼。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>莫里斯谈「西方时代」的战争与征服，平克追踪暴力为何长期下降：一个看国家竞争，一个看心理与制度，拼成现代性的两面。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>莫里斯有一条清晰的「社会发展阶梯」，而格雷伯与温格罗恰恰质疑<b>「阶梯」式叙事</b>——两本书放在一起是绝佳辩论题。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇给出「文化学习」的微观机制；莫里斯则从国家与社会层面解释为什么同样的学习者会拉开差距。</p></div><span class="go">→</span></a>
+<a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#6E241B">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>同为大历史：克里斯蒂安从 130 亿年讲到今天，莫里斯把镜头收回到 5 万年与东西方两条线——<b>一个铺尺度，一个做量化</b>。</p></div><span class="go">→</span></a><a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德讲 1.3 万年的「地理禀赋」如何造成大陆分野；莫里斯把时间拉到 5 万年，并追问「为什么领先会轮换」——可互相对照。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#A63D2E">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利以「虚构故事」串起人类史；莫里斯用「社会发展指数」和「懒惰、贪婪、恐惧」解释同一段历史——两种解释框架的正面比拼。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#9E3B2E">善</div><div><h4>人性中的善良天使 · 平克</h4><p>莫里斯谈「西方时代」的战争与征服，平克追踪暴力为何长期下降：一个看国家竞争，一个看心理与制度，拼成现代性的两面。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>莫里斯有一条清晰的「社会发展阶梯」，而格雷伯与温格罗恰恰质疑<b>「阶梯」式叙事</b>——两本书放在一起是绝佳辩论题。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#5F6F3A">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇给出「文化学习」的微观机制；莫里斯则从国家与社会层面解释为什么同样的学习者会拉开差距。</p></div><span class="go">→</span></a>
       
 <a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德把差异归于生态与大陆；莫里斯用量化指数说明环境主要给的是初始条件，而领先与落后都能翻转——地图不是命运。</p></div><span class="go">→</span></a>
-<a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>未来简史 · 赫拉利</h4><p>莫里斯把预测推到 2103 年：东西方差距会再度收窄乃至反超；赫拉利把 21 世纪押在技术带来的形态转变——两种长时段推演可对读。</p></div><span class="go">→</span></a>
+<a class="blink" href="future.html"><div class="blink-ic" style="background:#8C5A3C">未</div><div><h4>未来简史 · 赫拉利</h4><p>莫里斯把预测推到 2103 年：东西方差距会再度收窄乃至反超；赫拉利把 21 世纪押在技术带来的形态转变——两种长时段推演可对读。</p></div><span class="go">→</span></a>
 <a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>今日简史 · 赫拉利</h4><p>今日简史说「西方主导的自由故事正在失去说服力」；莫里斯的 1.5 万年指数曲线表明，这只是领先者又换了一轮。</p></div><span class="go">→</span></a>
 <a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#6E4A33">尼</div><div><h4>尼安德特人 · 帕博</h4><p>莫里斯的「西方人」从不是血统概念；帕博的古 DNA 进一步证明人群始终在迁徙混合——两者都在拆解「纯种文明」的想象。</p></div><span class="go">→</span></a>
-<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#6A3D6E">基</div><div><h4>自私的基因 · 道金斯</h4><p>莫里斯把「懒惰、贪婪、恐惧」当作变革的引擎，这正是道金斯式个体自利在宏观层面的合成效应：无需假设任何人具有远见。</p></div><span class="go">→</span></a>
-<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2C5A72">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克讲基因层面的混合，莫里斯讲技术层面的借用：东西方指数相互追赶，靠的是「后发优势」拿来别人已经造好的东西。</p></div><span class="go">→</span></a>
+<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#8F3E36">基</div><div><h4>自私的基因 · 道金斯</h4><p>莫里斯把「懒惰、贪婪、恐惧」当作变革的引擎，这正是道金斯式个体自利在宏观层面的合成效应：无需假设任何人具有远见。</p></div><span class="go">→</span></a>
+<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#8C5A3C">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克讲基因层面的混合，莫里斯讲技术层面的借用：东西方指数相互追赶，靠的是「后发优势」拿来别人已经造好的东西。</p></div><span class="go">→</span></a>
       
       </div>
     </section>
