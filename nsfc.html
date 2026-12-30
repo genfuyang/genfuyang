@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>木铎的 2027 知行历 · 国家社科基金后期资助 · 专著专题</title>
-<meta name="description" content="国家社科基金后期资助项目专题：《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》选题分析、内容目录、导论修订版全文与逐篇可核验的参考文献。">
+<meta name="description" content="国家社科基金后期资助项目专题：《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》选题分析、内容目录、导论与第一至第九章的章节全文卡片及逐篇可核验的参考文献。">
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
@@ -149,6 +149,27 @@ tr:last-child td{border-bottom:none}
 
 .foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
 .foot b{color:var(--sub)}
+
+/* Full-text chapter cards */
+.fc-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:11px}
+.fc-toolbar .fc-tip{font-size:13.5px;color:var(--sub);margin-right:auto}
+.fc-toolbar button{cursor:pointer;font-family:inherit}
+.fcard{border:1px solid var(--line2);border-radius:14px;background:var(--paper);margin-bottom:16px;overflow:hidden;box-shadow:var(--shadow)}
+.fcard summary{cursor:pointer;list-style:none;padding:15px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#faf8f4;transition:background .15s}
+.fcard summary::-webkit-details-marker{display:none}
+.fcard summary:hover{background:#f4f0e8}
+.fcard[open] summary{background:linear-gradient(90deg,#f3efe8,#faf8f4);border-bottom:1px solid var(--line)}
+.fcard .fc-no{font-family:var(--serif);font-size:13px;font-weight:800;color:#fff;background:var(--indigo);padding:4px 11px;border-radius:7px;white-space:nowrap}
+.fcard .fc-title{font-family:var(--serif);font-size:16.5px;font-weight:780;flex:1;min-width:220px}
+.fcard .fc-w{font-size:12px;color:var(--muted);white-space:nowrap}
+.fcard .fc-chev{font-size:13px;color:var(--ochre);font-weight:800;white-space:nowrap;transition:transform .2s}
+.fcard[open] .fc-chev{transform:rotate(90deg)}
+.fcard .fc-body{padding:20px 26px}
+.fcard .fc-body .intro-box{border:none;box-shadow:none;padding:0}
+.fcard .fc-body .intro-box h3:first-child{margin-top:0}
+.fcard .fc-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:14px;border-top:1px dashed var(--line)}
+.fcard .fc-foot .btn{font-size:13px;padding:8px 15px}
+@media print{.fc-toolbar,.fc-foot{display:none!important}.fcard{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -173,134 +194,93 @@ tr:last-child td{border-bottom:none}
       <span>申报资格线 <b>≥ 24 万字（80%）</b></span>
       <span>受理窗口 <b>约 2027 年 7 月（以当年公告为准）</b></span>
       <span>成果形式 <b>原则上独著 · 重复率 ≤ 10%</b></span>
-      <span>当前进度 <b>导论修订定稿 · 新目录已就位 · 寒假启动双测补证</b></span>
+      <span>当前进度 <b>理论章先行 · 实证章待补</b></span>
     </div>
   </header>
 
   <div class="tldr">
     <span class="k">结论先行</span>
-    <b>本次同步已完成核心论点与全书目录的结构性修订。</b>核心命题审查确认：选题价值押在「<b>条件性失效机制存在（命题乙，有 Bastani PNAS 2025 撤 AI 考试 −17% 托底）+ 内生机制假说可检验（命题丙，P1—P6）</b>」，而非「人智协同必然失效」这一伪全称命题。导论修订版已完成（<b>25,368 纯汉字 / 含标点 30,655 字符</b>，含强判据绝对损耗、弱判据脱钩性停滞、可证伪条件、三条竞争性解释与客观表现锚点），45 篇文献与逐篇整理一一对应。全书目录由「时间因果顺序」改为「论证确证顺序」：<b>新设第四章「失效的事实锚点」先证失效存在</b>，第 1—2 章去导论重复，第 5—7 章按 P1/P2、P3/P4、P5 重组命题，第 7 章取消 n≥300 问卷改四格理想类型，第 8—9 章拆分修复端（4—6 名自然恢复个案替代硬准实验）与预防端（外部护栏制度化）。<b>最高优先级补证改为 20—24 人 A/B 双测（含 4—6 名「高频使用但从不想弃用」B 组）</b>，建议 2027 年寒假完成生死验证，倒排 2027 年 7 月申报窗口。详见下方<a href="#structure-review" style="text-decoration:underline;color:var(--cinnabar)">结构修订说明</a>、<a href="#toc" style="text-decoration:underline;color:var(--cinnabar)">新目录</a>与<a href="https://www.workbuddy.cn/space/d/obz6hnRMaRNbQ1WRf9qsxK" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--cinnabar)">资料库完整方案</a>。
+    <b>选题已坐实，非空想：</b>《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》。立论缺口精确——正向协同研究已密集，而把「代理权让渡—认知卸载—协同断裂」串成可检验因果链、并给出修复机制的教育学理论仍是空白。首批已交付导论、第一、二、六（核心创新）章的完整理论正文，其余六章为「骨架 + 数据占位」，<b>不虚构任何访谈引文与编码统计</b>。按后期资助「完成 80% 以上、原则上独著、与已出版专著重复率 ≤ 10%」硬门槛，<b>必补三块硬数据：真停用者对照深访、认知卸载客观测量、修复机制一轮干预验证</b>。下方依次给出选题分析、内容目录、导论与第一至第九章的章节全文卡片及逐篇可核验的参考文献。
   </div>
 
   <!-- 00 概览指标 -->
   <section>
-    <div class="sec-head"><span class="sec-num">00</span><h2>项目速览</h2><span class="hint">数据底盘：COMP26 / HZ32 / 六套爬虫语料 · 口径统一为纯汉字</span></div>
+    <div class="sec-head"><span class="sec-num">00</span><h2>项目速览</h2><span class="hint">数据底盘：COMP26 / HZ32 / 六套爬虫语料</span></div>
     <div class="grid g4">
-      <div class="card stat"><div class="v">25.04 万</div><div class="l">新目录纯汉字配额（≈30.27 万版面字）</div><div class="n">导论 + 9 章 + 结语 · 体例不变</div></div>
-      <div class="card stat"><div class="v">2.54 万</div><div class="l">导论修订版已完成（纯汉字）</div><div class="n">含标点 30,655 字符 · 45 篇核验文献</div></div>
-      <div class="card stat"><div class="v">P0 双测</div><div class="l">当前最高优先级补证</div><div class="n">20—24 人 A/B 双测 · 含「不想弃用」对照 B 组</div></div>
-      <div class="card stat"><div class="v">6 + 3</div><div class="l">可析出论文组合</div><div class="n">第 4、6 章带客观测验证据 · 冲击实证刊</div></div>
+      <div class="card stat"><div class="v">30.0 万</div><div class="l">成书目标字数</div><div class="n">导论 + 9 章 + 结语</div></div>
+      <div class="card stat"><div class="v">≥ 80%</div><div class="l">后期资助申报线</div><div class="n">约 24 万字 / 原则上独著</div></div>
+      <div class="card stat"><div class="v">≈ 3.1 万</div><div class="l">首批理论正文</div><div class="n">导论修订版 2.5 万 + 第一二六章 · 0 处虚构数据</div></div>
+      <div class="card stat"><div class="v">6 + 3</div><div class="l">可析出论文</div><div class="n">6 篇 CSSCI + 3 篇 SSCI</div></div>
     </div>
   </section>
 
   <!-- 01 选题分析 -->
   <section>
-    <div class="sec-head"><span class="sec-num">01</span><h2>选题分析</h2><span class="hint">核心命题审查结论 · 条件性失效 · 两级判据 · 资格与补证</span></div>
+    <div class="sec-head"><span class="sec-num">01</span><h2>选题分析</h2><span class="hint">立论缺口 · 核心概念 · 理论支点 · 资格与补证</span></div>
 
-    <h3 class="sub-h">一、问题提出与立论缺口（按核心命题审查结论修订）</h3>
+    <h3 class="sub-h">一、问题提出与立论缺口</h3>
     <div class="card">
-      <p>生成式人工智能进入学习场域后，教育学研究往往默认「人与智能体的关系应被设计为协同，且协同带来增益」。但外部因果证据已经表明，绩效与学习可以背离：Bastani 等（2025, <em>PNAS</em>）随机田野实验中，无护栏 GPT Base 组练习成绩比无 AI 对照组高 48%，撤去 AI 的独立考试却比对照组显著低 <b>17%</b>；同一研究也显示，加入教师设计的提示护栏后（GPT Tutor 组练习 +127%），负面效应消失。这说明「失效」不是必然，而是<b>有边界条件的风险</b>。学习现场还普遍存在另一类张力：学习者对 AI 有不满、想过弃用，行为上仍继续使用——但「想过弃用」既可能来自学习损耗被困，也可能只是对偶发幻觉的恼火（收益仍为正）或课程任务周期波动。</p>
-      <p style="margin-top:10px">本书把研究对象严格限定为：在缺乏外部护栏与强制核验约束的自发性学习环境中，<b>协同行为持续存在或反复重启，但学习者长期能力习得、元认知监控或学习主体性的发展效应相对于合理基准发生持续性反向偏离</b>的状态。围绕核心概念审查，必须区分三层命题，避免全书为一个过强全称命题背锅：</p>
-      <table style="margin-top:12px">
-        <thead><tr><th>命题层级</th><th>内容</th><th>成立状态</th><th>依据与本书定位</th></tr></thead>
-        <tbody>
-          <tr><td><b>甲 · 全称强命题</b></td><td>人智协同学习总体上 / 必然导致学习退化</td><td><span class="pill p0">不成立 · 不押注</span></td><td>被正向协同研究与 Bastani 的 GPT Tutor 护栏组直接证伪；本书不以「协同必然有害」立论</td></tr>
-          <tr><td><b>乙 · 构念存在命题</b></td><td>存在「协同仍在继续、但撤 AI 独立学习净收益转负（绝对损耗或脱钩性停滞）」的状态</td><td><span class="pill done">有外部硬证据</span></td><td>Bastani GPT Base 撤 AI 考试 −17%，且补充材料附录 B.3 显示学生未察觉自身表现更差或学到更少；Fan 等（2025）提供弱判据旁证</td></tr>
-          <tr><td><b>丙 · 内生机制假说</b></td><td>无护栏自发环境下，「代理权让渡→核心环节卸载→监控钝化正反馈→不对称阈值与系泊约束」驱动失效形成与延续，可被设计性干预</td><td><span class="pill part">待检验假说</span></td><td>这是本书第 4—8 章要检验与修正的对象（P1—P6），导论完成的是假说提出与可证伪化，而非预先宣布已证实</td></tr>
-        </tbody>
-      </table>
-      <p style="margin-top:10px;font-size:14px;color:var(--sub)">选题的学术价值押在「命题乙为真 + 命题丙比既有解释更有解释力」上：正如自动驾驶总体提升民航安全并不妨碍「自动化误用（misuse）」成为独立研究领域（Parasuraman &amp; Riley, 1997），抗生素总体治病也不否定「药物性肝损伤」成为专门学问。本书还预设了明确的<b>经验证伪红线</b>：若双测补证发现持续高频使用者的独立表现并无系统性绝对倒退或脱钩性停滞，或减量完全可由外部任务周期解释，则将核心概念收缩为「绩效—习得脱钩的条件与边界」，而不是硬撑「失效」。</p>
+      <p>生成式人工智能进入学习场域后，教育学研究几乎形成了一个未经反思的共识：人与智能体的关系应当被设计为「协同」，而协同总是带来增益。但真实学习现场不断给出反例——学习者在新奇与效率红利之后减少使用、间断使用，内心「不再把 AI 当作学习伙伴」，行为上却仍保留打开对话框的习惯；也有人明知判断力被替代、写作能力退化，却因作业流程、评价规则与同伴实践已把 AI 嵌入为默认环节而无法干脆停用。本书把这类「从增益转为损耗、从 1+1&gt;2 滑向 1+1&lt;2」的现象统称为<b>人智协同学习的失效</b>，并回答三个递进问题：协同为何失灵？在什么临界点上断裂？断裂之后又如何修复？</p>
+      <p style="margin-top:10px">既有研究可归为四条主线，<b>均未把「失效」作为独立理论对象</b>：① 采纳与持续使用主线（ECM、推拉—留驻），长于解释「留下」却把「持续减量却不彻底停用」当作噪声；② 协同机制与效果评价主线，默认协同为正向变量；③ 素养与伦理治理主线，敏于风险但多为规范思辨，缺过程性实证与阈值刻画；④ 国际前沿负向证据（有界主体互补、绩效悖论、认知卸载、去技能化），提供了支点却<b>尚无人系统整合为一门教育学专著</b>。由此，立论缺口精确定位为：把「代理权让渡—认知卸载—协同断裂」串成可检验的因果链、并给出修复机制的教育学理论仍是空白。</p>
     </div>
 
-    <h3 class="sub-h" id="structure-review">二、核心命题审查带来的五项结构修订（为什么目录改了）</h3>
-    <div class="card" style="margin-bottom:12px">
-      <p>导论修订版（2.54 万纯汉字）已把概念界定、两级判据、文献述评、三层模型与 P1—P6 完整写入。对照之下，原目录按「因→过程→果」时间顺序排布出现五处硬冲突。本次同步保留<b>书名、30 万字体量、「导论 + 9 章 + 结语」体例与六大理论构件</b>，只调整论证顺序与分工：</p>
-      <table style="margin-top:12px">
-        <thead><tr><th>结构动作</th><th>旧目录问题</th><th>新目录处理</th></tr></thead>
-        <tbody>
-          <tr><td><b>① 换实证论证顺序</b></td><td>第 4 章先写代理权、第 5 章写「技能退化」，到第 6 章才检验断裂；前 6.4 万字在未经证实的假定上展开</td><td>改按「论证确证顺序」：<b>新第四章设为「事实锚点章」</b>（先证命题乙：绝对损耗与脱钩性停滞 + 两类非失效对照），再进上游成因（第 5 章）与监控感知（第 6 章）</td></tr>
-          <tr><td><b>② 第 1—2 章去导论重复</b></td><td>导论 2.54 万字已写完概念界定与 P1—P6，原第 1 章（3 万字概念谱系）+ 第 2 章（3.5 万字模型）与之同义重复近 9 万字</td><td>新第 1 章下沉为<b>四个哲学/认知理论根基</b>（目标设定权、延展心灵写入把关、必要困难、自动化误用）；新第 2 章升级为<b>带前置调节变量的模型与可观察经验蕴含（OIs）</b></td></tr>
-          <tr><td><b>③ 实证命题分工重组</b></td><td>原第 5 章与第 6 章在监控失效、元认知与不对称阈值上重叠，标题写死「技能退化」</td><td>新第 5 章管上游成因（<b>P1、P2</b>），新第 6 章为核心创新章管「坏了为何不知道」（<b>P3、P4</b>），新第 7 章管去留与边界（失望吸收 + <b>P5</b>）</td></tr>
-          <tr><td><b>④ 类型学去大样本问卷化</b></td><td>原第 7 章要求补 n≥300 问卷撑「经验分布」，与导论「不据自选样本推断统计发生率」冲突</td><td><b>取消 n≥300 硬要求</b>，改为含非失效对照的<b>四格理想类型矩阵</b>（损耗被困型、风险潜伏型、摩擦容忍型、任务波动型）+ 三条竞争性解释正式排除</td></tr>
-          <tr><td><b>⑤ 第 8—9 章拆为修复端与预防端</b></td><td>原第 8 章把修复寄托于未来 DBR/准实验，且把已证有效的护栏与修复混为一谈；原稿又写「不可逆」</td><td>删除「不可逆」改问可逆条件。新第 8 章（<b>P6 修复端</b>）用 4—6 名<b>自然恢复个案</b>追踪替代准实验硬门槛；新第 9 章专管<b>预防端</b>（外部护栏制度化、分层任务与独立表现评价）</td></tr>
-        </tbody>
-      </table>
-      <p style="margin-top:10px;font-size:13.5px;color:var(--sub)">完整论证见：<a href="https://www.workbuddy.cn/space/d/xrhqaHs26rlXQAu4fiJFib" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--cinnabar)">核心命题审查报告（资料库）</a> ｜ <a href="https://www.workbuddy.cn/space/d/obz6hnRMaRNbQ1WRf9qsxK" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--cinnabar)">专著内容结构修订方案与新 30 万字目录（资料库）</a>。导论末尾「五（四）本书的结构安排与逻辑主线」已同步改写，与新九章逐章一致。</p>
-    </div>
-
-    <h3 class="sub-h">三、五个核心概念与操作化（导论修订口径）</h3>
+    <h3 class="sub-h">二、五个核心概念与操作化</h3>
     <div class="grid g3">
-      <div class="concept"><div class="t">代理权让渡<small>delegation of agency</small></div><p>目标设定、方案选择、判断裁量或最终决策权逐步交由智能体代为决定（工具性调用→辅助性裁量→委托性判断→让渡性决策四级阶梯），强调「谁在替谁拿主意」。</p><div class="op">指标：对话日志最初 3 条提示词请求类型（论点判断 vs 事实/格式）、采纳未核验结论比例、关键节点独立初判有无</div></div>
-      <div class="concept"><div class="t">认知卸载<small>cognitive offloading</small></div><p>将记忆、检索、推演、组织或表达转移给 AI。分「释放资源的适应性卸载」与「替代训练的过度卸载」，区分标准是被卸载环节是否属于应发展的核心能力。</p><div class="op">指标：外围指令（检索/润色）与核心指令（论证/推演/结论生成）占比变化、跳过草稿直接成文、自我校验行为衰减</div></div>
-      <div class="concept"><div class="t">协同断裂<small>collaborative rupture</small></div><p>满足强判据（或伴随后续追踪证据的持续性弱判据），且原有分工与信任基础发生<b>具有惯性、难以凭一般性使用意愿自动恢复</b>的松动；<b>不预断绝对不可逆</b>，也主要发生在「持续使用」而非「停用」中。</p><div class="op">硬判据：撤 AI 独立测验/迁移表现（强判据对照基线或合理训练基准；弱判据看产出高而独立增益停滞）+ 持续性跨越多轮任务</div></div>
-      <div class="concept"><div class="t">不对称阈值<small>asymmetric threshold</small></div><p>客观学习发展状态已越过基准线转亏，但学习者主观计算的收益—损耗感知（G−L）仍大于零，导致行为收缩显著滞后。G、L 只是主观感知符号，<b>不是跨维度加减的合成统计量</b>。</p><div class="op">指标：考后自评预期分与实际独立得分之校准差（calibration bias）、独立表现恶化到行为收缩的时滞、外部反馈（批注/摸底考）穿透阈值的节点</div></div>
-      <div class="concept"><div class="t">失望吸收与缓冲性退出<small>disappointment absorption &amp; buffered exit</small></div><p>对已满足失效判据者，通过下调预期、缩小用途、自我归因（「是我提示词没写好」）消化失望，在推力（失望/损耗感知）与系泊约束（流程嵌入、能力依赖、沉没投入）角力下形成「减而不停」过渡态。</p><div class="op">前提约束：须先排除「收益仍正只是嫌幻觉烦的高容忍者」与「考研/课程结束的 HZ32 式任务波动者」，不可直接拿 20/24 想过弃用当净损耗证据</div></div>
-      <div class="concept" style="background:var(--cinnabar-soft);border-color:#e6c7c0"><div class="t">全书核心主张（修订版）</div><p>人智协同学习的失效是一种<b>条件性而非纯偶然的使用中失效机制</b>：在缺乏外部护栏与强制核验约束的自发性学习环境中，代理权失衡与核心环节卸载具有自我强化倾向，演化具有惯性而非绝对不可逆，故存在可设计性预防与修复支点。预防（护栏）与修复（代理权回授+核心练习）必须分开。</p></div>
+      <div class="concept"><div class="t">代理权让渡<small>delegation of agency</small></div><p>目标设定、判断裁量或决策权沿任务链条逐级交由智能体代为执行，非一次性开关，而是连续体。</p><div class="op">指标：提示词指令权重变化、是否采纳未核验结论、关键决策点是否交由 AI 定夺</div></div>
+      <div class="concept"><div class="t">认知卸载<small>cognitive offloading</small></div><p>把记忆、检索、推演、组织等认知加工转移给智能体；适度有适应性，过度则削弱元认知监控。</p><div class="op">指标：不检索即采信、跳过草稿直接成文、放弃自我校验的比例与主观理由</div></div>
+      <div class="concept"><div class="t">协同断裂<small>collaborative rupture</small></div><p>核心理论对象：协作仍在继续、但单位投入净收益已由正转负的临界状态，区别于「停用」与「故障」。</p><div class="op">指标：收益感知下降与损耗感知上升的交叉点、负协同任务表现、合作感瓦解</div></div>
+      <div class="concept"><div class="t">不对称阈值<small>asymmetric threshold</small></div><p>收益衰减与损耗累积不同步；损耗越过阈值而收益回落尚未被充分察觉时协同即断裂，解释「明知不好却仍在用」。</p><div class="op">指标：减量行为出现时收益—损耗自评差值、失望累积到行为收缩的滞后时长</div></div>
+      <div class="concept"><div class="t">缓冲性退出与失望吸收<small>buffered exit &amp; disappointment absorption</small></div><p>反复体验幻觉、错答、空洞反馈后不直接终止，而是先吸收失望、逐步收缩介入范围，形成「减而不停」的过渡态。</p><div class="op">指标：使用频次/深度/场景收缩轨迹、停用意向反复出现但未执行的次数</div></div>
+      <div class="concept" style="background:var(--cinnabar-soft);border-color:#e6c7c0"><div class="t">全书核心主张</div><p>失效不是使用技术的意外，而是代理权、认知负荷与协同收益失衡的系统性后果；它遵循可识别机理与临界规律，因而可被设计、预警与修复。教育者的任务应从「教会协同」扩展到「识别失效、保留认知主权、体面退出」。</p></div>
     </div>
 
-    <h3 class="sub-h">四、三层机制模型、边界条件与四个理论根基</h3>
+    <h3 class="sub-h">三、三层机制模型与三个理论支点</h3>
     <div class="card">
-      <p><b>条件性机制链：</b>外部护栏强度 / 独立核验制度 / 先前知识存量（前置边界变量）调节 → 代理权让渡（决策层交出判断权）→ 核心环节认知卸载（加工层交出核心加工）→「卸载越多→卡壳感消失→监控钝化→继续卸载」正反馈（加工层）→ 协同断裂与客观/主观感知错位（系统层）。</p>
-      <p style="margin-top:8px"><b>三类制动点与预防/修复之分：</b>任务前独立初判制动决策层、核心环节禁外包制动加工层、阶段性独立测验/现场答辩制动感知层。Bastani 已证明预置护栏对<b>预防</b>有效；但对已滑入委托性判断惯性的学习者，单纯增加协同频次、通用提示词技巧或输出解释（Buçinca 已证解释难减过度依赖）难以完成<b>修复</b>，必须触及代理权回授与不可外包核心练习重建。</p>
-      <div class="grid g4" style="margin-top:14px">
-        <div class="concept"><div class="t">根基一 · 目标设定权</div><p>Licklider（1960）人机共生、Jarrahi（2018）、Dellermann 等（2019）混合智能：协同理论始终把目标设定与评价标准制定保留给人（对应新第一章第一节）。</p></div>
-        <div class="concept"><div class="t">根基二 · 延展心灵把关</div><p>Clark &amp; Chalmers（1998）可靠耦合条件：Otto 笔记本的写入把关 vs 生成式 AI 过程不可穿透的实时黑箱，解释为何延展滑向替代（对应新第一章第二节）。</p></div>
-        <div class="concept"><div class="t">根基三 · 必要的困难</div><p>Sweller 认知负荷理论：外围负荷卸载有益，核心图式建构负荷不可卸载——为 P2「外围 vs 核心」提供认知科学推论（对应新第一章第三节）。</p></div>
-        <div class="concept"><div class="t">根基四 · 自动化误用谱系</div><p>Parasuraman &amp; Riley（1997）misuse/disuse 区分与 Buçinca 认知迫力：把「使用中失效」锚定在误用而非弃用上（对应新第一章第四节）。</p></div>
+      <p><b>机制链：</b>代理权让渡（决策层，交出决定权）→ 认知卸载（加工层，交出加工权）→ 协同断裂（系统层，交出协作有效性）。反直觉的教育结论是：<b>协同的失效不能靠「加强协同」来修复</b>，增加提示词培训、使用频次与协同支架只会加速让渡与卸载；修复方向是重建边界与保留退出能力（代理权回授、认知支架重建、阈值管理）。</p>
+      <div class="grid g3" style="margin-top:14px">
+        <div class="concept"><div class="t">支点一 · 有界主体互补与绩效悖论</div><p>Wang 等（2026）指出人与 AI 互补有赖能力边界的主动管理；判断/决策类任务引入 AI 反而出现负协同（performance paradox）。解释断裂为何集中爆发于判断类任务。</p></div>
+        <div class="concept"><div class="t">支点二 · 认知卸载与去技能化</div><p>Risko 与 Gilbert（2016）的经典梳理：外包加工是适应性策略，但学习情境中被卸载的恰是「应被训练的能力」，形成「能力—监控双弱化」正反馈。</p></div>
+        <div class="concept"><div class="t">支点三 · 采纳后行为与期望确认</div><p>Bhattacherjee（2001）ECM 假定「使用—收益」稳定，难以容纳「收益已转损耗、行为仍延续」；推拉—留驻把退出当作一次性迁移。「缓冲性退出」正是对这一空白的回应。</p></div>
       </div>
     </div>
 
-    <h3 class="sub-h">五、申报资格、红线与重排后的补证计划</h3>
+    <h3 class="sub-h">四、申报资格、红线与必须补充的数据</h3>
     <div class="card" style="margin-bottom:14px">
-      <p><b>硬门槛：</b>成果须完成 <b>80% 以上、原则上独著</b>，与已出版专著重复率 &gt;10% 不得申报，在研国家级项目未结项不得申报；按 2026 年公告集中受理 7/25–30，2027 以当年公告为准（预计 2027 年 7 月中下旬）。<b>数据口径红线：</b>① COMP26 与 HZ32、W26 <b>无共同 ID，绝不可合并人数</b>报总数；HZ32 减量写「5 人中多数因任务周期回落」；COMP26「24 人中 20 人想过弃用」只证心理摩擦，不证 20 人已净损耗。② 微博 13,664 唯一 mid 不作时间趋势推断；B 站合并去重口径分开陈述；不据自选样本推断全国总体失效率。③ 组合 D 与在投《去痕与求真之间》不整段并入本书，严防与已出版专著重复率超 10%。</p>
+      <p><b>硬门槛：</b>成果须完成 <b>80% 以上、原则上独著</b>，与已出版专著重复率 &gt;10% 不得申报，在研国家级项目未结项不得申报；按 2026 年公告集中受理 7/25–30，2027 以当年公告为准。<b>两条不能碰的红线：</b>① COMP26 与 HZ32、W26 <b>无共同 ID，绝不可合并人数</b>报总数；② 组合 D 与《去痕与求真之间》属另一主线，应作为并行论文，不整段并入本书以免冲淡「失效机制」主线并推高自我重复风险。</p>
     </div>
-    <div class="card" style="margin-bottom:14px">
+    <div class="card">
       <table>
-        <thead><tr><th>优先级</th><th>补证任务</th><th>具体配额与要求</th><th>服务的新章节</th><th>相对旧方案的变化</th></tr></thead>
+        <thead><tr><th>优先级</th><th>补证项</th><th>具体方案</th><th>对应章节</th><th>时间</th></tr></thead>
         <tbody>
-          <tr><td><span class="pill p0">P0 最高</span></td><td><b>20—24 人双测行为验证子样本</b></td><td><b>A 组</b>（持续高频+想过弃用）8 人；<b>B 组</b>（持续高频+从不想弃用）4—6 人【旧方案缺失的关键对照】；<b>C 组</b>（真减量/真停用）8—10 人。A 阶段自由用 AI 做题（存对话日志），B 阶段间隔后撤 AI 做同构平行题 + 10 分钟口头追问 + 盲评，并测考后预期分与实际分差</td><td>第四章（核心）、第五、六、七章</td><td><b>合并升级</b>了旧「只补 10—12 名真停用者」；新增 B 组专门检验 P3「无察觉损耗」。这是「失效构念生死验证」，排最前</td></tr>
-          <tr><td><span class="pill p1">P1 高</span></td><td><b>自然恢复 / 成功减依个案深访</b></td><td>4—6 名「曾深度依赖、后成功恢复独立作业能力」者（可与 C 组招募合并筛查），追踪转折点、耗时与反复</td><td>第八章</td><td><b>替代旧方案寄望的未来准实验 / DBR</b>，使第 8 章有一手可逆性证据</td></tr>
-          <tr><td><span class="pill p1">P1 高</span></td><td><b>编码信度与出版授权</b></td><td>COMP26 等进入书稿的书面使用授权；关键编码双人独立编码 Cohen's Kappa ≥ 0.75；知情同意、伦理与脱敏规范</td><td>第三章及全书</td><td>保留不变，是评审硬门槛</td></tr>
-          <tr><td><span class="pill done">已取消硬要求</span></td><td><b><s>n≥300 大样本问卷撑类型分布</s></b></td><td>新第 7 章改用跨个案质性矩阵，只报告个案构成，不报告统计比例分布</td><td>新第七章</td><td><b>彻底取消</b>，节省数月量表与收数工作，避免方法立场打架</td></tr>
-          <tr><td><span class="pill p2">加分项</span></td><td>教学微试点 / 专家论证 / 教师访谈</td><td>微试点不强求；第 9 章可补 4—6 名一线教师访谈佐证制度可行性（非 15—20 人硬门槛）</td><td>第八、九章</td><td>消除「不补准实验第 8 章就写不成」的悬空风险</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="card" style="margin-bottom:14px">
-      <div style="font-family:var(--serif);font-weight:800;color:var(--indigo);margin-bottom:8px">倒排工期（锚定 2027 年 7 月申报窗口）</div>
-      <table style="font-size:13.5px">
-        <thead><tr><th>时间段</th><th>核心任务</th><th>里程碑</th></tr></thead>
-        <tbody>
-          <tr><td><b>2027 年 1 月上旬</b></td><td>P0 双测工具包开发（同构平行题两套、难度等值、盲评量规、编码手册 v1）+ COMP26 授权确认</td><td>双测操作包 + 编码手册 v1</td></tr>
-          <tr><td><b>2027 年 1 月中下旬—2 月（寒假）</b></td><td>集中完成 20—24 人双测子样本 + 4—6 名自然恢复个案采集转录；双人编码试点</td><td>核心补证入库，「净损耗存在性」过关</td></tr>
-          <tr><td><b>2027 年 3 月</b></td><td>优先写最硬的第 4、6 章 + 理论章第 1、2 章（若双测结果需调类型立刻调整）</td><td>第 1、2、4、6 章初稿（约 11 万纯汉字）</td></tr>
-          <tr><td><b>2027 年 4 月</b></td><td>完成第 5、7、3 章初稿，把可复用旧稿素材按新口径改写融入</td><td>实证主体成型（累计约 18—19 万纯汉字）</td></tr>
-          <tr><td><b>2027 年 5 月</b></td><td>完成第 8、9 章与结语，统一全书概念、术语、图表与文献编号</td><td>全书完整初稿（约 25.04 万纯汉字 / 30 万版面字）</td></tr>
-          <tr><td><b>2027 年 6 月</b></td><td>统稿去重（重点导论 vs 第 1—2 章）、查重（与已出版/在投成果重复率 &lt;10%）、2—3 位同行预审，月底备匿名鉴定稿</td><td>定稿书稿（远超 80% 完成线）</td></tr>
-          <tr><td><b>2027 年 7 月</b></td><td>跟踪全国哲社办/教科规划办正式公告，单位审核与系统填报，窗口内提交</td><td>正式提交申报材料</td></tr>
+          <tr><td><span class="pill p0">P0 必补</span></td><td><b>真停用者对照深访</b></td><td>补 10—12 名真正停用/彻底退出者半结构化深访，与 COMP26「想弃用却仍在用」对照，检验「三重约束」中哪一约束解除促成彻底停用。<b>全书最致命的方法论短板</b></td><td>第六章（兼四、七章）</td><td>6—10 周</td></tr>
+          <tr><td><span class="pill p0">P0 必补</span></td><td><b>授权与编码信度</b></td><td>取得 COMP26 用于专著/论文的授权；双人独立编码，Cohen's Kappa ≥ 0.75；补伦理审查与脱敏说明</td><td>第三章（合规底座）</td><td>2—4 周</td></tr>
+          <tr><td><span class="pill p1">P1 强补</span></td><td><b>认知卸载客观测量</b></td><td>30—50 人小样本：任务前后测 + 交互日志（提示词轮次、核验行为、采信未校验结论比例）+ 认知负荷量表（NASA-TLX 或 Paas）</td><td>第五章（兼四、八章）</td><td>8—12 周</td></tr>
+          <tr><td><span class="pill p1">P1 强补</span></td><td><b>跨任务 / 跨群体对照</b></td><td>按「判断/创作/检索」× 本科生/研究生，补 60—100 份情境访谈或 n≥300 问卷，支撑失效类型矩阵</td><td>第七章</td><td>8—12 周</td></tr>
+          <tr><td><span class="pill p1">P1 强补</span></td><td><b>修复机制干预验证</b></td><td>一轮设计型研究（DBR）或准实验：设「代理权回授 + 阈值预警」干预组与对照组，补齐「失效→修复」闭环</td><td>第八章</td><td>一学期</td></tr>
+          <tr><td><span class="pill p2">P2 增益</span></td><td><b>教师 / 管理者与规范文本</b></td><td>15—20 名教师/教学管理者访谈 + 高校 AI 使用规范/检测政策文本库</td><td>第九章</td><td>4—8 周</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3 class="sub-h">六、逐章目标配额与现有底稿可复用度</h3>
+    <h3 class="sub-h">五、逐章数据充分度诊断</h3>
     <div class="chart-box">
       <div id="chartGap" class="chart"></div>
-      <p style="font-size:12.5px;color:var(--muted);margin-top:8px">图：统一按<b>纯汉字万字</b>口径。左柱为新目录目标配额（导论按实测 2.54 万锁定，其余按方案配平，合计 25.04 万纯汉字 ≈ 30.27 万版面字；按 1.209 比值折算）。右柱「现有底稿可复用估算」为<b>保守估算值而非实测成稿承诺</b>：旧版第一、二、六章虽有完整旧稿，但因去导论重复、命题重组与无条件口吻清理，预计只有约 0.7—0.9 万/章可直接改写复用；第四、五、八章等旧骨架可复用部分更低。合计可复用约 8.14 万纯汉字，其余约 16.9 万纯汉字缺口须靠寒假 P0 补证与 3—5 月实证写作完成。按出版版面口径，申报 80% 资格线（约 24 万版面字）对应约 19.9 万纯汉字。</p>
+      <p style="font-size:12.5px;color:var(--muted);margin-top:8px">图：各章「成书目标字数」与「存量可扎实支撑字数」对比（单位：万字）。存量可撑约 18—20 万字，达申报线（≥24 万字）须补齐 P0/P1 硬数据。 gap 即需补证或扩写的部分。</p>
     </div>
 
-    <h3 class="sub-h">七、可析出的 CSSCI / SSCI 论文矩阵（按新章节分工同步）</h3>
+    <h3 class="sub-h">六、可析出的 CSSCI / SSCI 论文矩阵</h3>
     <div class="grid g2">
       <div class="card">
         <div style="font-family:var(--serif);font-weight:800;color:var(--indigo);margin-bottom:10px">CSSCI · 6 篇</div>
         <table style="font-size:13.5px">
-          <thead><tr><th>编号</th><th>拟题</th><th>目标刊</th><th>来源章 / 成稿条件</th></tr></thead>
+          <thead><tr><th>编号</th><th>拟题</th><th>目标刊</th><th>成稿条件</th></tr></thead>
           <tbody>
-            <tr><td>C1</td><td>从增益到失效：人智协同学习的条件性失效与研究议程</td><td>电化教育研究 / 开放教育研究</td><td>导论 + 第 1—2 章；修订导论已可直接支撑，立即可写</td></tr>
-            <tr><td>C2</td><td>代理权让渡：判断权滑移的对话日志序列证据</td><td>中国电化教育 / 中国远程教育</td><td>新第五章（P1）；需补 P0 对话日志编码</td></tr>
-            <tr><td>C3</td><td>失望吸收与缓冲性退出：采纳后行为新类型</td><td>组合 A 既定目标刊</td><td>新第七章（P5）；需交叉甄别 COMP26 三类人群 + C 组停用者</td></tr>
-            <tr><td>C4</td><td>绩效—习得背离：认知卸载双测证据与元认知校准偏差</td><td>电化教育研究 / 开放教育研究</td><td>新第四、六章（P3）；<b>有客观双测与预期—实际分差</b>，实证硬度升级</td></tr>
-            <tr><td>C5</td><td>人智协同学习失效的四格理想类型与边界条件</td><td>现代教育技术 / 现代远距离教育</td><td>新第七章；跨个案矩阵即可，<b>不再等 n≥300 问卷</b></td></tr>
-            <tr><td>C6</td><td>断裂之后何以可逆：自然恢复个案与面向可核验的预防设计</td><td>中国远程教育 / 学位与研究生教育</td><td>新第八、九章；补 4—6 名自然恢复个案即可成稿，<b>不等准实验</b></td></tr>
+            <tr><td>C1</td><td>从增益到失效：人智协同学习的负向机制研究议程</td><td>电化教育研究 / 开放教育研究</td><td>立即可写</td></tr>
+            <tr><td>C2</td><td>代理权让渡：判断权的逐级滑移与阈值</td><td>中国电化教育 / 中国远程教育</td><td>需补编码</td></tr>
+            <tr><td>C3</td><td>失望吸收与缓冲性退出：采纳后行为新类型</td><td>组合 A 既定目标刊</td><td>需补真停用者</td></tr>
+            <tr><td>C4</td><td>认知卸载的隐性累积：去技能化与元认知失效</td><td>电化教育研究 / 现代远距离教育</td><td>需补客观测量</td></tr>
+            <tr><td>C5</td><td>人智协同学习失效的类型学</td><td>开放教育研究 / 现代教育技术</td><td>需补样本</td></tr>
+            <tr><td>C6</td><td>面向「可退出的人智协同」的修复机制与教育回应</td><td>中国远程教育 / 学位与研究生教育</td><td>需补干预</td></tr>
           </tbody>
         </table>
       </div>
@@ -309,94 +289,116 @@ tr:last-child td{border-bottom:none}
         <table style="font-size:13.5px">
           <thead><tr><th>编号</th><th>拟题（英文）</th><th>差异化定位</th></tr></thead>
           <tbody>
-            <tr><td>S1</td><td>Buffered exit and asymmetric thresholds: Rethinking post-adoption behavior in human–AI collaborative learning</td><td>对话国际 ECM/EDT 文献；与 C3 严格做中英样本、理论侧重与表述分工</td></tr>
-            <tr><td>S2</td><td>Delegation of agency and cognitive offloading: Unpacking performance–learning decoupling via dual-task assessment</td><td>主打 A/B 双测客观背离 + 对话日志卸载序列 + 校准差指标，直接对话 Bastani 与 Fan</td></tr>
-            <tr><td>S3</td><td>When collaboration ruptures: Ideal types and natural recovery pathways in human–AI learning failure</td><td>以含非失效对照的四格理想类型 + 自然恢复过程追踪支撑机制可逆性（质性/混合方法定位，不虚报 RCT）</td></tr>
+            <tr><td>S1</td><td>Buffered exit and asymmetric thresholds: Rethinking post-adoption behavior in human–AI collaborative learning</td><td>对话国际 ECM/EDT 文献，主打理论模型与量化/混合验证；与 C3 须做中英分工</td></tr>
+            <tr><td>S2</td><td>Delegation of agency and cognitive offloading: Unpacking the performance paradox in human–AI collaborative learning</td><td>直接对话 performance paradox、deskilling、bounded complementary agency 英文前沿</td></tr>
+            <tr><td>S3</td><td>When collaboration ruptures: A typology and repair mechanism of human–AI learning failure</td><td>类型学 + 干预验证，填补国际「协同失效修复」实证空白</td></tr>
           </tbody>
         </table>
-        <p style="font-size:12.5px;color:var(--muted);margin-top:10px">自我重复红线：严防 C3 与 S1 平行重复；严防与在投《去痕与求真之间》及组合 D 的构念和文本撞车。</p>
+        <p style="font-size:12.5px;color:var(--muted);margin-top:10px">须严防 C3 与 S1 自我重复，以及与在投《去痕与求真之间》的构念撞车。</p>
       </div>
     </div>
   </section>
 
   <!-- 02 内容目录 -->
   <section id="toc">
-    <div class="sec-head"><span class="sec-num">02</span><h2>内容目录（修订后新目录）</h2><span class="hint">导论 + 9 章 + 结语 · 合计 25.04 万纯汉字 ≈ 30.27 万版面字 · 点击展开三级节目录</span></div>
-    <p style="font-size:14.5px;color:var(--sub);margin-bottom:12px">本目录为 2026 年 12 月 30 日按《核心命题审查报告》结论修订后的正式执行版，已与下方第 03 节导论末尾「本书的结构安排与逻辑主线」逐字对齐。字数一律按<b>纯汉字</b>配平，版面字数按实测比值 1.209 折算供出版社体量参考，各章允许 ±10% 弹性调整。</p>
-    <div class="intro-tip" style="margin-bottom:14px"><b>关于下方链接的旧章节页，请务必看清标注：</b>原已写成的第一章、第二章、第六章「完整理论正文」是<b>旧目录下的底稿</b>。新目录中：旧第一章的概念界定已并入导论；旧第六章（协同断裂/失望吸收/缓冲性退出）的内容已被拆分到新第六章（监控与不对称阈值）和新第七章（去留与理想类型）；旧第四章主题上移至新第五章；新第四章（事实锚点）是全新实证章。为保留您的写作素材，这些旧页面全部保留不删，并已在页首加上「旧版底稿与新目录映射」提示框，<b>请勿把旧页当作新目录对应章的定稿直接提交</b>。</div>
+    <div class="sec-head"><span class="sec-num">02</span><h2>内容目录</h2><span class="hint">导论 + 9 章 + 结语 · 点击展开各章论点、结构并进入独立全文页</span></div>
+    <p style="font-size:14.5px;color:var(--sub);margin-bottom:14px">成书 30.0 万字。首批「理论建构先行」：<span class="pill done">完整正文</span> 导论、第一、二、六章已写成不依赖一手数据的理论正文；其余六章为 <span class="pill skel">骨架 + 数据占位</span>，凡需填入真实编码与访谈引文处一律标 <b>【待补】</b>，不代笔数据。欲在页内逐章阅读具体正文，见下方 <a href="#fullcards" style="color:var(--cinnabar);text-decoration:underline;font-weight:700">03 章节全文卡片 ↓</a>。</p>
+
     <details class="chap" open>
-      <summary><span class="cn">导论</span><span class="ct">从增益叙事到失效机制：人智协同学习的问题域与研究进路</span><span class="cw">纯汉字 2.54 万 · 版面约 3.07 万</span><span class="pill done">已完成修订定稿</span></summary>
-      <div class="body"><p><span class="k">核心论点与版本状态：</span>五大部分（研究缘起、概念界定与两级判据、文献述评、条件性模型与 P1—P6、研究设计与新结构）已全部完稿并上传资料库，后续仅需随全书实证微调个别前瞻表述。 核心主张已按核心命题审查结论收紧为「条件性而非全称的使用中失效机制」，含强判据（绝对损耗）与弱判据（脱钩性停滞）两级判据、P1—P6 及经验证伪条件与三条竞争性解释。</p><p><span class="k">结构：</span>一、研究缘起与问题提出；二、核心概念界定与辨析；三、国内外研究现状述评；四、理论视角、分析框架与研究命题；五、研究设计、资料来源与全书结构；附 45 篇参考文献与逐篇主要内容整理。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-intro.html" style="text-decoration:underline;font-weight:700">单独打开导论修订版全文页</a></p></div>
-      <div class="body" style="padding-top:0;border-top:none"><p style="margin-top:0;color:var(--sub);font-size:13px">资料库同步在线版：<a href="https://www.workbuddy.cn/space/d/BoyahYfcXtdLQUALxOHO7g" target="_blank" rel="noopener" style="text-decoration:underline">导论修订版（资料库）</a> ｜ 完整目录方案：<a href="https://www.workbuddy.cn/space/d/obz6hnRMaRNbQ1WRf9qsxK" target="_blank" rel="noopener" style="text-decoration:underline">新 30 万字目录修订方案（资料库）</a></p></div>
+      <summary><span class="cn">导论</span><span class="ct">问题提出：为什么研究「协同的失效」</span><span class="cw">2.0 万字</span><span class="pill done">完整正文</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>把「1+1&lt;2」的协同质变确立为独立研究对象，回答协同为何失灵、在哪断裂、如何修复；定位「从增益范式到失效范式」的研究缺口，界定五个核心概念与全书主张。</p><p><span class="k">结构：</span>一、研究缘起与问题提出；二、核心概念界定与辨析；三、国内外研究现状述评；四、理论视角、分析框架与研究命题；五、研究设计、资料来源与全书结构；附 45 篇参考文献与逐篇主要内容整理。</p><p style="color:var(--cinnabar)"><b>→ 导论修订版全文见下方第 03 节，或</b> <a href="nsfc-intro.html" style="text-decoration:underline;font-weight:700">单独打开导论修订版页</a>。</p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第一章</span><span class="ct">协同学习收益的理论根基：从人机共生、认知卸载到自动化误用</span><span class="cw">2.20 万纯汉字 / 约 2.66 万版面</span><span class="pill part">旧理论稿待改写重排</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>回答"协同为什么本来该有效、它的理论成立需要哪些隐含前提"——把失效定位在这些前提的松动上，而不是另起炉灶推翻协同理论。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　人机共生与混合智能中的"目标设定权"传统</b>：精读 Licklider 1960、Jarrahi 2018、Dellermann 等 2019，指出西方协同理论始终把目标设定、评价标准制定与不确定性判断保留给人类一方；这是"人定目标"的规范原点。</li><li><b>第二节　延展心灵与可靠耦合的边界</b>：深入 Clark &amp; Chalmers 的 Otto/Inga 思想实验，区分"笔记本的记忆写入把关"与"生成式 AI 的实时黑箱生成"，论证"过程不可穿透但结果高度流畅"为何使延展心灵滑向外部替代。</li><li><b>第三节　认知负荷、图式建构与"必要的困难"</b>：以 Sweller 内在/外在认知负荷区分为基础，论证为何核心推演负荷不可卸载、外围负荷卸载有益；把 P2 的"外围 vs 核心"二分从经验观察升级为认知科学定理式推论。</li><li><b>第四节　从自动化误用到智能体过度依赖</b>：梳理 Parasuraman &amp; Riley 的 misuse/disuse/abuse、自动化自满（complacency）与 Buçinca 等认知迫力研究，建立从"机械自动化监控失职"到"生成式 AI 内容共创依赖"的谱系连续性与差异。</li></ul><p><span class="k">数据需求：</span>纯理论章，不依赖一手数据。</p><p><span class="k">本章理论产出：</span>一张"协同增益四前提（目标自主、耦合可靠、核心练习在场、监控校准）与对应失效起点"的理论映射图。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch1.html" style="text-decoration:underline;font-weight:700">查看旧版《概念界定与理论谱系》底稿（部分素材可迁移，非新章定稿）</a></p></div>
+      <summary><span class="cn">第一章</span><span class="ct">概念界定与理论谱系：从增益范式到失效范式</span><span class="cw">3.0 万字</span><span class="pill done">完整正文</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>正名「人机协同」与「人智协同」——只有当智能体具备相当自主性且过程不可穿透，代理权让渡、认知卸载与协同断裂才成为系统性问题；论证开辟「失效范式」的三条理由，建立三个理论支点与五概念操作化表。</p><p><span class="k">结构：</span>一、不是同义词；二、从增益范式到失效范式；三、三个理论支点；四、本书对概念的界定与操作化。</p></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch1.html" style="text-decoration:underline;font-weight:700">打开「第一章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第二章</span><span class="ct">条件性失效的机制模型：代理权—认知卸载—收益反转的跨层传导</span><span class="cw">2.20 万纯汉字 / 约 2.66 万版面</span><span class="pill part">旧理论稿待升级瘦身</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>把导论的机制框架做成<b>边界清晰、可观察、可证伪</b>的形式化中层理论，明确它"管到哪里、不管什么"。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　边界条件作为模型前置变量</b>：正式把"外部护栏强度""任务制度中的独立核验要求""学习者先前知识存量"列为前置调节变量，画出带外生输入的模型框图（解释为何 Bastani 的 GPT Tutor 没有滑入失效）。</li><li><b>第二节　客观学习发展函数与主观感知函数的双层分离</b>：严格区分客观发展轨迹（以撤 AI 独立测验/迁移测量）与主观收益—损耗感知（G 与 L），推导两条曲线的时间差如何生成"客观已亏、主观仍赚"的错位。</li><li><b>第三节　正反馈回路与三类负反馈制动点</b>：推导"卸载→卡壳感消失→监控钝化→继续卸载"的回路；识别三个制动点（任务前独立初判制动决策层、核心环节禁外包制动加工层、阶段性独立测验/答辩制动系统感知层）。</li><li><b>第四节　从 P1—P6 到可观察经验蕴含（OIs）</b>：为每个命题列出 2—3 条可观察指标（例如 P1 的可观察蕴含：学习者最初 3 条提示词是请求"提纲/论点判断"还是仅请求"事实/格式"——直接从对话日志编码，不靠事后回忆）。</li></ul><p><span class="k">数据需求：</span>纯理论建模章，以文献形式化为主，少量引用后续实证个案预告。</p><p><span class="k">本章理论产出：</span>新版"含边界条件与制动点的三层动态机制图" + "命题—可观察蕴含—所需证据类型对照表"。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch2.html" style="text-decoration:underline;font-weight:700">查看旧版《三层机制模型》底稿（需补边界条件与双函数分离后改写）</a></p></div>
+      <summary><span class="cn">第二章</span><span class="ct">分析框架：代理权—认知卸载—协同断裂三层机制模型</span><span class="cw">3.5 万字</span><span class="pill done">完整正文</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>三层对应三种「交出」（决定权／加工权／协作有效性），组织为可检验因果链；提出「不对称阈值」与「从净收益转负到行为收缩之间存在滞后」的经验命题；推出「失效不能靠加强协同修复」的教育含义。</p><p><span class="k">结构：</span>一、框架建构的逻辑；二、第一层代理权让渡；三、第二层认知卸载与元认知失效；四、第三层协同断裂与不对称阈值；五、模型的教育含义；六、框架与研究问题的对应。</p></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch2.html" style="text-decoration:underline;font-weight:700">打开「第二章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第三章</span><span class="ct">研究设计与证据策略：从自陈叙事走向行为—表现互证</span><span class="cw">1.80 万纯汉字 / 约 2.18 万版面</span><span class="pill skel">旧骨架参考 · 补双测协议</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>把方法底座写扎实、写透明，让评审相信后面第四到七章的证据不是"用访谈编造理论"。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　机制研究定位与两级失效判据操作手册</b>：给出强判据（绝对损耗）与弱判据（脱钩性停滞）的纳入/排除阈值；定义"持续性反向偏离"的周期标准；列出元认知监控与主体性的辅助观测点。</li><li><b>第二节　撤 AI 双测任务协议与评分盲法</b>：规定 A 阶段（自由使用惯用 AI 解专业新题，留存完整对话日志与屏幕/文本版本记录）与 B 阶段（间隔固定时间后撤 AI 做同构平行题 + 10 分钟现场口头追问）的操作流程；采用前测基线控制先前水平，评分者对分组盲评。</li><li><b>第三节　多源样本结构、配额与交叉甄别抽样框</b>：交代四组样本（持续高频+有弃用意念、持续高频+无弃用意念、真减量/真停用、自然恢复个案）的招募配额；明确 COMP26、HZ32、W26 无共同 ID、独立计口径、不合并人数的红线。</li><li><b>第四节　既有语料资产、编码信度、伦理与授权边界</b>：交代网络语料清洗规则（剔除 Paperdog 163 篇软广与 5 个零互动账号 164 帖，微博 13,664 唯一 mid 不做时间趋势，B 站合并去重口径等真实数字按核验后填列）；双人编码 Cohen's Kappa 流程；知情同意与出版授权、脱敏规范。</li></ul><p><span class="k">数据需求：</span>现有数据台账整理 + 补证样本的编码手册预测试。</p><p><span class="k">本章理论产出：</span>全书方法透明底座 + 样本流向图（从初始招募到各分析子样本的筛选流程）。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch3.html" style="text-decoration:underline;font-weight:700">查看旧版《研究设计》骨架（仅作参考，缺两级判据手册与双测协议）</a></p></div>
+      <summary><span class="cn">第三章</span><span class="ct">研究设计与证据来源</span><span class="cw">3.0 万字</span><span class="pill part">基本够 · 缺授权信度</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>以多源三角互证支撑机制模型的可复核性。</p><p><span class="k">结构：</span>3.1 研究问题与总体设计；3.2 质性访谈样本（COMP26、HZ32、W26 是否纳入）；3.3 六套爬虫语料；3.4 编码方案与信度检验；3.5 伦理、脱敏与授权；3.6 效度威胁与反例处理。</p><div class="ph"><b>【待补】</b>COMP26 授权、双人独立编码 Cohen's Kappa、伦理审查与脱敏说明。<b>硬约束：</b>COMP26 与 HZ32、W26 无共同 ID，不可合并人数，统计口径须分样本陈述。</div></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch3.html" style="text-decoration:underline;font-weight:700">打开「第三章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第四章</span><span class="ct">失效的事实锚点：绩效—习得背离、绝对损耗与脱钩性停滞</span><span class="cw">2.60 万纯汉字 / 约 3.14 万版面</span><span class="pill p0">新设基石章 · 待 P0 双测</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>正面证明"命题乙"——持续使用中的失效状态确实存在于中国学习者身上，并以两类"伪失效"对照反证本构念的精确性。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　A 阶段的繁荣：有 AI 辅助下的产出绩效增益</b>：展示双测样本在 A 阶段的作品评分、完成时长与自我满意度，复现"绩效提升"基线事实。</li><li><b>第二节　B 阶段的分化（上）：强判据绝对损耗型个案群</b>：呈现撤去 AI 后独立测验/迁移表现显著低于自身基线或低于合理训练基准的个案（绝对倒退长什么样、发生在哪些任务与人群中），与国内大学生情境对话 Bastani。</li><li><b>第三节　B 阶段的分化（下）：弱判据脱钩性停滞型个案群</b>：呈现产出分高、但撤 AI 后核心论证结构重组能力/迁移停滞、且对话日志显示核心环节外包比例极高的个案群（回答"没退步但也没学到"为什么算损失）。</li><li><b>第四节　两类负面对照组：为什么"不满"与"减量"不等于失效</b>：展示①持续高频使用、对幻觉牢骚满腹或想过弃用、但撤 AI 表现良好且认知结构完整扩张的"高容忍/摩擦容忍者"；②HZ32 式因考研或课程结束而减量的"任务波动者"。</li><li><b>第五节　失效发生的情境分布线索</b>：比较任务性质（知识型写作、逻辑推演、编程、事实检索）与外部核验制度有无下的失效类型差异，为下一章回溯成因划定边界（只报告个案构成，不推断总体比例）。</li></ul><p><span class="k">本章证据配置：</span>新补 <b>20—24 人双测子样本</b>为核心证据 + COMP26 文本周转交叉编码；本章图表包括"A 阶段绩效 vs B 阶段独立表现散点象限图（四象限对应四类人群）"。</p><div class="ph"><b>【为什么必须新设此章】</b>原目录按「先因后果」排到第六章才触及协同断裂；修订后要求先证「失效状态确实存在」（命题乙），再追上游成因。本章须用新补 20—24 人双测子样本的撤 AI 独立表现证据正面锚定失效事实，并展示「高摩擦容忍者」「任务周期回落者」两类伪失效对照。<br><b>旧第四章底稿去向：</b><a href="nsfc-ch4.html" style="text-decoration:underline;font-weight:700">原第四章《代理权让渡》骨架已上移参考至新第五章 →</a></div></div>
+      <summary><span class="cn">第四章</span><span class="ct">代理权让渡：从「人定目标」到「机定目标」的滑移</span><span class="cw">3.2 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>代理权沿「工具性调用→辅助性裁量→委托性判断→让渡性决策」阶梯逐级滑移，短期增益掩盖长期代价。</p><p><span class="k">结构：</span>4.1 概念与层级；4.2 代理权阶梯的建构；4.3 判断/决策任务的负协同证据；4.4 让渡阈值的经验刻画。</p><div class="ph"><b>【待补】</b>COMP26/HZ32 中「从自己做到让 AI 定」的转向序列、典型个案与编码频次；拟补代理权行为日志或提示词分析。</div></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch4.html" style="text-decoration:underline;font-weight:700">打开「第四章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第五章</span><span class="ct">上游成因：代理权让渡与核心环节认知卸载的滑移机制</span><span class="cw">2.60 万纯汉字 / 约 3.14 万版面</span><span class="pill skel">重组 · 原第 4 章内容上移</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>在第四章已确证"谁是真失效者"的基础上，用配对个案比较检验 P1 与 P2——他们是怎么一步步交出判断权与核心加工权的？</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　配对研究设计：失效组与非失效组的可比性控制</b>：从第四章样本中选取先前成绩相近、同一课程/专业背景、使用时长相当的"失效个案 vs 未失效个案"配对（消除"差生本来就用得多"的先验特质干扰）。</li><li><b>第二节　代理权四级阶梯的经验序列</b>：基于真实对话日志而非回溯回忆，检验学习者从"工具性调用→辅助性裁量→委托性判断→让渡性决策"的移动轨迹；识别滑坡最容易发生的"任务节点"（如论文卡壳、临近截稿、数据解释分歧）。</li><li><b>第三节　外围卸载与核心卸载的分离点</b>：检验 P2——日志中检索/润色指令占比与论证/推演/结论生成指令占比的变化；对比第 4 章两类非失效者在外围卸载上同样高但核心环节保留的"防火墙行为"。</li><li><b>第四节　外部核验缺位与任务压力的放大效应</b>：分析外部制度（教师是否要求提交思维过程、是否有闭卷/现场考核）如何调节滑移速度；解释为何"知道风险"在截止压力下失效。</li></ul><p><span class="k">本章证据配置：</span>配对个案的对话日志序列分析 + 深访回溯 + 第四章双测任务中的自然交互记录。</p><p style="font-size:13px;color:var(--muted)">说明：另可参考旧第五章《认知卸载与技能退化》骨架中的外围/核心卸载区分（已删「技能退化」标题预设）：<a href="nsfc-ch5.html" style="text-decoration:underline">打开旧第五章骨架 →</a></p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch4.html" style="text-decoration:underline;font-weight:700">查看原第四章《代理权让渡》骨架（其主题已上移至新第五章）</a></p></div>
+      <summary><span class="cn">第五章</span><span class="ct">认知卸载与技能退化：外包、去技能化与元认知失效</span><span class="cw">3.2 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>卸载对象恰是应被训练的能力，形成「能力—监控双弱化」正反馈。</p><p><span class="k">结构：</span>5.1 认知卸载的适应性面；5.2 学习情境中的去技能化机理；5.3 元认知监控失效；5.4 卸载的隐性累积与制动缺失。</p><div class="ph"><b>【待补】</b>HZ32 中「任务周期回落」与「卸载代价迟滞显现」的区分编码；认知负荷量表、任务前后测、交互日志。<b>本章是现有数据最薄弱、最需补证的一章。</b></div></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch5.html" style="text-decoration:underline;font-weight:700">打开「第五章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第六章</span><span class="ct">监控钝化与感知滞后：元认知正反馈与不对称阈值</span><span class="cw">3.00 万纯汉字 / 约 3.63 万版面</span><span class="pill part">核心创新章 · 原稿重组</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>解释失效最诡异的一环——为什么学习者在独立表现已经停滞或下降时，主观上却觉得"我学得挺好"（P3），且行为迟迟不收（P4）。对话 Bastani 课后问卷无察觉发现与 Fan 的元认知惰性。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　卡壳感的消失与自我修正回路的萎缩</b>：从对话日志编码"追问理由、质疑前提、要求反例、自我修正"的元认知行为频次在配对两组间的衰减差异，实证"能力—监控双弱化"正反馈。</li><li><b>第二节　流畅性错觉与信心校准偏差</b>：将学习者在双测任务中的"考后自评预期得分"与实际独立测验得分对照，直接测量主客观偏差（ calibration bias ），在中国学习者样本中检验 P3 的"高信心与低习得并存"。</li><li><b>第三节　客观发展转负与主观感知 G−L 的时滞测量</b>：绘制典型个案的"双轨时间线"——上轨是独立表现指标的变化，下轨是访谈/日志中提取的主观满意度与收益评价；测出两条曲线交叉背离的时间窗口。</li><li><b>第四节　外生冲击对阈值的穿透</b>：分析什么事件能打破感知钝化——教师一次严厉批注、闭卷摸底考砸、AI 引用文献造假被抓；解释为什么内部自省很难打破阈值，必须依赖外部独立反馈。</li></ul><p><span class="k">本章证据配置：</span>双测任务中的"预期分数 vs 实际独立得分"校准差指标 + 对话日志元认知编码 + 个案纵向时间线访谈。本章数据直观，是最有希望冲击高水平期刊的一章。</p><p style="font-size:13px;color:var(--muted)">相关旧稿素材：<a href="nsfc-ch5.html" style="text-decoration:underline">旧第五章「能力—监控双弱化」骨架</a> 亦可为本章第一节提供素材线索。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch6.html" style="text-decoration:underline;font-weight:700">查看旧版《协同断裂的临界点》理论稿（其中监控/阈值部分可迁移至本章，失望吸收/缓冲性退出移至新第七章）</a></p></div>
+      <summary><span class="cn">第六章</span><span class="ct">协同断裂的临界点：不对称阈值、失望吸收与缓冲性退出（核心创新章）</span><span class="cw">3.2 万字</span><span class="pill done">理论正文 · 实证待补</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>全书理论原创最集中之章，也是组合 A 的主体承载。把「协同断裂」确立为独立于停用与故障的理论对象，以不对称阈值解释发生时点、失望吸收解释滞后、缓冲性退出刻画过渡形态；修正 ECM「确认对称」与推拉—留驻「一次性退出」的隐含假设。</p><p><span class="k">结构：</span>一、为何需单独概念化；二、不对称阈值；三、失望吸收；四、缓冲性退出（三重约束：流程嵌入／能力依赖／沉没投入）；五、三类判据；六、小结：从断裂到修复。</p><div class="ph"><b>【待补】</b>COMP26「26/26 继续使用、24 人中 20 人想过弃用」张力的真实编码统计与脱敏引文；10—12 名真停用者对照；HZ32「任务周期回落」反例判据。<b>务必划清「失效」与「自然回落」边界。</b></div></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch6.html" style="text-decoration:underline;font-weight:700">打开「第六章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第七章</span><span class="ct">从断裂到去留：失望吸收、缓冲性退出与失效的理想类型</span><span class="cw">2.50 万纯汉字 / 约 3.02 万版面</span><span class="pill skel">重构 · 取消 n≥300 问卷</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>回答"既然有不满甚至意识到部分损耗，为什么没有干脆停用？"检验 P5，并用理想类型厘清失效与其他使用状态的边界，正面回应竞争性解释。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　失望吸收的三重心理工艺</b>：基于 COMP26 经甄选的个案深访，分析"下调预期（它本来就不是人）""缩小用途（只让它改语法）""自我归因（是我不会写提示词）"如何把挫败感消化在不退出的框架内。</li><li><b>第二节　系泊约束的三维结构及其与推力的角力</b>：实证检验流程嵌入（作业制度默认用 AI）、能力依赖（离开 AI 就写不出同等篇幅）、沉没投入（调教提示词、积累个人知识库）如何抵消失望推力；对话 Moon 的系泊理论与 ECM。</li><li><b>第三节　四格理想类型矩阵：失效者与非失效者的系统分野</b>：构建四格矩阵—— 【Ⅰ 损耗被困型（典型缓冲性退出）】客观净损耗/停滞明确 + 高系泊约束 + 失望被部分吸收（本书核心对象）； 【Ⅱ 风险潜伏型（高卸载未断裂）】高核心卸载 + 低系泊 + 独立表现尚未显著恶化但监控钝化（早期干预窗口人群）； 【Ⅲ 摩擦容忍型（非失效对照）】对工具缺点不满高、偶发抱怨多，但核心环节自有把关、独立表现稳健（解释 COMP26 中部分想过弃用者）； 【Ⅳ 任务波动型（非失效对照）】使用量随课程/考研周期大幅起落，不伴随独立能力受损（HZ32 主力类型）。</li><li><b>第四节　三大竞争性解释的正式检验与理论边界回收</b>：在本章集中汇总跨个案证据，说明哪些案例支持个体先验特质解释、哪些只能由协同结构机制解释；总结协同失效的必要边界（无护栏自发性 + 核心环节持续替代 + 缺乏独立核验），给出明确的理论适用范围声明。</li></ul><p><span class="k">本章证据配置：</span>COMP26 深度文本重编码（四类人群标签）+ 双测子样本 + HZ32 任务周期对照编码；<b>不需要 n≥300 问卷</b>，图表为"跨个案属性矩阵表"而非统计分布柱状图。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch7.html" style="text-decoration:underline;font-weight:700">查看旧版《失效的类型学》骨架（已改为含非失效对照的四格理想类型）</a></p></div>
+      <summary><span class="cn">第七章</span><span class="ct">失效的类型学：任务、学习者与协同层次的交互效应</span><span class="cw">2.8 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>失效并非单一形态，而是任务类型 × 学习者特质 × 协同层次的交互结果。</p><p><span class="k">结构：</span>7.1 建构依据；7.2 任务维度（判断/创作/检索）；7.3 学习者特质维度；7.4 协同层次维度；7.5 类型矩阵与「何时该退出」的适配规则。</p><div class="ph"><b>【待补】</b>跨任务/跨学科对照样本，或大样本问卷（n≥300）支撑类型矩阵的经验分布。</div></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch7.html" style="text-decoration:underline;font-weight:700">打开「第七章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第八章</span><span class="ct">断裂之后何以可逆：既有失效的自然恢复个案与机制修复设计</span><span class="cw">2.60 万纯汉字 / 约 3.14 万版面</span><span class="pill skel">重构 · 自然恢复替代准实验</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>回答删掉"不可逆"后留下的真问题——断裂能不能修、凭什么修、修什么？对话 P6 修复端，与第 9 章预防端切开。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　预防不等于修复：为什么护栏对已滑移者不够</b>：从理论上论证已发生代理权内化滑移的学习者面对提示词护栏时的规避行为（"换个问法继续要答案"），结合 Buçinca 关于认知迫力体验代价的发现，指出恢复必须触及判断与练习本身。</li><li><b>第二节　自然恢复个案的过程追踪：那些曾经走出来的人</b>：以补充访谈中专意筛选的 4—6 名"曾深度依赖、后成功恢复独立作业能力"的个案为核心材料，重构他们恢复独立工作的转折点、耗时周期与中间反复（一手真实证据，不依赖空想干预方案）。</li><li><b>第三节　可逆性的真实条件与"半不可逆"边界</b>：从恢复个案中归纳什么能恢复（文本表达习惯、信息检索路径）、什么恢复慢（特定领域的推演直觉、面对空白文档的启动能力）——用经验证据为"惯性"与"可逆边界"定量定性，替代原先的"不可逆"口号。</li><li><b>第四节　三层机制修复设计：代理权回授、核心练习重建与系泊松解</b>：在自然恢复经验之上提炼可供教师与学习者采用的设计方案——强制独立初判与盲评对照（代理权回授）、分级断 AI 训练日（核心练习重建）、撤除流程强制与降低低依赖切换成本（系泊松解），并以专家论证或小规模微试点（作为加分项而非硬门槛）佐证其可行性。</li></ul><p><span class="k">本章证据配置：</span>新招恢复个案深访（4—6 人）+ 第 7 章损耗被困者的反事实分析（"如果解除某项约束会怎样"）+ 可选的教学微试点反馈。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch8.html" style="text-decoration:underline;font-weight:700">查看旧版《协同修复的机制设计》骨架（机制设计部分可用，准实验硬要求已取消）</a></p></div>
+      <summary><span class="cn">第八章</span><span class="ct">协同修复的机制设计：代理权回授、支架重建与阈值管理</span><span class="cw">2.8 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>修复方向不是「加强协同」，而是重建边界与保留退出能力。</p><p><span class="k">结构：</span>8.1 修复第一原则；8.2 代理权回授机制（保留最终裁量、强制核验点）；8.3 认知支架重建（不可外包的核心练习）；8.4 阈值管理与断裂预警（可退出的交互原则）。</p><div class="ph"><b>【待补】</b>设计型研究（DBR）或准实验验证数据；若申报前无法完成，本章定位为「机制设计 + 专家论证」，并在结语说明待后续实证检验。</div></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch8.html" style="text-decoration:underline;font-weight:700">打开「第八章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">第九章</span><span class="ct">预防与治理：面向"可核验与可退出"的课程、评价与学校制度</span><span class="cw">2.20 万纯汉字 / 约 2.66 万版面</span><span class="pill skel">聚焦预防与制度治理</span></summary>
-      <div class="body"><p><span class="k">本章任务：</span>把外部护栏的预防功能放到制度层面做原创转化（不与 Bastani 抢"发现护栏有效"之功，而是回答"中国教育制度如何把护栏常态化"）。</p><p><span class="k">三级节目录：</span></p><ul style="margin:6px 0 4px 20px;font-size:13.8px;line-height:1.75"><li><b>第一节　制度预防的逻辑：为什么个人自律不能替代结构设计</b>：基于第 5—7 章关于截止压力与监控成本的发现，论证仅靠学生自律或通用素养口号无法对抗默认无护栏产品，必须改变任务的制度约束条件。</li><li><b>第二节　分层课程任务体系：无 AI、限 AI 与协同任务的配比规程</b>：推进宋小伟等 No-AI / Co-AI / Pro-AI 分层设想，给出不同学段与课程目标下的具体任务配额、工具开放边界（如提供教师预置护栏环境而非开放原版聊天框）与过程留痕规范。</li><li><b>第三节　学习评价的证据重构：独立表现、过程档案与现场答辩</b>：落实第四章—第六章的测评经验，设计"撤 AI 独立测验保底线 + 人机交互日志看过程 + 随机口头追问验真懂"的组合评价；指出"AI 率检测"式治理为何不解决学习损耗（只做概念辨析，不照搬组合 D 或在投论文文本，控制重复率）。</li><li><b>第四节　学校治理中的"可退出条款"与数字福祉</b>：提出学生有权选择低 AI 依赖路径完成学分要求而不被惩罚的制度条款、教师对默认嵌入 AI 工具的审慎义务，以及防止"技术戒断焦虑"商业营销干扰正常教学讨论的对策。</li></ul><p><span class="k">本章证据配置：</span>高校 AI 教学规范公开文本分析 + 第 8 章机制向制度层的逻辑推演；可补 4—6 名一线教师访谈作为制度可行性佐证（非硬门槛）。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch9.html" style="text-decoration:underline;font-weight:700">查看旧版《教育回应》骨架（改写为预防端，注意与组合 D 控重复率）</a></p></div>
+      <summary><span class="cn">第九章</span><span class="ct">教育回应：面向「可退出的人智协同」的课程、评价与治理</span><span class="cw">2.3 万字</span><span class="pill skel">骨架 + 数据占位</span></summary>
+      <div class="body"><p><span class="k">核心论点：</span>把修复机制落到课程、评价与学校治理三个层面。</p><p><span class="k">结构：</span>9.1 课程层面：设计「可控使用/可退出」的学习任务；9.2 评价层面：从使用率转向协同质量与过程证据；9.3 治理层面：学校 AI 使用规范的边界条款。</p><div class="ph"><b>【待补】</b>教师/管理者访谈、高校 AI 使用规范文本；与组合 D 的 AI 率治理话语分析呼应但须改写，避免重复率超 10%。</div></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-ch9.html" style="text-decoration:underline;font-weight:700">打开「第九章」独立全文页</a></p></div>
     </details>
+
     <details class="chap">
-      <summary><span class="cn">结语</span><span class="ct">理论贡献、边界与展望</span><span class="cw">0.80 万纯汉字 / 约 0.97 万版面</span><span class="pill skel">要点 · 待写</span></summary>
-      <div class="body"><p><span class="k">核心论点：</span>三项理论贡献收束：① 为正向人智协同理论补上「条件边界与失效机制」的负向半边；② 为采纳后行为理论提供「非良性持续使用（缓冲性退出）」这一超越持续/停用二分的解释；③ 为自动化误用研究提供生成式 AI 深度介入核心意义建构环节的中国学习情境证据。</p><p><span class="k">边界交代：</span>自选样本不能给出全国大学生失效率；短期双测尚待 6—12 个月纵向追踪复验；修复机制有待更长周期的随机教学干预检验。</p></div>
-      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-conclusion.html" style="text-decoration:underline;font-weight:700">查看旧版结语要点页（按新三项理论贡献重写）</a></p></div>
+      <summary><span class="cn">结语</span><span class="ct">理论贡献、局限与研究展望</span><span class="cw">1.0 万字</span><span class="pill skel">要点</span></summary>
+      <div class="body"><p>提炼「失效—断裂—修复」理论闭环；说明对正向协同理论的补充；交代样本局限与后续纵向/实验研究议程。</p></div>
+    
+      <div class="body" style="padding-top:8px;border-top:none"><p style="margin-top:0;color:var(--cinnabar)"><b>→</b> <a href="nsfc-conclusion.html" style="text-decoration:underline;font-weight:700">打开「结语」独立全文页</a></p></div>
     </details>
   </section>
 
-  <!-- 03 导论修订版 -->
-  <section>
-    <div class="sec-head"><span class="sec-num">03</span><h2>导论 · 从增益叙事到失效机制</h2><span class="hint">资料库最终修订版全文 · 纯汉字 25,368（含标点 30,655 字符）· 五节 + 45 篇参考文献 + 逐篇整理</span></div>
-    <div class="btn-row">
-      <a class="btn" href="nsfc-intro.html">单独打开导论修订版页（便于阅读与打印） →</a>
-      <a class="btn ghost" href="#refs">跳到专题参考文献 ↓</a>
+  <!-- 03 章节全文卡片 -->
+  <section id="fullcards">
+    <div class="sec-head"><span class="sec-num">03</span><h2>章节全文卡片 · 导论与第一至第九章</h2><span class="hint">11 张独立卡片 · 逐章呈现具体正文 · 导论为修订版全文</span></div>
+    <div class="fc-toolbar">
+      <span class="fc-tip">点击任一卡片标题即可展开／收起该章具体正文；每张卡片底部可打开独立全文页便于阅读与打印。</span>
+      <button class="btn" type="button" onclick="fcAll(true)">展开全部</button>
+      <button class="btn ghost" type="button" onclick="fcAll(false)">收起全部</button>
     </div>
-    <div class="intro-note"><b>版本说明（已同步最新修订）：</b>本节为与资料库在线文档完全一致的《人智协同学习的失效机制与修复_导论修订版》最终全文（已含与新目录一致的「五（四）本书的结构安排与逻辑主线」小节，修正了网页旧版仍写「第五章聚焦加工层」的滞后）。正文纯汉字 <b>25,368</b>、含标点非空白字符 <b>30,655</b>，按 GB/T 7714—2015 顺序编码制引注 <b>45 篇</b>文献，正文上标序号与下方折叠的「导论参考文献（45 篇）」及「附录：逐篇主要内容整理（45 篇）」一一对应。资料库同步链接：<a href="https://www.workbuddy.cn/space/d/BoyahYfcXtdLQUALxOHO7g" target="_blank" rel="noopener" style="text-decoration:underline">打开在线文档</a>。</div>
-
+    <details class="fcard" open>
+      <summary><span class="fc-no">导论</span><span class="fc-title">从增益叙事到失效机制：人智协同学习的问题域与研究进路</span><span class="fc-w">约 2.5 万字</span><span class="pill done">完整正文 · 修订版</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+<div class="intro-note"><b>版本说明：</b>本导论采用资料库《人智协同学习的失效机制与修复_导论修订版》全文，替换此前的 0.2 万字可改写底稿。修订版按 GB/T 7714—2015 顺序编码制引注 45 篇文献，正文上标序号与本节末尾「参考文献（45 篇）」及「附录：逐篇主要内容整理」一一对应；全篇为正式学术论述，不再标注【待补】占位。</div>
 <div class="intro-box">
 <h3>导论　从增益叙事到失效机制：人智协同学习的问题域与研究进路</h3>
 <h4>一、研究缘起与问题提出</h4>
 <h5>（一）生成式人工智能对学习场域的深层嵌入</h5>
 <p>人工智能进入教育场域，经历了从专用工具到通用认知伙伴的范式转变。早期智能教学系统主要承担知识呈现、习题推送与学情诊断等特定功能，其作用边界相对清晰：系统提供资源或反馈，学习者围绕既定教学流程展开活动。2017 年国务院印发《新一代人工智能发展规划》，明确将"人机协同"确立为人工智能发展的重要方向，并提出推动人工智能与教育等领域深度融合，由此为智能技术重塑教学提供了顶层政策依据<sup style="color:var(--cinnabar);font-weight:700">[1]</sup>。然而，在相当长时期内，人机协同在教学实践中主要表现为"人教机辅"或"人机分工操作"，机器并不直接介入学习者意义建构的核心链条。</p>
 <p>生成式人工智能（Generative Artificial Intelligence，GenAI）的兴起改变了这一结构。以大规模语言模型为底座的生成式系统，不再是被动响应指令的资源库，而是能够围绕开放式问题生成解释、提出方案、模拟观点、评价文本并迭代修改的对话主体。当学习者面对一个概念、一篇论文、一道复杂习题或一项设计方案时，他所面对的外部对象已不再只是静态信息，而是一个可以即时协商、反驳、续写与重构的"生成过程"。宋小伟等将生成式人工智能定位为"有条件的认知伙伴"，并指出它正在成为支撑知识生成、交流、储存与处理的"认知基础设施"<sup style="color:var(--cinnabar);font-weight:700">[2]</sup>。这一判断揭示了问题的性质：生成式 AI 对教育的影响已超出教学媒介或学习工具的更新，而触及学习活动本身赖以发生的认知分工结构。</p>
-<p>在理论层面，"人机协同"随之成为教育研究最密集使用的核心话语之一。从人机协同学习的价值内涵与表征形态，到人机协同教学的流程设计，再到"师—智"协同促进深度认知，国内学界在几年间形成了一条以"协同赋能"为中心的研究主线<sup style="color:var(--cinnabar);font-weight:700">[3-5]</sup>。研究者普遍期待，通过合理配置教师、学生与智能机器的角色，发挥各自比较优势，最终实现超越单方能力的"1+1&gt;2"。这一期待有其坚实的经验基础。Noy 和 Zhang 发表于《科学》（Science）的随机实验表明，在专业写作任务中，使用 ChatGPT 使参与者平均耗时减少约 40%，产出质量提升约 18%，且初始能力较弱者获益更大<sup style="color:var(--cinnabar);font-weight:700">[6]</sup>。效率与质量的双提升，为"人机协同增益"提供了强有力的实证支撑。</p>
+<p>在理论层面，"人机协同"随之成为教育研究最密集使用的核心话语之一。从人机协同学习的价值内涵与表征形态，到人机协同教学的流程设计，再到"师—智"协同促进深度认知，国内学界在几年间形成了一条以"协同赋能"为中心的研究主线<sup style="color:var(--cinnabar);font-weight:700">[3-5]</sup>。研究者普遍期待，通过合理配置教师、学生与智能机器的角色，发挥各自比较优势，最终实现超越单方能力的"1+1\&gt;2"。这一期待有其坚实的经验基础。Noy 和 Zhang 发表于《科学》（Science）的随机实验表明，在专业写作任务中，使用 ChatGPT 使参与者平均耗时减少约 40%，产出质量提升约 18%，且初始能力较弱者获益更大<sup style="color:var(--cinnabar);font-weight:700">[6]</sup>。效率与质量的双提升，为"人机协同增益"提供了强有力的实证支撑。</p>
 <p>但是，教育学的核心问题从来不只是任务完成得更快、更好，而是学习者在完成任务的过程中究竟获得了什么。完成任务与习得能力，在只有人类自身参与的情境里往往高度重合，因此传统教学研究不太需要刻意区分二者；而在生成式 AI 深度介入的情境里，任务产出的相当部分由外部系统生成，"作品是谁完成的"与"能力长在了谁身上"开始分离。一旦这种分离成为常态，以任务绩效衡量协同成效的评价方式就会失去效力。本书正是从这一被长期忽略的张力出发：当生成式 AI 带来的效率红利与学习者的长期能力发展不再同向，协同便不再是天然向善的教育力量，而可能演变为需要被诊断、被限制乃至被退出的复杂关系。</p>
 <h5>（二）经验悖论：绩效增益与习得停滞乃至能力损耗的背离</h5>
 <p>如果说教育学对生成式 AI 的怀疑最初主要来自伦理层面的风险提醒，那么近两年的一系列严格实证研究，已经把这种怀疑转化为可检验的经验证据。其中最具冲击力的是 Bastani 等人 2025 年发表于《美国科学院院刊》（PNAS）的大规模随机对照田野实验。研究者在土耳其一所高中为近千名高中生提供 GPT-4 数学辅导，比较三种条件：模仿标准 ChatGPT 界面的开放型导师（GPT Base）、在系统提示中植入教师教学设计以引导学生而非直接给答案的护栏型导师（GPT Tutor），以及无 AI 对照组。练习阶段，两种 AI 组的表现均大幅优于对照组，GPT Base 组提高 48%，GPT Tutor 组提高 127%。但撤去 AI 的独立考试中，结果发生了显著分化：GPT Base 组的成绩比从未使用 AI 的对照组显著低了 17%，而 GPT Tutor 组与对照组无显著差异<sup style="color:var(--cinnabar);font-weight:700">[7]</sup>。</p>
@@ -409,7 +411,7 @@ tr:last-child td{border-bottom:none}
 <h5>（三）从"要不要协同"到"协同在何种条件下失效、在哪断裂与如何修复"</h5>
 <p>面对上述证据，既有研究通常给出两类回应。第一类是"改进协同设计"：如 Bastani 等通过护栏提示词将"直接给答案"改为"提供教师设计的提示"，显著减轻了负面效应<sup style="color:var(--cinnabar);font-weight:700">[7]</sup>；国内"师—智"协同教学模式研究则通过准实验证明，经过精心设计的"三阶八步"协同教学能够提升深度认知<sup style="color:var(--cinnabar);font-weight:700">[5]</sup>。第二类是"提升学习者素养"：强调培养智慧学习力、人智协同素养或元认知能力，使学习者能辨别并控制 AI 的使用边界<sup style="color:var(--cinnabar);font-weight:700">[12,13]</sup>。</p>
 <p>这两条路径都值得肯定，但它们共享一个前置假定：只要把外部护栏设计得更合理、把学习者素养培养得更充分，协同的正向价值就能在真实学习中被稳定实现。然而，恰恰是 Bastani 实验中"护栏有效"这一事实，暴露了理想干预与日常现实之间的落差：实验里的 GPT Tutor 是由研究者预置了严谨提示词的受控系统，而学习者在课后自习、作业与论文写作等自发性学习场景中面对的，绝大多数是默认无护栏、直接生成完整答案的开放界面。此外，现实中的部分学习失效还发生在学习者"并非完全不懂风险、也曾接触教师使用建议"的情境中。知道要独立思考，不等于面对截止日期时能够拒绝现成答案；知道 AI 会幻觉，不等于在长篇流畅文本中仍有心力逐条核验。因此，失效既不能简单还原为研究者笔下理想设计的缺失，也不能完全归咎于个人素养缺陷，它是一个<b>受边界条件约束的关系性、过程性与结构性问题</b>：在外部核验约束薄弱、任务节奏紧迫与产出导向评价的合力下，学习者的判断权与加工权被一步步让渡出去，而制度化的任务嵌入与心理惯性又使其难以仅凭主观意愿退回。</p>
-<p>本书由此提出核心研究转向：不研究"协同如何带来更多增益"，也不预设"协同必然导致失败"，而是研究<b>"协同在何种条件下、经由何种机制走向失效，失效后为何持续存在，以及如何修复"</b>。具体分解为三个层层递进的研究问题：</p>
+<p>本书由此提出核心研究转向：不研究"协同如何带来更多增益"，也不预设"协同必然导致失败"，而是研究\*\*"协同在何种条件下、经由何种机制走向失效，失效后为何持续存在，以及如何修复"\*\*。具体分解为三个层层递进的研究问题：</p>
 <p>第一，<b>协同为何失灵（机理之问）？</b> 在缺乏外部强制核验的自发性学习中，学习者的决策权与认知加工环节如何发生转移？代理权的让渡与核心环节认知外包，如何通过反馈回路削弱元认知监控与独立处理能力，使学习发展收益由正转负？</p>
 <p>第二，<b>协同在哪断裂（临界之问）？</b> 这种收益反转是否在关系行为上存在可辨识的临界状态？为什么学习者对产出收益的感知与对能力损耗的觉察并不同步？在"彻底停用"与"持续深度使用"之间，是否在特定学习者群体中形成一种长期被忽略的"不彻底停用却持续减量"的过渡状态，其形成与维持受哪些约束？</p>
 <p>第三，<b>协同如何修复（回应之问）？</b> 如果失效源于特定条件下代理权失衡与核心认知卸载的正反馈，那么对已陷入该循环的学习者而言，修复的方向是否就不只是"优化协同"或"增加护栏提示"，而是"重建核心认知边界与保留退出能力"？这一机制层面的判断，如何转化为课程任务设计、学习评价改革与学校治理原则？</p>
@@ -418,7 +420,6 @@ tr:last-child td{border-bottom:none}
 <h5>（四）研究的理论价值与实践意义</h5>
 <p>在理论层面，本书的价值体现在三个方向的推进。第一，<b>补足人智协同学习理论的"负向半边"</b>。现有文献已经为协同的理想形态建立了丰富的概念与模型，从"三元非对称关系"到"师—智"协同，正向建构持续深化<sup style="color:var(--cinnabar);font-weight:700">[5,14]</sup>。但一门成熟的应用理论不仅要知道事物如何正常运转，更要清楚它在何种条件下偏离目标、沿何种路径累积，以及偏离之后在什么条件下仍可被逆转。本书将"失效"确立为理论对象，有助于把分散的风险讨论提升为具有解释力与可证伪性的机制理论。第二，<b>拓展采纳后行为理论在认知密集型学习情境中的适用边界</b>。通过引入不对称阈值、失望吸收与缓冲性退出，本书回应了期望确认模型难以处理"感知偏差与行为惯性并存"的局限<sup style="color:var(--cinnabar);font-weight:700">[15]</sup>，为解释"持续使用中的非良性状态"提供新的概念工具。第三，<b>弥合认知科学与教育治理之间的机制断层</b>。本书把认知卸载、元认知监控与延展心灵的理论洞见<sup style="color:var(--cinnabar);font-weight:700">[16,17]</sup>，转译为教育学可分析的代理权结构与课程评价机制，使认知层面的微观变化能够与制度层面的教育回应相互贯通。</p>
 <p>在实践与政策层面，本书的意义在于改变教育者"盯使用率、抓素养口号"的惯性。对于教师与教学设计者，本书提供的代理权阶梯与失效类型学，可以作为诊断课堂协同质量的分析工具，帮助识别哪些环节适合交由智能体、哪些环节必须留给学生独立思考。对于教育评价改革，本书揭示的"产出绩效提升与独立习得背离（包括绝对倒退与脱钩性停滞）"警示我们：当作业可以由智能体代劳时，作业分数就不再是可靠的学业评价证据，转向过程性证据与撤去智能工具后的独立表现评价将成为必然选择。对于学校治理与公共政策，本书关于"系泊约束"和"缓冲性退出"的分析表明，简单的一禁了之或放任使用都难以奏效；制定分层、可退出的使用规范（如兼顾无 AI、限 AI 与适度协同的分层任务安排）<sup style="color:var(--cinnabar);font-weight:700">[2]</sup>，比单纯强调自律更能贴合学习者的真实处境。</p>
-<p>---</p>
 <h4>二、核心概念界定与辨析</h4>
 <p>概念清晰是机制研究的前提。国内"人机协同""人智协同""人机协作""人智协作"等术语当前仍存在一定的交叉与混用。兰国帅等明确指出，现有研究存在"人机协同"与"人智协同"术语混用、"能力"与"素养"概念交织、理论框架碎片化等问题<sup style="color:var(--cinnabar);font-weight:700">[13]</sup>。为避免概念含混稀释后文的机制论证，本节先厘清协同学习的关系定位，再界定失效概念与核心概念簇。</p>
 <h5>（一）从人机协同到人智协同：概念演进与关系定位</h5>
@@ -430,13 +431,13 @@ tr:last-child td{border-bottom:none}
 <p>其一，<b>智能体由"响应式工具"变为"准行动者"</b>。传统工具按预定程序执行既定操作，智能体则能在给定目标下自主组织步骤、生成候选方案并调整回应策略。学习者在互动中面对的不再只是"自己要做什么"，还有"AI 建议我做什么"。</p>
 <p>其二，<b>认知分工深入到高阶环节</b>。传统人机协同主要分工于信息检索、格式处理与练习批改；而人智协同直接进入理解、论证、构思与决策等核心认知环节。汪凡淙等所界定的"认知外包"——将思维和认知过程中的部分活动外包给外部智能设备以达成目标<sup style="color:var(--cinnabar);font-weight:700">[10]</sup>——正是这一深层分工的集中体现。</p>
 <p>其三，<b>过程与结果之间存在信息非对称</b>。智能体的内部生成机制对用户而言基本不透明，学习者能直接观察到的主要是语言流畅、逻辑貌似严密的输出文本。赵晓伟等因此将生成式 AI 称为"功能上迎合人类语义、本体上缺少独立人格"的"变异性主体"，并指出课堂中由此形成的是"教师—生成式人工智能—学生"三元互动的非对称关系<sup style="color:var(--cinnabar);font-weight:700">[14]</sup>。李凯和胡方舟同样提示，智能体结果可见而内部过程难以穿透的特征，是理解人智协作风险的关键<sup style="color:var(--cinnabar);font-weight:700">[22]</sup>。这种"结果高度可读、过程不可核验"的张力，是本书分析学习失效的重要结构条件。</p>
-<h5>（二）协同学习的收益结构：为何"1+1&gt;2"不是恒等式</h5>
+<h5>（二）协同学习的收益结构：为何"1+1\&gt;2"不是恒等式</h5>
 <p>协同之所以被视为教育理想，源于一种对互补性的乐观预期：人的理解力、创造力与价值判断，加上机器的算力、知识广度与即时反馈，能够产生超越各自单独表现的系统效应。王一岩和郑永和将这种协同概括为智能交互、协同工作、群智融合与协同共生四种形态<sup style="color:var(--cinnabar);font-weight:700">[3]</sup>；何文涛等则从本质特征与一般过程层面对人机协同学习加以梳理<sup style="color:var(--cinnabar);font-weight:700">[25]</sup>。</p>
 <p>但互补性是一个<b>有条件的命题，而非无条件的规律</b>。它至少依赖三个条件：一是分工边界的准确性——交给 AI 的任务确实是 AI 擅长且不会损害学习目标的任务；二是耦合的可靠性——AI 提供的支持确实符合事实逻辑、可被学习者理解与吸收；三是学习者的主动加工——学习者把外部输出转化为内部图式，而非直接替代内部加工。</p>
 <p>当三个条件不满足时，协同收益公式就可能发生翻转。我们可以在概念层面将一次协同学习的净效应区分为两类效应的权衡：一是<b>产出收益</b>，即当前任务完成的质量、速度与省力程度；二是<b>发展效应</b>，包括能力习得机会的增减、元认知监控的强弱变化、判断自信的校准以及为核验与修正错误额外付出的隐性劳动。对于仅以"按时交出一篇像样文章"为目标的任务，产出收益占主导，协同显得极为成功；但对于以"形成可迁移的知识结构与独立思考能力"为目标的学习，发展效应才是决定长期收益的核心变量。这里所指的"发展效应大于或小于产出收益"，是理论层面的方向性权衡表述，而非将产出分数与发展指标直接代入同一量纲的算术公式；在学习过程中，一旦核心能力建构环节被持续替代，即使当前产出收益依然很高，学习在发展维度上仍可能出现停滞或亏损。</p>
 <p>认知负荷理论早已为这一判断提供了底层解释。Sweller 指出，专家与新手的关键差异在于领域图式的获得，而以手段—目的分析为主的常规问题解决会占用大量认知容量，挤占图式建构<sup style="color:var(--cinnabar);font-weight:700">[26]</sup>。由此推知：若 AI 替学习者承担的是原本应驱动图式建构的认知负荷，那么"降低难度"带来的就不再是有效学习，而是图式建构的取消。同样，Parasuraman 和 Riley 的自动化研究提醒我们，对人的系统影响不能只考察"是否使用"，还须区分误用与滥用<sup style="color:var(--cinnabar);font-weight:700">[27]</sup>。本书所关注的失效，正是发生在"持续使用"名义之下的误用性损耗。</p>
 <h5>（三）失效概念的界定：与四个邻近概念的划界</h5>
-<p>综合上述分析，本书将<b>人智协同学习的失效（failure of human-AI collaborative learning）</b>界定为：<b>在协同行为持续存在或反复重启的条件下，协同关系对学习者长期能力习得、元认知监控与学习主体性的发展效应，相对于不使用 AI 或采用低卸载方式学习的合理基准，发生持续性反向偏离的状态（表现为绝对损耗或脱钩性停滞）。</b> 它关注的核心不是"系统是否报错"，而是"这段持续的协同关系在学习发展意义上是否仍然值得"。</p>
+<p>综合上述分析，本书将\*\*人智协同学习的失效（failure of human-AI collaborative learning）\*\*界定为：<b>在协同行为持续存在或反复重启的条件下，协同关系对学习者长期能力习得、元认知监控与学习主体性的发展效应，相对于不使用 AI 或采用低卸载方式学习的合理基准，发生持续性反向偏离的状态（表现为绝对损耗或脱钩性停滞）。</b> 它关注的核心不是"系统是否报错"，而是"这段持续的协同关系在学习发展意义上是否仍然值得"。</p>
 <p>这一定义要转化为可检验的经验构念，必须解决三个操作化难题，否则"净收益转净损耗"极易沦为说不清、测不出的修辞。</p>
 <p>第一，<b>拒绝跨维度算术加总</b>。长期能力习得、元认知监控与学习主体性属于不同性质的构念，量纲不同，不能被压缩成一个可加减的"净收益分数"。本书实证判定采取"核心硬指标 + 机制过程证据"的联合策略：核心硬指标是<b>撤去 AI 后的独立测验成绩与陌生情境迁移任务表现</b>（必要时辅以现场口头追问与盲评文本分析）；元认知监控（如对思维断点的觉察、自我修正行为）与学习主体性（目标设定与价值判断的自主程度）则作为解释独立表现变化的机制性过程证据。只有当核心硬指标恶化、且伴随核心环节外包与监控过程弱化的证据相互印证时，才判定为协同失效。</p>
 <p>第二，<b>区分失效的两级经验判据，不把"没进步"偷换成"退步"</b>。</p>
@@ -449,13 +450,8 @@ tr:last-child td{border-bottom:none}
 <p>第四，<b>失效不等于学习者个体能力不足</b>。将失效归因于"这个学生懒""那个学生素养低"，是主流素养研究的自然推论<sup style="color:var(--cinnabar);font-weight:700">[12,29]</sup>。但本书强调失效的<b>关系性与条件性结构成因</b>：这并不否认个体先前知识与核验习惯会调节滑入失效的速度，而是否认把失效成因唯一地、穷尽地归结为个体道德品质或静态素养。Bastani 等的随机对照设计恰好为此提供了关键支撑——随机分组在统计上平衡了学生原有的数学水平与个体特质差异，分到无护栏 GPT Base 组的学生仍出现了 −17% 的独立考试净负效应<sup style="color:var(--cinnabar);font-weight:700">[7]</sup>。这说明在相同的个体起点下，特定的交互结构与工具可供性本身就能独立诱发学习损耗。即便是高素养学习者，在缺乏外部核验约束、截止日期紧迫与同伴竞争共同作用下，也可能滑入认知卸载的惯性。把失效完全道德化为个人懒惰，恰恰掩盖了技术可供性（affordance）与制度环境对协同关系的塑造作用。</p>
 <h5>（四）核心概念簇：五个概念的界定与逻辑关系</h5>
 <p>本书的分析围绕五个相互咬合的核心概念展开，它们分别对应"起点—过程—结果—时点—行为表现"五个环节。</p>
-<ol><li><b>代理权让渡（delegation of agency）</b>：学习者在协同过程中，将原本由自身承担的目标设定、方案选择、判断裁量或最终决策权，逐步交由智能体代为决定的行为与过程。它强调的不是"用了 AI"，而是"谁在替谁拿主意"。</li></ol>
-<ol><li><b>认知卸载（cognitive offloading）</b>：学习者将记忆、检索、推演、组织或表达等认知加工任务转移给智能体执行，以降低自身即时认知负荷的过程<sup style="color:var(--cinnabar);font-weight:700">[16]</sup>。本书将其区分为"释放资源的适应性卸载"与"替代训练的过度卸载"，区分的标准在于被卸载环节是否属于学习者应当发展的核心能力。</li></ol>
-<ol><li><b>协同断裂（collaborative rupture）</b>：协同关系从净增益状态转为持续净损耗状态（满足上述强判据，或满足伴随后续追踪证据的持续性弱判据）、且原有分工与信任基础发生<b>具有惯性、难以凭一般性使用意愿自动恢复的松动</b>的临界状态。它不同于一次性停用，也不同于短暂的使用冷淡，而是一种"协同性质的改变"。需要特别强调，本书在概念界定上不预断这种松动"绝对不可逆"；它在何种条件下仍可逆、越过何种临界点后修复成本急剧上升，正是本书第七、八章需要通过实证检验回答的问题。</li></ol>
-<ol><li><b>不对称阈值（asymmetric threshold）</b>：学习者在协同中对收益衰减与损耗累积的感知、以及由感知转向行为调整之间的不对称临界关系。其核心是：损耗对学习的侵蚀早于学习者对损耗的主观察觉，也早于外显使用行为的收缩。</li></ol>
-<ol><li><b>失望吸收与缓冲性退出（disappointment absorption &amp; buffered exit）</b>：失望吸收指学习者在遭遇智能体失误或低质量输出后，不立即终止协同，而通过降低期待、缩小用途、自我归因（如"是我提示词没写好"）来消化失望的心理调节过程；缓冲性退出则指学习者在反复经历失望之后，进入一种<b>不彻底停用、但持续缩减使用深度、频次与依赖场景</b>的过渡状态。</li></ol>
+<ol><li><b>代理权让渡（delegation of agency）</b>：学习者在协同过程中，将原本由自身承担的目标设定、方案选择、判断裁量或最终决策权，逐步交由智能体代为决定的行为与过程。它强调的不是"用了 AI"，而是"谁在替谁拿主意"。</li><li><b>认知卸载（cognitive offloading）</b>：学习者将记忆、检索、推演、组织或表达等认知加工任务转移给智能体执行，以降低自身即时认知负荷的过程<sup style="color:var(--cinnabar);font-weight:700">[16]</sup>。本书将其区分为"释放资源的适应性卸载"与"替代训练的过度卸载"，区分的标准在于被卸载环节是否属于学习者应当发展的核心能力。</li><li><b>协同断裂（collaborative rupture）</b>：协同关系从净增益状态转为持续净损耗状态（满足上述强判据，或满足伴随后续追踪证据的持续性弱判据）、且原有分工与信任基础发生<b>具有惯性、难以凭一般性使用意愿自动恢复的松动</b>的临界状态。它不同于一次性停用，也不同于短暂的使用冷淡，而是一种"协同性质的改变"。需要特别强调，本书在概念界定上不预断这种松动"绝对不可逆"；它在何种条件下仍可逆、越过何种临界点后修复成本急剧上升，正是本书第七、八章需要通过实证检验回答的问题。</li><li><b>不对称阈值（asymmetric threshold）</b>：学习者在协同中对收益衰减与损耗累积的感知、以及由感知转向行为调整之间的不对称临界关系。其核心是：损耗对学习的侵蚀早于学习者对损耗的主观察觉，也早于外显使用行为的收缩。</li><li><b>失望吸收与缓冲性退出（disappointment absorption &amp; buffered exit）</b>：失望吸收指学习者在遭遇智能体失误或低质量输出后，不立即终止协同，而通过降低期待、缩小用途、自我归因（如"是我提示词没写好"）来消化失望的心理调节过程；缓冲性退出则指学习者在反复经历失望之后，进入一种<b>不彻底停用、但持续缩减使用深度、频次与依赖场景</b>的过渡状态。</li></ol>
 <p>这五个概念构成一条有条件约束的因果链条：<b>在缺乏外部护栏与核验约束的环境中，代理权让渡提供了失效的决策起点，核心环节认知卸载构成失效的加工机制，二者累积并在特定临界条件下引发协同断裂；由于收益与损耗感知的不对称阈值，断裂不会立即表现为彻底停用，而是经由失望吸收，外化为缓冲性退出的长期过渡状态。</b> 这条链条具有明确的适用边界——如果外部护栏与强制独立核验到位，链条在源头即可能被阻断；而链条末端的缓冲性退出也保留着被外部干预激活修复的可能。借助这一结构，本书将散见于不同文献的现象——能力外包、元认知懒惰、算法厌恶、弃用意愿与持续行为背离——整合为一个边界清晰、可供经验证据检验或修正的统一理论框架。</p>
-<p>---</p>
 <h4>三、国内外研究现状述评</h4>
 <p>本书研究的问题横跨四个传统上相对分离的研究领域：技术与智能系统的采纳及持续使用研究、人因工程中的自动化依赖与算法态度研究、认知科学中的认知卸载与延展心智研究，以及教育学内部的协同学习与生成式 AI 教育应用研究。前三个领域提供了概念与机制的理论构件，第四个领域提供了教育情境的问题背景与经验素材。本节不按文献编年简单罗列，而围绕各自的核心理论争论加以梳理，并在最后归纳其共同的研究偏置。</p>
 <h5>（一）技术采纳与持续使用研究：从"为何使用"到"为何离开"</h5>
@@ -468,7 +464,7 @@ tr:last-child td{border-bottom:none}
 <p>与持续使用研究相关的另一条脉络，是对"离开"的解释。Moon 在移民研究中提出的"系泊"（moorings）图式，强调阻碍个体迁移的力量不仅来自迁出地的推力与迁入地的拉力，更来自将个体固定在原地的系泊因素<sup style="color:var(--cinnabar);font-weight:700">[31]</sup>。这一图式后来被信息系统研究发展为"推力—拉力—系泊"（Push-Pull-Mooring）分析框架。系泊概念对理解学习者的"想走走不掉"极具启发：对 AI 的失望构成推力，但课程任务的制度嵌入、对 AI 已经形成的流程依赖、沉没的时间投入与同伴环境，构成了强大的系泊约束。只是，既有系泊研究关注的终点依然是"彻底转换/迁移到别处"，尚未把"迁不走就缩减活动范围"的缓冲状态作为独立的理论对象。</p>
 <h5>（二）自动化依赖与算法态度：误用、厌恶与干预的体验代价</h5>
 <p>如果说采纳研究从主观态度解释使用，人因工程与行为决策研究则从"人—系统—任务"的功能关系揭示了使用过程中的非良性状态。</p>
-<p>Parasuraman 和 Riley 提出的"使用—误用—弃用—滥用"四分框架是这一领域的里程碑<sup style="color:var(--cinnabar);font-weight:700">[27]</sup>。其中与本书最相关的是<b>误用（misuse）</b>与<b>滥用（abuse）</b>。误用的实质是过度依赖自动化，进而引发监控失职或决策偏差。文章分析指出，监控行为受心理负荷、自动化可靠性的一致性与状态指示显著性的共同影响：当系统长期表现可靠或任务本身负荷繁重时，操作员倾向于减少主动核查。滥用则指向设计者与管理者一端：当管理者在未充分考虑人员绩效后果的情况下强行部署自动化，操作员的角色便被重新定义为自动化的附属品，反而助长了误用与弃用。</p>
+<p>Parasuraman 和 Riley 提出的"使用—误用—弃用—滥用"四分框架是这一领域的里程碑<sup style="color:var(--cinnabar);font-weight:700">[27]</sup>。其中与本书最相关的是<b>误用（misuse）</b><b>与</b><b>滥用（abuse）</b>。误用的实质是过度依赖自动化，进而引发监控失职或决策偏差。文章分析指出，监控行为受心理负荷、自动化可靠性的一致性与状态指示显著性的共同影响：当系统长期表现可靠或任务本身负荷繁重时，操作员倾向于减少主动核查。滥用则指向设计者与管理者一端：当管理者在未充分考虑人员绩效后果的情况下强行部署自动化，操作员的角色便被重新定义为自动化的附属品，反而助长了误用与弃用。</p>
 <p>这一框架对本书有两点直接启示。其一，<b>过度依赖往往不是因为人主动放弃了责任，而是因为监控本身的成本太高、监控的线索太不显著</b>。在学习中，核验一段看似连贯的论证是否符合事实与逻辑，本身就是高负荷活动；当学习者的作业压力越大，其放弃监控的概率就越高。其二，<b>"滥用"概念解释了失效的外部制度来源</b>——当教学评价默认允许甚至鼓励使用 AI 生成文本，学习者便难以把 AI 当作可选工具，而是当作不得不用的基础设施。这与宋小伟等警示的"教师用 AI 备课—学生用 AI 写作业—教师用 AI 批改"的"人工智能死亡之轮"在结构上遥相呼应<sup style="color:var(--cinnabar);font-weight:700">[2]</sup>。</p>
 <p>但另一方面，算法态度研究又表明，人并不会盲目信任算法。Dietvorst 等发现，人们会在看到算法犯错后迅速产生"算法厌恶"，即便算法整体预测成绩优于人类，仍宁愿选择表现更差的人类预测者<sup style="color:var(--cinnabar);font-weight:700">[11]</sup>。将"过度依赖"与"算法厌恶"并置，可以看到一个耐人寻味的矛盾：<b>人对智能体的态度可以在"盲从"与"厌恶"之间剧烈摆动，且对机器错误的容忍度远低于对人错误的容忍度。</b> 在人智协同学习中，这意味着学习者一旦在关键任务上遭遇明显幻觉或低质回答，其对智能体的信任可能瞬间塌方；然而，信任塌方并不一定带来行为上的离开——更多时候它表现为不信任却仍使用、边怀疑边使用。这正是本书提出"失望吸收"与"缓冲性退出"的经验心理基础：态度与行为的解耦，是部分学习者的失效过程得以长期隐蔽延续的心理机制。当然，借用 Parasuraman 和 Riley 的区分，这种因失望而缩减使用、但未被系泊困住的情境，有时只是理性的使用调整而非失效；只有当态度怀疑与持续的高卸载使用并存、且独立学习发展持续受损或脱钩时，失望吸收才构成失效演化的环节<sup style="color:var(--cinnabar);font-weight:700">[27]</sup>。</p>
 <p>既然过度依赖危害巨大，人是否可以靠"解释"（explainability）来纠正？Buçinca、Malaya 和 Gajos 的研究给出了令人清醒的否定答案。他们发现，给 AI 决策提供解释并不能显著减少用户的过度依赖，甚至可能加剧依赖；真正有效的是"认知迫力"（cognitive forcing），即在交互流程中设置强制性的思考环节，促使用户先独立判断再对照 AI 建议。但实验同时暴露了显著的权衡困境：<b>减少过度依赖最有效的认知迫力设计，恰恰是用户主观评价最低、最不受欢迎的设计</b>；而且干预效果受到用户"认知需求"（need for cognition）的显著调节<sup style="color:var(--cinnabar);font-weight:700">[32]</sup>。</p>
@@ -502,11 +498,10 @@ tr:last-child td{border-bottom:none}
 <p><b>三是"单维归因偏置"：认知外包、代理权与退出行为分散在不同学科话语中，缺乏统一的因果链。</b> 心理学谈认知卸载，管理学谈代理与分工，教育学谈素养与主体性。三者在各自领域都有效，但缺少一个把"决策权让渡—认知加工外包—收益结构反转—缓冲性退出"串联起来的整合模型。</p>
 <p><b>四是"静态截面偏置"：重模式是否有效的一次性检验，轻关系如何随时间演化。</b> 准实验多测量干预前后的成绩与量表差异，素养模型多描述静态结构维度，而协同关系的失效本质上是一个随互动历史累积的时间过程。学习者今天与 AI 的关系，取决于他昨天在哪些事上失望过、在哪些事上依赖过。</p>
 <p>本书正是针对这四点偏置切入：将协同失效确立为独立的理论对象，以"代理权—认知卸载—协同断裂"建立跨层次因果链，以"不对称阈值—失望吸收—缓冲性退出"刻画时间演化中的临界与过渡机制，并在此基础上重构教育修复的逻辑。</p>
-<p>---</p>
 <h4>四、理论视角、分析框架与研究命题</h4>
 <p>文献述评揭示的空白，需要一套能把概念、机制与证据统合起来的理论框架来填补。本节先阐明本书的机制性解释立场，继而构建"代理权—认知卸载—协同断裂"的三层分析模型，并提出可供后续各章实证检验的核心命题。</p>
 <h5>（一）从相关性描述到机制性解释</h5>
-<p>本书采取以<b>机制性解释（mechanistic explanation）</b>为核心的方法论立场。所谓机制性解释，不是停留在"使用生成式 AI 与学习下降存在相关关系"的描述层面，而是要回答：在什么样的中介过程与反馈回路中，X 转化为 Y？具体而言，生成式 AI 进入学习过程之后，学习者与学习材料之间的关系发生了什么结构性变化？</p>
+<p>本书采取以\*\*机制性解释（mechanistic explanation）\*\*为核心的方法论立场。所谓机制性解释，不是停留在"使用生成式 AI 与学习下降存在相关关系"的描述层面，而是要回答：在什么样的中介过程与反馈回路中，X 转化为 Y？具体而言，生成式 AI 进入学习过程之后，学习者与学习材料之间的关系发生了什么结构性变化？</p>
 <p>这一立场针对的是当前文献中一个普遍倾向：以"输入—输出"的黑箱式评估替代对过程的拆解。例如，随机实验告诉我们开放型 AI 组在撤去 AI 后的独立考试中比无 AI 对照组低 17%、且护栏组未出现这一损耗<sup style="color:var(--cinnabar);font-weight:700">[7]</sup>，另一项随机实验告诉我们 ChatGPT 组作文分最高但知识增益与迁移无显著差异<sup style="color:var(--cinnabar);font-weight:700">[8]</sup>，过程数据则告诉我们低绩效外包组的认知网络偏向低层次关联<sup style="color:var(--cinnabar);font-weight:700">[10]</sup>。这些发现各自成立，但彼此尚处于平行状态：独立考试下降是特定条件下的结果，元认知懒惰是自我调节倾向，网络松散是表征。如果缺少连接它们的中间机制与边界条件，我们就只能开出"加强监管""提升素养"这类笼统药方，而无法精准干预。</p>
 <p>本书把机制拆解为三个相互嵌套的层次：<b>谁在做决定（决策层）—谁在做加工（加工层）—这段关系整体是否值得维持（系统层）</b>。三个层次依次递进又彼此反馈：决策权让渡改变加工权分配，加工权外包改变结果质量与自我评估，结果质量与自我评估的变化再反馈到下一轮的决策权分配。</p>
 <h5>（二）三层分析模型：代理权—认知卸载—协同断裂</h5>
@@ -531,10 +526,9 @@ tr:last-child td{border-bottom:none}
 <p><b>命题 P3（元认知正反馈命题）</b>：核心环节的代理权让渡与认知卸载通过减少学习者对思维断点的觉察，削弱元认知监控的灵敏度，进而降低学习者对发展损耗的主观感知。因此，高卸载强度与高主观信心可以并存，构成学习失效的隐蔽性来源。该命题为理解 Bastani 实验中"GPT Base 组相对对照组独立考试成绩低 17%、而课后问卷显示学生并未察觉自身表现更差或学到更少"这一主客观背离现象提供了过程机制解释<sup style="color:var(--cinnabar);font-weight:700">[7]</sup>。</p>
 <p><b>命题 P4（不对称阈值命题）</b>：学习者对发展损耗的主观察觉存在系统性滞后，其感知阈值高于对产出收益衰减的感知阈值。产出收益下降先被感知并引发抱怨，而独立能力损耗的累积较晚进入主观视野；客观学习发展净收益越过基准线转为亏损与外显使用行为明显收缩之间存在显著时滞，时滞长度受学习者核验习惯、先前知识基础与外部独立评价反馈强度调节。</p>
 <p><b>命题 P5（缓冲性退出三约束命题）</b>：对于已出现发展收益反向偏离（即已满足失效判据）的学习者，其"减而不停"的缓冲性退出状态由"推力"（失望、损耗感知）与"系泊约束"（流程嵌入、能力依赖、沉没投入）的相对力量共同维持。系泊约束中，流程嵌入（课程任务或评价规则默认要求或默许 AI 参与）与能力依赖（脱离 AI 后难以独立完成同等难度任务）越强，缓冲期越长，越难转化为彻底停用。反之，若仅有失望而无系泊约束，则直接进入停用（弃用），而非缓冲性退出。</p>
-<p><b>命题 P6（修复方向命题）</b>：必须区分<b>预防（prevention）</b>与<b>修复（remediation）</b>——Bastani 等已证明，预置的外部提示护栏在预防初次学习损耗上是有效的<sup style="color:var(--cinnabar);font-weight:700">[7]</sup>；但一旦学习者已经滑入委托性判断与核心环节卸载的惯性（即进入本书定义的失效状态），针对既有失效的修复若仅以增加协同频次、单纯教授提示技巧或提供输出解释为目标，效果有限甚至适得其反——因为增加协同可能加深卸载，而解释性界面已被证明难以减少过度依赖<sup style="color:var(--cinnabar);font-weight:700">[32]</sup>。有效的修复必须同时作用于三个层面：在决策层实施代理权回授（强制独立初判与关键节点裁量），在加工层重建不可外包的核心练习，在系统层通过"阈值预警与可退出机制"降低转向低依赖状态的转换成本。</p>
+<p><b>命题 P6（修复方向命题）</b>：必须区分<b>预防（prevention）</b><b>与</b><b>修复（remediation）</b>——Bastani 等已证明，预置的外部提示护栏在预防初次学习损耗上是有效的<sup style="color:var(--cinnabar);font-weight:700">[7]</sup>；但一旦学习者已经滑入委托性判断与核心环节卸载的惯性（即进入本书定义的失效状态），针对既有失效的修复若仅以增加协同频次、单纯教授提示技巧或提供输出解释为目标，效果有限甚至适得其反——因为增加协同可能加深卸载，而解释性界面已被证明难以减少过度依赖<sup style="color:var(--cinnabar);font-weight:700">[32]</sup>。有效的修复必须同时作用于三个层面：在决策层实施代理权回授（强制独立初判与关键节点裁量），在加工层重建不可外包的核心练习，在系统层通过"阈值预警与可退出机制"降低转向低依赖状态的转换成本。</p>
 <p>这六个命题构成一个逻辑整体：P1—P3 解释"在何种条件下如何失灵"，P4—P5 解释"为何发展收益反转了却还在持续"，P6 回答"预防与修复各应作用于何处"。它们并非不可证伪的哲学断言，而是可以通过质性编码、跨个案比较与撤 AI 行为测评证据进行检验、修正乃至部分推翻的研究假说。</p>
 <p>具体而言，本书为这组命题预设了三条主要的<b>竞争性解释（rival explanations）</b>，实证章节必须逐一检验能否将它们排除：其一，<b>个体先验特质解释</b>——观察到的高卸载与低习得是否只是因为原本基础差、自制力弱的学生更倾向于外包？对此须借助个体基线前测与组内使用轨迹对比，检验同一学习者卸载强度变化与后续独立表现之间的个体内关联；其二，<b>外部任务周期解释</b>——使用减量或停用是否只是课程结束、考研结束的自然结果？对此须以仍在持续承担同类学习任务为前提筛选失效案例；其三，<b>摩擦容忍解释</b>——持续使用中的不满与减量是否仅源于对工具偶发幻觉的恼火，而学习收益整体仍为正？对此须回到撤 AI 独立表现硬指标与核心环节卸载证据，只有当独立习得恶化或长期脱钩时，才能确认为本书意义上的失效而非一般的"工具抱怨"。</p>
-<p>---</p>
 <h4>五、研究设计、资料来源与全书结构</h4>
 <p>理论命题能否立得住，最终取决于经验资料与分析程序的严谨程度。本节交代本书的研究范式、主要资料来源、质量控制原则与全书章节安排，为后续各章展开实证分析提供统一的方法论基准。</p>
 <h5>（一）研究范式：质性主导的混合证据机制研究</h5>
@@ -558,15 +552,13 @@ tr:last-child td{border-bottom:none}
 <p><b>伦理方面</b>，本书涉及对学习行为与心理状态的研究，须恪守知情同意、自愿参与与隐私保护原则。考虑到"对学习依赖 AI 的反思"涉及学习者的自我形象与学业评价，访谈过程中尤其要避免诱导受访者作出符合研究者预设的"忏悔式"表达；对涉及平台账号、学校课程与可识别身份的叙事细节，一律作技术脱敏。</p>
 <p><b>研究局限方面</b>，本书亦不回避三点。第一，人智协同技术迭代极快，具体模型版本的能力变化会影响学习者的使用体验，因此本书结论的着力点放在跨版本的<b>关系机制与结构条件</b>，而不把特定模型的短期能力参数当作理论前提。第二，本书以机制性访谈、文本与个案层面的撤 AI 表现核验为主，擅长回答"失效如何发生、通过什么环节传导、在什么条件下成立"的<b>机制识别问题</b>，而不适合据自选样本推断失效在全体大学生中的<b>统计发生率</b>；精确发生率估计与大样本因果效应量确认，有赖于后续纵向追踪与实验干预研究的配合。此外，个案层面撤 AI 表现的短时测评也存在情境局限，第八章提出的修复干预方案同样需要在后续实证中接受进一步检验。第三，网络公共话语受到商业软广与焦虑营销的影响——本书已注意到部分围绕论文与 AI 话题的网络传播带有明显的商业焦虑变现色彩——因此在使用此类材料时，会专门辨析商业话语如何制造与放大"AI 依赖"与"技术戒断"两类焦虑。</p>
 <h5>（四）本书的结构安排与逻辑主线</h5>
-<p>围绕"失效—断裂—修复"的主线，全书除导论与结语外，共分九章，按照"理论立基—事实锚定—机制实证—类型与边界—修复与预防"的逻辑递进展开。在篇幅与论证顺序上遵循两个原则：一是论证顺序优先于时间顺序——先以独立表现证据确证"失效事实存在"，再回溯解释其成因与演化，避免在未证实净损耗之前用整本书篇幅假定净损耗；二是严格区分预防（prevention）与修复（remediation），把外部护栏的预防功能放在制度预防层讨论，把已发生失效后的可逆性与恢复机制作为独立理论问题处理。</p>
-<p><b>第一板块：理论立基与研究设计（第一章、第二章、第三章）。</b> 为避免与导论中的概念界定重复，第一章不再复述术语演进与概念划界，而深入协同学习的四个理论根基——Licklider 以来人机共生与混合智能中的目标设定权线索、延展心灵的可靠耦合前提、认知负荷理论中的图式建构负荷，以及自动化研究中的误用（misuse）谱系，为"代理权让渡"与"核心环节卸载"提供严格的理论推导。第二章构建包含外生边界条件（外部护栏强度、强制核验制度与先前知识）的三层机制模型，明确区分客观学习发展函数与主观感知函数，提出反馈回路的负反馈制动点，并把 P1—P6 分解为可观察的经验蕴含。第三章报告研究设计与证据策略，明确两级失效判据（强判据绝对损耗、弱判据脱钩性停滞）的操作化标准、A/B 两阶段撤 AI 双测任务协议（有 AI 任务与日志采集—撤 AI 同构平行任务与现场追问）、多类样本交叉甄别的抽样框以及编码信度与伦理程序。</p>
-<p><b>第二板块：事实锚点与机制实证（第四章、第五章、第六章、第七章）。</b> 这是全书实证最集中的部分。第四章承担全书的"事实锚点"功能，直接回应构念存在命题：利用双测任务的独立表现证据与个案深访，呈现强判据绝对损耗与弱判据脱钩性停滞在中国学习情境中的具体表现与发生条件，并以"收益仍正但抱怨频繁的摩擦容忍者"和"因任务周期结束而自然减量者"作为负面对照，从经验上证明协同失效不是主观不满的代名词。第五章回溯上游成因，通过已确认失效个案与非失效个案的配对比较，检验代理权沿四级阶梯滑移的条件（P1）以及外围卸载与核心图式建构环节卸载的分化效应（P2）。第六章聚焦加工传导与感知机制，揭示"能力—监控双弱化"正反馈的行为过程（P3），并以个案时间线实证呈现客观学习发展状态转负与主观损耗感知的 G−L 失衡之间的时滞结构（P4）。第七章分析断裂之后的行为走向与边界类型，检验失望吸收策略与"推力—系泊约束"模型在缓冲性退出维持中的作用（P5），进而以质性跨个案矩阵建立四类理想类型的比较框架（损耗被困型、摩擦容忍型、任务波动型与风险潜伏型），系统回应个体先验特质、任务周期与摩擦容忍三条竞争性解释，明确不依赖自选择样本推断总体比例。</p>
-<p><b>第三板块：修复、预防与制度治理（第八章、第九章）。</b> 第八章聚焦已发生失效之后的可逆性问题，从"曾经深度依赖而后成功恢复独立作业能力"的自然恢复个案入手，回溯提炼恢复发生的条件、关键转折点与高成本恢复的真实边界，并在此基础上提出代理权回授、不可外包核心练习重建与系泊约束松解的三层机制修复设计（对应 P6 的修复端）。第九章将焦点放在制度层面的预防与治理（对应预防端），讨论如何把研究级外部护栏转化为常态教学制度——无 AI、限 AI 与适度协同的分层课程任务体系，以"独立表现 + 过程档案 + 现场答辩"为核心的学习评价改革，以及防止制度性依赖的学校使用规范边界。</p>
-<p><b>结语</b>总结全书对正向协同理论的条件边界补充、对采纳后持续使用理论的非良性持续态拓展，以及对自动化误用研究在生成式 AI 学习场景中的推进，坦诚交代未解决的统计发生率与长期纵向因果问题，提出后续大样本追踪与实验研究议程。</p>
+<p>围绕"失效—断裂—修复"的主线，全书除导论与结语外，共分九章，按照"立基—建模—实证机制—类型归纳—修复回应"五个板块递进展开。</p>
+<p><b>第一板块：立基与建模（第一章、第二章、第三章）。</b> 第一章在导论概念辨析的基础上，进一步系统梳理从人机共生、人机交互到人智协同的国际演进脉络与中国本土话语建构，完整交代从单纯"增益范式"拓展到"增益与失效的条件机制并重"的学术史理由。第二章详细展开三层机制模型的理论推导，明确各变量的关系、边界条件与反馈回路，并对六个研究命题作可检验表述。第三章全面报告研究设计、样本招募、两级失效判据的具体测量程序（含撤 AI 独立表现与现场追问操作规范）、编码流程、信度检验与伦理程序，提供支撑全书证据的透明方法底座。</p>
+<p><b>第二板块：失效的机理与临界（第四章、第五章、第六章、第七章）。</b> 这是全书实证最集中的部分。第四章聚焦决策层，以访谈与行为材料检验"代理权阶梯"的滑移过程，分析何种任务情境、外部核验缺位与压力条件加速了判断权的交出（对应 P1）。第五章聚焦加工层，剖析认知卸载从适应性走向过度替代的边界，揭示"能力—监控双弱化"的正反馈如何在日常作业中运转，并严格区分弱判据的脱钩性停滞与强判据的绝对损耗（对应 P2、P3）。第六章为全书核心创新章，聚焦系统层，综合经交叉甄别后的持续使用者样本与真停用者样本证据，实证呈现不对称阈值、失望吸收与缓冲性退出的完整过程，严格区分失效驱动的减量、高摩擦但收益为正的容忍性使用，以及外部任务周期回落（对应 P4、P5）。第七章在机制之上作类型学归纳，按损耗强度（绝对损耗型/脱钩停滞型）、任务性质、学习者基础与协同层次的交互组合，建立人智协同学习失效的类型矩阵，回答"在什么条件下、什么人、在什么任务上会以何种方式失效"。</p>
+<p><b>第三板块：修复与回应（第八章、第九章）。</b> 第八章依据 P6 命题提出协同修复的机制设计，围绕代理权回授、不可外包认知支架重建与阈值管理展开具体机制阐释，并讨论其与可解释性干预相比的优势。第九章将修复逻辑外推至教育制度层面，探讨面向"可退出的人智协同"的课程任务分层设计、基于过程证据的学习评价改革，以及学校层面 AI 使用规范的边界条款。</p>
+<p><b>结语</b>总结全书对正向协同理论的补充、对采纳后行为理论的拓展及其教育价值，并交代后续纵向追踪与神经科学、学习分析交叉研究的议程。</p>
 <p>全书各章虽然各有分工，但共享同一条逻辑线索：<b>协同的失效是在特定边界条件下发生并累积的动态过程——它有其内生的发生机理，有可辨识的断裂临界，有值得深究的过渡状态，也就必然存在可探索的修复支点。</b> 理解了这一点，才能在赞美生成式 AI 效率的时代里，既不盲目崇拜，也不全盘否定，而是学会在清晰的条件意识与边界意识中驾驭它。</p>
-<p>---</p>
-  </div>
-
+    </div>
     <details class="ref-collapsed">
       <summary>导论参考文献（45 篇 · GB/T 7714—2015）</summary>
       <div class="inner">
@@ -580,11 +572,11 @@ tr:last-child td{border-bottom:none}
 <p>[6] NOY S, ZHANG W. Experimental evidence on the productivity effects of generative artificial intelligence[J]. Science, 2023, 381(6654): 187-192.</p>
 <p>[7] BASTANI H, BASTANI O, SUNGU A, et al. Generative AI without guardrails can harm learning: evidence from high school mathematics[J]. Proceedings of the National Academy of Sciences of the United States of America, 2025, 122(26): e2422633122.</p>
 <p>[8] FAN Y, TANG L, LE H, et al. Beware of metacognitive laziness: effects of generative artificial intelligence on learning motivation, processes, and performance[J]. British Journal of Educational Technology, 2025, 56(2): 489-530.</p>
-<p>[9] KOSMYNA N, HAUPTMANN E, YUAN Y T, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task[EB/OL]. (2025)[2026-12-30]. https://arxiv.org/abs/2506.08872.</p>
+<p>[9] KOSMYNA N, HAUPTMANN E, YUAN Y T, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task[EB/OL]. (2025)[2026-12-30]. <a href="https://arxiv.org/abs/2506.08872" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:underline">https://arxiv.org/abs/2506.08872</a>.</p>
 <p>[10] 汪凡淙, 汤筱玙, 余胜泉. 基于生成式人工智能的认知外包: 交互行为模式与认知结构特征分析[J]. 心理学报, 2025, 57(6): 967-986.</p>
 <p>[11] DIETVORST B J, SIMMONS J P, MASSEY C. Algorithm aversion: people erroneously avoid algorithms after seeing them err[J]. Journal of Experimental Psychology: General, 2015, 144(1): 114-126.</p>
 <p>[12] 王一岩, 郑宁, 郑永和. 智慧学习力: 概念内涵与结构模型[J]. 电化教育研究, 2022, 43(7): 19-26.</p>
-<p>[13] 兰国帅, 龚步青, 宋宁, 等. 从"人机协同"到"人智协同": 人智协同素养的三维模型与培育路径[J/OL]. 现代远距离教育[2026-12-30]. https://doi.org/10.13927/j.cnki.yuan.20261120.003.</p>
+<p>[13] 兰国帅, 龚步青, 宋宁, 等. 从"人机协同"到"人智协同": 人智协同素养的三维模型与培育路径[J/OL]. 现代远距离教育[2026-12-30]. <a href="https://doi.org/10.13927/j.cnki.yuan.20261120.003" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:underline">https://doi.org/10.13927/j.cnki.yuan.20261120.003</a>.</p>
 <p>[14] 赵晓伟, 沈书生, 祝智庭. 生成式人工智能何以赋能课堂变革——基于"认知进阶—技术支持"矩阵的融智课堂实践路径[J]. 教育研究, 2025, 46(12): 40-53.</p>
 <p>[15] BHATTACHERJEE A. Understanding information systems continuance: an expectation-confirmation model[J]. MIS Quarterly, 2001, 25(3): 351-370.</p>
 <p>[16] RISKO E F, GILBERT S J. Cognitive offloading[J]. Trends in Cognitive Sciences, 2016, 20(9): 676-688.</p>
@@ -641,7 +633,7 @@ tr:last-child td{border-bottom:none}
 <ul><li><b>文献类型</b>：实证研究（随机对照田野实验，RCT）</li><li><b>主要内容</b>：与土耳其一所高中合作，对近千名高中生开展随机对照田野实验（4次90分钟练习），比较标准 ChatGPT 界面型导师（GPT Base）、带教师提示保护设计的安全护栏导师（GPT Tutor）与无 AI 对照组。结果：练习阶段 GPT Base 成绩比对照组高 48%、GPT Tutor 高 127%；但在撤去 AI 的独立考试中，GPT Base 组成绩显著低于从未使用过 AI 的对照组约 17%，GPT Tutor 组负面效应消除但与对照组无显著正向差异。课后问卷（补充材料附录 B.3）显示，GPT Base 组学生并未察觉自己相较对照组表现更差或学到更少。作者指出无护栏下学生把 AI 当作直接给答案的'拐杖'。</li><li><b>本书中的应用与对话位置</b>：本书强判据（绝对损耗型失效）的基石性 RCT 证据，同时其 GPT Tutor 组结果划定了失效的边界条件（外部护栏可消除绝对倒退，故本书不主张全称必然失效论）；课后问卷主客观背离证据支撑命题 P3。</li></ul>
 <h5>[8] FAN Y, TANG L, LE H, et al. Beware of metacognitive laziness: effects of generative artificial intelligence on learning motivation, processes, and performance[J]. British Journal of Educational Technology, 2025, 56(2): 489-530.</h5>
 <ul><li><b>文献类型</b>：实证研究（随机对照实验）</li><li><b>主要内容</b>：将 117 名大学生随机分入 ChatGPT、人类专家、写作分析工具与无工具四组，完成写作任务以考察不同支持方式对学习动机、自我调节学习过程与表现的影响。发现各支持组的任务后内在动机无显著差异，但自我调节学习过程的频率与顺序存在显著不同；ChatGPT 组作文任务得分提升最大，但知识获得与迁移成绩与其他组无显著差异。据此提出生成式 AI 可能诱发"元认知懒惰"（metacognitive laziness）——学习者依赖外部生成替代自身的计划、监控与评价。</li><li><b>本书中的应用与对话位置</b>：本书弱判据（脱钩性停滞型失效）的代表性证据：作文分提升最大但知识获得与迁移无显著差异，揭示的是'产出绩效—独立习得脱钩与训练机会损失'而非绝对能力倒退；其元认知过程减少的发现直接支撑本书对元认知监控弱化的讨论。</li></ul>
-<h5>[9] KOSMYNA N, HAUPTMANN E, YUAN Y T, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task[EB/OL]. (2025)[2026-12-30]. https://arxiv.org/abs/2506.08872.</h5>
+<h5>[9] KOSMYNA N, HAUPTMANN E, YUAN Y T, et al. Your brain on ChatGPT: accumulation of cognitive debt when using an AI assistant for essay writing task[EB/OL]. (2025)[2026-12-30]. <a href="https://arxiv.org/abs/2506.08872" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:underline">https://arxiv.org/abs/2506.08872</a>.</h5>
 <ul><li><b>文献类型</b>：预印本（未正式同行评议，须谨慎引用）</li><li><b>主要内容</b>：使用脑电（EEG）比较 LLM 辅助组、搜索引擎组与无工具（纯大脑）组学生在 SAT 作文写作任务中的神经活动（样本 54 人，其中 18 人参加后续换组测试），并结合作文的语言特征分析与访谈。作者报告大脑连接强度随外部支持程度增加而系统性降低（纯大脑组最强最广，LLM 组最弱），LLM 组对其文本的记忆/复述表现较差；换组测试中原 LLM 组脱离工具后连接性回升但仍低于始终不用工具者。作者明确提出"认知债务"（cognitive debt）概念，并在论文中警告不可据此过度推断"人脑变笨"或长期习惯效应，因为样本量小、干预时间短。</li><li><b>本书中的应用与对话位置</b>：作为前沿探索性证据（而非定论）佐证认知卸载的潜在神经与记忆代价；正文明确标注其预印本属性与作者警示，体现学术审慎。</li></ul>
 <h5>[10] 汪凡淙, 汤筱玙, 余胜泉. 基于生成式人工智能的认知外包: 交互行为模式与认知结构特征分析[J]. 心理学报, 2025, 57(6): 967-986.</h5>
 <ul><li><b>文献类型</b>：实证研究（滞后序列分析+认知网络分析）</li><li><b>主要内容</b>：以 46 名教育技术学研究生为样本，在类 ChatGPT 系统辅助下完成开放性文章写作任务，按文章得分分为高低绩效组，采用滞后序列分析（LSA）与认知网络分析（ENA）考察交互行为与认知结构。发现高绩效组先前领域知识显著更高，行为模式呈"快速自主的任务理解与规划—高效精准的人机互动—选择性提取与深度加工"，认知网络均衡紧密、各认知元素关联多样；低绩效组倾向要求 AI 给出定义与概括性文本，认知结构偏向低层次认知元素且关联单一松散。结论：有效认知外包是积极参与与深度加工的复杂过程，须建立在完善内部认知网络与外部认知工具有效连接之上。</li><li><b>本书中的应用与对话位置</b>：国内认知外包最硬的实证文献。它揭示"有效外包的条件"（先前知识+高阶加工），本书则反向追问：当这些条件不具备或逐步流失时，协同如何系统性失效。</li></ul>
@@ -649,7 +641,7 @@ tr:last-child td{border-bottom:none}
 <ul><li><b>文献类型</b>：实证研究（5项实验）</li><li><b>主要内容</b>：提出并验证"算法厌恶"（algorithm aversion）现象。尽管统计算法预测通常比人类预测更准确，人们在决策中仍偏好人类预测者。通过 5 项实验发现，被试在亲眼观察算法做出预测后更倾向于回避算法——即便算法的表现优于人类预测者；根本原因在于，当看到算法与人类犯相同的错误时，被试对算法信任与信心的丧失速度显著快于对人类。因此，接触算法实际表现反而会降低选择意愿，人们宁愿选择表现更差的人类预测者。</li><li><b>本书中的应用与对话位置</b>：支撑"失望吸收"的心理机制：学习者对 AI 的信任损耗常始于目睹其犯错，但态度上的不信任并不自动转化为行为上的彻底停用。</li></ul>
 <h5>[12] 王一岩, 郑宁, 郑永和. 智慧学习力: 概念内涵与结构模型[J]. 电化教育研究, 2022, 43(7): 19-26.</h5>
 <ul><li><b>文献类型</b>：概念模型建构（教育技术学）</li><li><b>主要内容</b>：针对智能环境下可能出现的"认知迷航"风险，提出"智慧学习力"概念：它是智慧学习（人机协同学习）环境下"学习力"的延伸，是学生为适应智能教育产品发展与人机协同学习所需具备的能力、信念、意识和品质集合。从"环境适应—角色辨别—过程反思—策略调节—应用创新"的动态闭环出发，构建由适应力、辨别力、自省力、调控力、探索力构成的五维结构模型，强调唤醒自我意识与主体意识、避免对机器推荐的全盘接受。</li><li><b>本书中的应用与对话位置</b>：以"认知迷航"点出智能环境的潜在风险，但归因方向主要是"学习者素养不足"，本书借此对话"素养不足"与"协同结构失效"两种解释。</li></ul>
-<h5>[13] 兰国帅, 龚步青, 宋宁, 等. 从"人机协同"到"人智协同": 人智协同素养的三维模型与培育路径[J/OL]. 现代远距离教育[2026-12-30]. https://doi.org/10.13927/j.cnki.yuan.20261120.003.</h5>
+<h5>[13] 兰国帅, 龚步青, 宋宁, 等. 从"人机协同"到"人智协同": 人智协同素养的三维模型与培育路径[J/OL]. 现代远距离教育[2026-12-30]. <a href="https://doi.org/10.13927/j.cnki.yuan.20261120.003" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:underline">https://doi.org/10.13927/j.cnki.yuan.20261120.003</a>.</h5>
 <ul><li><b>文献类型</b>：理论建构（网络首发）</li><li><b>主要内容</b>：针对当前研究中"人机协同"与"人智协同"术语混用、"能力"与"素养"概念交织、理论框架碎片化、培育路径原则化等问题，系统辨析两组概念关系，明确"人智协同素养"作为上位概念，是涵盖知识、技能、态度与价值观的综合品质。建构由"协同认知力—协同行动力—协同元认知力"组成的三维理论模型并阐释三者的动态耦合关系，最后从课程重构、教学变革、评价创新与教师发展四个层面提出培育路径。</li><li><b>本书中的应用与对话位置</b>：提供"术语混用、框架碎片化"的权威诊断，同时代表"素养三维模型"正向建构的最新范式，是本书批评"归因于素养"与提出机制研究的核心对话对象。</li></ul>
 <h5>[14] 赵晓伟, 沈书生, 祝智庭. 生成式人工智能何以赋能课堂变革——基于"认知进阶—技术支持"矩阵的融智课堂实践路径[J]. 教育研究, 2025, 46(12): 40-53.</h5>
 <ul><li><b>文献类型</b>：理论建构（课堂变革）</li><li><b>主要内容</b>：将生成式人工智能界定为功能上迎合人类语义、本体上缺少独立人格的"变异性主体"，指出其在课堂分化出"物智体—类人智体"双重属性，催生了以活动为中介的"教师—生成式人工智能—学生"三元智体互动的非对称关系结构。基于布卢姆认知目标分类理论构建"认知进阶—技术支持"的"PAC-RAT"矩阵，提出融智课堂递进式实践路径：感知领会型课堂（感知领会）、分析迁移型课堂（认知重组）与创造自省型课堂（认知创生）。</li><li><b>本书中的应用与对话位置</b>："三元非对称关系"与"变异性主体"判断为本书界定智能体教育角色提供了精准概念工具，也说明其重心仍在于"如何赋能课堂变革"。</li></ul>
@@ -717,12 +709,235 @@ tr:last-child td{border-bottom:none}
 <ul><li><b>文献类型</b>：学术专著（国家社科基金后期资助 19FSHB010）</li><li><b>主要内容</b>：聚焦人机协同智能背景下的"人智共创"与合作创新。首先解析人类创造力与人工智能创造力的差异与互补性，奠定协同的理论基础；其次从认知系统、社会网络、交互记忆等维度揭示人机协同中多层次动态机制；最后提出从"技术中心"向"关系中心"转变的促进策略，关注信任、焦虑、社会创造策略等因素对协同效能的影响。本书也是国家社科基金后期资助出版的对标专著（310 页）。</li><li><b>本书中的应用与对话位置</b>：直接示范了"人机协同"领域专著如何把信任与焦虑纳入机制研究，同时本书指出其落脚于"合作创新促进"，仍未系统建构"学习失效与断裂修复"。</li></ul>
       </div>
     </details>
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-intro.html">打开「导论」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第一章</span><span class="fc-title">概念界定与理论谱系：从增益范式到失效范式</span><span class="fc-w">3.0 万字</span><span class="pill done">完整正文</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<h4>一、"人机协同"与"人智协同"：不是同义词</h4>
+<p>本书的理论地基，始于一次必要的概念正名。在中文教育与社科文献中，"人机协同"与"人智协同"常被混用，但从概念史看，二者代表不同的技术预设与关系定位。</p>
+<p>1956 年达特茅斯会议之后，Engelbart 提出"智能增强"（Intelligent Augmentation），主张技术应当放大人的心智能力；1960 年 Licklider 发表《人机共生》（<em>Man-Computer Symbiosis</em>），以"人定目标、机做例行"刻画人与计算机的互补分工。1983 年 Card、Newell 与 Moran 的《The Psychology of Human-Computer Interaction》确立了以"响应式工具"为核心的人机交互（HCI）范式。2017 年《新一代人工智能发展规划》正式提出"人机协同的混合增强智能"，将协同上升为国家层面的智能形态。2022 年 7 月，中国计算机学会（CCF）正式发布"人智协同（Human-AI Collaboration）"术语，标志概念从"人—机"转向"人—智"。</p>
+<p>二者差异可归纳为三点。其一，<b>对象不同</b>："机"偏向被动工具与认知支架，"智"指向具备一定自主性的 AI 智能体。其二，<b>关系不同</b>："人机协同"多为主从分工、以人为主导；"人智协同"则从主从走向某种程度上的对等协作。其三，<b>行动者属性不同</b>：李凯、胡方舟（2025）在《南开管理评论》中指出，AI 智能体具有"泛化实用性、社会自主性、可见不可知性"三重特征，其中"可见不可知性"——结果可见而过程不可知——最具挑战性，它使学习者无法像信任工具那样核验智能体的内部推理。</p>
+<p>这一辨析对本书至关重要：<b>本书研究的是"人智协同"语境下的学习失效</b>，因为只有当智能体具备相当自主性、且其过程不可完全穿透时，代理权的让渡、认知的卸载与协同的断裂才成为系统性问题，而非简单的"工具使用不当"。</p>
+<h4>二、从增益范式到失效范式</h4>
+<p>既有研究绝大多数落在"增益范式"之内：以协同为自变量、以学习成效/认知投入/深层学习为因变量，检验"协同能否带来提升"。刘革平等（2026）在《电化教育研究》提出面向深度认知的"师—智"协同教学模式，以准实验验证其对学习参与与认知层级的提升；祝智庭等提出"融智课堂"，以群智协作、敏捷协创刻画多主体协同的新生态；王一岩、郑宁、郑永和（2022）提出"智慧学习力"，警惕智能环境下的"认知迷航"，但仍以能力建构为归宿。这些研究共同构成了增益范式的主体。</p>
+<p>本书主张开辟<b>失效范式</b>，其理由不是否定增益，而是补齐一个被遗漏的对称面：</p>
+<ol><li><b>增益与失效并非同一连续体的两端，而是两套不同的机制</b>。提升协同效率的方法（更清晰的提示、更充分的支架、更频繁的使用）不一定能预防失效，甚至可能加速代理权让渡与认知卸载。用增益逻辑去解决失效问题，往往会适得其反。</li><li><b>协同的收益函数是非单调的</b>。在任务复杂度、学习者能力、智能体自主性三个维度上，协同收益先升后降，存在拐点；越过拐点后的边际收益为负。增益范式默认单调上升，因而无法解释拐点之后的行为。</li><li><b>失效具有独特的教育后果</b>。它不只是"没变好"，而是造成判断力退化、元认知监控失效、学习责任感稀释，乃至自我效能与真实性感的动摇，这些损害具有累积性与隐蔽性。</li></ol>
+<h4>三、三个理论支点</h4>
+<p>本书的失效机制建立在三组理论资源之上。</p>
+<p><b>第一，有界主体互补与绩效悖论。</b> Wang 等（2026）在 <em>Artificial Intelligence Review</em> 提出，人与 AI 的互补不是自动实现的，而有赖于对各自能力边界的清醒界定与主动管理；边界一旦模糊，互补即转为替代。与之呼应，关于人机协同的多项实验发现"绩效悖论"：在判断、决策与高风险推理任务上，引入 AI 建议反而降低人类表现，尤其在 AI 出错或过度自信时。这解释了协同断裂为何集中爆发于判断/决策类任务。</p>
+<p><b>第二，认知卸载与去技能化。</b> Risko 与 Gilbert 对认知卸载的经典梳理表明，把加工任务外包给外部工具是人类的适应性策略，可释放认知资源；但在学习情境中，卸载的对象恰恰是"本应被训练的能力"，于是适应性策略转化为去技能化风险。认知卸载与元认知监控之间存在反馈关系：卸载越多，对自身加工过程的监控越少，越难察觉能力正在退化，从而进一步卸载。这一正反馈是失效得以隐蔽推进的关键。</p>
+<p><b>第三，采纳后行为与期望确认。</b> Bhattacherjee 的期望确认理论（ECM）解释了持续使用意向的形成：实际绩效与预期的确认程度决定满意度，进而决定持续使用。但 ECM 假定"使用—收益"关系稳定，难以容纳"收益已转为损耗、行为却仍在延续"的状态。推拉—留驻模型虽引入"推力"（如不满、疲惫），却通常把退出处理为一次性迁移决策。本书的"缓冲性退出"与"失望吸收"正是对这一理论空白的回应：<b>在推力累积与惯性约束之间，存在一个长达数周乃至数月的减量过渡态，它本身应当被理论化，而不是被当作迁移前的噪声。</b></p>
+<p>中文语境中，宋小伟等（2026）在《现代教育技术》提出生成式 AI 辅助学习的三重"降智"风险，为失效的中国本土经验提供了佐证；伍红林（2026）从技术逻辑角度揭示人工智能时代教育的"规训与解放"张力，则构成本书教育回应部分的重要对话对象。</p>
+<h4>四、本书对概念的界定与操作化</h4>
+<p>为避免自创概念流于空泛，本书对五个核心概念逐一给出可观察的操作化指标（详见第二章与第三章）。简要而言：</p>
+<table><thead><tr><th>核心概念</th><th>理论界定</th><th>可观察指标（初拟）</th></tr></thead><tbody><tr><td>代理权让渡</td><td>目标设定/判断裁量/决策权向智能体逐级转移</td><td>提示词中指令权重变化、是否采纳未核验的结论、关键决策点是否交由 AI 定夺</td></tr><tr><td>认知卸载</td><td>记忆/检索/推演/组织加工环节外包</td><td>不检索即采信、跳过草稿直接成文、放弃自我校验的比例与主观理由</td></tr><tr><td>协同断裂</td><td>协同由净增益转为净损耗的临界状态</td><td>收益感知下降与损耗感知上升的交叉点、负协同任务表现、主观"合作感"瓦解</td></tr><tr><td>不对称阈值</td><td>收益衰减与损耗累积的临界差</td><td>减量行为出现时收益与损耗的自评差值、失望累积到行为收缩的滞后时长</td></tr><tr><td>缓冲性退出</td><td>不彻底停用却持续减量的过渡态</td><td>使用频次/深度/场景收缩轨迹、停用意向反复出现但未执行的次数</td></tr></tbody></table>
+<div class="intro-tip"><span class="ph-inline">【待补】</span>上述操作化指标为理论初拟，须与你的 COMP26、HZ32 编码体系对接后定稿；凡已有 coding scheme 与语料证据支持的指标，请替换为你的真实编码标签与典型引文（脱敏）。 【改写提示】第一章是"概念立权"章，评审最看重概念是否与既有研究画清边界。建议把"人智协同 vs 人机协同"和"失效范式 vs 增益范式"两处对比，用你自己的话重述一遍，并补入你最熟悉的一两篇中文文献作对话对象。</div>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch1.html">打开「第一章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第二章</span><span class="fc-title">分析框架：代理权—认知卸载—协同断裂三层机制模型</span><span class="fc-w">3.5 万字</span><span class="pill done">完整正文</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<h4>一、框架建构的逻辑</h4>
+<p>第一章确立了"失效"为理论对象。本章要回答的是：失效究竟如何发生？本书提出一个三层递进的机制模型，把第一章的五个概念组织为一条可检验的因果链：</p>
+<p><b>代理权让渡（决策层）→ 认知卸载（加工层）→ 协同断裂（系统层）</b></p>
+<p>三层分别对应协同活动中三个可区分的层面：谁来决定目标与判断（决策层）、由谁来执行认知加工（加工层）、以及整条协作关系是否仍产出净收益（系统层）。这一分层并非任意划分，而是对应人智协同中三种不同的"交出"：交出决定权、交出加工权、最终交出协作关系本身的有效性。</p>
+<h4>二、第一层：代理权让渡的机理</h4>
+<p>代理权让渡是失效链条的起点，也是最容易被误认为"效率提升"的环节。</p>
+<p>智能体的拟人化与高可用性，使"让 AI 先给一版"成为默认动作。起初，学习者保留目标设定与最终裁量，仅把检索、起草等例行环节交由 AI；但随着提示词愈发依赖"替我决定结构/替我判断对错/替我给出结论"，决策权沿任务链条逐级滑移。本书把这一过程刻画为一条<b>代理权阶梯</b>：从"工具性调用"（人定目标、机做执行）→"辅助性裁量"（机给方案、人做选择）→"委托性判断"（机给结论、人做确认）→"让渡性决策"（人按 AI 结论行动而不再裁量）。</p>
+<p>关键在于，每一级滑移在短期内都表现为效率增益，因而缺乏自发的制动机制；只有在智能体给出错误判断、或学习者需要为结果负责时，让渡的代价才被暴露。这构成了"不对称阈值"的第一重来源：<b>收益即时可见，而代理权流失的代价滞后显现</b>。</p>
+<div class="ph"><span class="ph-inline">【待补：第四章将用 COMP26 访谈中关于"从自己写→让 AI 起头→直接采纳结论"的具体转向材料，逐阶验证代理权阶梯；此处留出与第四章的衔接段落，待编码完成后补入典型个案（脱敏）】</span></div>
+<h4>三、第二层：认知卸载与元认知监控的失效</h4>
+<p>代理权让渡之后，紧随其后的是认知加工的系统性外包。</p>
+<p>认知卸载本身具有双重性。适度的卸载释放工作记忆，使学习者得以把资源投向更高阶的整合与评价；但在学习这一特殊情境中，被卸载的恰恰是"应当通过练习内化的能力"——概念检索、论证组织、观点生成、自我校验。当卸载从"辅助加工"转为"替代加工"，学习过程就出现了<b>能力—监控双弱化</b>：一方面，独立加工的机会减少导致技能退化；另一方面，元认知监控依赖对自身加工过程的觉察，加工一旦外包，监控便失去对象。</p>
+<p>更隐蔽的是二者之间的正反馈：能力越弱，越倾向于依赖 AI；依赖越深，加工机会越少，能力进一步退化，监控进一步失灵。学习者主观上往往只感到"更省力、更顺畅"，却难以察觉这一循环。本书将这一机制称为<b>卸载的隐性累积</b>。</p>
+<div class="ph"><span class="ph-inline">【待补：第五章将结合 HZ32 中"减少使用"与"任务周期回落"的区分，辨析哪些减量是任务结束后的自然回落、哪些是卸载代价的迟滞显现；并待补认知卸载的客观测量（前后测/交互日志/认知负荷量表）后定稿】</span></div>
+<h4>四、第三层：协同断裂与不对称阈值</h4>
+<p>当前两层累积越过临界点，系统进入第三层：协同断裂。</p>
+<p>本书对"协同断裂"的界定，刻意区别于三个相近概念：<b>它不是"停用"</b>（行为上协作往往仍在继续），<b>不是"技术故障"</b>（智能体功能正常），<b>也不是"满意度下降"</b>（满意度只是主观评价，而断裂是收益结构的反转）。协同断裂指的是：<b>协作关系仍被维持，但单位投入带来的净收益已由正转负，且学习者对这一反转的觉察滞后于反转本身。</b></p>
+<p>其中的核心机制是<b>不对称阈值</b>。设收益感知为 G、损耗感知为 L，协同的净收益为 G−L。在协同推进过程中，G 因新鲜感消退与边际递减而缓慢回落，L 因代理权流失、技能退化与真实性焦虑而加速累积。由于收益即时可感、损耗滞后可察，学习者在 G 已经跌破 L 之后，仍会在一段时间内维持原有协同强度；直到某次显著的失望事件（幻觉、错答、空洞反馈、被质疑真实性）充当"临界触发"，损耗才被集中察觉，协同随即断裂。</p>
+<p>这一模型导出了本书最具辨识度的经验命题：<b>从"净收益转负"到"行为开始收缩"之间存在一段滞后，而这段滞后正是"缓冲性退出"与"失望吸收"发生的窗口。</b> 学习者不是果断终止，而是先吸收失望、再逐步收缩 AI 的介入范围与依赖深度，表现为"不彻底停用却持续减量"。</p>
+<div class="ph"><span class="ph-inline">【待补：第六章为全书核心创新章，将用 COMP26 中"20/24 想过弃用、26/26 仍继续使用"这一张力，加上拟补的 10—12 名真停用者深访对照，实证刻画不对称阈值与缓冲性退出；此处保留理论模型正文，实证段落待编码完成后嵌入】</span></div>
+<h4>五、模型的教育含义</h4>
+<p>三层模型带来一个反直觉但重要的教育结论：<b>协同的失效不能靠"加强协同"来修复。</b> 当问题出在代理权让渡与认知卸载时，增加提示词培训、增加使用频次、增加协同支架，只会加速让渡与卸载。修复的方向恰恰相反，是<b>重建边界与保留退出能力</b>：在决策层保留人的最终裁量、在加工层保留不可外包的核心练习、在系统层建立断裂预警与体面退出机制。第八章将据此展开修复机制设计，第九章落到课程、评价与治理。</p>
+<h4>六、框架与研究问题的对应</h4>
+<table><thead><tr><th>研究问题</th><th>对应章节</th><th>理论机制</th><th>主要证据</th></tr></thead><tbody><tr><td>协同为何失灵？</td><td>第四、五章</td><td>代理权让渡、认知卸载</td><td>COMP26、HZ32、认知卸载测量</td></tr><tr><td>在什么临界点断裂？</td><td>第六章</td><td>不对称阈值、协同断裂</td><td>COMP26、真停用者对照、临界事件分析</td></tr><tr><td>失效有哪些类型？</td><td>第七章</td><td>任务×学习者×协同层次交互</td><td>类型学矩阵、跨任务对照</td></tr><tr><td>断裂后如何修复？</td><td>第八、九章</td><td>代理权回授、支架重建、阈值管理</td><td>干预设计、政策与课程文本</td></tr></tbody></table>
+<div class="intro-tip">【改写提示】第二章是全书理论骨架，建议用你自己的语言把"三层对应三种交出（决定权/加工权/协作有效性）"这一说法重述，并检验"不对称阈值"的公式化表达是否符合你对数据的直觉——若你的访谈显示损耗并非滞后而是即时可感，则应相应调整模型，不必迁就本稿。</div>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch2.html">打开「第二章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第三章</span><span class="fc-title">研究设计与证据来源</span><span class="fc-w">3.0 万字</span><span class="pill part">基本够 · 缺授权信度</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<ul><li><b>核心论点</b>：以多源三角互证支撑机制模型的可复核性。</li><li><b>结构</b>：3.1 研究问题与总体设计；3.2 质性访谈样本（COMP26、HZ32、<span class="ph-inline">【待补：W26 是否纳入及授权状态】</span>）；3.3 爬虫与语料来源（六套本地语料：<span class="ph-inline">【待补：微博 13,664 唯一 mid、Paperdog 软广 163 篇与 5 个零互动账号 164 帖、B 站 72,762 行→30,686 唯一 mid、B 站 xlsx 1,284 评论、bili-ai-homework-stats 764 评论、贴吧 100 主帖/519 回帖；三 B 站合并去重 28,511 条→1,659 条可编码】</span>）；3.4 编码方案与信度检验 <span class="ph-inline">【待补：双人独立编码、Cohen's Kappa、分歧仲裁】</span>；3.5 伦理、脱敏与授权 <span class="ph-inline">【待补：COMP26 授权、知情同意、伦理审查】</span>；3.6 效度威胁与反例处理。</li><li><b>硬约束</b>：COMP26 与 HZ32、W26 无共同 ID，<b>不可合并人数</b>；统计口径须分样本陈述。</li></ul>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch3.html">打开「第三章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第四章</span><span class="fc-title">代理权让渡：从「人定目标」到「机定目标」的滑移</span><span class="fc-w">3.2 万字</span><span class="pill skel">骨架 + 数据占位</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<ul><li><b>核心论点</b>：代理权沿"工具性调用→辅助性裁量→委托性判断→让渡性决策"阶梯逐级滑移，短期增益掩盖长期代价。</li><li><b>结构</b>：4.1 代理权的概念与层级；4.2 代理权阶梯的建构；4.3 判断/决策任务的负协同证据（对接 performance paradox）；4.4 代理权让渡阈值的经验刻画。</li><li><b>数据占位</b>：<span class="ph-inline">【待补：COMP26/HZ32 中关于"从自己做到让 AI 定"的转向序列、典型个案与编码频次；拟补的代理权行为日志或提示词分析】</span>。</li></ul>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch4.html">打开「第四章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第五章</span><span class="fc-title">认知卸载与技能退化：外包、去技能化与元认知失效</span><span class="fc-w">3.2 万字</span><span class="pill skel">骨架 + 数据占位</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<ul><li><b>核心论点</b>：卸载对象恰是应被训练的能力，形成"能力—监控双弱化"正反馈。</li><li><b>结构</b>：5.1 认知卸载的适应性面；5.2 学习情境中的去技能化机理；5.3 元认知监控失效；5.4 卸载的隐性累积与制动缺失。</li><li><b>数据占位</b>：<span class="ph-inline">【待补：HZ32 中"任务周期回落"与"卸载代价迟滞显现"的区分编码；拟补的认知负荷量表、任务前后测、交互日志】</span>。<b>本章是现有数据最薄弱、最需补证的一章。</b></li></ul>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch5.html">打开「第五章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第六章</span><span class="fc-title">协同断裂的临界点：不对称阈值、失望吸收与缓冲性退出</span><span class="fc-w">3.2 万字</span><span class="pill done">理论正文 · 实证待补</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<div class="intro-note"><b>本章定位</b>：全书理论原创最集中的一章，也是组合 A（"失望吸收/缓冲性退出与不对称阈值"，对话 ECM/EDT）在专著中的主体承载。本章先给出完整理论正文，实证段落以 <span class="ph-inline">【待补】</span> 标出，待你的编码与真停用者访谈完成后嵌入。</div>
+<h4>一、为什么"协同断裂"需要单独概念化</h4>
+<p>如前所述，协同失效并非一个二元事件（"用"或"不用"），而是一个连续演变的过程。既有的持续使用理论（ECM）与迁移理论（Push-Pull-Mooring）都把"继续使用"和"停止使用"当作两个稳定状态，中间只留一个决策时点。但学习场域中的真实经验要复杂得多：学习者可以在"仍在用"的外壳下，完成从深度协作到浅层调用、从信任采纳到防御性核验、从增益期待到失望吸收的整套转变。</p>
+<p>如果不用一个专门概念来命名"协作仍在、收益已反转"这一状态，研究就会陷入两难：要么把它误判为"仍在持续使用"（从而低估失效），要么把它误判为"尚未停用"（从而忽略损耗）。<b>协同断裂</b>正是为填补这一概念空缺而提出：它标记的不是行为终点，而是收益结构的反转点，以及反转之后那段被拉长的、带有缓冲性质的过渡期。</p>
+<h4>二、不对称阈值：收益与损耗的不同步</h4>
+<p>协同断裂的机理核心，是收益衰减与损耗累积之间的<b>不同步性</b>。可以从三条时间曲线加以刻画：</p>
+<ul><li><b>收益曲线 G(t)</b>：使用初期因效率红利与认知减负而快速上升，随后因新鲜感消退与任务同质化而进入边际递减，整体呈先升后缓降的形态。</li><li><b>损耗曲线 L(t)</b>：代理权流失、技能退化、真实性焦虑与情感疲惫的累积，初期缓慢、隐蔽，但在若干临界事件前后加速上扬。</li><li><b>觉察曲线</b>：学习者对 G 的下降通常较为敏感（"没那么好用了"），对 L 的上升却显著迟钝（"我也说不清哪里不对，只是不太放心"）。</li></ul>
+<p>由于 G 与 L 的变化速率不同、且觉察存在滞后，两条曲线的交叉点（G=L，净收益转负）与学习者"意识到不对劲"的时点并不重合，后者往往滞后于前者。定义<b>不对称阈值</b>为：损耗感知跨过收益感知、并足以触发行为收缩所需克服的临界差。它解释了本书经验材料中最具张力的一组事实——<span class="ph-inline">【待补：COMP26 中 26/26 继续使用、而 Q6 有效 24 人中有 20 人想过弃用，这一"高弃用意向 + 高持续行为"的张力，正是不对称阈值的直接经验表征；待补入你的真实编码统计与脱敏引文】</span>。</p>
+<p>从理论对话看，不对称阈值修正了 ECM 的隐含假设。ECM 把"实际绩效—预期"的确认结果直接连向满意度与持续意向，隐含"绩效可准确感知"的前提；但在人智协同学习中，绩效（收益）可感而损耗难察，确认过程因此是<b>不对称</b>的。同样，Push-Pull-Mooring 把"停止使用"建模为推力、拉力与留驻因素的一次性较量，而本书指出推力（损耗）需要累积到越过不对称阈值、并经过一段缓冲，才会转化为可见的减量行为。</p>
+<h4>三、失望吸收：临界事件与情绪缓冲</h4>
+<p>从"净收益转负"到"行为收缩"之间的滞后，不是空转，而是由<b>失望吸收</b>填充的。</p>
+<p>所谓失望吸收，是指学习者在遭遇智能体的具体失灵（幻觉、错答、逻辑跳跃、空洞套话、在关键任务上给出看似合理实则错误的结论）之后，并不立即终止协同，而是通过一系列心理与行为调适把失望"消化"掉：降低期待、缩小 AI 的介入范围、改为"只用它查资料/润色，不让它下结论"、或把失误归因于"自己提示词写得不好"。这些调适在短期内维持了协同的延续，却也进一步固化了代理权的模糊边界与认知卸载的习惯。</p>
+<div class="ph"><span class="ph-inline">【待补：此处嵌入 COMP26 访谈中关于"AI 出错后如何继续用/调整用法"的典型编码与脱敏引文；并区分"失望吸收"与情绪矛盾（原组合情绪矛盾 B，已并入组合 A，避免自引重复）的边界】</span></div>
+<h4>四、缓冲性退出：一种被忽略的采纳后行为</h4>
+<p>失望吸收的累积结果，是<b>缓冲性退出</b>——本书对"采纳后行为理论"最具原创性的贡献。</p>
+<p>缓冲性退出指的是：学习者<b>在主观上已降低对协同的信任与期待、并反复产生停用念头，但在行为上仍维持低频、浅层或收缩后的使用，既不彻底停用，也不回到深度协同</b>。它不同于" discontinuance（彻底停用）"，也不同于"持续使用"，而是介于两者之间的减量过渡态。</p>
+<p>其形成依赖三重约束的叠加：其一，<b>流程嵌入</b>——作业格式、评价规则与同伴实践已把 AI 设为默认环节，彻底停用的成本过高；其二，<b>能力依赖</b>——认知卸载与技能退化之后，学习者已难以回到纯人工完成的状态；其三，<b>沉没投入</b>——提示词库、使用习惯与既有的效率期待，构成留驻惯性。这三重约束与"推力"（失望、损耗）相持，共同把行为锁定在"减而不停"的缓冲带内。</p>
+<p>缓冲性退出带来一个重要的教育判断：<b>以"使用率"衡量 AI 教学成效，会系统性误判。</b> 表面上稳定的使用率之下，可能潜藏着大规模的信任瓦解与收益反转；学习者"还在用"并不意味着"协同仍然有效"。教育者需要关注的，不是使用频次，而是协同的质量结构——代理权是否仍由人掌握、核心认知加工是否仍由人完成、以及学习者是否保有随时退出的能力。</p>
+<div class="ph"><span class="ph-inline">【待补：HZ32 中"减少使用的 5 人里多数因作业/理论课减少或考研结束（任务周期回落），而非技术戒断"这一发现，是区分"缓冲性退出"与"任务周期回落"的关键证据；此处须严格区分二者，避免把自然回落误编码为失效，待补入你的真实分类编码与判定规则】</span></div>
+<div class="ph"><span class="ph-inline">【待补：拟补的 10—12 名真停用者深访，将作为缓冲性退出与彻底停用的对照组，用于检验"三重约束"中哪一约束的解除最终促成彻底停用；待访谈完成后补入跨个案比较表】</span></div>
+<h4>五、协同断裂的类型与判据</h4>
+<p>为便于识别，本书初拟协同断裂的三类判据：<span class="ph-inline">【待补：与第七章类型学对接，待数据编码后以典型个案填充】</span></p>
+<ol><li><b>收益反转型</b>：客观任务表现或主观收益评价已低于纯人工基线，但协作仍在继续；</li><li><b>代理权失衡型</b>：关键决策点已由智能体默认定夺，学习者放弃裁量且难以回溯；</li><li><b>信任—行为脱节型</b>：弃用意向反复出现而行为维持，主观信任与客观使用显著背离（对应 COMP26 的张力）。</li></ol>
+<h4>六、小结：从断裂到修复</h4>
+<p>本章把"协同断裂"确立为独立于停用与故障的理论对象，并以不对称阈值解释其发生时点、以失望吸收解释其滞后、以缓冲性退出刻画其过渡形态。这一组概念共同回答了"协同为何失灵、在哪断裂"。紧接的问题是：断裂之后，教育者与设计者应当如何修复？第八章将基于三层机制模型，提出<b>代理权回授、认知支架重建与阈值管理</b>三条修复路径，其基本原则与"加强协同"的直觉相反——不是让人更依赖智能体，而是让人重新掌握边界与退出的主动权。</p>
+<div class="intro-tip">【改写提示】本章是你全书最核心的原创所在，也是组合 A 论文的主战场。重写时请务必把"不对称阈值""失望吸收""缓冲性退出"三个概念用你自己的语言和你的真实访谈材料重新锚定，确保它们是从你的数据里长出来的，而不是从理论里套上去的；特别注意用 HZ32 的"任务周期回落"做反例，划清失效与自然回落的边界，这是评审检验你学术严谨性的关键点。</div>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch6.html">打开「第六章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第七章</span><span class="fc-title">失效的类型学：任务、学习者与协同层次的交互效应</span><span class="fc-w">2.8 万字</span><span class="pill skel">骨架 + 数据占位</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<ul><li><b>核心论点</b>：失效并非单一形态，而是任务类型×学习者特质×协同层次的交互结果。</li><li><b>结构</b>：7.1 类型学建构依据；7.2 任务类型维度（判断/创作/检索）；7.3 学习者特质维度；7.4 协同层次维度；7.5 类型矩阵与"何时该退出"的适配规则。</li><li><b>数据占位</b>：<span class="ph-inline">【待补：跨任务/跨学科对照样本，或大样本问卷（n≥300）以支撑类型矩阵的经验分布】</span>。</li></ul>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch7.html">打开「第七章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第八章</span><span class="fc-title">协同修复的机制设计：代理权回授、支架重建与阈值管理</span><span class="fc-w">2.8 万字</span><span class="pill skel">骨架 + 数据占位</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<ul><li><b>核心论点</b>：修复方向不是"加强协同"，而是重建边界与保留退出能力。</li><li><b>结构</b>：8.1 修复的第一原则；8.2 代理权回授机制（保留最终裁量、强制核验点）；8.3 认知支架重建（不可外包的核心练习设计）；8.4 阈值管理与断裂预警（可退出的交互原则）。</li><li><b>数据占位</b>：<span class="ph-inline">【待补：教学干预/设计型研究（DBR）或准实验的验证数据；若申报前无法完成，本章可定位为"机制设计+专家论证"，并在结语说明待后续实证检验】</span>。</li></ul>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch8.html">打开「第八章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">第九章</span><span class="fc-title">教育回应：面向「可退出的人智协同」的课程、评价与治理</span><span class="fc-w">2.3 万字</span><span class="pill skel">骨架 + 数据占位</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<ul><li><b>核心论点</b>：把修复机制落到课程、评价与学校治理三个层面。</li><li><b>结构</b>：9.1 课程层面：设计"可控使用/可退出"的学习任务；9.2 评价层面：从使用率转向协同质量与过程证据；9.3 治理层面：学校 AI 使用规范的边界条款。</li><li><b>数据占位</b>：<span class="ph-inline">【待补：教师/管理者访谈、高校 AI 使用规范文本；可与组合 D 的 AI 率治理话语分析形成呼应，但须改写避免重复率超 10%】</span>。</li></ul>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-ch9.html">打开「第九章」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
+
+    <details class="fcard">
+      <summary><span class="fc-no">结语</span><span class="fc-title">理论贡献、局限与研究展望</span><span class="fc-w">1.0 万字</span><span class="pill skel">要点</span><span class="fc-chev">▶</span></summary>
+      <div class="fc-body">
+
+<div class="intro-box">
+<ul><li>提炼"失效—断裂—修复"理论闭环；说明对正向协同理论的补充；交代样本局限与后续纵向/实验研究议程。</li></ul>
+  </div>
+
+        <div class="fc-foot">
+          <a class="btn ghost" href="nsfc-conclusion.html">打开「结语」独立全文页 →</a>
+          <a class="btn ghost" href="#toc">返回内容目录 ↑</a>
+        </div>
+      </div>
+    </details>
   </section>
 
   <!-- 04 参考文献 -->
   <section id="refs">
     <div class="sec-head"><span class="sec-num">04</span><h2>参考文献与内容提要</h2><span class="hint">逐篇附可核验链接（DOI / 期刊 / 官方文本）与内容说明</span></div>
-    <p style="font-size:14.5px;color:var(--sub);margin-bottom:16px">本区为按主题分组的<b>补充文献直达索引</b>（编号 A1、B1 等为专题自编索引，含部分 45 篇之外的延伸阅读，与第 03 节顺序编码的 [1]—[45] 不是同一套编号）。正文规范引注请以第 03 节的 <b>[1]—[45]</b> 为准；本区为每篇补充直达链接（DOI / 期刊 / 官方文本）便于点击核查，付费墙文献需机构权限获取全文。</p>
+    <p style="font-size:14.5px;color:var(--sub);margin-bottom:16px">下列文献均为可核验的真实来源，按「理论支点 → 概念史与政策 → 中文增益范式对话 → 国际负向证据」分组。每篇给出<b>著录、直达链接、内容提要与在本书中的位置</b>；付费墙文献需机构权限获取全文。</p>
 
     <div class="ref-group">
       <div class="gt">A · 理论支点 <span>直接支撑三层机制模型与采纳后行为对话</span></div>
@@ -748,7 +963,7 @@ tr:last-child td{border-bottom:none}
       <div class="ref"><div class="ri">A4</div><div>
         <div class="cite">Wang, P., Liu, H., Zou, L., &amp; Paas, F. (2026). Overloaded minds and machines: a cognitive load framework for human-AI symbiosis. <em>Artificial Intelligence Review</em>, 59(3), Article 109.</div>
         <a class="link" href="https://doi.org/10.1007/s10462-026-11510-z" target="_blank" rel="noopener">DOI: 10.1007/s10462-026-11510-z ↗</a>
-        <div class="desc"><b>内容：</b>以认知负荷理论统一刻画人与 AI 的「有界工作空间」：人受工作记忆限制、模型受上下文窗口与模型坍塌限制；提出「有界主体互补（bounded agent complementarity）」模型，主张通过动态负载均衡、共享工作空间与交叉监控把过载阈值转化为协同线索。<b>在本书中：</b>导论互补边界讨论与新第二章「边界条件」的直接对话文献，支撑「互补须主动管理、边界模糊即转为替代」的论断。</div>
+        <div class="desc"><b>内容：</b>以认知负荷理论统一刻画人与 AI 的「有界工作空间」：人受工作记忆限制、模型受上下文窗口与模型坍塌限制；提出「有界主体互补（bounded agent complementarity）」模型，主张通过动态负载均衡、共享工作空间与交叉监控把过载阈值转化为协同线索。<b>在本书中：</b>导论「有界主体互补理论」与第一章「支点一」的直接出处，支撑「互补须主动管理、边界模糊即转为替代」的论断。</div>
       </div></div>
 
       <div class="ref"><div class="ri">A5</div><div>
@@ -770,7 +985,7 @@ tr:last-child td{border-bottom:none}
       <div class="ref"><div class="ri">B1</div><div>
         <div class="cite">Licklider, J. C. R. (1960). Man–Computer Symbiosis. <em>IRE Transactions on Human Factors in Electronics</em>, HFE-1, 4–11.</div>
         <a class="link" href="https://doi.org/10.1109/THFE2.1960.4503259" target="_blank" rel="noopener">DOI: 10.1109/THFE2.1960.4503259 ↗</a>
-        <div class="desc"><b>内容：</b>提出「人机共生」愿景：人设定目标、形成假设、确定标准并做评价，计算机承担例行化的准备工作，二者紧密耦合以完成单方无法胜任的智力操作。被视为人机交互与「人在回路」分工的思想源头。<b>在本书中：</b>新第一章「目标设定权」理论源头，也是「人定目标、机做执行」这一经典分工假定在后 AI 时代被逐步瓦解的对照基线。</div>
+        <div class="desc"><b>内容：</b>提出「人机共生」愿景：人设定目标、形成假设、确定标准并做评价，计算机承担例行化的准备工作，二者紧密耦合以完成单方无法胜任的智力操作。被视为人机交互与「人在回路」分工的思想源头。<b>在本书中：</b>第一章概念史起点，也是「人定目标、机做执行」这一经典分工假定在后 AI 时代被逐步瓦解的对照基线。</div>
       </div></div>
 
       <div class="ref"><div class="ri">B2</div><div>
@@ -782,13 +997,13 @@ tr:last-child td{border-bottom:none}
       <div class="ref"><div class="ri">B3</div><div>
         <div class="cite">李凯, 胡方舟. (2025). 从人机协作到人智协作：概念辨析与未来议题. 《南开管理评论》, 28(12), 21–60.</div>
         <a class="link" href="https://nbr.nankai.edu.cn/nkglpl/article/abstract/250422952" target="_blank" rel="noopener">期刊摘要页 ↗</a>
-        <div class="desc"><b>内容：</b>明确提出「人智协作」概念，梳理从人机协作到人智协作的发展路径并识别六大未来议题；指出 AI 智能体具有「泛化实用性、社会自主性、可见不可知性」三重特征，其中「可见不可知性」（结果可见而过程不可知）最具挑战性。<b>在本书中：</b>导论概念辨析与新第一章理论正名的核心中文对话对象，解释代理权为何在过程不可穿透时成为系统性问题。</div>
+        <div class="desc"><b>内容：</b>明确提出「人智协作」概念，梳理从人机协作到人智协作的发展路径并识别六大未来议题；指出 AI 智能体具有「泛化实用性、社会自主性、可见不可知性」三重特征，其中「可见不可知性」（结果可见而过程不可知）最具挑战性。<b>在本书中：</b>第一章「人机协同 vs 人智协同」概念正名的核心中文对话对象，解释代理权为何在过程不可穿透时成为系统性问题。</div>
       </div></div>
 
       <div class="ref"><div class="ri">B4</div><div>
         <div class="cite">国务院. (2017). 《新一代人工智能发展规划》（国发〔2017〕35 号）.</div>
         <a class="link" href="https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm" target="_blank" rel="noopener">中国政府网原文 ↗</a>
-        <div class="desc"><b>内容：</b>将「人机协同」上升为国家智能形态，部署「混合增强智能理论」，明确研究「人在回路」的混合增强智能、人机智能共生的行为增强与脑机协同，并提出「人机协同增强智能」为发展重点。<b>在本书中：</b>导论政策背景与第一章人机共生谱系的政策节点；第九章治理回应以「人在回路」的政策语言为落点。</div>
+        <div class="desc"><b>内容：</b>将「人机协同」上升为国家智能形态，部署「混合增强智能理论」，明确研究「人在回路」的混合增强智能、人机智能共生的行为增强与脑机协同，并提出「人机协同增强智能」为发展重点。<b>在本书中：</b>第一章概念史的国家政策节点；第九章治理回应以「人在回路」的政策语言为落点。</div>
       </div></div>
     </div>
 
@@ -798,13 +1013,13 @@ tr:last-child td{border-bottom:none}
       <div class="ref"><div class="ri">C1</div><div>
         <div class="cite">刘革平, 刘玉娟, 张丽. (2026). 面向深度认知的「师—智」协同教学模式研究. 《电化教育研究》, 47(2), 78–86.</div>
         <a class="link" href="https://doi.org/10.13811/j.cnki.eer.2026.02.010" target="_blank" rel="noopener">DOI: 10.13811/j.cnki.eer.2026.02.010 ↗</a>
-        <div class="desc"><b>内容：</b>针对生成式 AI 教学中的浅层认知问题，构建「三阶八步」师—智协同教学模式，以准实验（七年级语文 13 周）验证其显著提升学习参与、认知投入、深度认知方略与 SOLO 认知层级。文章同时提及「师生主体弱化、思维惰化、学习能力退化」等风险。<b>在本书中：</b>导论增益叙事述评的典型代表——测量「协同带来多少提升」，与本书追问「协同何时转为损耗」形成对照。</div>
+        <div class="desc"><b>内容：</b>针对生成式 AI 教学中的浅层认知问题，构建「三阶八步」师—智协同教学模式，以准实验（七年级语文 13 周）验证其显著提升学习参与、认知投入、深度认知方略与 SOLO 认知层级。文章同时提及「师生主体弱化、思维惰化、学习能力退化」等风险。<b>在本书中：</b>第一章「增益范式」的典型代表——测量「协同带来多少提升」，与本书追问「协同何时转为损耗」形成对照。</div>
       </div></div>
 
       <div class="ref"><div class="ri">C2</div><div>
         <div class="cite">王一岩, 郑宁, 郑永和. (2022). 智慧学习力：概念内涵与结构模型. 《电化教育研究》, 43(7), 19–26.</div>
         <a class="link" href="https://doi.org/10.13811/j.cnki.eer.2022.07.003" target="_blank" rel="noopener">DOI: 10.13811/j.cnki.eer.2022.07.003 ↗</a>
-        <div class="desc"><b>内容：</b>提出「智慧学习力」概念，警惕智能环境下的「认知迷航」——学生习惯「全盘接受」机器方案、丧失对学习过程的掌控，导致探索精神弱化与自我意识缺失；从适应力、辨别力、自省力、调控力、探索力五方面建构结构模型。<b>在本书中：</b>导论「素养与伦理治理主线」述评代表，虽敏锐捕捉主体性弱化，但仍以能力建构为归宿，未把「失效」理论化。</div>
+        <div class="desc"><b>内容：</b>提出「智慧学习力」概念，警惕智能环境下的「认知迷航」——学生习惯「全盘接受」机器方案、丧失对学习过程的掌控，导致探索精神弱化与自我意识缺失；从适应力、辨别力、自省力、调控力、探索力五方面建构结构模型。<b>在本书中：</b>第一章「素养与伦理治理主线」代表，虽敏锐捕捉主体性弱化，但仍以能力建构为归宿，未把「失效」理论化。</div>
       </div></div>
 
       <div class="ref"><div class="ri">C3</div><div>
@@ -901,21 +1116,26 @@ tr:last-child td{border-bottom:none}
   if(!el || typeof echarts==="undefined") return;
   var c=echarts.init(el);
   var ch=["导论","第一章","第二章","第三章","第四章","第五章","第六章","第七章","第八章","第九章","结语"];
-  var goal=[2.54,2.20,2.20,1.80,2.60,2.60,3.00,2.50,2.60,2.20,0.80];
-  var have=[2.54,0.90,0.90,0.60,0.30,0.50,0.70,0.60,0.40,0.50,0.20];
+  var goal=[2.0,3.0,3.5,3.0,3.2,3.2,3.2,2.8,2.8,2.3,1.0];
+  var have=[2.0,3.0,3.5,2.5,1.8,1.0,2.5,0.8,1.5,1.5,0];
   c.setOption({
-    tooltip:{trigger:"axis",axisPointer:{type:"shadow"},valueFormatter:function(v){return v+" 万纯汉字";}},
-    legend:{data:["新目录目标（纯汉字）","现有底稿可复用估算（去重后）"],top:0,textStyle:{fontSize:12}},
-    grid:{left:56,right:20,top:44,bottom:56},
+    tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
+    legend:{data:["成书目标","存量可撑"],top:0,textStyle:{fontSize:12}},
+    grid:{left:48,right:20,top:36,bottom:56},
     xAxis:{type:"category",data:ch,axisLabel:{fontSize:11,rotate:32,color:"#5C625D"}},
-    yAxis:{type:"value",name:"万纯汉字",nameTextStyle:{fontSize:11},axisLabel:{fontSize:11},splitLine:{lineStyle:{color:"#EFEAE0"}}},
+    yAxis:{type:"value",name:"万字",nameTextStyle:{fontSize:11},axisLabel:{fontSize:11},splitLine:{lineStyle:{color:"#EFEAE0"}}},
     series:[
-      {name:"新目录目标（纯汉字）",type:"bar",data:goal,itemStyle:{color:"#3B4C8C",borderRadius:[4,4,0,0]},barMaxWidth:22},
-      {name:"现有底稿可复用估算（去重后）",type:"bar",data:have,itemStyle:{color:"#9E3B2E",borderRadius:[4,4,0,0]},barMaxWidth:22}
+      {name:"成书目标",type:"bar",data:goal,itemStyle:{color:"#3B4C8C",borderRadius:[4,4,0,0]},barMaxWidth:22},
+      {name:"存量可撑",type:"bar",data:have,itemStyle:{color:"#9E3B2E",borderRadius:[4,4,0,0]},barMaxWidth:22}
     ]
   });
   window.addEventListener("resize",function(){c.resize()});
 })();
+</script>
+
+
+<script>
+function fcAll(open){document.querySelectorAll('#fullcards .fcard').forEach(function(d){d.open=open;});}
 </script>
 
 </body>
