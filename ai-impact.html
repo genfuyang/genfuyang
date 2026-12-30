@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 人工智能对人类的影响 · 综合评估</title>
+<meta name="description" content="基于学术论文、研究报告、政府与国际组织、企业公告、新闻媒体与公众调查共 41 条可核验来源，从就业、教育认知、医疗、经济、安全治理、能源环境、科学发现、公平鸿沟、公众舆论九大维度综合评估人工智能对人类的影响。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:148px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.78;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11px;color:#8b95a5}
+.wrap{max-width:1160px;margin:0 auto;padding:26px 24px 100px}
+.hero{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#2d6a6a 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.14);padding:5px 13px;border-radius:20px;margin-bottom:14px}
+.hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffd88a;display:inline-block}
+.hero h1{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin-bottom:6px}
+.hero .sub{font-size:15px;color:rgba(255,255,255,.86);margin-bottom:14px}
+.hero .sign{font-size:12px;color:rgba(255,255,255,.62);letter-spacing:.08em;margin-top:4px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero-meta span{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:8px 14px;font-size:12.5px}
+.hero-meta b{color:#ffd88a}
+.tldr{border-left:4px solid var(--cinnabar);background:#fdf6f4;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15.4px;line-height:1.85}
+.tldr .k{display:inline-block;background:var(--cinnabar);color:#fff;font-size:11px;padding:2px 9px;border-radius:5px;margin-right:9px;font-weight:700}
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line2);padding-bottom:10px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:800;color:var(--cinnabar);background:var(--cinnabar-soft);padding:3px 9px;border-radius:6px;letter-spacing:.05em}
+.sec-head h2{font-family:var(--serif);font-size:21px;font-weight:800}
+.sec-head .hint{font-size:12.5px;color:var(--muted);margin-left:auto}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:20px 22px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.stat{text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--cinnabar);line-height:1.2}
+.stat .l{font-size:12.5px;color:var(--sub);margin-top:5px}
+.stat .n{font-size:11.5px;color:var(--muted);margin-top:3px}
+.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:700;white-space:nowrap}
+.jumpmap{position:sticky;top:46px;z-index:90;display:flex;align-items:center;gap:4px;overflow-x:auto;white-space:nowrap;background:var(--paper);border:1px solid var(--line2);border-radius:11px;padding:7px 10px;box-shadow:var(--shadow);margin:16px 0 0;scrollbar-width:thin}
+.jumpmap .jm-label{font-size:11.5px;font-weight:800;color:var(--cinnabar);letter-spacing:.06em;padding-right:10px;margin-right:4px;border-right:1px solid var(--line);flex:none}
+.jumpmap a.jm{font-size:13px;font-weight:650;color:var(--sub);padding:5px 11px;border-radius:7px;transition:.15s;flex:none}
+.jumpmap a.jm:hover{background:var(--indigo-soft);color:var(--indigo)}
+.jumpmap a.jm.on{background:var(--indigo);color:#fff}
+@media(max-width:640px){.jumpmap .jm-label{display:none}}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f4f1ea;color:var(--sub);font-weight:700;font-size:13px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 20px;box-shadow:var(--shadow)}
+.chart-box .ct{font-family:var(--serif);font-size:15.5px;font-weight:800;margin-bottom:4px}
+.chart-box .cs{font-size:12px;color:var(--muted);margin-bottom:10px}
+.chart{width:100%;height:330px}
+.fallback{display:none;font-size:13px;color:var(--sub);margin-top:8px;line-height:1.7}
+.dim-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.dim-head{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin-bottom:13px}
+.dim-no{font-family:var(--serif);font-size:13px;font-weight:800;color:#fff;background:var(--indigo);padding:3px 10px;border-radius:7px}
+.dim-head h3{font-family:var(--serif);font-size:17.5px;font-weight:800;flex:1;min-width:150px}
+.dim-lv{font-size:11.5px;font-weight:750;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.risk-hi{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.risk-mid{background:var(--gold-soft);color:var(--gold)}
+.risk-pos{background:var(--moss-soft);color:var(--moss)}
+.dim-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:760px){.dim-grid{grid-template-columns:1fr}}
+.dim-box{border-radius:10px;padding:12px 15px;font-size:14.2px;line-height:1.78}
+.dim-box.pos{background:var(--moss-soft);border-left:3px solid var(--moss)}
+.dim-box.neg{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar)}
+.dim-bt{font-size:12px;font-weight:800;letter-spacing:.05em;margin-bottom:4px}
+.dim-box.pos .dim-bt{color:var(--moss)}
+.dim-box.neg .dim-bt{color:var(--cinnabar)}
+.dim-data{font-size:13.8px;color:var(--sub);margin-top:11px;padding-top:10px;border-top:1px dashed var(--line)}
+.dim-data b{color:var(--ink)}
+.dim-cites{margin-top:8px;font-size:12px;color:var(--muted)}
+.cite-chip{display:inline-block;font-size:11px;font-weight:700;color:var(--indigo);background:var(--indigo-soft);padding:1px 6px;border-radius:5px;margin-right:4px;text-decoration:none}
+.cite-chip:hover{background:var(--indigo);color:#fff}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.fbtn{cursor:pointer;font-family:inherit;font-size:13px;font-weight:700;color:var(--sub);background:var(--paper);border:1px solid var(--line2);padding:7px 13px;border-radius:9px;transition:.15s}
+.fbtn:hover{border-color:var(--cinnabar);color:var(--cinnabar)}
+.fbtn.active{background:var(--cinnabar);color:#fff;border-color:var(--cinnabar)}
+.fbtn span{font-size:11px;opacity:.75;margin-left:3px}
+.ref-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+@media(max-width:860px){.ref-list{grid-template-columns:1fr}}
+.ref-item{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:15px 18px;box-shadow:var(--shadow);scroll-margin-top:148px}
+.ref-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.ref-no{font-family:var(--serif);font-size:12px;font-weight:800;color:var(--muted)}
+.ref-cat{font-size:11px;font-weight:750;padding:2px 9px;border-radius:20px}
+.ref-date{font-size:11.5px;color:var(--muted);margin-left:auto}
+.ref-title{font-family:var(--serif);font-size:15.5px;font-weight:800;line-height:1.5;margin-bottom:5px}
+.ref-org{font-size:12.2px;color:var(--sub);margin-bottom:8px}
+.ref-tags{color:var(--muted)}
+.ref-sum{font-size:13.6px;color:var(--sub);line-height:1.78;margin-bottom:10px}
+.ref-link{display:inline-block;font-size:12.5px;font-weight:750;color:var(--teal);border:1px solid #c9dedc;background:var(--teal-soft);padding:4px 11px;border-radius:7px;transition:.15s}
+.ref-link:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.verdict{background:linear-gradient(135deg,#fdf6f4,#f4f1ea);border:1px solid var(--line2);border-left:4px solid var(--cinnabar);border-radius:0 13px 13px 0;padding:20px 24px}
+.verdict h3{font-family:var(--serif);font-size:18px;font-weight:800;margin-bottom:10px;color:var(--cinnabar)}
+.verdict p{font-size:15px;line-height:1.88;margin-bottom:10px}
+.verdict .mu{font-size:13px;color:var(--muted);margin-top:6px}
+.foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+.foot b{color:var(--sub)}
+.note{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.75}
+@media print{.jumpmap,.filters,.ref-link{display:none!important}.ref-item,.dim-card{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <span class="brand">🧭 木铎 · 2027 知行历</span>
+  <a class="nav-link" href="index.html">2027 知行历</a>
+  <a class="nav-link" href="books.html">木铎读书馆</a>
+  <a class="nav-link" href="nsfc.html">木铎研究</a>
+  <a class="nav-link active" href="ai-impact.html">AI 影响评估</a>
+  <span class="spacer"></span>
+  <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-eyebrow"><i></i>全网资料综述 · 九大维度 · 可核验来源</div>
+    <h1>人工智能对人类的影响 · 综合评估</h1>
+    <div class="sub">从增益叙事到代价核算：以 41 条学术论文、研究报告、政府与国际组织、企业公告、新闻与公众调查为证据底盘</div>
+    <div class="sign">丁未年 · 木铎 辑 · 数据截至 2026 年 12 月 · 每条结论均附原文链接</div>
+    <div class="hero-meta">
+      <span>证据来源 <b>6 类 · 41 条</b></span>
+      <span>评估维度 <b>9 个</b></span>
+      <span>方法 <b>正反对照 · 结论先行</b></span>
+      <span>立场 <b>不虚构数据 · 逐条可溯源</b></span>
+    </div>
+  </header>
+
+  <div class="tldr">
+    <span class="k">结论先行</span>
+    <b>AI 对人类的影响不是「好」或「坏」的单向命题，而是一场「能力加速」与「制度/认知/生态适应滞后」的赛跑。</b>
+    斯坦福《2026 AI 指数报告》用一句话概括：「数据并未指向单一方向，它揭示的是一个扩张速度快于周围系统适应能力的领域。」
+    一方面，生成式 AI 三年内触达约 <b>53%</b> 人口、组织采用率 <b>88%</b>，在罕见病诊断、药物发现、数学证明上不断突破；另一方面，
+    入门级岗位收缩、认知外包与批判性思维退化、数据中心能耗激增、模型透明度下降与「智能鸿沟」同步放大。
+    <b>真正决定成败的不是技术本身，而是三个选择题：</b>把 AI 当「增强人」还是「替代人」、把认知主权留给谁、以及让红利与风险如何分配。
+  </div>
+
+  <nav class="jumpmap" aria-label="章节快速跳转">
+    <span class="jm-label">跳转到</span>
+    <a class="jm" href="#overview">00 核心指标</a>
+    <a class="jm" href="#dims">01 九维评估</a>
+    <a class="jm" href="#charts">02 量化证据</a>
+    <a class="jm" href="#matrix">03 风险分级</a>
+    <a class="jm" href="#verdict">04 木铎判断</a>
+    <a class="jm" href="#refs">05 资料库（41 条）</a>
+  </nav>
+
+  <!-- 00 核心指标 -->
+  <section id="overview">
+    <div class="sec-head"><span class="sec-num">00</span><h2>核心指标速览</h2><span class="hint">全部来自下方可核验来源，详见资料库编号</span></div>
+    <div class="grid g4">
+      <div class="card stat"><div class="v">53%</div><div class="l">生成式 AI 人口普及率</div><div class="n">三年达成，快于 PC 与互联网 · Stanford [01]</div></div>
+      <div class="card stat"><div class="v">88%</div><div class="l">组织级 AI 采用率</div><div class="n">中国用户 7.11 亿 / 50.6% · [01][20]</div></div>
+      <div class="card stat"><div class="v">$5817 亿</div><div class="l">2025 全球企业 AI 投资</div><div class="n">同比 +130% · Stanford [01]</div></div>
+      <div class="card stat"><div class="v">40%</div><div class="l">受 AI 冲击的全球岗位</div><div class="n">IMF 估计 · [13]</div></div>
+      <div class="card stat"><div class="v">−20%</div><div class="l">22–25 岁开发者就业</div><div class="n">自 2024 年 · Stanford [01]</div></div>
+      <div class="card stat"><div class="v">950 TWh</div><div class="l">2030 数据中心用电预测</div><div class="n">2025 为 485 TWh · IEA [07]</div></div>
+      <div class="card stat"><div class="v">362 起</div><div class="l">2026 记录 AI 事件</div><div class="n">2024 为 233 起 · Stanford [01]</div></div>
+      <div class="card stat"><div class="v">50 点</div><div class="l">专家与公众对就业影响认知差</div><div class="n">73% vs 23% · Stanford [01]</div></div>
+    </div>
+    <p class="note">口径说明：普及率、投资、就业、能耗等数据分属不同机构与统计口径（如「人口普及率」「组织采用率」「用户规模」），不可直接相加或换算；每项均以资料库中对应编号的原始报告为准。</p>
+  </section>
+
+  <!-- 01 九大维度评估 -->
+  <section id="dims">
+    <div class="sec-head"><span class="sec-num">01</span><h2>九大影响维度 · 正反对照评估</h2><span class="hint">每个维度给出正向增益 / 风险代价 / 关键证据 / 资料索引</span></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">01</span><h3>就业与劳动市场</h3><span class="dim-lv risk-hi">高风险·结构性重塑</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>生产力显著提升：麦肯锡 80% 受访者称 AI 提升个人生产力；IMF 估算审慎部署可将增长提高约 0.8 个百分点；新技能岗位溢价最高 15%。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>入门级岗位首当其冲：美国 22–25 岁软件开发者就业自 2024 降近 20%；全球入门级招聘自 2024-01 降 29%；IMF 指 AI 技能需求高地区易受冲击职业就业五年后低 3.6%。</p></div></div><div class="dim-data"><b>关键证据：</b>WEF 2032 净增 2300 万（生成式 AI 创造 1900 万、取代 1800 万）；IMF 全球近 40% 岗位受冲击；麦肯锡 39% 预计裁员但实际仅 14% 已裁。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-04">[04]</a><a class="cite-chip" href="#ref-09">[09]</a><a class="cite-chip" href="#ref-10">[10]</a><a class="cite-chip" href="#ref-11">[11]</a><a class="cite-chip" href="#ref-13">[13]</a><a class="cite-chip" href="#ref-14">[14]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">02</span><h3>教育与认知能力</h3><span class="dim-lv risk-hi">高风险·双刃剑</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>信息检索式使用与批判性思维正相关（中国大学生 342 人研究）；AI 可提供反馈与个性化支架，减少外在认知负荷、释放高阶加工空间。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>90% 美国高校教师认为生成式 AI 将削弱批判性思维；约 20% 学生觉得无 AI 更难独立解题；内容生成式使用与批判性思维负相关；「元认知卸载」与「自动驾驶式表现陷阱」可能抬高分数却削弱持久学习。</p></div></div><div class="dim-data"><b>关键证据：</b>4/5 美国大学生使用生成式 AI；仅一半中小学有 AI 政策、仅 6% 教师认为政策清晰；中国与阿联酋已将 AI 纳入必修课。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-03">[03]</a><a class="cite-chip" href="#ref-23">[23]</a><a class="cite-chip" href="#ref-24">[24]</a><a class="cite-chip" href="#ref-25">[25]</a><a class="cite-chip" href="#ref-26">[26]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">03</span><h3>医疗与生命健康</h3><span class="dim-lv risk-pos">显著正向·需临床验证</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>Retina4IRD 多中心随机试验诊断准确率 88.5%；推理大模型显著提升罕见病诊断；AI 从头设计 TNIK 抑制剂进入 2a 期试验；PRISM2 病理基础模型达临床级；环境式 AI 病历助手规模化落地。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>多数 AI 分子设计研究完整披露候选数与失败次数不足；「预测」与「理解」、实验验证闭环仍需人类把关；临床责任归属、监督与数据隐私待解。</p></div></div><div class="dim-data"><b>关键证据：</b>Stanford AI Index 2026 首次将医学单列成章；临床 AI 从试点走向随机对照与规模化部署。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-03">[03]</a><a class="cite-chip" href="#ref-27">[27]</a><a class="cite-chip" href="#ref-28">[28]</a><a class="cite-chip" href="#ref-29">[29]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">04</span><h3>经济与产业组织</h3><span class="dim-lv risk-mid">分化·兑现滞后</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>全球企业 AI 投资 5817 亿美元(+130%)；44% 企业全规模化部署；32% 放弃采购软件改用 AI 编程自建；成本改善集中于供应链、服务运营、制造，营收增长集中于营销与产品开发。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>个人生产力提升与企业利润兑现存在落差：仅 37% 报告 EBIT 正面贡献、仅 6% 为高绩效企业；约 20% 企业因 Token 运营成本限制使用；「替代人力」企业表现逊于「增强人类」企业。</p></div></div><div class="dim-data"><b>关键证据：</b>美国私人投资 2859 亿 vs 中国 124 亿（未计政府引导基金）；中国重点行业 AI 渗透率突破 80%；生成式 AI 对美国消费者估值约 1720 亿美元/年。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-02">[02]</a><a class="cite-chip" href="#ref-04">[04]</a><a class="cite-chip" href="#ref-05">[05]</a><a class="cite-chip" href="#ref-06">[06]</a><a class="cite-chip" href="#ref-20">[20]</a><a class="cite-chip" href="#ref-22">[22]</a><a class="cite-chip" href="#ref-30">[30]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">05</span><h3>安全、伦理与治理</h3><span class="dim-lv risk-hi">高风险·制度追赶</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>EU AI Act 第 50 条透明度义务生效、AI Office 获罚款权；中国双标识办法与「清朗」专项行动落地；国际 AI 安全报告 2026 提供 30+ 国家共享科学评估；分级分类管理成主流范式。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>记录 AI 事件由 233 升至 362 起；基础模型透明度指数 58→40、95 个知名模型 80 个未公开训练代码；深度伪造、网络攻击、监控、诈骗、生物滥用与致命性自主武器风险上升。</p></div></div><div class="dim-data"><b>关键证据：</b>EU 禁止性行为罚至全球营业额 7%、GPAI 3%；中国清理违法违规信息 561 万余条、查处账号 4.9 万余个；UNDP 预警 2027 年 40%+ AI 数据泄露或源于生成式 AI 滥用。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-12">[12]</a><a class="cite-chip" href="#ref-15">[15]</a><a class="cite-chip" href="#ref-17">[17]</a><a class="cite-chip" href="#ref-18">[18]</a><a class="cite-chip" href="#ref-19">[19]</a><a class="cite-chip" href="#ref-31">[31]</a><a class="cite-chip" href="#ref-38">[38]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">06</span><h3>能源与环境代价</h3><span class="dim-lv risk-hi">中高风险·快速膨胀</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>单次简单文本查询能耗每年下降至少一个数量级；简单 AI 文本查询若全面替代传统搜索，年耗电不足 4 TWh（&lt;数据中心总耗电 1%）；科技企业是最大可再生能源 PPA 采购方。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>智能体、推理、视频生成使单次任务能耗高数百至数千倍；AI 数据中心电力容量 29.6GW；Grok 4 训练排放约 72816 吨 CO2e；GPT-4o 年推理用水或超 120 万人饮用水需求；社区对数据中心抵制上升。</p></div></div><div class="dim-data"><b>关键证据：</b>数据中心用电 485 TWh(2025)→950 TWh(2030)；相关 CO2 约 1.5 亿吨/年→3.5 亿吨(2035，约全球 1.5%)；近 40% AI 专用数据中心位于高/极高水资源压力区。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-02">[02]</a><a class="cite-chip" href="#ref-07">[07]</a><a class="cite-chip" href="#ref-08">[08]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">07</span><h3>科学发现与知识生产</h3><span class="dim-lv risk-pos">显著正向·归责待解</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>AlphaFold 开放 2 亿+ 蛋白结构；2026 多智能体 Co-Scientist/Robin 自主提出假设并发现候选药物；AlphaProof Nexus 解 9 个 Erdős 问题、44 个 OEIS 猜想；北大 AI4Math 攻 Anderson 猜想并完成 1.9 万行形式化验证。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>25 位菲尔兹奖得主警示「AI 在数学中的严重错位」：解题不等于产生可传承的新思想；AI 生成假设速度远超验证能力，「验证」或成新瓶颈；科研生产资料向少数巨头集中。</p></div></div><div class="dim-data"><b>关键证据：</b>2024 诺奖化学奖（AlphaFold）与物理奖（Hinton/Hopfield）；2026 诺奖自然科学奖仍全授纯人类成果；业界预测 2–3 年内或现 AI 辅助诺奖级发现。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-32">[32]</a><a class="cite-chip" href="#ref-39">[39]</a><a class="cite-chip" href="#ref-40">[40]</a><a class="cite-chip" href="#ref-41">[41]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">08</span><h3>公平与全球鸿沟</h3><span class="dim-lv risk-hi">高风险·可能扩大</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>AI 三年触达 12 亿用户、近 70% 位于发展中国家；开源生态与开放权重模型正在重新分配参与机会；中国、阿联酋将 AI 纳入必修课。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>「下一次大分流」：高收入国家约 2/3 使用 vs 低收入国家约 5%；数字鸿沟扩大为「智能鸿沟」；南亚女性智能手机拥有率低 40%；信贷/招聘模型男性主导数据易歧视女性；STEM 女性仅 28%、AI 领域 22%。</p></div></div><div class="dim-data"><b>关键证据：</b>拥有国家支持超算集群的国家达 44 个；UNDP 呼吁把算力、数据与模型作为区域公共品，推行「设计即公平」。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-15">[15]</a><a class="cite-chip" href="#ref-16">[16]</a><a class="cite-chip" href="#ref-19">[19]</a><a class="cite-chip" href="#ref-20">[20]</a><a class="cite-chip" href="#ref-33">[33]</a><a class="cite-chip" href="#ref-34">[34]</a></div></div>
+    <div class="dim-card"><div class="dim-head"><span class="dim-no">09</span><h3>公众舆论与心理</h3><span class="dim-lv risk-mid">分化·信任赤字</span></div><div class="dim-grid"><div class="dim-box pos"><div class="dim-bt">正向增益</div><p>Gallup 37 国中 34 国正面情绪超过负面（中位 72%）；中国 93%、越南 91% 认为 AI 主要惠及本国；高频使用者更信任、更少担忧。</p></div><div class="dim-box neg"><div class="dim-bt">风险与代价</div><p>Pew：约 2/3 美国人认为 AI 发展过快、67% 不信任政府监管、约 6 成不信任企业；Gallup：仅 27% 信任企业负责任使用 AI、18–29 岁信任度骤降；1/10 用聊天机器人寻求情感支持；27% 美国工人担忧被技术取代。</p></div></div><div class="dim-data"><b>关键证据：</b>Stanford：73% 专家预期 AI 对工作方式产生正面影响 vs 23% 公众，50 个百分点认知鸿沟；中位仅 36% 高度信任 AI 准确性。</div><div class="dim-cites">资料索引：<a class="cite-chip" href="#ref-01">[01]</a><a class="cite-chip" href="#ref-33">[33]</a><a class="cite-chip" href="#ref-34">[34]</a><a class="cite-chip" href="#ref-35">[35]</a><a class="cite-chip" href="#ref-36">[36]</a></div></div>
+  </section>
+
+  <!-- 02 量化证据 -->
+  <section id="charts">
+    <div class="sec-head"><span class="sec-num">02</span><h2>量化证据仪表盘</h2><span class="hint">ECharts 交互图表 · 数据见来源标注</span></div>
+    <div class="grid g2">
+      <div class="chart-box"><div class="ct">普及与采用：不同口径下的渗透率</div><div class="cs">来源：Stanford AI Index 2026 [01]、CNNIC 第 58 次报告 [20]、Pew 2026 [33]（口径不同，仅作横向参照）</div><div id="cAdopt" class="chart"></div><div class="fallback">全球生成式 AI 53%；组织采用 88%；高收入国家约 67%；中国生成式 AI 50.6%；美国聊天机器人 49%；美国大学生 80%；低收入国家约 5%。</div></div>
+      <div class="chart-box"><div class="ct">就业：预期与现实、创造与替代</div><div class="cs">来源：WEF 2027 未来就业报告 [09]、IMF [13]、麦肯锡 [04]、Stanford [01]</div><div id="cJobs" class="chart"></div><div class="fallback">麦肯锡预计裁员 39%、过去一年实际裁员 14%；IMF 近 40% 岗位受冲击；22–25 岁开发者就业 −20%；入门级招聘 −29%；WEF 生成式 AI 创造 1900 万 / 取代 1800 万（百万级）。</div></div>
+      <div class="chart-box"><div class="ct">能源与环境：数据中心用电与排放趋势</div><div class="cs">来源：IEA《能源与 AI 关键问题》[07]、《推动 AI 发展》[08]</div><div id="cEnergy" class="chart"></div><div class="fallback">数据中心用电 485 TWh(2025) → 950 TWh(2030)；相关 CO2 约 1.5 亿吨/年 → 3.5 亿吨(2035)。</div></div>
+      <div class="chart-box"><div class="ct">公众态度：乐观、信任与担忧的分化</div><div class="cs">来源：Gallup 37 国调查 [34]、Pew 美国调查 [33]、Stanford [01]</div><div id="cTrust" class="chart"></div><div class="fallback">中国认为 AI 惠及本国 93%；37 国正面情绪中位 72%；专家看好工作影响 73%；美国认为发展过快 67%；信任 AI 准确性中位 36%；信任企业负责任使用仅 27%。</div></div>
+    </div>
+    <p class="note">图表用于呈现跨来源的相对量级，不含因果推断。若图表库离线，各框下方显示纯文本要点；完整数值与口径请查阅资料库原文。</p>
+  </section>
+
+  <!-- 03 风险分级 -->
+  <section id="matrix">
+    <div class="sec-head"><span class="sec-num">03</span><h2>机会—风险分级矩阵</h2><span class="hint">按「证据强度 × 影响广度 × 可逆性」综合判断</span></div>
+    <div class="card">
+      <table>
+        <thead><tr><th>等级</th><th>议题</th><th>判断依据</th><th>关键缓冲</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill" style="background:var(--moss-soft);color:var(--moss)">高确定 · 正向</span></td><td>医疗诊断、蛋白结构、科学计算辅助</td><td>多中心随机试验、诺奖级成果、2 亿+ 蛋白结构开放库 [27][32][39]</td><td>保留临床验证闭环与人工监督</td></tr>
+          <tr><td><span class="pill" style="background:var(--cinnabar-soft);color:var(--cinnabar)">高确定 · 负向</span></td><td>入门级岗位挤压、认知卸载、能耗上升</td><td>青年开发者 −20%、90% 教师忧批判性思维、用电翻倍 [01][24][07]</td><td> Career 缓冲、元认知加载设计、绿色算力</td></tr>
+          <tr><td><span class="pill" style="background:var(--gold-soft);color:var(--gold)">中确定 · 分化</span></td><td>企业 ROI、智能体治理、深度伪造</td><td>仅 37% 报 EBIT 贡献、仅 1/5 有成熟智能体治理、第 50 条生效 [04][06][17]</td><td>重构流程而非套用、透明标识、分级监管</td></tr>
+          <tr><td><span class="pill" style="background:var(--indigo-soft);color:var(--indigo)">前瞻 · 待观察</span></td><td>AI 自主科研归责、通用智能体失控、智能鸿沟</td><td>25 位菲尔兹奖得主声明、国际 AI 安全报告、UNDP 大分流 [40][12][15]</td><td>国际协调、验证机制、公共算力</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 04 木铎判断 -->
+  <section id="verdict">
+    <div class="sec-head"><span class="sec-num">04</span><h2>木铎独立判断：三个真正的分水岭</h2><span class="hint">结合个人研究「人智协同学习的失效机制与修复」</span></div>
+    <div class="verdict">
+      <h3>一、把 AI 当「增强」还是「替代」，决定组织与个人的净收益</h3>
+      <p>普华永道分析超 10 亿条招聘广告、麦肯锡对 1719 位高管的调研给出高度一致的结论：把 AI 用来增强人类表现的企业，优于把 AI 当作削减成本工具的企业；个人生产力提升（80%）与企业 EBIT 贡献（37%）之间的落差，本质不是技术问题，而是「是否重构了人与 AI 的分工边界」。</p>
+      <h3>二、认知主权：即时绩效的抬升，可能掩盖持久能力的流失</h3>
+      <p>Nature《Communications Psychology》2026 的 SYNC 模型、中国大学生「内容生成式使用与批判性思维负相关」的实证、以及「拿走 ChatGPT 后学生表现反而更差」的实验，共同指向一条与本人专著一致的机制：<b>代理权让渡 → 认知卸载 → 协同断裂</b>。AI 让输出更流畅，却悄悄外包了元认知监控；修复方向不是「加强协同」，而是保留元认知加载与体面退出的能力。</p>
+      <h3>三、红利与风险的分配，将塑造下一代「大分流」</h3>
+      <p>UNDP 警告高收入国家约 2/3 使用 AI、低收入国家约 5%；Stanford 显示专家与公众对就业影响的判断相差 50 个百分点；Gallup 显示 18–29 岁美国人对企业的信任骤降。技术能力是「锯齿状」的（能夺数学奥赛金牌却读不准指针时钟），制度与教育若不能同步校准，增益会集中、代价会外溢。</p>
+      <p class="mu">辑录者按：本页只做证据归集与结构化研判，不替读者下结论；所有数值均可点开文末「资料库」逐条核对原文。</p>
+    </div>
+  </section>
+
+  <!-- 05 资料库 -->
+  <section id="refs">
+    <div class="sec-head"><span class="sec-num">05</span><h2>资料库与原文链接</h2><span class="hint">共 41 条 · 按来源分类 · 点击标签筛选 · 每条附原文链接</span></div>
+    <div class="filters" id="filters">
+      <button class="fbtn active" data-f="all" type="button">全部 <span>41</span></button>
+      <button class="fbtn" data-f="paper" type="button">学术论文 <span>8</span></button>
+      <button class="fbtn" data-f="report" type="button">研究报告 <span>11</span></button>
+      <button class="fbtn" data-f="gov" type="button">政府与国际组织 <span>11</span></button>
+      <button class="fbtn" data-f="corp" type="button">企业报告与公告 <span>2</span></button>
+      <button class="fbtn" data-f="news" type="button">新闻与媒体 <span>5</span></button>
+      <button class="fbtn" data-f="survey" type="button">公众调查 <span>4</span></button>
+    </div>
+    <div class="ref-list" id="refList">
+      <div class="ref-item" id="ref-01" data-cat="report"><div class="ref-top"><span class="ref-no">01</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026-04</span></div><div class="ref-title">The 2026 AI Index Report（2026 人工智能指数报告）</div><div class="ref-org">Stanford HAI 斯坦福以人为本人工智能研究院 · <span class="ref-tags">能力·经济·社会·治理</span></div><p class="ref-sum">第九版年度报告，423 页。核心：生成式 AI 三年内达约 53% 人口普及率、组织采用率 88%、4/5 大学生使用；企业 AI 投资 5817 亿美元(+130%)；中美顶尖模型差距缩至 2.7%；22–25 岁软件开发者就业自 2024 降近 20%；AI 事件升至 362 起；基础模型透明度指数 58→40；Grok 4 训练排放约 72816 吨 CO2e。附官方中文版 PDF。</p><a class="ref-link" href="https://hai.stanford.edu/ai-index/2026-ai-index-report" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-02" data-cat="report"><div class="ref-top"><span class="ref-no">02</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026-04</span></div><div class="ref-title">Inside the AI Index: 12 Takeaways from the 2026 Report</div><div class="ref-org">Stanford HAI · <span class="ref-tags">能源·就业·能力</span></div><p class="ref-sum">12 条要点：AI 数据中心电力容量 29.6GW（约纽约州峰值用电）、GPT-4o 年推理用水或超 120 万人饮用水需求；初级岗位挤压已从预测变为现实；AI 在科学领域从工具走向自主发现；美国 AI 人才流入较 2017 降 89%。</p><a class="ref-link" href="https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-03" data-cat="report"><div class="ref-top"><span class="ref-no">03</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026-08</span></div><div class="ref-title">人工智能指数报告 2026（官方中文版）</div><div class="ref-org">Stanford HAI × Digital Civilization · <span class="ref-tags">综合</span></div><p class="ref-sum">含 9 章完整中文版：研发、技术性能、负责任 AI、经济、科学、医学、教育、政策治理、公众认知；首次将科学与医学单列成章。DOI: 10.48550/arXiv.2606.15708。</p><a class="ref-link" href="https://hai.stanford.edu/assets/files/hai-ai-index-2026-chinese-version-082226.pdf" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-04" data-cat="report"><div class="ref-top"><span class="ref-no">04</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026-08</span></div><div class="ref-title">The State of AI in 2026: On the road to ROI</div><div class="ref-org">McKinsey 麦肯锡 · <span class="ref-tags">经济·就业·企业</span></div><p class="ref-sum">覆盖 97 市场、1719 位高管：44% 企业全规模化部署 AI（去年 38%）；仅 6% 为 AI 高绩效企业（≥5% EBIT 增长归因 AI）；37% 报告 EBIT 正面贡献；80% 称提升个人生产力；39% 预计未来一年裁员（去年 32%），但实际仅 14% 已裁员；32% 放弃采购软件改用 AI 编程自建。</p><a class="ref-link" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-05" data-cat="report"><div class="ref-top"><span class="ref-no">05</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026</span></div><div class="ref-title">2026 麦肯锡全球 AI 应用现状调研（中文解读）</div><div class="ref-org">McKinsey Greater China · <span class="ref-tags">企业·成本</span></div><p class="ref-sum">补充中文解读：Token 经济学成为现实瓶颈，约 20% 企业因运营成本限制 AI 使用；大企业规模化部署 AI 智能体 27%→40%、小企业 22% 停滞；个人生产力提升与企业利润兑现之间存在落差。</p><a class="ref-link" href="https://www.mckinsey.com.cn/44的企业已实现ai全企业部署，你的组织在哪一档？" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-06" data-cat="report"><div class="ref-top"><span class="ref-no">06</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026</span></div><div class="ref-title">The State of AI in the Enterprise（2026 AI 报告）</div><div class="ref-org">Deloitte 德勤 · <span class="ref-tags">企业·治理</span></div><p class="ref-sum">员工 AI 使用权限 2025 增 50%；66% 组织报告效率与生产力提升、53% 改善洞察决策、40% 降低成本；仅 34% 真正重构业务；仅 1/5 企业具备成熟的自主智能体治理模型；58% 公司已有限使用物理 AI，两年内预计达 80%。</p><a class="ref-link" href="https://www2.deloitte.com/us/en/pages/consulting/articles/state-of-ai-2022.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-07" data-cat="report"><div class="ref-top"><span class="ref-no">07</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026-06</span></div><div class="ref-title">Key Questions on Energy and AI（能源与 AI 关键问题）</div><div class="ref-org">IEA 国际能源署 · <span class="ref-tags">能源·环境</span></div><p class="ref-sum">数据中心用电 2025 增长 17%、AI 专用数据中心激增 50%；预计数据中心用电 485 TWh(2025)→950 TWh(2030)、约占全球 3%；五家科技公司资本开支超 4000 亿美元、超全球油气生产投资；单次文本查询能耗每年降一个数量级，但智能体/推理/视频任务高数百至数千倍。</p><a class="ref-link" href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-08" data-cat="report"><div class="ref-top"><span class="ref-no">08</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026-10</span></div><div class="ref-title">《推动人工智能发展：将数据中心融入电力系统的策略》解读</div><div class="ref-org">IEA / 上海科技情报研究所 · <span class="ref-tags">能源·环境·政策</span></div><p class="ref-sum">应 G7 主席国法国要求编制，覆盖 34 辖区、全球 90% 数据中心容量：数据中心用电相关 CO2 约 1.5 亿吨/年，2035 或增至 3.5 亿吨（约全球能源相关排放 1.5%）；近 40% 已识别 AI 专用数据中心位于高或极高水资源压力区；提出六项电网接入原则。</p><a class="ref-link" href="https://www.istis.sh.cn/cms/news/article/74/28396" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-09" data-cat="report"><div class="ref-top"><span class="ref-no">09</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026</span></div><div class="ref-title">The Future of Jobs Report 2027 · 就业前景</div><div class="ref-org">World Economic Forum 世界经济论坛 · <span class="ref-tags">就业·技能</span></div><p class="ref-sum">到 2032 年技术转型预计创造 7500 万、取代 5200 万岗位、净增 2300 万；生成式 AI 创造 1900 万、取代 1800 万，净影响近零；15 个岗位中 10 个预计约 1/3 因生成式 AI 消失；78% 企业已用 AI。同时指出丹麦行政数据、美国 CPS 数据尚未显示总体失业率系统性上升。</p><a class="ref-link" href="https://cn.weforum.org/publications/the-future-of-jobs-report-2027/2-jobs-outlook" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-10" data-cat="report"><div class="ref-top"><span class="ref-no">10</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026</span></div><div class="ref-title">人工智能时代带来的不是就业危机，而是生计危机</div><div class="ref-org">World Economic Forum · <span class="ref-tags">就业·分配</span></div><p class="ref-sum">引 IMF 警告：在目标职业本身收缩时，再培训未必可靠；美国处于收入转型劳动者年损失 1.1 万亿美元（约 GDP 5%）；普华永道《2026 全球 AI 岗位动态》分析超 10 亿招聘广告，发现「增强人类」企业优于「替代人力」企业；渣打研究内部再培训每位员工约省 4.9 万美元。</p><a class="ref-link" href="https://cn.weforum.org/stories/jobs-and-the-future-of-work/ai-jobs-livelihood" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-11" data-cat="report"><div class="ref-top"><span class="ref-no">11</span><span class="ref-cat" style="color:var(--cinnabar);background:var(--cinnabar-soft)">研究报告</span><span class="ref-date">2026-01</span></div><div class="ref-title">回顾 2025：就业领域最值得关注的议题</div><div class="ref-org">World Economic Forum · <span class="ref-tags">就业·入门级</span></div><p class="ref-sum">《2025 未来就业报告》：到 2030 净增 7800 万岗位、22% 岗位结构性变革；41% 机构准备缩减受 AI 冲击岗位、70% 计划招聘 AI 技能人才；任仕达 1.26 亿条招聘数据：全球入门级岗位自 2024 年 1 月降 29%；2025 年 7 月青年失业率美国 10.8%、印度 17%、中国 16.5%。</p><a class="ref-link" href="https://cn.weforum.org/stories/jobs-and-the-future-of-work/top-jobs-and-labour-market-stories-2025" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-12" data-cat="gov"><div class="ref-top"><span class="ref-no">12</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026-02</span></div><div class="ref-title">International AI Safety Report 2026（国际 AI 安全报告）</div><div class="ref-org">国际专家小组（Yoshua Bengio 领衔，30+ 国家/组织） · <span class="ref-tags">安全·治理</span></div><p class="ref-sum">全球首份全面综述通用 AI 能力与风险的国际科学报告，100+ 独立专家撰写，围绕「今日能做什么、带来什么新兴风险、如何缓解」三问；另有 2025-11 《技术防护与风险管理》关键更新：发布前沿 AI 安全框架的公司数量翻倍，但复杂攻击者仍常能绕过现有防御。</p><a class="ref-link" href="https://internationalaisafetyreport.org/" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-13" data-cat="gov"><div class="ref-top"><span class="ref-no">13</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026-01</span></div><div class="ref-title">新技能和人工智能正在重塑未来的工作</div><div class="ref-org">IMF 国际货币基金组织 · <span class="ref-tags">就业·技能</span></div><p class="ref-sum">全球近 40% 岗位面临 AI 冲击；英美要求新技能的岗位薪资高约 3%（英国最多 15%、美国 8.5%）；新技能普及率每升 1 个百分点，当地就业率升 1.3%；但 AI 技能需求高地区易受冲击职业就业五年后低 3.6%，入门级与年轻人受冲击最大；构建「技能失衡指数」与「技能准备指数」（芬兰、爱尔兰、丹麦领先）。</p><a class="ref-link" href="https://www.imf.org/zh/blogs/articles/2026/01/14/new-skills-and-ai-are-reshaping-the-future-of-work" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-14" data-cat="gov"><div class="ref-top"><span class="ref-no">14</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026</span></div><div class="ref-title">IMF 总裁格奥尔基耶娃：2026 年 AI、技能与全球经济走向</div><div class="ref-org">IMF × World Economic Forum · <span class="ref-tags">经济·就业</span></div><p class="ref-sum">发达经济体每 10 个岗位有 1 个需至少一项新技能；审慎部署 AI 有望将增长提高约 0.8 个百分点；新技能溢价最高 15%；「AI 减少就业」的担忧迄今尚未被总体数据证实，但就业正被重塑，年轻人需政策缓冲。</p><a class="ref-link" href="https://cn.weforum.org/podcasts/meet-the-leader/episodes/ai-skills-global-economy-imf-kristalina-georgieva" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-15" data-cat="gov"><div class="ref-top"><span class="ref-no">15</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026-05</span></div><div class="ref-title">The Next Great Divergence（下一次大分流）</div><div class="ref-org">UNDP 联合国开发计划署 · <span class="ref-tags">公平·鸿沟</span></div><p class="ref-sum">AI 三年达 12 亿用户、近 70% 在发展中国家，但高收入国家约 2/3 使用、低收入国家约 5%；警告「采用慢 + 脆弱高」可能引发国家间不平等扩大；预计到 2027 年逾 40% 全球 AI 相关数据泄露或源于生成式 AI 滥用；呼吁普惠基础设施、技能与治理。</p><a class="ref-link" href="https://www.undp.org/asia-pacific/next-great-divergence" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-16" data-cat="gov"><div class="ref-top"><span class="ref-no">16</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026</span></div><div class="ref-title">如何确保女性不被排除在 AI 之外</div><div class="ref-org">UNDP 中国 · <span class="ref-tags">公平·性别</span></div><p class="ref-sum">南亚女性智能手机拥有率低约 40%；信贷、招聘等 AI 模型多用男性主导数据训练，易将女性误判为「高风险」；在最暴露行业，22–25 岁岗位自 2022 下降 6%；主张「设计即公平」与代表性数据集。</p><a class="ref-link" href="https://www.undp.org/node/580416" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-17" data-cat="gov"><div class="ref-top"><span class="ref-no">17</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026-08</span></div><div class="ref-title">EU AI Act：2026 年 8 月 2 日生效的变化</div><div class="ref-org">EU / Regulation-AI 合规解读 · <span class="ref-tags">治理·法规</span></div><p class="ref-sum">第 50 条透明度义务（聊天机器人披露、合成内容机器可读标识、情绪识别告知、深度伪造标注）生效且不分风险等级；AI Office 获得对通用 AI 模型的调查与罚款权（最高全球营业额 3%）；禁止性行为最高 7%/3500 万欧元；高风险义务延至 2027-12 与 2028-08。</p><a class="ref-link" href="https://www.regulation-ai.eu/en/blog/eu-ai-act-enforcement-august-2026" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-18" data-cat="gov"><div class="ref-top"><span class="ref-no">18</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026</span></div><div class="ref-title">欧盟《人工智能法案》第 50 条透明度实操指南</div><div class="ref-org">Artificial Intelligence Act 官方解读 · <span class="ref-tags">治理·深度伪造</span></div><p class="ref-sum">详列四种透明度义务及提供方/部署方责任划分，开源系统亦不豁免；欧盟委员会 2026-07-20 发布第 50 条指南；配套 AI 生成内容行为准则与欧盟统一标识推进中。</p><a class="ref-link" href="https://artificialintelligenceact.eu/?p=6131/" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-19" data-cat="gov"><div class="ref-top"><span class="ref-no">19</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026</span></div><div class="ref-title">从主要国家和地区 AI 治理政策看多元利益博弈与价值取向</div><div class="ref-org">工业和信息化部（清华大学陈琪） · <span class="ref-tags">治理·国际</span></div><p class="ref-sum">梳理「人工智能+」行动 2027/2030/2035 三阶段目标；2026 韩国《人工智能基本法》施行、欧盟简化修订 6 月通过 7 月生效；分级分类管理成主流；指出「智能鸿沟」与致命性自主武器伦理关切，强调共同安全需求下的有限国际协调。</p><a class="ref-link" href="https://www.miit.gov.cn/ztzl/rdzt/xxgyhqk/tjyd/zjlt/art/2026/art_a88f797d10bf4461b2e33fec27cf1354.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-20" data-cat="gov"><div class="ref-top"><span class="ref-no">20</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026-12</span></div><div class="ref-title">第 58 次《中国互联网络发展状况统计报告》</div><div class="ref-org">中国互联网络信息中心 CNNIC · <span class="ref-tags">普及·中国</span></div><p class="ref-sum">截至 2026 年 9 月：网民 11.34 亿、互联网普及率 80.7%；生成式 AI 用户 7.11 亿、普及率 50.6%（较 2025 年底增 1.09 亿、+18.1%）；40 岁及以上用户占比 35.7%；使用 AI 辅助消费决策网民 1.91 亿（16.9%）；重点行业 AI 整体渗透率突破 80%。</p><a class="ref-link" href="https://rmydb.cnii.com.cn/html/2026/20261224/20261224_001/20261224_001_05_171.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-21" data-cat="gov"><div class="ref-top"><span class="ref-no">21</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026-09</span></div><div class="ref-title">《生成式人工智能应用发展报告（2026）》发布</div><div class="ref-org">中国互联网基础资源大会 / 人民邮电报 · <span class="ref-tags">普及·中国</span></div><p class="ref-sum">截至 2026 上半年我国生成式 AI 用户突破 7 亿、普及率超 50%；76.0% 用于智能问答；已建成高质量数据集超 12 万个；2026 上半年人形机器人整机产品超 400 款，预计全年产量破 10 万台。</p><a class="ref-link" href="https://www.cnii.com.cn/rmydb/202609/t20260929_762984.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-22" data-cat="gov"><div class="ref-top"><span class="ref-no">22</span><span class="ref-cat" style="color:var(--moss);background:var(--moss-soft)">政府与国际组织</span><span class="ref-date">2026-10</span></div><div class="ref-title">《中国发展报告 2026》：人工智能发展的重大影响与建议</div><div class="ref-org">国务院发展研究中心 / 人民邮电报 · <span class="ref-tags">经济·宏观·中国</span></div><p class="ref-sum">研判 AI 迈入通用化发展阶段，大模型或于未来 3–5 年进入大规模市场化应用；引 Epoch AI 测算 2028 年前算法与算力年均复合增速 3 倍与 4.6 倍、叠加 13.8 倍乘数；围绕科技研发、生命健康、就业分配、能源环境、公共安全等提出系统影响与应对。</p><a class="ref-link" href="https://www.cnii.com.cn/dzxx/202610/t20261012_763824.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-23" data-cat="paper"><div class="ref-top"><span class="ref-no">23</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2026-10</span></div><div class="ref-title">A metacognitive approach to learning and performance in human-AI interaction</div><div class="ref-org">Fan, Yan, Molenaar, Greiff, Gašević · Communications Psychology (Nature) · <span class="ref-tags">教育·认知</span></div><p class="ref-sum">提出 SYNC 模型，区分认知卸载、元认知卸载与元认知加载（onloading）；指出在 AI 辅助下高绩效可能来自「自动驾驶式」外包，抬高即时表现却削弱持久学习与独立专长；主张保留元认知监控与回授机制。与木铎专著「认知卸载／代理权让渡」高度呼应。</p><a class="ref-link" href="https://www.nature.com/articles/s44271-026-00548-y" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-24" data-cat="paper"><div class="ref-top"><span class="ref-no">24</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2026</span></div><div class="ref-title">How to stay smart in the age of AI: the science of critical thinking</div><div class="ref-org">Nature 新闻特写 · <span class="ref-tags">教育·认知</span></div><p class="ref-sum">引 AACU 2025 对 1000+ 美国高校教师调查：90% 认为生成式 AI 将削弱批判性思维；全球 8000+ 学生调查中约 20% 使用者觉得无 AI 时更难独立解题；2024 研究显示中学生用类 ChatGPT 时数学更好，但拿走后比从未用者更差；结论「研究尚不充分，方向取决于任务如何设计」。</p><a class="ref-link" href="https://nature.com/articles/d41586-026-02930-6" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-25" data-cat="paper"><div class="ref-top"><span class="ref-no">25</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2026</span></div><div class="ref-title">AI usage patterns and self-rated critical thinking among Chinese college students</div><div class="ref-org">Scientific Reports (Nature) · <span class="ref-tags">教育·认知·中国</span></div><p class="ref-sum">342 名中国本科生：信息检索式使用(IRU)与自评批判性思维正相关，内容生成式使用(CGU)呈负相关；内在动机会放大 CGU 的负相关，外在动机可缓冲；「关键不是用不用，而是怎么用」。</p><a class="ref-link" href="https://www.nature.com/articles/s41598-026-62466-7" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-26" data-cat="paper"><div class="ref-top"><span class="ref-no">26</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2026</span></div><div class="ref-title">Academic stress and AI dependence among university students</div><div class="ref-org">Scientific Reports (Nature) · <span class="ref-tags">教育·心理·中国</span></div><p class="ref-sum">1178 名中国大学生：学业压力通过「认知卸载动机」中介与 AI 依赖相关，AI 情境批判性思维得分起调节作用；提示频繁使用未必等于病理性依赖，但压力驱动的外包值得警惕。</p><a class="ref-link" href="https://www.nature.com/articles/s41598-026-82906-8" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-27" data-cat="paper"><div class="ref-top"><span class="ref-no">27</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2026-07</span></div><div class="ref-title">AI-based clinician decision support system for diagnosis of inherited retinal diseases: a multicenter, randomized trial</div><div class="ref-org">Jia 等 · Nature Medicine · <span class="ref-tags">医疗·诊断</span></div><p class="ref-sum">多中心随机试验：Retina4IRD 结合多模态影像与临床数据，遗传性视网膜病诊断准确率 88.5%，优于专科医师单独评估；代表临床 AI 决策支持从试点走向随机对照验证。</p><a class="ref-link" href="https://nature.com/articles/s41591-026-04545-w" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-28" data-cat="paper"><div class="ref-top"><span class="ref-no">28</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2026-04</span></div><div class="ref-title">Precision oncology in the age of AI: lessons from AI-driven drug discovery</div><div class="ref-org">Yoo · BJC Reports (Nature) · <span class="ref-tags">医疗·新药</span></div><p class="ref-sum">综述 AI 驱动药物发现与临床转化：生成式模型从头设计的 TNIK 抑制剂（INS018_055）进入特发性肺纤维化 2a 期随机试验，安全性与靶点结合得到验证；另列 INS018_055、EXS21546、Baricitinib 等 AI 赋能药物。</p><a class="ref-link" href="https://www.nature.com/articles/s44276-026-00221-1.pdf" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-29" data-cat="paper"><div class="ref-top"><span class="ref-no">29</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2026-12 / 2026-07</span></div><div class="ref-title">Nature Medicine · 罕见病诊断推理大模型随机医师辅助试验 / PRISM2 病理基础模型</div><div class="ref-org">Nature Medicine · <span class="ref-tags">医疗· foundation model</span></div><p class="ref-sum">推理大模型显著提升医师罕见病诊断准确率（相较仅用网络搜索）；PRISM2 以 230 万全切片图像 + 1400 万临床问答训练，无需任务特定训练即达临床级癌症检测；「环境式 AI 临床记录助手」已在医疗系统规模化落地。</p><a class="ref-link" href="https://www.nature.com/nm/volumes/32/issues/9" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-30" data-cat="paper"><div class="ref-top"><span class="ref-no">30</span><span class="ref-cat" style="color:var(--indigo);background:var(--indigo-soft)">学术论文</span><span class="ref-date">2023</span></div><div class="ref-title">Experimental evidence on the productivity effects of generative artificial intelligence</div><div class="ref-org">Noy &amp; Zhang · Science · <span class="ref-tags">经济·生产力</span></div><p class="ref-sum">经典实验证据：生成式 AI 显著提升知识工作者写作/任务效率与质量，但对低技能者增益更大，呈现「能力压缩」效应；后续研究多以此为基准讨论技能分化。</p><a class="ref-link" href="https://doi.org/10.1126/science.adh2586" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-31" data-cat="corp"><div class="ref-top"><span class="ref-no">31</span><span class="ref-cat" style="color:var(--ochre);background:var(--ochre-soft)">企业报告与公告</span><span class="ref-date">2026-09</span></div><div class="ref-title">Countering misuse of AI: September 2026</div><div class="ref-org">Anthropic Threat Intelligence · <span class="ref-tags">安全·滥用</span></div><p class="ref-sum">2025-12 至 2026-08 期间识别并制止的恶意使用案例，覆盖网络行动、影响行动、监控、诈骗欺诈、生物滥用、常规武器、非法蒸馏七大类；提出「uplift」（速度/规模/深度）度量，警示 AI 供应链本身成为犯罪目标。</p><a class="ref-link" href="https://anthropic.com/threat-intelligence-report-september-2026" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-32" data-cat="corp"><div class="ref-top"><span class="ref-no">32</span><span class="ref-cat" style="color:var(--ochre);background:var(--ochre-soft)">企业报告与公告</span><span class="ref-date">2026-03</span></div><div class="ref-title">AlphaFold Protein Structure Database</div><div class="ref-org">Google DeepMind × EMBL-EBI · <span class="ref-tags">科学·生命</span></div><p class="ref-sum">开放超过 2 亿条蛋白质结构预测（CC-BY-4.0），2026 年 3 月新增蛋白复合物；AlphaFold 开发者获 2024 诺贝尔化学奖，AI 结构预测成为生命科学基础设施。</p><a class="ref-link" href="https://alphafold.ebi.ac.uk/" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-33" data-cat="survey"><div class="ref-top"><span class="ref-no">33</span><span class="ref-cat" style="color:var(--gold);background:var(--gold-soft)">公众调查</span><span class="ref-date">2026-06</span></div><div class="ref-title">Americans and AI 2026: Chatbots, Smart Devices and Views on Impact</div><div class="ref-org">Pew Research Center · <span class="ref-tags">公众·态度·美国</span></div><p class="ref-sum">5119 名美国成人（2 月调查）：约半数使用 AI 聊天机器人（2024 为 1/3），约 1/4 每日使用；约 2/3 认为 AI 发展过快；67% 对政府有效监管 AI 信心不足；约 6 成对美国企业负责任开发 AI 信心不足；1/10 用聊天机器人寻求情感支持。</p><a class="ref-link" href="https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-34" data-cat="survey"><div class="ref-top"><span class="ref-no">34</span><span class="ref-cat" style="color:var(--gold);background:var(--gold-soft)">公众调查</span><span class="ref-date">2026-09</span></div><div class="ref-title">AI Optimism Globally Widespread Despite Uneven Use</div><div class="ref-org">Gallup × Microsoft 世界民意调查 · <span class="ref-tags">公众·态度·全球</span></div><p class="ref-sum">37 国中 34 国对 AI 的正面情绪超过负面（中位 72% 至少一种正面情绪、41% 至少一种负面）；中国 93% 认为 AI 将主要惠及本国（越南 91%、新加坡 77%、美国 36%）；中位 36% 完全/高度信任 AI 提供准确信息；37 国中位 57% 从未用过 AI。</p><a class="ref-link" href="https://news.gallup.com/poll/714593/optimism-globally-widespread-despite-uneven.aspx" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-35" data-cat="survey"><div class="ref-top"><span class="ref-no">35</span><span class="ref-cat" style="color:var(--gold);background:var(--gold-soft)">公众调查</span><span class="ref-date">2026</span></div><div class="ref-title">Americans Cool Toward AI</div><div class="ref-org">Gallup / Bentley University · <span class="ref-tags">公众·信任·美国</span></div><p class="ref-sum">仅 27% 美国成人「较大/一定程度」信任企业负责任使用 AI（2025 为 31%）；18–29 岁信任度从 30% 跌至 20%、「完全不信任」从 29% 升至 41%；另 2026-09 调查 27% 美国工人担心被技术取代（较上年 +7 个百分点）。</p><a class="ref-link" href="https://news.gallup.com/poll/712751/americans-cool-toward.aspx" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-36" data-cat="survey"><div class="ref-top"><span class="ref-no">36</span><span class="ref-cat" style="color:var(--gold);background:var(--gold-soft)">公众调查</span><span class="ref-date">2026</span></div><div class="ref-title">人工智能专题民调汇总</div><div class="ref-org">Gallup · <span class="ref-tags">公众·职场</span></div><p class="ref-sum">含《AI 如何改变员工时间分配》（高频使用者减少搜索与写作时间）、《美国员工敬业度 15 年来首次低于 30%》、《用 AI 获取新闻的美国人不足 1/10》等多项 2026 追踪。</p><a class="ref-link" href="https://www.gallup.com/topic/artificial-intelligence.aspx" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-37" data-cat="news"><div class="ref-top"><span class="ref-no">37</span><span class="ref-cat" style="color:var(--teal);background:var(--teal-soft)">新闻与媒体</span><span class="ref-date">2026-04</span></div><div class="ref-title">斯坦福发布 2026 AI 指数报告：中美模型性能差距缩小至 2.7%</div><div class="ref-org">科技日报 · <span class="ref-tags">能力·中美</span></div><p class="ref-sum">中文权威报道：Claude Opus 4.6 Elo 1503，中国顶尖模型差距 2.7%；美国 5427 个数据中心、中国工业机器人占全球装机 54%；「锯齿状智能」——IMO 金牌却仅 50.1% 能读指针时钟；机器人真实家务成功率 12.4%；透明度指数 58→40。</p><a class="ref-link" href="https://www.stdaily.com/web/gjxw/2026-04/16/content_503323.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-38" data-cat="news"><div class="ref-top"><span class="ref-no">38</span><span class="ref-cat" style="color:var(--teal);background:var(--teal-soft)">新闻与媒体</span><span class="ref-date">2026-10</span></div><div class="ref-title">7 亿用户之后：生成式 AI 普及过半，应用治理成为重点</div><div class="ref-org">人民邮电报 · <span class="ref-tags">治理·中国</span></div><p class="ref-sum">《生成式人工智能服务管理暂行办法》《人工智能生成合成内容标识办法》落地，要求显隐双标识；「清朗·整治 AI 应用乱象」截至 9 月清理违法违规信息 561 万余条、查处账号 4.9 万余个、处置违规网站应用 2400 余个；公安部上半年侦办利用 AI 生成网络谣言案 170 余起、查处 190 余人。</p><a class="ref-link" href="https://www.cnii.com.cn/rmydb/202610/t20261029_766857.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-39" data-cat="news"><div class="ref-top"><span class="ref-no">39</span><span class="ref-cat" style="color:var(--teal);background:var(--teal-soft)">新闻与媒体</span><span class="ref-date">2026</span></div><div class="ref-title">AI 距离单独贡献一个诺奖级成果，还有多远</div><div class="ref-org">澎湃新闻 · <span class="ref-tags">科学·发现</span></div><p class="ref-sum">2026《自然》同期发表 DeepMind Co-Scientist 与 FutureHouse Robin 多智能体系统，可提出假设、设计实验、分析数据并自主发现干性 AMD 候选药物；AlphaProof Nexus 解决 9 个 Erdős 开放问题、44 个 OEIS 猜想；Doudna 团队 AI 设计基因编辑蛋白 SynTnpB；讨论「谁做出关键智力贡献」的归责难题。</p><a class="ref-link" href="https://www.thepaper.cn/newsDetail_forward_34212157" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-40" data-cat="news"><div class="ref-top"><span class="ref-no">40</span><span class="ref-cat" style="color:var(--teal);background:var(--teal-soft)">新闻与媒体</span><span class="ref-date">2026</span></div><div class="ref-title">「野蛮人」闯入科学界</div><div class="ref-org">南方周末 · <span class="ref-tags">科学·数学·共同体</span></div><p class="ref-sum">2026-09-11 陶哲轩等 25 位菲尔兹奖得主联合发表《人工智能在数学中的严重错位》，提醒数学价值不只在解题，也在求解过程中产生的新思想与人与人之间的理解传承；2026-10 OpenAI 公开前沿模型生成的数百组数学手稿，引发「验证是否成为新瓶颈」的讨论。</p><a class="ref-link" href="https://www.infzm.com/contents/343978" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <div class="ref-item" id="ref-41" data-cat="news"><div class="ref-top"><span class="ref-no">41</span><span class="ref-cat" style="color:var(--teal);background:var(--teal-soft)">新闻与媒体</span><span class="ref-date">2026-12</span></div><div class="ref-title">胡泳：被大模型加速的「廉价」知识</div><div class="ref-org">腾讯科技 / 北京大学胡泳 · <span class="ref-tags">科学·认识论</span></div><p class="ref-sum">First Proof 盲测十道研究级数学题每题至少被一个 AI 系统攻克、最佳答对九道；2026-04 英国皇家学会《哲学汇刊》指出 AI 大规模生成假设可能使「验证」成为科学新瓶颈；刊发《哲学汇刊》与《自然》关于 AI 分子设计成功率披露不足的批评；讨论科研基础设施集中与年轻学者成长路径。</p><a class="ref-link" href="https://news.qq.com/rain/a/20261225A0EQLU00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+    </div>
+    <p class="note">资料均来自公开网络检索（学术论文 / 研究报告 / 政府与国际组织 / 企业公告 / 新闻媒体 / 公众调查），检索时点 2026-12-30。个别条目为对原报告的权威中文报道或官方解读，已在「机构」栏注明；正式引用请核对原始出版版本与最新修订。</p>
+  </section>
+
+  <footer class="foot">
+    <span><b>木铎的 2027 知行历</b> · 人工智能对人类的影响 · 综合评估</span>
+    <span>丁未年 · 木铎 署 · 证据归集 ≠ 价值断言 · 数据以原始来源为准</span>
+  </footer>
+
+</div>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+<script>
+(function(){
+  var btns=document.querySelectorAll("#filters .fbtn");
+  var items=document.querySelectorAll("#refList .ref-item");
+  btns.forEach(function(b){
+    b.addEventListener("click",function(){
+      btns.forEach(function(x){ x.classList.remove("active"); });
+      b.classList.add("active");
+      var f=b.getAttribute("data-f");
+      items.forEach(function(it){
+        it.style.display=(f==="all"||it.getAttribute("data-cat")===f)?"":"none";
+      });
+    });
+  });
+  var jms=Array.prototype.slice.call(document.querySelectorAll(".jumpmap a.jm"));
+  function hl(){
+    var y=window.scrollY+200, cur=null;
+    jms.forEach(function(a){
+      var t=document.getElementById(a.getAttribute("href").slice(1));
+      if(t && t.offsetTop<=y) cur=a;
+    });
+    jms.forEach(function(a){ a.classList.toggle("on",a===cur); });
+  }
+  window.addEventListener("scroll",hl,{passive:true}); hl();
+})();
+</script>
+<script>
+(function(){
+  if(typeof echarts==="undefined") return;
+  var ax={axisLabel:{fontSize:11,color:"#5C625D"},axisLine:{lineStyle:{color:"#D8D0C4"}}};
+  function init(id,opt){
+    var el=document.getElementById(id); if(!el) return;
+    var c=echarts.init(el); c.setOption(opt);
+    window.addEventListener("resize",function(){c.resize();});
+  }
+  init("cAdopt",{
+    tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
+    grid:{left:130,right:34,top:12,bottom:24},
+    xAxis:Object.assign({type:"value",max:100,name:"%",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+    yAxis:Object.assign({type:"category",data:["低收入国家 AI 使用","美国聊天机器人","中国生成式 AI","全球生成式 AI","高收入国家 AI 使用","美国大学生用 AI","组织级 AI 采用"]},ax),
+    series:[{type:"bar",barMaxWidth:18,itemStyle:{color:"#3B4C8C",borderRadius:[0,5,5,0]},
+      label:{show:true,position:"right",fontSize:11,color:"#1F2421",formatter:"{c}%"},
+      data:[5,49,50.6,53,67,80,88]}]
+  });
+  init("cJobs",{
+    tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
+    grid:{left:130,right:40,top:12,bottom:24},
+    xAxis:Object.assign({type:"value",name:"%",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+    yAxis:Object.assign({type:"category",data:["入门级招聘变化","22–25 岁开发者就业","过去一年实际裁员","预计未来一年裁员","IMF 受冲击岗位占比"]},ax),
+    series:[{type:"bar",barMaxWidth:20,
+      label:{show:true,position:"right",fontSize:11,color:"#1F2421",formatter:"{c}%"},
+      data:[
+        {value:-29,itemStyle:{color:"#9E3B2E",borderRadius:[5,0,0,5]}},
+        {value:-20,itemStyle:{color:"#9E3B2E",borderRadius:[5,0,0,5]}},
+        {value:14,itemStyle:{color:"#3E6B52",borderRadius:[0,5,5,0]}},
+        {value:39,itemStyle:{color:"#A6843C",borderRadius:[0,5,5,0]}},
+        {value:40,itemStyle:{color:"#9E3B2E",borderRadius:[0,5,5,0]}}
+      ]}]
+  });
+  init("cEnergy",{
+    tooltip:{trigger:"axis"},
+    legend:{data:["数据中心用电(TWh)","用电相关 CO2(亿吨)"],top:0,textStyle:{fontSize:11}},
+    grid:{left:48,right:48,top:36,bottom:26},
+    xAxis:Object.assign({type:"category",data:["2025","2030(预测)","2035(预测)"]},ax),
+    yAxis:[Object.assign({type:"value",name:"TWh",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+           Object.assign({type:"value",name:"亿吨",splitLine:{show:false}},ax)],
+    series:[
+      {name:"数据中心用电(TWh)",type:"bar",barMaxWidth:44,itemStyle:{color:"#8C5A3C",borderRadius:[5,5,0,0]},data:[485,950,null],label:{show:true,position:"top",fontSize:11}},
+      {name:"用电相关 CO2(亿吨)",type:"line",yAxisIndex:1,smooth:true,symbolSize:9,itemStyle:{color:"#9E3B2E"},lineStyle:{width:3},data:[1.5,null,3.5],label:{show:true,position:"top",fontSize:11,formatter:"{c}"}}
+    ]
+  });
+  init("cTrust",{
+    tooltip:{trigger:"axis",axisPointer:{type:"shadow"}},
+    grid:{left:130,right:38,top:12,bottom:24},
+    xAxis:Object.assign({type:"value",max:100,name:"%",splitLine:{lineStyle:{color:"#EFEAE0"}}},ax),
+    yAxis:Object.assign({type:"category",data:["信任企业负责任使用 AI(美)","高度信任 AI 准确性(中位)","认为 AI 发展过快(美)","37 国正面情绪(中位)","专家看好 AI 对就业影响","中国认为 AI 惠及本国"]},ax),
+    series:[{type:"bar",barMaxWidth:18,itemStyle:{color:"#2D6A6A",borderRadius:[0,5,5,0]},
+      label:{show:true,position:"right",fontSize:11,color:"#1F2421",formatter:"{c}%"},
+      data:[27,36,67,72,73,93]}]
+  });
+})();
+</script>
+
+</body>
+</html>
