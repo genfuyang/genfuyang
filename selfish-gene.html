@@ -8,19 +8,19 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
-  --bg:#F4F6F9; --paper:#FFFFFF; --ink:#1A1F2B; --sub:#5B6575; --muted:#8B95A5;
-  --line:#E4E8EF; --line2:#D5DDE8;
-  --plum:#2563EB; --plum-soft:#EAF1FF;
-  --violet:#2B6CB0; --violet-soft:#EAF1FF;
-  --azure:#2B5B8F; --azure-soft:#EDF4FC;
-  --ochre:#2B5B8F; --ochre-soft:#EDF4FC;
-  --teal:#0369A1; --teal-soft:#E0F2FE;
-  --red:#2563EB; --red-soft:#EAF1FF;
-  --indigo:#2B5B8F; --indigo-soft:#EDF4FC;
-  --moss:#0284C7; --moss-soft:#E6F2FF;
-  --umber:#1E40AF; --umber-soft:#EDF4FC;
-  --slate:#64748B; --slate-soft:#EDF2F8;
-  --gold:#2B6CB0; --gold-soft:#EFF6FF;
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --violet:#7B5AA6; --violet-soft:#EFEAF7;
+  --azure:#2C5A72; --azure-soft:#E8F0F4;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -32,7 +32,7 @@ a{color:inherit;text-decoration:none}
 
 /* Layout */
 .wrap{display:flex;max-width:1440px;margin:0 auto}
-.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F8FAFC}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
 .side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
 .main{flex:1;min-width:0;padding:0 0 100px}
 
@@ -56,12 +56,12 @@ a{color:inherit;text-decoration:none}
 .side-links a span.ar{font-size:11px;opacity:.6}
 
 /* Hero */
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#EAF1FF 0%,#F4F6F9 55%,#EAF1FF 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F4ECF4 0%,#FAF8F4 55%,#EFEAF7 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
 .hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--plum);background:rgba(37,99,235,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--plum);background:rgba(106,61,110,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
 .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--plum);display:inline-block}
 .hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
 .hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
@@ -145,7 +145,7 @@ a{color:inherit;text-decoration:none}
 .tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
 table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
 th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
-th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
 tr:last-child td{border-bottom:none}
 td b{color:var(--ink)}
 .tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
@@ -209,8 +209,8 @@ td b{color:var(--ink)}
 .q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
 .q-opt:hover{border-color:var(--plum);background:var(--plum-soft)}
-.q-opt.right{background:#E6F2FF;border-color:#BAE6FD;color:#0284C7;font-weight:700}
-.q-opt.wrong{background:var(--red-soft);border-color:#BFDBFE;color:var(--red)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
 .q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
 .q-exp.show{display:block}
 .q-exp b{color:var(--ink)}
@@ -218,7 +218,7 @@ td b{color:var(--ink)}
 .qScore.show{display:block}
 
 /* Foot */
-.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:13.5px;line-height:1.8}
 .foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
 .foot b{color:var(--ink)}
 .foot a{color:var(--plum);font-weight:700}
@@ -238,93 +238,25 @@ td b{color:var(--ink)}
   .flow-tag{flex-basis:100px}
 }
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E4E8EF;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#2563EB;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5B6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-  .site-nav a.nav-link:hover{background:#EAF1FF;color:#2563EB}
-  .site-nav a.nav-link.active{background:#2563EB;color:#fff}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8B95A5}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
 
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
 <link rel="apple-touch-icon" href="logo-mark.svg">
-<meta name="theme-color" content="#1E3A5F">
-
-
-
-
-<!-- 木铎蓝色主题 -->
-<style id="muduo-blue-theme">
-/* ===== 木铎统一蓝色视觉体系（深藏青 · 亮蓝 · 浅蓝灰） ===== */
-:root{
-  --bg:#F4F6F9; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1A1F2B;
-  --sub:#5B6575; --muted:#8B95A5; --mute:#8B95A5; --line:#E4E8EF; --line2:#D5DDE8;
-  --brand:#1E3A5F; --brand-dark:#162C4A; --accent:#2563EB; --accent-soft:#EAF1FF;
-  --cinnabar:#2563EB; --cinnabar-soft:#EAF1FF; --red:#2563EB; --red-soft:#EAF1FF;
-  --ochre:#2B5B8F; --ochre-soft:#EDF4FC; --umber:#2B6CB0; --umber-soft:#EDF4FC;
-  --gold:#1D4ED8; --gold-soft:#EFF6FF; --amber:#0284C7; --amber-soft:#E0F2FE;
-  --teal:#0369A1; --teal-soft:#E0F2FE; --moss:#0284C7; --moss-soft:#E0F2FE;
-  --indigo:#1D4ED8; --indigo-soft:#EAF1FF; --slate:#64748B; --slate-soft:#F1F5F9;
-  --azure:#2563EB; --azure-soft:#EAF1FF; --steel:#3B82F6; --steel-soft:#EFF6FF;
-  --plum:#1D4ED8; --plum-soft:#EAF1FF; --violet:#2B5B8F; --violet-soft:#EDF4FC;
-  --cosmos:#1E3A5F; --cosmos-soft:#EAF1FF; --wine:#1E40AF; --wine-soft:#EAF1FF;
-  --olive:#0369A1; --olive-soft:#E0F2FE; --berry:#2563EB; --berry-soft:#EAF1FF;
-  --orange:#0284C7; --orange-soft:#E0F2FE;
-  --up:#2563EB; --down:#0284C7; --warn:#D97706; --warn-soft:#FFFBEB;
-  --shadow:0 1px 3px rgba(20,30,50,.05),0 6px 20px rgba(20,30,50,.05);
-}
-::selection{background:#DBEAFE;color:#162C4A}
-a{outline-color:#2563EB}
-.site-nav{
-  background:rgba(255,255,255,.95)!important;
-  border-bottom:1px solid #E4E8EF!important;
-  box-shadow:0 2px 10px rgba(22,44,74,.05);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-}
-.site-nav .brand.nav-brand{
-  display:inline-flex!important;align-items:center;gap:9px;
-  margin-right:12px;padding:2px 0;border-bottom:none;
-  font-family:var(--serif);font-size:16px;font-weight:800;color:#1E3A5F!important;
-  letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
-}
-.site-nav .brand.nav-brand:hover{background:transparent!important;color:#2563EB!important}
-.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(22,44,74,.22)}
-.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#1E3A5F}
-.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#5B6575;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2E8F0}
-.site-nav a.nav-link{color:#5B6575;border-radius:8px}
-.site-nav a.nav-link:hover{background:#F0F6FF!important;color:#2563EB!important}
-.site-nav a.nav-link.active,
-.site-nav a.nav-link.active:hover{background:#1E3A5F!important;color:#FFFFFF!important}
-.site-nav .badge{font-size:11px;color:#5B6575;background:#F1F5F9;border:1px solid #E2E8F0;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.hero{background-color:#F4F6F9!important;background-image:linear-gradient(135deg,#EAF1FF 0%,#F4F6F9 55%,#FFFFFF 100%)!important;color:#1A1F2B}
-.hero .creed{color:#FFD88A}
-.cd.urgent{background:rgba(147,197,253,.22);border-color:rgba(147,197,253,.6)}
-.chapter-head{background:linear-gradient(135deg,#162C4A 0%,#1E3A5F 55%,#244A78 100%)!important}
-.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
-.btn.primary:hover{background:#162C4A!important;border-color:#162C4A!important;color:#fff}
-.brand-mark{background:#1E3A5F!important;color:#FFFFFF!important;border:1px solid rgba(147,197,253,.35)}
-.bt-btn{color:#1E3A5F!important;border-color:#D5DDE8!important}
-.bt-btn:hover{background:#2563EB!important;color:#FFFFFF!important;border-color:#2563EB!important}
-/* 首页八大主线分类胶囊（原配色） */
-.pill.teach{background:#eaf1ff!important;color:#2563eb!important}
-.pill.paper{background:#f3ebff!important;color:#7c3aed!important}
-.pill.book{background:#eef0ff!important;color:#4338ca!important}
-.pill.patent{background:#e3f7fb!important;color:#0891b2!important}
-.pill.contest{background:#fff0e6!important;color:#ea580c!important}
-.pill.read{background:#e6f8f0!important;color:#059669!important}
-.pill.sport{background:#fdeaf3!important;color:#db2777!important}
-.pill.fde{background:#fef3c7!important;color:#b45309!important}
-@media(max-width:760px){
-  .site-nav{padding:8px 12px!important;gap:5px!important}
-  .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
-  .nav-brand-sub{display:none}
-  .site-nav a.nav-link{padding:5px 9px;font-size:12px}
-  .site-nav .badge{display:none}
-}
-/* ===== 木铎统一蓝色视觉体系结束 ===== */
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
 </style>
-<!-- /木铎蓝色主题 -->
 </head>
 <body>
 
@@ -465,29 +397,29 @@ a{outline-color:#2563EB}
         <h4>基因视角的基本框架（概念示意）</h4>
         <div class="cs">复制因子 / 载体 / 表型 的关系 · 据第 2–4 章梳理</div>
         <svg viewBox="0 0 760 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="复制因子与生存机器关系示意图">
-          <rect x="0" y="0" width="760" height="210" fill="#FAFCFF"/>
-          <rect x="24" y="66" width="158" height="78" rx="12" fill="#2563EB"/>
+          <rect x="0" y="0" width="760" height="210" fill="#FCFAF7"/>
+          <rect x="24" y="66" width="158" height="78" rx="12" fill="#6A3D6E"/>
           <text x="103" y="98" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">复制因子</text>
-          <text x="103" y="122" text-anchor="middle" fill="#EAF1FF" font-size="11.5" font-family="sans-serif">基因 · 信息 · 不朽</text>
-          <path d="M182 105 L232 105" stroke="#2563EB" stroke-width="2" marker-end="url(#arr)"/>
-          <text x="207" y="94" text-anchor="middle" fill="#2563EB" font-size="10" font-family="sans-serif">编写</text>
-          <rect x="234" y="66" width="158" height="78" rx="12" fill="#2B6CB0"/>
+          <text x="103" y="122" text-anchor="middle" fill="#F0E4F0" font-size="11.5" font-family="sans-serif">基因 · 信息 · 不朽</text>
+          <path d="M182 105 L232 105" stroke="#6A3D6E" stroke-width="2" marker-end="url(#arr)"/>
+          <text x="207" y="94" text-anchor="middle" fill="#6A3D6E" font-size="10" font-family="sans-serif">编写</text>
+          <rect x="234" y="66" width="158" height="78" rx="12" fill="#7B5AA6"/>
           <text x="313" y="98" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">生存机器</text>
-          <text x="313" y="122" text-anchor="middle" fill="#EAF1FF" font-size="11.5" font-family="sans-serif">个体 · 载体 · 会死</text>
-          <path d="M392 105 L442 105" stroke="#2B6CB0" stroke-width="2" marker-end="url(#arr)"/>
-          <text x="417" y="94" text-anchor="middle" fill="#2B6CB0" font-size="10" font-family="sans-serif">表现</text>
-          <rect x="444" y="66" width="158" height="78" rx="12" fill="#0369A1"/>
+          <text x="313" y="122" text-anchor="middle" fill="#EFEAF7" font-size="11.5" font-family="sans-serif">个体 · 载体 · 会死</text>
+          <path d="M392 105 L442 105" stroke="#7B5AA6" stroke-width="2" marker-end="url(#arr)"/>
+          <text x="417" y="94" text-anchor="middle" fill="#7B5AA6" font-size="10" font-family="sans-serif">表现</text>
+          <rect x="444" y="66" width="158" height="78" rx="12" fill="#2D6A6A"/>
           <text x="523" y="98" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">行为 / 表型</text>
-          <text x="523" y="122" text-anchor="middle" fill="#E0F2FE" font-size="11.5" font-family="sans-serif">觅食 · 求偶 · 利他</text>
-          <path d="M602 105 L652 105" stroke="#0369A1" stroke-width="2" marker-end="url(#arr)"/>
-          <rect x="654" y="66" width="86" height="78" rx="12" fill="#2B5B8F"/>
+          <text x="523" y="122" text-anchor="middle" fill="#E4EFEF" font-size="11.5" font-family="sans-serif">觅食 · 求偶 · 利他</text>
+          <path d="M602 105 L652 105" stroke="#2D6A6A" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="654" y="66" width="86" height="78" rx="12" fill="#8C5A3C"/>
           <text x="697" y="98" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="sans-serif">复制</text>
-          <text x="697" y="122" text-anchor="middle" fill="#EDF4FC" font-size="11" font-family="sans-serif">成功率</text>
-          <path d="M697 144 C697 190 103 190 103 144" fill="none" stroke="#2B6CB0" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
-          <text x="400" y="182" text-anchor="middle" fill="#1D4ED8" font-size="11" font-family="sans-serif">反馈：提升复制成功率的基因，在基因库中增多（自然选择）</text>
+          <text x="697" y="122" text-anchor="middle" fill="#F4EBE4" font-size="11" font-family="sans-serif">成功率</text>
+          <path d="M697 144 C697 190 103 190 103 144" fill="none" stroke="#A6843C" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
+          <text x="400" y="182" text-anchor="middle" fill="#8C6A2E" font-size="11" font-family="sans-serif">反馈：提升复制成功率的基因，在基因库中增多（自然选择）</text>
           <defs>
-            <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2563EB"/></marker>
-            <marker id="arr2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B6CB0"/></marker>
+            <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#6A3D6E"/></marker>
+            <marker id="arr2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#A6843C"/></marker>
           </defs>
         </svg>
         <div class="note">图示为编者据书内第 2–4 章逻辑整理的概念示意，非书中原图；「基因 → 行为 → 复制成功率 → 反馈到基因库」是全书推理主线。</div>
@@ -631,21 +563,21 @@ a{outline-color:#2563EB}
           <h3>亲缘系数 r 与利他门槛</h3>
           <div class="cs">汉密尔顿法则 rB &gt; C：r 越高，越容易「划算」地利他 · 标准遗传学亲缘系数 <span class="tag u">第 6 章</span></div>
           <div class="chart" id="c1"><div class="fallback">
-            <div class="fb-row"><span class="fb-l">同卵双生</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2563EB"></span></span><span class="fb-v">r = 1.00</span></div>
-            <div class="fb-row"><span class="fb-l">父母 / 子女</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2B6CB0"></span></span><span class="fb-v">r = 0.50</span></div>
-            <div class="fb-row"><span class="fb-l">全同胞</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2B6CB0"></span></span><span class="fb-v">r = 0.50</span></div>
-            <div class="fb-row"><span class="fb-l">祖孙 / 叔侄</span><span class="fb-t"><span class="fb-b" style="width:25%;background:#60A5FA"></span></span><span class="fb-v">r = 0.25</span></div>
-            <div class="fb-row"><span class="fb-l">表 / 堂亲</span><span class="fb-t"><span class="fb-b" style="width:12.5%;background:#BFDBFE"></span></span><span class="fb-v">r = 0.125</span></div>
+            <div class="fb-row"><span class="fb-l">同卵双生</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#6A3D6E"></span></span><span class="fb-v">r = 1.00</span></div>
+            <div class="fb-row"><span class="fb-l">父母 / 子女</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#7B5AA6"></span></span><span class="fb-v">r = 0.50</span></div>
+            <div class="fb-row"><span class="fb-l">全同胞</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#7B5AA6"></span></span><span class="fb-v">r = 0.50</span></div>
+            <div class="fb-row"><span class="fb-l">祖孙 / 叔侄</span><span class="fb-t"><span class="fb-b" style="width:25%;background:#9B7BBF"></span></span><span class="fb-v">r = 0.25</span></div>
+            <div class="fb-row"><span class="fb-l">表 / 堂亲</span><span class="fb-t"><span class="fb-b" style="width:12.5%;background:#C0A9DA"></span></span><span class="fb-v">r = 0.125</span></div>
           </div></div>
         </div>
         <div class="chart-box">
           <h3>40 周年增订版 · 15 章主题分布</h3>
           <div class="cs">按主题归并的章节数（编者归类，非书中原有分部）<span class="tag s">书外编排</span></div>
           <div class="chart" id="c2"><div class="fallback">
-            <div class="fb-row"><span class="fb-l">复制因子与基因机器(1–4)</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#2563EB"></span></span><span class="fb-v">4 章</span></div>
-            <div class="fb-row"><span class="fb-l">冲突：自私机器(5–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2563EB"></span></span><span class="fb-v">5 章</span></div>
-            <div class="fb-row"><span class="fb-l">合作、觅母与延伸(10–13)</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#0369A1"></span></span><span class="fb-v">4 章</span></div>
-            <div class="fb-row"><span class="fb-l">回应争议与制约(14–15)</span><span class="fb-t"><span class="fb-b" style="width:40%;background:#2B6CB0"></span></span><span class="fb-v">2 章</span></div>
+            <div class="fb-row"><span class="fb-l">复制因子与基因机器(1–4)</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#6A3D6E"></span></span><span class="fb-v">4 章</span></div>
+            <div class="fb-row"><span class="fb-l">冲突：自私机器(5–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#B34032"></span></span><span class="fb-v">5 章</span></div>
+            <div class="fb-row"><span class="fb-l">合作、觅母与延伸(10–13)</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#2D6A6A"></span></span><span class="fb-v">4 章</span></div>
+            <div class="fb-row"><span class="fb-l">回应争议与制约(14–15)</span><span class="fb-t"><span class="fb-b" style="width:40%;background:#A6843C"></span></span><span class="fb-v">2 章</span></div>
           </div></div>
         </div>
       </div>
@@ -702,11 +634,11 @@ a{outline-color:#2563EB}
         <a class="blink" href="today.html"><div class="blink-ic" style="background:var(--moss)">今</div><div><h4>今日简史 · 赫拉利</h4><p>「只有人类能反抗自私复制因子的暴政」与《今日简史》<b>「人生不是虚构的故事」「认识自己」</b>首尾相接：看清支配自己的机制，才谈得上自主选择。</p></div><span class="go">→</span></a>
         <a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:var(--azure)">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>本书确立<b>基因作为复制因子</b>的底层逻辑；赖克把基因视角推到<b>人群与万年尺度</b>，用古 DNA 证明所有现存人群都是迁徙与混合的产物、没有「纯种」。</p></div><span class="go">→</span></a>
       
-        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1E3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>道金斯把复制因子讲在分子层面，克里斯蒂安接过这支笔：从基因到文化再到行星的最大尺度，尽职的复制因子如何累积出大历史。</p></div><span class="go">→</span></a>
-        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#1E3A5F">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>道金斯解释个体为何自私又为何合作；莫里斯把「懒惰、贪婪、恐惧」立为解释变革的莫里斯定律——微观动机与宏观指数在这里接轨。</p></div><span class="go">→</span></a>
-        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#0369A1">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>第 11 章的「觅母」是文化演化的先声；亨里奇用实验心理学把它做成科学：<b>过度模仿、声望偏倚、文化群体选择</b>。</p></div><span class="go">→</span></a>
-        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#2563EB">善</div><div><h4>人性中的善良天使 · 平克</h4><p>「基因自私」常被误读为「人必自私」；平克的四位天使（共情、自制、道德感、理性）说明合作同样有演化根基，是对这一误读最好的澄清。</p></div><span class="go">→</span></a>
-        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#0284C7">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>基因能解释人为何会有占有与支配的倾向，却解释不了人为何能在大尺度上重构规则；人类新史讲的「塑造社会的自由」，正是复制因子之外的历史变量。</p></div><span class="go">→</span></a>
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>道金斯把复制因子讲在分子层面，克里斯蒂安接过这支笔：从基因到文化再到行星的最大尺度，尽职的复制因子如何累积出大历史。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>道金斯解释个体为何自私又为何合作；莫里斯把「懒惰、贪婪、恐惧」立为解释变革的莫里斯定律——微观动机与宏观指数在这里接轨。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>第 11 章的「觅母」是文化演化的先声；亨里奇用实验心理学把它做成科学：<b>过度模仿、声望偏倚、文化群体选择</b>。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>「基因自私」常被误读为「人必自私」；平克的四位天使（共情、自制、道德感、理性）说明合作同样有演化根基，是对这一误读最好的澄清。</p></div><span class="go">→</span></a>
+        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>基因能解释人为何会有占有与支配的倾向，却解释不了人为何能在大尺度上重构规则；人类新史讲的「塑造社会的自由」，正是复制因子之外的历史变量。</p></div><span class="go">→</span></a>
       </div>
     </section>
 
@@ -728,7 +660,7 @@ a{outline-color:#2563EB}
         <div>本页为理查德·道金斯《自私的基因》（The Selfish Gene，1976 首版；本册依据中信出版集团 40 周年增订版 15 章）的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团 40 周年增订版（经豆瓣读书 book.douban.com 获取）；道金斯肖像为 David Shankbone 摄于 2010 年纽约库珀联盟（Cooper Union）的 CC BY 3.0 照片，经 Wikimedia Commons 收录版本获取。版权归原权利人所有，仅用于学习导览。书中概念、法则与章节归属均标注出处；版本沿革与跨书对照为书外编者补充。</div>
         <div><a href="index.html">返回书目总览 ↗</a><a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a></div>
       </div>
-    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E4E8EF;font-size:13.5px;color:#8B95A5">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#0369A1;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:13.5px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
   </footer>
 
   </main>
@@ -777,7 +709,7 @@ a{outline-color:#2563EB}
 
   // ECharts (only if CDN loaded)
   if(typeof echarts === 'undefined') return;
-  var ink='#1A1F2B', sub='#5B6575', line='#E4E8EF', plum='#2563EB', violet='#2B6CB0', gold='#2B6CB0';
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', plum='#6A3D6E', violet='#7B5AA6', gold='#A6843C';
   function render(id,option){
     var el=document.getElementById(id); if(!el) return;
     var ch=echarts.init(el);
@@ -796,8 +728,8 @@ a{outline-color:#2563EB}
         {value:1.00,itemStyle:{color:plum}},
         {value:0.50,itemStyle:{color:violet}},
         {value:0.50,itemStyle:{color:violet}},
-        {value:0.25,itemStyle:{color:'#60A5FA'}},
-        {value:0.125,itemStyle:{color:'#BFDBFE'}}
+        {value:0.25,itemStyle:{color:'#9B7BBF'}},
+        {value:0.125,itemStyle:{color:'#C0A9DA'}}
       ],
       label:{show:true,position:'right',color:ink,fontSize:11,formatter:function(p){return 'r = '+p.value;}}
     }]
@@ -810,8 +742,8 @@ a{outline-color:#2563EB}
       label:{color:ink,fontSize:11,formatter:'{b}\n{c} 章'},
       data:[
         {value:4,name:'复制因子与基因机器(1–4)',itemStyle:{color:plum}},
-        {value:5,name:'冲突：自私机器(5–9)',itemStyle:{color:'#2563EB'}},
-        {value:4,name:'合作、觅母与延伸(10–13)',itemStyle:{color:'#0369A1'}},
+        {value:5,name:'冲突：自私机器(5–9)',itemStyle:{color:'#B34032'}},
+        {value:4,name:'合作、觅母与延伸(10–13)',itemStyle:{color:'#2D6A6A'}},
         {value:2,name:'回应争议与制约(14–15)',itemStyle:{color:gold}}
       ]
     }]
@@ -821,9 +753,9 @@ a{outline-color:#2563EB}
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0369A1;border:1px solid #D5DDE8;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#0369A1;color:#FFFFFF;border-color:#0369A1}
+.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}

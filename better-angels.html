@@ -8,19 +8,19 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
-  --bg:#F4F6F9; --paper:#FFFFFF; --ink:#1A1F2B; --sub:#5B6575; --muted:#8B95A5;
-  --line:#E4E8EF; --line2:#D5DDE8;
-  --azure:#2563EB; --azure-soft:#EAF1FF;
-  --steel:#3B82F6; --steel-soft:#EAF1FF;
-  --ochre:#2B5B8F; --ochre-soft:#EDF4FC;
-  --teal:#0369A1; --teal-soft:#E0F2FE;
-  --red:#2563EB; --red-soft:#EAF1FF;
-  --indigo:#2B5B8F; --indigo-soft:#EDF4FC;
-  --moss:#0284C7; --moss-soft:#E6F2FF;
-  --umber:#1E40AF; --umber-soft:#EDF4FC;
-  --plum:#2563EB; --plum-soft:#EAF1FF;
-  --slate:#64748B; --slate-soft:#EDF2F8;
-  --gold:#2B6CB0; --gold-soft:#EFF6FF;
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --azure:#8C3A63; --azure-soft:#F5E8EE;
+  --steel:#B0577C; --steel-soft:#F8EDF2;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -31,7 +31,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1
 a{color:inherit;text-decoration:none}
 
 .wrap{display:flex;max-width:1440px;margin:0 auto}
-.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F8FAFC}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
 .side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
 .main{flex:1;min-width:0;padding:0 0 100px}
 
@@ -53,12 +53,12 @@ a{color:inherit;text-decoration:none}
 .side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
 .side-links a span.ar{font-size:11px;opacity:.6}
 
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#EAF1FF 0%,#F4F6F9 55%,#F0F6FF 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F4E7ED 0%,#FAF8F4 55%,#F8EFF3 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
 .hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(37,99,235,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(140,58,99,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
 .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
 .hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
 .hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
@@ -138,7 +138,7 @@ a{color:inherit;text-decoration:none}
 .tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
 table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
 th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
-th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
 tr:last-child td{border-bottom:none}
 td b{color:var(--ink)}
 .tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
@@ -198,15 +198,15 @@ td b{color:var(--ink)}
 .q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
 .q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
-.q-opt.right{background:#E6F2FF;border-color:#BAE6FD;color:#0284C7;font-weight:700}
-.q-opt.wrong{background:var(--red-soft);border-color:#BFDBFE;color:var(--red)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
 .q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
 .q-exp.show{display:block}
 .q-exp b{color:var(--ink)}
 .qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
 .qScore.show{display:block}
 
-.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:13.5px;line-height:1.8}
 .foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
 .foot b{color:var(--ink)}
 .foot a{color:var(--azure);font-weight:700}
@@ -226,93 +226,25 @@ td b{color:var(--ink)}
   .flow-tag{flex-basis:100px}
 }
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E4E8EF;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#2563EB;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5B6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-  .site-nav a.nav-link:hover{background:#EAF1FF;color:#2563EB}
-  .site-nav a.nav-link.active{background:#2563EB;color:#fff}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8B95A5}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
 
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
 <link rel="apple-touch-icon" href="logo-mark.svg">
-<meta name="theme-color" content="#1E3A5F">
-
-
-
-
-<!-- 木铎蓝色主题 -->
-<style id="muduo-blue-theme">
-/* ===== 木铎统一蓝色视觉体系（深藏青 · 亮蓝 · 浅蓝灰） ===== */
-:root{
-  --bg:#F4F6F9; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1A1F2B;
-  --sub:#5B6575; --muted:#8B95A5; --mute:#8B95A5; --line:#E4E8EF; --line2:#D5DDE8;
-  --brand:#1E3A5F; --brand-dark:#162C4A; --accent:#2563EB; --accent-soft:#EAF1FF;
-  --cinnabar:#2563EB; --cinnabar-soft:#EAF1FF; --red:#2563EB; --red-soft:#EAF1FF;
-  --ochre:#2B5B8F; --ochre-soft:#EDF4FC; --umber:#2B6CB0; --umber-soft:#EDF4FC;
-  --gold:#1D4ED8; --gold-soft:#EFF6FF; --amber:#0284C7; --amber-soft:#E0F2FE;
-  --teal:#0369A1; --teal-soft:#E0F2FE; --moss:#0284C7; --moss-soft:#E0F2FE;
-  --indigo:#1D4ED8; --indigo-soft:#EAF1FF; --slate:#64748B; --slate-soft:#F1F5F9;
-  --azure:#2563EB; --azure-soft:#EAF1FF; --steel:#3B82F6; --steel-soft:#EFF6FF;
-  --plum:#1D4ED8; --plum-soft:#EAF1FF; --violet:#2B5B8F; --violet-soft:#EDF4FC;
-  --cosmos:#1E3A5F; --cosmos-soft:#EAF1FF; --wine:#1E40AF; --wine-soft:#EAF1FF;
-  --olive:#0369A1; --olive-soft:#E0F2FE; --berry:#2563EB; --berry-soft:#EAF1FF;
-  --orange:#0284C7; --orange-soft:#E0F2FE;
-  --up:#2563EB; --down:#0284C7; --warn:#D97706; --warn-soft:#FFFBEB;
-  --shadow:0 1px 3px rgba(20,30,50,.05),0 6px 20px rgba(20,30,50,.05);
-}
-::selection{background:#DBEAFE;color:#162C4A}
-a{outline-color:#2563EB}
-.site-nav{
-  background:rgba(255,255,255,.95)!important;
-  border-bottom:1px solid #E4E8EF!important;
-  box-shadow:0 2px 10px rgba(22,44,74,.05);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-}
-.site-nav .brand.nav-brand{
-  display:inline-flex!important;align-items:center;gap:9px;
-  margin-right:12px;padding:2px 0;border-bottom:none;
-  font-family:var(--serif);font-size:16px;font-weight:800;color:#1E3A5F!important;
-  letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
-}
-.site-nav .brand.nav-brand:hover{background:transparent!important;color:#2563EB!important}
-.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(22,44,74,.22)}
-.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#1E3A5F}
-.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#5B6575;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2E8F0}
-.site-nav a.nav-link{color:#5B6575;border-radius:8px}
-.site-nav a.nav-link:hover{background:#F0F6FF!important;color:#2563EB!important}
-.site-nav a.nav-link.active,
-.site-nav a.nav-link.active:hover{background:#1E3A5F!important;color:#FFFFFF!important}
-.site-nav .badge{font-size:11px;color:#5B6575;background:#F1F5F9;border:1px solid #E2E8F0;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.hero{background-color:#F4F6F9!important;background-image:linear-gradient(135deg,#EAF1FF 0%,#F4F6F9 55%,#FFFFFF 100%)!important;color:#1A1F2B}
-.hero .creed{color:#FFD88A}
-.cd.urgent{background:rgba(147,197,253,.22);border-color:rgba(147,197,253,.6)}
-.chapter-head{background:linear-gradient(135deg,#162C4A 0%,#1E3A5F 55%,#244A78 100%)!important}
-.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
-.btn.primary:hover{background:#162C4A!important;border-color:#162C4A!important;color:#fff}
-.brand-mark{background:#1E3A5F!important;color:#FFFFFF!important;border:1px solid rgba(147,197,253,.35)}
-.bt-btn{color:#1E3A5F!important;border-color:#D5DDE8!important}
-.bt-btn:hover{background:#2563EB!important;color:#FFFFFF!important;border-color:#2563EB!important}
-/* 首页八大主线分类胶囊（原配色） */
-.pill.teach{background:#eaf1ff!important;color:#2563eb!important}
-.pill.paper{background:#f3ebff!important;color:#7c3aed!important}
-.pill.book{background:#eef0ff!important;color:#4338ca!important}
-.pill.patent{background:#e3f7fb!important;color:#0891b2!important}
-.pill.contest{background:#fff0e6!important;color:#ea580c!important}
-.pill.read{background:#e6f8f0!important;color:#059669!important}
-.pill.sport{background:#fdeaf3!important;color:#db2777!important}
-.pill.fde{background:#fef3c7!important;color:#b45309!important}
-@media(max-width:760px){
-  .site-nav{padding:8px 12px!important;gap:5px!important}
-  .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
-  .nav-brand-sub{display:none}
-  .site-nav a.nav-link{padding:5px 9px;font-size:12px}
-  .site-nav .badge{display:none}
-}
-/* ===== 木铎统一蓝色视觉体系结束 ===== */
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
 </style>
-<!-- /木铎蓝色主题 -->
 </head>
 <body>
 
@@ -469,9 +401,9 @@ a{outline-color:#2563EB}
       <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
       <p class="sec-sub">两幅图：一幅把六个趋势放回时间轴，一幅把书中最著名的两组对比摆出来。离线时自动降级为条形图。</p>
       <div class="chart-grid">
-<div class="chart-boxwide"><h3>暴力下降的六个趋势 · 大致时段（示意）</h3><div class="cs">横轴为公元纪年（负数为公元前）；条形为各趋势的大致时段，长期和平、新和平与权利革命延续至今 <span class="tag u">第 2–7 章</span></div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">平靖进程</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2563EB"></span></span><span class="fb-v">约前 8000 起</span></div><div class="fb-row"><span class="fb-l">文明进程</span><span class="fb-t"><span class="fb-b" style="width:30%;background:#3B82F6"></span></span><span class="fb-v">约 1100–1900</span></div><div class="fb-row"><span class="fb-l">人道主义革命</span><span class="fb-t"><span class="fb-b" style="width:14%;background:#0369A1"></span></span><span class="fb-v">约 1680–1800</span></div><div class="fb-row"><span class="fb-l">长期和平</span><span class="fb-t"><span class="fb-b" style="width:8%;background:#2B6CB0"></span></span><span class="fb-v">1945–今</span></div><div class="fb-row"><span class="fb-l">新和平</span><span class="fb-t"><span class="fb-b" style="width:4%;background:#2B5B8F"></span></span><span class="fb-v">1989–今</span></div><div class="fb-row"><span class="fb-l">权利革命</span><span class="fb-t"><span class="fb-b" style="width:7%;background:#2B5B8F"></span></span><span class="fb-v">1950s–今</span></div></div></div></div>
-<div class="chart-box"><h3>两组最常被引用的对比（相对现代的倍数，对数刻度）</h3><div class="cs">「部落间战事死亡率约为 20 世纪战争与大屠杀的 9 倍」「中世纪欧洲凶杀率比今天高 30 倍以上」<span class="tag u">第 2–3 章</span> · 现代＝1</div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">中世纪欧洲凶杀率</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2563EB"></span></span><span class="fb-v">约 30 倍</span></div><div class="fb-row"><span class="fb-l">部落间战事死亡率</span><span class="fb-t"><span class="fb-b" style="width:40%;background:#3B82F6"></span></span><span class="fb-v">约 9 倍</span></div><div class="fb-row"><span class="fb-l">现代（基线）</span><span class="fb-t"><span class="fb-b" style="width:5%;background:#64748B"></span></span><span class="fb-v">1 倍</span></div></div></div></div>
-<div class="chart-box"><h3>心魔与天使：两套心理装置</h3><div class="cs">书中第 8–9 章的分类整理（非数值图，仅示意各自位次）<span class="tag u">第 8–9 章</span></div><div class="chart" id="c3"><div class="fallback"><div class="fb-row"><span class="fb-l">心魔 · 捕食 / 支配 / 复仇 / 施虐 / 意识形态</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2563EB"></span></span><span class="fb-v">5 种</span></div><div class="fb-row"><span class="fb-l">天使 · 移情 / 自制 / 道德 / 理性</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#0369A1"></span></span><span class="fb-v">4 位</span></div></div></div></div>
+<div class="chart-boxwide"><h3>暴力下降的六个趋势 · 大致时段（示意）</h3><div class="cs">横轴为公元纪年（负数为公元前）；条形为各趋势的大致时段，长期和平、新和平与权利革命延续至今 <span class="tag u">第 2–7 章</span></div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">平靖进程</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C3A63"></span></span><span class="fb-v">约前 8000 起</span></div><div class="fb-row"><span class="fb-l">文明进程</span><span class="fb-t"><span class="fb-b" style="width:30%;background:#B0577C"></span></span><span class="fb-v">约 1100–1900</span></div><div class="fb-row"><span class="fb-l">人道主义革命</span><span class="fb-t"><span class="fb-b" style="width:14%;background:#2D6A6A"></span></span><span class="fb-v">约 1680–1800</span></div><div class="fb-row"><span class="fb-l">长期和平</span><span class="fb-t"><span class="fb-b" style="width:8%;background:#A6843C"></span></span><span class="fb-v">1945–今</span></div><div class="fb-row"><span class="fb-l">新和平</span><span class="fb-t"><span class="fb-b" style="width:4%;background:#8C5A3C"></span></span><span class="fb-v">1989–今</span></div><div class="fb-row"><span class="fb-l">权利革命</span><span class="fb-t"><span class="fb-b" style="width:7%;background:#3B4C8C"></span></span><span class="fb-v">1950s–今</span></div></div></div></div>
+<div class="chart-box"><h3>两组最常被引用的对比（相对现代的倍数，对数刻度）</h3><div class="cs">「部落间战事死亡率约为 20 世纪战争与大屠杀的 9 倍」「中世纪欧洲凶杀率比今天高 30 倍以上」<span class="tag u">第 2–3 章</span> · 现代＝1</div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">中世纪欧洲凶杀率</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C3A63"></span></span><span class="fb-v">约 30 倍</span></div><div class="fb-row"><span class="fb-l">部落间战事死亡率</span><span class="fb-t"><span class="fb-b" style="width:40%;background:#B0577C"></span></span><span class="fb-v">约 9 倍</span></div><div class="fb-row"><span class="fb-l">现代（基线）</span><span class="fb-t"><span class="fb-b" style="width:5%;background:#4B5B6B"></span></span><span class="fb-v">1 倍</span></div></div></div></div>
+<div class="chart-box"><h3>心魔与天使：两套心理装置</h3><div class="cs">书中第 8–9 章的分类整理（非数值图，仅示意各自位次）<span class="tag u">第 8–9 章</span></div><div class="chart" id="c3"><div class="fallback"><div class="fb-row"><span class="fb-l">心魔 · 捕食 / 支配 / 复仇 / 施虐 / 意识形态</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C3A63"></span></span><span class="fb-v">5 种</span></div><div class="fb-row"><span class="fb-l">天使 · 移情 / 自制 / 道德 / 理性</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#2D6A6A"></span></span><span class="fb-v">4 位</span></div></div></div></div>
       </div>
     </section>
 
@@ -497,14 +429,14 @@ a{outline-color:#2563EB}
       <div class="sec-h"><span class="k">联</span><h2>在合集里的位置 · 与其余各书的关系</h2></div>
       <p class="sec-sub">《人性中的善良天使》是合集里<b>唯一用长时段统计数据给「人类是否变好」作答</b>的一本：它给大历史的宏大叙事装上一组可核查的暴力指标。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容对照，不冒充作者互评。</p>
       <div class="booklinks">
-<a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1E3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>克里斯蒂安讲现代革命的「加速度」；平克补上一条暗线：<b>加速度里，暴力死亡率其实在下降</b>——进步与代价要一起读。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#1E3A5F">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯看国家竞争如何塑造「西方的时代」；平克看国家（利维坦）如何把暴力装进笼子——同一段历史的两面。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#0369A1">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇解释人类为何能大规模合作（文化学习、规范、自我驯化）；平克展示这种合作能力如何体现在暴力统计的长期下降上。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#2563EB">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利说「进步未必带来幸福」；平克说「至少暴力减少了」——两种对现代性的评估，正面对照。</p></div><span class="go">→</span></a><a class="blink" href="future.html"><div class="blink-ic" style="background:#2B5B8F">未</div><div><h4>未来简史 · 赫拉利</h4><p>当生物科技与 AI 进入「黑入人类」，平克笔下靠制度与理性维系的「善良天使」将面临新技术考验。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#0284C7">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>格雷伯与温格罗提醒：史前社会比「暴力—平靖」的叙事更复杂；与平克第 1–2 章对读，正好校准「国家=救世主」的单线。</p></div><span class="go">→</span></a>
+<a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>克里斯蒂安讲现代革命的「加速度」；平克补上一条暗线：<b>加速度里，暴力死亡率其实在下降</b>——进步与代价要一起读。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯看国家竞争如何塑造「西方的时代」；平克看国家（利维坦）如何把暴力装进笼子——同一段历史的两面。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇解释人类为何能大规模合作（文化学习、规范、自我驯化）；平克展示这种合作能力如何体现在暴力统计的长期下降上。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#B34032">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利说「进步未必带来幸福」；平克说「至少暴力减少了」——两种对现代性的评估，正面对照。</p></div><span class="go">→</span></a><a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>未来简史 · 赫拉利</h4><p>当生物科技与 AI 进入「黑入人类」，平克笔下靠制度与理性维系的「善良天使」将面临新技术考验。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>格雷伯与温格罗提醒：史前社会比「暴力—平靖」的叙事更复杂；与平克第 1–2 章对读，正好校准「国家=救世主」的单线。</p></div><span class="go">→</span></a>
       
-<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#2B5B8F">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德写人类的本能暴力与部落倾向；平克接上后半句：这些本能从未消失，只是被国家、商业、女性化、扩大的圈与理性一层层压低。</p></div><span class="go">→</span></a>
-<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#0369A1">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德谈国家、文字与金属如何催生大规模征服；平克统计同一进程里暴力死亡率反而长期下降——国家既是暴力的制造者，也是暴力的垄断者。</p></div><span class="go">→</span></a>
-<a class="blink" href="today.html"><div class="blink-ic" style="background:#0284C7">今</div><div><h4>今日简史 · 赫拉利</h4><p>恐怖主义与信息恐慌让人觉得世界越来越危险；平克用长期数据校准恐惧：局部灾难的可见度远高于缓慢的进步。</p></div><span class="go">→</span></a>
-<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#1E40AF">尼</div><div><h4>尼安德特人 · 帕博</h4><p>帕博在基因里找人类的过去，平克在统计里找人类的趋势：同一批智人，在数百年间把自己对同类的杀戮降到了历史低点。</p></div><span class="go">→</span></a>
-<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#2563EB">基</div><div><h4>自私的基因 · 道金斯</h4><p>「自私的基因」常被读成「人必自私」；平克的四位天使说明共情、自制、道德感与理性同样有演化依据，合作不需要超自然的假设。</p></div><span class="go">→</span></a>
-<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2B5B8F">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克说明部落界线来自流动的基因史；平克指出部落主义是一种心魔，而扩大的圈与理性让我们把道德关怀延伸到陌生人。</p></div><span class="go">→</span></a>
+<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德写人类的本能暴力与部落倾向；平克接上后半句：这些本能从未消失，只是被国家、商业、女性化、扩大的圈与理性一层层压低。</p></div><span class="go">→</span></a>
+<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德谈国家、文字与金属如何催生大规模征服；平克统计同一进程里暴力死亡率反而长期下降——国家既是暴力的制造者，也是暴力的垄断者。</p></div><span class="go">→</span></a>
+<a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>今日简史 · 赫拉利</h4><p>恐怖主义与信息恐慌让人觉得世界越来越危险；平克用长期数据校准恐惧：局部灾难的可见度远高于缓慢的进步。</p></div><span class="go">→</span></a>
+<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#6E4A33">尼</div><div><h4>尼安德特人 · 帕博</h4><p>帕博在基因里找人类的过去，平克在统计里找人类的趋势：同一批智人，在数百年间把自己对同类的杀戮降到了历史低点。</p></div><span class="go">→</span></a>
+<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#6A3D6E">基</div><div><h4>自私的基因 · 道金斯</h4><p>「自私的基因」常被读成「人必自私」；平克的四位天使说明共情、自制、道德感与理性同样有演化依据，合作不需要超自然的假设。</p></div><span class="go">→</span></a>
+<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2C5A72">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克说明部落界线来自流动的基因史；平克指出部落主义是一种心魔，而扩大的圈与理性让我们把道德关怀延伸到陌生人。</p></div><span class="go">→</span></a>
       </div>
     </section>
 
@@ -519,7 +451,7 @@ a{outline-color:#2563EB}
         <div>本页为斯蒂芬·平克《人性中的善良天使：暴力为什么会减少》（The Better Angels of Our Nature: Why Violence Has Declined；中信出版集团 2014 年版，安雯译；英文原版 2011 年）的内容结构化梳理与学习导览，依据全书 10 章，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团中文版（经豆瓣读书 book.douban.com 获取）。第 1–7 / 8–9 / 10 章的主题分组为编者所加，原书为连续 10 章；学界批评与跨书连接为书外编者补充。版权归原权利人所有，仅用于学习导览。</div>
         <div><a href="index.html">返回书目总览 ↗</a></div>
       </div>
-    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E4E8EF;font-size:13.5px;color:#8B95A5">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#0369A1;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:13.5px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
   </footer>
 
   </main>
@@ -574,9 +506,9 @@ a{outline-color:#2563EB}
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0369A1;border:1px solid #D5DDE8;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#0369A1;color:#FFFFFF;border-color:#0369A1}
+.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}

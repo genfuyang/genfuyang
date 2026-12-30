@@ -8,19 +8,19 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
-  --bg:#F4F6F9; --paper:#FFFFFF; --ink:#1A1F2B; --sub:#5B6575; --muted:#8B95A5;
-  --line:#E4E8EF; --line2:#D5DDE8;
-  --azure:#1E3A5F; --azure-soft:#EDF2F8;
-  --steel:#2B6CB0; --steel-soft:#EDF4FC;
-  --ochre:#2B5B8F; --ochre-soft:#EDF4FC;
-  --teal:#0369A1; --teal-soft:#E0F2FE;
-  --red:#2563EB; --red-soft:#EAF1FF;
-  --indigo:#2B5B8F; --indigo-soft:#EDF4FC;
-  --moss:#0284C7; --moss-soft:#E6F2FF;
-  --umber:#1E40AF; --umber-soft:#EDF4FC;
-  --plum:#2563EB; --plum-soft:#EAF1FF;
-  --slate:#64748B; --slate-soft:#EDF2F8;
-  --gold:#2B6CB0; --gold-soft:#EFF6FF;
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --azure:#1F3A5F; --azure-soft:#E7ECF3;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -31,7 +31,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1
 a{color:inherit;text-decoration:none}
 
 .wrap{display:flex;max-width:1440px;margin:0 auto}
-.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F8FAFC}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
 .side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
 .main{flex:1;min-width:0;padding:0 0 100px}
 
@@ -53,12 +53,12 @@ a{color:inherit;text-decoration:none}
 .side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
 .side-links a span.ar{font-size:11px;opacity:.6}
 
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#EDF4FC 0%,#F4F6F9 55%,#EDF4FC 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6ECF4 0%,#FAF8F4 55%,#EAF0F7 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
 .hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(37,99,235,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(31,58,95,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
 .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
 .hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
 .hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
@@ -138,7 +138,7 @@ a{color:inherit;text-decoration:none}
 .tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
 table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
 th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
-th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
 tr:last-child td{border-bottom:none}
 td b{color:var(--ink)}
 .tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
@@ -198,15 +198,15 @@ td b{color:var(--ink)}
 .q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
 .q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
-.q-opt.right{background:#E6F2FF;border-color:#BAE6FD;color:#0284C7;font-weight:700}
-.q-opt.wrong{background:var(--red-soft);border-color:#BFDBFE;color:var(--red)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
 .q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
 .q-exp.show{display:block}
 .q-exp b{color:var(--ink)}
 .qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
 .qScore.show{display:block}
 
-.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:13.5px;line-height:1.8}
 .foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
 .foot b{color:var(--ink)}
 .foot a{color:var(--azure);font-weight:700}
@@ -226,93 +226,25 @@ td b{color:var(--ink)}
   .flow-tag{flex-basis:100px}
 }
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E4E8EF;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#2563EB;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5B6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-  .site-nav a.nav-link:hover{background:#EAF1FF;color:#2563EB}
-  .site-nav a.nav-link.active{background:#2563EB;color:#fff}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8B95A5}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
 
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
 <link rel="apple-touch-icon" href="logo-mark.svg">
-<meta name="theme-color" content="#1E3A5F">
-
-
-
-
-<!-- 木铎蓝色主题 -->
-<style id="muduo-blue-theme">
-/* ===== 木铎统一蓝色视觉体系（深藏青 · 亮蓝 · 浅蓝灰） ===== */
-:root{
-  --bg:#F4F6F9; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1A1F2B;
-  --sub:#5B6575; --muted:#8B95A5; --mute:#8B95A5; --line:#E4E8EF; --line2:#D5DDE8;
-  --brand:#1E3A5F; --brand-dark:#162C4A; --accent:#2563EB; --accent-soft:#EAF1FF;
-  --cinnabar:#2563EB; --cinnabar-soft:#EAF1FF; --red:#2563EB; --red-soft:#EAF1FF;
-  --ochre:#2B5B8F; --ochre-soft:#EDF4FC; --umber:#2B6CB0; --umber-soft:#EDF4FC;
-  --gold:#1D4ED8; --gold-soft:#EFF6FF; --amber:#0284C7; --amber-soft:#E0F2FE;
-  --teal:#0369A1; --teal-soft:#E0F2FE; --moss:#0284C7; --moss-soft:#E0F2FE;
-  --indigo:#1D4ED8; --indigo-soft:#EAF1FF; --slate:#64748B; --slate-soft:#F1F5F9;
-  --azure:#2563EB; --azure-soft:#EAF1FF; --steel:#3B82F6; --steel-soft:#EFF6FF;
-  --plum:#1D4ED8; --plum-soft:#EAF1FF; --violet:#2B5B8F; --violet-soft:#EDF4FC;
-  --cosmos:#1E3A5F; --cosmos-soft:#EAF1FF; --wine:#1E40AF; --wine-soft:#EAF1FF;
-  --olive:#0369A1; --olive-soft:#E0F2FE; --berry:#2563EB; --berry-soft:#EAF1FF;
-  --orange:#0284C7; --orange-soft:#E0F2FE;
-  --up:#2563EB; --down:#0284C7; --warn:#D97706; --warn-soft:#FFFBEB;
-  --shadow:0 1px 3px rgba(20,30,50,.05),0 6px 20px rgba(20,30,50,.05);
-}
-::selection{background:#DBEAFE;color:#162C4A}
-a{outline-color:#2563EB}
-.site-nav{
-  background:rgba(255,255,255,.95)!important;
-  border-bottom:1px solid #E4E8EF!important;
-  box-shadow:0 2px 10px rgba(22,44,74,.05);
-  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-}
-.site-nav .brand.nav-brand{
-  display:inline-flex!important;align-items:center;gap:9px;
-  margin-right:12px;padding:2px 0;border-bottom:none;
-  font-family:var(--serif);font-size:16px;font-weight:800;color:#1E3A5F!important;
-  letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
-}
-.site-nav .brand.nav-brand:hover{background:transparent!important;color:#2563EB!important}
-.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(22,44,74,.22)}
-.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#1E3A5F}
-.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#5B6575;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2E8F0}
-.site-nav a.nav-link{color:#5B6575;border-radius:8px}
-.site-nav a.nav-link:hover{background:#F0F6FF!important;color:#2563EB!important}
-.site-nav a.nav-link.active,
-.site-nav a.nav-link.active:hover{background:#1E3A5F!important;color:#FFFFFF!important}
-.site-nav .badge{font-size:11px;color:#5B6575;background:#F1F5F9;border:1px solid #E2E8F0;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.hero{background-color:#F4F6F9!important;background-image:linear-gradient(135deg,#EAF1FF 0%,#F4F6F9 55%,#FFFFFF 100%)!important;color:#1A1F2B}
-.hero .creed{color:#FFD88A}
-.cd.urgent{background:rgba(147,197,253,.22);border-color:rgba(147,197,253,.6)}
-.chapter-head{background:linear-gradient(135deg,#162C4A 0%,#1E3A5F 55%,#244A78 100%)!important}
-.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
-.btn.primary:hover{background:#162C4A!important;border-color:#162C4A!important;color:#fff}
-.brand-mark{background:#1E3A5F!important;color:#FFFFFF!important;border:1px solid rgba(147,197,253,.35)}
-.bt-btn{color:#1E3A5F!important;border-color:#D5DDE8!important}
-.bt-btn:hover{background:#2563EB!important;color:#FFFFFF!important;border-color:#2563EB!important}
-/* 首页八大主线分类胶囊（原配色） */
-.pill.teach{background:#eaf1ff!important;color:#2563eb!important}
-.pill.paper{background:#f3ebff!important;color:#7c3aed!important}
-.pill.book{background:#eef0ff!important;color:#4338ca!important}
-.pill.patent{background:#e3f7fb!important;color:#0891b2!important}
-.pill.contest{background:#fff0e6!important;color:#ea580c!important}
-.pill.read{background:#e6f8f0!important;color:#059669!important}
-.pill.sport{background:#fdeaf3!important;color:#db2777!important}
-.pill.fde{background:#fef3c7!important;color:#b45309!important}
-@media(max-width:760px){
-  .site-nav{padding:8px 12px!important;gap:5px!important}
-  .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
-  .nav-brand-sub{display:none}
-  .site-nav a.nav-link{padding:5px 9px;font-size:12px}
-  .site-nav .badge{display:none}
-}
-/* ===== 木铎统一蓝色视觉体系结束 ===== */
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
 </style>
-<!-- /木铎蓝色主题 -->
 </head>
 <body>
 
@@ -484,33 +416,33 @@ a{outline-color:#2563EB}
         <h4>从大爆炸到 AI：复杂化的六级台阶（概念示意）</h4>
         <div class="cs">据全书 6 部 15 章的推进顺序整理 · 每一级都依赖「能量流 + 恰到好处的条件」</div>
         <svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="复杂化六级台阶示意图">
-          <rect x="0" y="0" width="760" height="196" fill="#FAFCFF"/>
-          <rect x="14" y="70" width="108" height="78" rx="11" fill="#1E3A5F"/>
+          <rect x="0" y="0" width="760" height="196" fill="#FCFAF7"/>
+          <rect x="14" y="70" width="108" height="78" rx="11" fill="#1F3A5F"/>
           <text x="68" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">大爆炸</text>
-          <text x="68" y="124" text-anchor="middle" fill="#EDF2F8" font-size="10.5" font-family="sans-serif">时间·空间·物质</text>
-          <rect x="138" y="70" width="108" height="78" rx="11" fill="#2B6CB0"/>
+          <text x="68" y="124" text-anchor="middle" fill="#DCE6F1" font-size="10.5" font-family="sans-serif">时间·空间·物质</text>
+          <rect x="138" y="70" width="108" height="78" rx="11" fill="#3F628C"/>
           <text x="192" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">恒星与星系</text>
-          <text x="192" y="124" text-anchor="middle" fill="#EDF2F8" font-size="10.5" font-family="sans-serif">重元素·能量引擎</text>
-          <rect x="262" y="70" width="108" height="78" rx="11" fill="#0369A1"/>
+          <text x="192" y="124" text-anchor="middle" fill="#E3EBF4" font-size="10.5" font-family="sans-serif">重元素·能量引擎</text>
+          <rect x="262" y="70" width="108" height="78" rx="11" fill="#2D6A6A"/>
           <text x="316" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">地球与生命</text>
-          <text x="316" y="124" text-anchor="middle" fill="#E0F2FE" font-size="10.5" font-family="sans-serif">化学舞台·生物圈</text>
-          <rect x="386" y="70" width="108" height="78" rx="11" fill="#2B6CB0"/>
+          <text x="316" y="124" text-anchor="middle" fill="#E1EFEF" font-size="10.5" font-family="sans-serif">化学舞台·生物圈</text>
+          <rect x="386" y="70" width="108" height="78" rx="11" fill="#A6843C"/>
           <text x="440" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">人类登场</text>
-          <text x="440" y="124" text-anchor="middle" fill="#EFF6FF" font-size="10.5" font-family="sans-serif">用火·符号语言</text>
-          <rect x="510" y="70" width="108" height="78" rx="11" fill="#2B5B8F"/>
+          <text x="440" y="124" text-anchor="middle" fill="#F7F1E1" font-size="10.5" font-family="sans-serif">用火·符号语言</text>
+          <rect x="510" y="70" width="108" height="78" rx="11" fill="#8C5A3C"/>
           <text x="564" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">农业与文明</text>
-          <text x="564" y="124" text-anchor="middle" fill="#EDF4FC" font-size="10.5" font-family="sans-serif">集约化·国家</text>
-          <rect x="634" y="70" width="112" height="78" rx="11" fill="#2B5B8F"/>
+          <text x="564" y="124" text-anchor="middle" fill="#F4EBE4" font-size="10.5" font-family="sans-serif">集约化·国家</text>
+          <rect x="634" y="70" width="112" height="78" rx="11" fill="#3B4C8C"/>
           <text x="690" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">现代革命</text>
-          <text x="690" y="124" text-anchor="middle" fill="#EDF4FC" font-size="10.5" font-family="sans-serif">化石能源·加速度</text>
-          <path d="M122 109 L138 109 M246 109 L262 109 M370 109 L386 109 M494 109 L510 109 M618 109 L634 109" stroke="#8B95A5" stroke-width="2"/>
-          <text x="68" y="52" text-anchor="middle" fill="#5B6575" font-size="11" font-family="sans-serif">第 1 章</text>
-          <text x="192" y="52" text-anchor="middle" fill="#5B6575" font-size="11" font-family="sans-serif">第 2 章</text>
-          <text x="316" y="52" text-anchor="middle" fill="#5B6575" font-size="11" font-family="sans-serif">第 3–5 章</text>
-          <text x="440" y="52" text-anchor="middle" fill="#5B6575" font-size="11" font-family="sans-serif">第 6–7 章</text>
-          <text x="564" y="52" text-anchor="middle" fill="#5B6575" font-size="11" font-family="sans-serif">第 8–10 章</text>
-          <text x="690" y="52" text-anchor="middle" fill="#5B6575" font-size="11" font-family="sans-serif">第 11–15 章</text>
-          <text x="380" y="180" text-anchor="middle" fill="#8B95A5" font-size="11" font-family="sans-serif">每一级都不是必然，而是「能量流 + 恰到好处的条件」在漫长时间里的偶然后果——第 15 章说，未来仍有多条岔路</text>
+          <text x="690" y="124" text-anchor="middle" fill="#EAEDF7" font-size="10.5" font-family="sans-serif">化石能源·加速度</text>
+          <path d="M122 109 L138 109 M246 109 L262 109 M370 109 L386 109 M494 109 L510 109 M618 109 L634 109" stroke="#9AA3AD" stroke-width="2"/>
+          <text x="68" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 1 章</text>
+          <text x="192" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 2 章</text>
+          <text x="316" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 3–5 章</text>
+          <text x="440" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 6–7 章</text>
+          <text x="564" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 8–10 章</text>
+          <text x="690" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 11–15 章</text>
+          <text x="380" y="180" text-anchor="middle" fill="#8B918B" font-size="11" font-family="sans-serif">每一级都不是必然，而是「能量流 + 恰到好处的条件」在漫长时间里的偶然后果——第 15 章说，未来仍有多条岔路</text>
         </svg>
         <div class="note">图示为编者据全书目录与论述整理的概念示意，非书中原图；章号对应中译本的 6 部 15 章。</div>
       </div>
@@ -548,8 +480,8 @@ a{outline-color:#2563EB}
       <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
       <p class="sec-sub">两张图看清这本书的「尺度冲击」：把 130 亿年摊平之后，人类史短得像一瞬；再看 6 部 15 章怎样分配篇幅。离线时自动降级为条形图。</p>
       <div class="chart-grid">
-<div class="chart-box"><h3>宇宙日历：关键事件距今天多久（亿年，对数刻度）</h3><div class="cs">按「130 亿年 = 13 年」折算的尺度对照；事件年代为通行科学年代（<span class="tag s">书外</span>），比喻本身见导论（<span class="tag u">书内</span>）</div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">宇宙大爆炸</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#1E3A5F"></span></span><span class="fb-v">130 亿年</span></div><div class="fb-row"><span class="fb-l">太阳系形成</span><span class="fb-t"><span class="fb-b" style="width:62%;background:#2B6CB0"></span></span><span class="fb-v">46 亿年</span></div><div class="fb-row"><span class="fb-l">最早生命</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#0369A1"></span></span><span class="fb-v">38 亿年</span></div><div class="fb-row"><span class="fb-l">恐龙灭绝</span><span class="fb-t"><span class="fb-b" style="width:20%;background:#2B6CB0"></span></span><span class="fb-v">0.66 亿年</span></div><div class="fb-row"><span class="fb-l">智人登场</span><span class="fb-t"><span class="fb-b" style="width:12%;background:#2B5B8F"></span></span><span class="fb-v">20 万年</span></div><div class="fb-row"><span class="fb-l">农业起源</span><span class="fb-t"><span class="fb-b" style="width:9%;background:#2B5B8F"></span></span><span class="fb-v">1 万年</span></div></div></div></div>
-<div class="chart-box"><h3>全书结构 · 6 部 15 章的篇幅分配</h3><div class="cs">按中译本原有六部统计的章数（导论与三个附录另计）<span class="tag u">书内结构</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">Ⅰ 无生命的宇宙</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#1E3A5F"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅱ 地球上的生命</span><span class="fb-t"><span class="fb-b" style="width:34%;background:#0369A1"></span></span><span class="fb-v">2 章</span></div><div class="fb-row"><span class="fb-l">Ⅲ 早期人类的历史</span><span class="fb-t"><span class="fb-b" style="width:34%;background:#2B6CB0"></span></span><span class="fb-v">2 章</span></div><div class="fb-row"><span class="fb-l">Ⅳ 全新世：几个世界</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2B5B8F"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅴ 近代：一个世界</span><span class="fb-t"><span class="fb-b" style="width:66%;background:#2B5B8F"></span></span><span class="fb-v">4 章</span></div><div class="fb-row"><span class="fb-l">Ⅵ 未来面面观</span><span class="fb-t"><span class="fb-b" style="width:18%;background:#64748B"></span></span><span class="fb-v">1 章</span></div></div></div></div>
+<div class="chart-box"><h3>宇宙日历：关键事件距今天多久（亿年，对数刻度）</h3><div class="cs">按「130 亿年 = 13 年」折算的尺度对照；事件年代为通行科学年代（<span class="tag s">书外</span>），比喻本身见导论（<span class="tag u">书内</span>）</div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">宇宙大爆炸</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#1F3A5F"></span></span><span class="fb-v">130 亿年</span></div><div class="fb-row"><span class="fb-l">太阳系形成</span><span class="fb-t"><span class="fb-b" style="width:62%;background:#3F628C"></span></span><span class="fb-v">46 亿年</span></div><div class="fb-row"><span class="fb-l">最早生命</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2D6A6A"></span></span><span class="fb-v">38 亿年</span></div><div class="fb-row"><span class="fb-l">恐龙灭绝</span><span class="fb-t"><span class="fb-b" style="width:20%;background:#A6843C"></span></span><span class="fb-v">0.66 亿年</span></div><div class="fb-row"><span class="fb-l">智人登场</span><span class="fb-t"><span class="fb-b" style="width:12%;background:#8C5A3C"></span></span><span class="fb-v">20 万年</span></div><div class="fb-row"><span class="fb-l">农业起源</span><span class="fb-t"><span class="fb-b" style="width:9%;background:#3B4C8C"></span></span><span class="fb-v">1 万年</span></div></div></div></div>
+<div class="chart-box"><h3>全书结构 · 6 部 15 章的篇幅分配</h3><div class="cs">按中译本原有六部统计的章数（导论与三个附录另计）<span class="tag u">书内结构</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">Ⅰ 无生命的宇宙</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#1F3A5F"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅱ 地球上的生命</span><span class="fb-t"><span class="fb-b" style="width:34%;background:#2D6A6A"></span></span><span class="fb-v">2 章</span></div><div class="fb-row"><span class="fb-l">Ⅲ 早期人类的历史</span><span class="fb-t"><span class="fb-b" style="width:34%;background:#A6843C"></span></span><span class="fb-v">2 章</span></div><div class="fb-row"><span class="fb-l">Ⅳ 全新世：几个世界</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#8C5A3C"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅴ 近代：一个世界</span><span class="fb-t"><span class="fb-b" style="width:66%;background:#3B4C8C"></span></span><span class="fb-v">4 章</span></div><div class="fb-row"><span class="fb-l">Ⅵ 未来面面观</span><span class="fb-t"><span class="fb-b" style="width:18%;background:#4B5B6B"></span></span><span class="fb-v">1 章</span></div></div></div></div>
       </div>
     </section>
 
@@ -575,14 +507,14 @@ a{outline-color:#2563EB}
       <div class="sec-h"><span class="k">联</span><h2>在合集里的位置 · 与其余各书的关系</h2></div>
       <p class="sec-sub">《时间地图》是合集里<b>时间跨度最大</b>的一本：它不替你做具体学科的研究，而是把其余十二本书的问题都放进同一条 130 亿年的时间轴。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容对照，不冒充作者互评。</p>
       <div class="booklinks">
-<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#0369A1">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德解释<b>1.3 万年</b>的文明分野；本书把那 1.3 万年放回 130 亿年的背景里，并追问「为什么到近代才突破马尔萨斯天花板」。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#2563EB">简</div><div><h4>人类简史 · 赫拉利</h4><p>同是跨学科大叙事：赫拉利以<b>虚构故事</b>为钥匙，克里斯蒂安以<b>集体知识</b>为钥匙——两把钥匙对照着看，「文化何以累积」会更立体。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#1E3A5F">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯用<b>社会发展指数</b>把 5 万年量化成曲线，本书用能量流与复杂化定性 130 亿年——大历史的定量与定性两条路。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#0369A1">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇把本书的「集体知识」拆成可实验、可验证的文化学习机制：一边是最大尺度的舞台，一边是最细颗粒度的机制。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#2563EB">善</div><div><h4>人性中的善良天使 · 平克</h4><p>平克问「暴力为什么减少」，为本书的「现代加速度」补上一条<b>长时段暴力统计</b>的暗线：进步与代价要一起看。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#0284C7">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>对「农业→城市→国家」的线性阶段论最直接的怀疑者；读完本书第 8–10 章再看它，就是一场现成的辩论。</p></div><span class="go">→</span></a>
+<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德解释<b>1.3 万年</b>的文明分野；本书把那 1.3 万年放回 130 亿年的背景里，并追问「为什么到近代才突破马尔萨斯天花板」。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#B34032">简</div><div><h4>人类简史 · 赫拉利</h4><p>同是跨学科大叙事：赫拉利以<b>虚构故事</b>为钥匙，克里斯蒂安以<b>集体知识</b>为钥匙——两把钥匙对照着看，「文化何以累积」会更立体。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯用<b>社会发展指数</b>把 5 万年量化成曲线，本书用能量流与复杂化定性 130 亿年——大历史的定量与定性两条路。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇把本书的「集体知识」拆成可实验、可验证的文化学习机制：一边是最大尺度的舞台，一边是最细颗粒度的机制。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>平克问「暴力为什么减少」，为本书的「现代加速度」补上一条<b>长时段暴力统计</b>的暗线：进步与代价要一起看。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>对「农业→城市→国家」的线性阶段论最直接的怀疑者；读完本书第 8–10 章再看它，就是一场现成的辩论。</p></div><span class="go">→</span></a>
       
-<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#2B5B8F">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德问「人类凭什么独特」，克里斯蒂安给出一个更长的回答：门槛 6 的<b>集体知识</b>靠语言跨代累积——本书第 7 章正是这套机制的系统说明。</p></div><span class="go">→</span></a>
-<a class="blink" href="future.html"><div class="blink-ic" style="background:#2B5B8F">未</div><div><h4>未来简史 · 赫拉利</h4><p>本书末篇专章讨论未来与不确定性，强调人类已成了改变地球的力量；赫拉利的「智神」是同一担忧在数百年尺度上的推演。</p></div><span class="go">→</span></a>
-<a class="blink" href="today.html"><div class="blink-ic" style="background:#0284C7">今</div><div><h4>今日简史 · 赫拉利</h4><p>大历史把「我们从哪里来」放进 130 亿年，今日简史把它换算成「我们现在该做什么」：两者都强调人类对行星的支配力与随之而来的责任。</p></div><span class="go">→</span></a>
-<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#1E40AF">尼</div><div><h4>尼安德特人 · 帕博</h4><p>帕博用古 DNA 测出尼人的基因组；克里斯蒂安把 4 万年前的人类同台竞争放进门槛序列——智人胜出既有生物基础，也靠文化累积。</p></div><span class="go">→</span></a>
-<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#2563EB">基</div><div><h4>自私的基因 · 道金斯</h4><p>本书对复制因子的表述沿用道金斯的语言，并把它推广到文化层面：<b>集体知识</b>也是可被选择、可累积的信息。</p></div><span class="go">→</span></a>
-<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2B5B8F">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克用古 DNA 画出人群的迁徙与混合；克里斯蒂安把人群史接进地质与宇宙时间——两者都在回答「我们来自哪里」，只是尺度不同。</p></div><span class="go">→</span></a>
+<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德问「人类凭什么独特」，克里斯蒂安给出一个更长的回答：门槛 6 的<b>集体知识</b>靠语言跨代累积——本书第 7 章正是这套机制的系统说明。</p></div><span class="go">→</span></a>
+<a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>未来简史 · 赫拉利</h4><p>本书末篇专章讨论未来与不确定性，强调人类已成了改变地球的力量；赫拉利的「智神」是同一担忧在数百年尺度上的推演。</p></div><span class="go">→</span></a>
+<a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>今日简史 · 赫拉利</h4><p>大历史把「我们从哪里来」放进 130 亿年，今日简史把它换算成「我们现在该做什么」：两者都强调人类对行星的支配力与随之而来的责任。</p></div><span class="go">→</span></a>
+<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#6E4A33">尼</div><div><h4>尼安德特人 · 帕博</h4><p>帕博用古 DNA 测出尼人的基因组；克里斯蒂安把 4 万年前的人类同台竞争放进门槛序列——智人胜出既有生物基础，也靠文化累积。</p></div><span class="go">→</span></a>
+<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#6A3D6E">基</div><div><h4>自私的基因 · 道金斯</h4><p>本书对复制因子的表述沿用道金斯的语言，并把它推广到文化层面：<b>集体知识</b>也是可被选择、可累积的信息。</p></div><span class="go">→</span></a>
+<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2C5A72">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克用古 DNA 画出人群的迁徙与混合；克里斯蒂安把人群史接进地质与宇宙时间——两者都在回答「我们来自哪里」，只是尺度不同。</p></div><span class="go">→</span></a>
       
       </div>
     </section>
@@ -598,7 +530,7 @@ a{outline-color:#2563EB}
         <div>本页为大卫·克里斯蒂安《时间地图：大历史，130亿年前至今》（Maps of Time: An Introduction to Big History；中信出版集团 2017 年版，晏可佳、段炼、房芸芳、姚蓓琴译；英文原版 2004 年）的内容结构化梳理与学习导览，依据导论 + 6 部 15 章与附录，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团「见识丛书」版（经豆瓣读书 book.douban.com 获取）。文中年代校正、出版背景与跨书连接为书外编者补充，已在页内标注。版权归原权利人所有，仅用于学习导览。</div>
         <div><a href="index.html">返回书目总览 ↗</a></div>
       </div>
-    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E4E8EF;font-size:13.5px;color:#8B95A5">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#0369A1;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:13.5px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
   </footer>
 
   </main>
@@ -653,9 +585,9 @@ a{outline-color:#2563EB}
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0369A1;border:1px solid #D5DDE8;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#0369A1;color:#FFFFFF;border-color:#0369A1}
+.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
