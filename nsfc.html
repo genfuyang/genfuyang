@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>木铎的 2027 知行历 · 国家社科基金后期资助 · 专著专题</title>
-<meta name="description" content="国家社科基金后期资助项目专题：《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》选题分析、内容目录、导论与第一至第九章的章节全文卡片及逐篇可核验的参考文献。">
+<title>木铎的 2027 知行历 · 木铎研究</title>
+<meta name="description" content="木铎研究：国家社科基金后期资助专著《人智协同学习的失效机制与修复》选题分析、内容目录、导论与第一至第九章全文卡片及参考文献；并设论文、专利等研究成果标签。">
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
@@ -21,7 +21,7 @@
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:24px}
+html{scroll-behavior:smooth;scroll-padding-top:148px}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.78;font-size:16.5px;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 
@@ -170,6 +170,27 @@ tr:last-child td{border-bottom:none}
 .fcard .fc-foot{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:14px;border-top:1px dashed var(--line)}
 .fcard .fc-foot .btn{font-size:13px;padding:8px 15px}
 @media print{.fc-toolbar,.fc-foot{display:none!important}.fcard{break-inside:avoid}}
+
+/* ===== 木铎研究 · 多标签 ===== */
+.research-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.research-head .rh-kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:#fff;background:var(--cinnabar);padding:4px 12px;border-radius:20px}
+.research-head h1{font-family:var(--serif);font-size:25px;font-weight:800;letter-spacing:.01em}
+.research-head .rh-sub{font-size:13px;color:var(--muted);margin-left:auto}
+.tabbar{position:sticky;top:46px;z-index:95;display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:12px;padding:7px 9px;box-shadow:var(--shadow);margin-bottom:16px}
+.tabbar .rt{cursor:pointer;font-family:inherit;font-size:14px;font-weight:720;color:var(--sub);background:transparent;border:1px solid transparent;padding:8px 16px;border-radius:8px;transition:.16s;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.tabbar .rt:hover{background:var(--ochre-soft);color:var(--ochre)}
+.tabbar .rt.active{background:var(--cinnabar);color:#fff;border-color:var(--cinnabar)}
+.tabbar .rt-add{margin-left:auto;font-size:12px;color:var(--muted);padding:6px 11px;border:1px dashed var(--line2);border-radius:8px;white-space:nowrap}
+.tabpane{display:none}
+.tabpane.active{display:block}
+/* 章节跳转条（吸顶，位于标签栏下方） */
+.jumpmap{position:sticky;top:101px;z-index:90;display:flex;align-items:center;gap:4px;overflow-x:auto;white-space:nowrap;background:var(--paper);border:1px solid var(--line2);border-radius:11px;padding:7px 10px;box-shadow:var(--shadow);margin-bottom:18px;scrollbar-width:thin}
+.jumpmap .jm-label{font-size:11.5px;font-weight:800;color:var(--cinnabar);letter-spacing:.06em;padding-right:10px;margin-right:4px;border-right:1px solid var(--line);flex:none}
+.jumpmap a.jm{font-size:13px;font-weight:650;color:var(--sub);padding:5px 11px;border-radius:7px;transition:.15s;flex:none}
+.jumpmap a.jm:hover{background:var(--indigo-soft);color:var(--indigo)}
+.jumpmap a.jm.on{background:var(--indigo);color:#fff}
+.jumpmap a.jm .n{font-size:11px;opacity:.72;margin-right:4px;font-family:var(--serif)}
+@media(max-width:640px){.research-head h1{font-size:20px}.research-head .rh-sub{margin-left:0}.tabbar .rt{padding:7px 11px;font-size:13px}.tabbar .rt-add{display:none}.jumpmap{top:96px}.jumpmap .jm-label{display:none}}
 </style>
 </head>
 <body>
@@ -178,12 +199,38 @@ tr:last-child td{border-bottom:none}
   <span class="brand">🧭 木铎 · 2027 知行历</span>
   <a class="nav-link" href="index.html">2027 知行历</a>
   <a class="nav-link" href="books.html">木铎读书馆</a>
-  <a class="nav-link active" href="nsfc.html">国社科后期资助</a>
+  <a class="nav-link active" href="nsfc.html">木铎研究</a>
   <span class="spacer"></span>
   <span class="badge">丁未年 · 木铎 署</span>
 </nav>
 
 <div class="wrap">
+  <div class="research-head">
+    <span class="rh-kicker">木铎研究</span>
+    <h1>研究成果与学术档案</h1>
+    <span class="rh-sub">按研究方向分标签 · 可持续增补新标签</span>
+  </div>
+  <div class="tabbar" id="researchTabs" role="tablist" aria-label="木铎研究标签">
+    <!-- 新增研究标签：① 在下方加一个 button（data-tab="xxx"）；② 在对应位置加一个 .tabpane（id="pane-xxx"）；③ 在文末 TABS 数组里加入 "xxx"。 -->
+    <button class="rt active" id="tab-nsfc" data-tab="nsfc" type="button" role="tab" aria-selected="true">📘 国家社科基金后期资助</button>
+    <button class="rt" id="tab-paper" data-tab="paper" type="button" role="tab" aria-selected="false">📄 论文</button>
+    <button class="rt" id="tab-patent" data-tab="patent" type="button" role="tab" aria-selected="false">⚙️ 专利</button>
+    <span class="rt-add" title="新增研究标签只需扩展标签栏与内容面板">＋ 其他研究标签可持续增补</span>
+  </div>
+
+  <div class="tabpane active" id="pane-nsfc" data-pane="nsfc">
+
+
+
+  <nav class="jumpmap" aria-label="本页章节快速跳转">
+    <span class="jm-label">跳转到</span>
+    <a class="jm" href="#overview"><span class="n">00</span>项目速览</a>
+    <a class="jm" href="#analysis"><span class="n">01</span>选题分析</a>
+    <a class="jm" href="#structure-review">立论缺口</a>
+    <a class="jm" href="#toc"><span class="n">02</span>内容目录</a>
+    <a class="jm" href="#fullcards"><span class="n">03</span>章节全文卡片</a>
+    <a class="jm" href="#refs"><span class="n">04</span>参考文献</a>
+  </nav>
 
   <header class="hero">
     <div class="hero-eyebrow"><i></i>国家社科基金后期资助项目 · 专著专题</div>
@@ -204,7 +251,7 @@ tr:last-child td{border-bottom:none}
   </div>
 
   <!-- 00 概览指标 -->
-  <section>
+  <section id="overview">
     <div class="sec-head"><span class="sec-num">00</span><h2>项目速览</h2><span class="hint">数据底盘：COMP26 / HZ32 / 六套爬虫语料</span></div>
     <div class="grid g4">
       <div class="card stat"><div class="v">30.0 万</div><div class="l">成书目标字数</div><div class="n">导论 + 9 章 + 结语</div></div>
@@ -215,7 +262,7 @@ tr:last-child td{border-bottom:none}
   </section>
 
   <!-- 01 选题分析 -->
-  <section>
+  <section id="analysis">
     <div class="sec-head"><span class="sec-num">01</span><h2>选题分析</h2><span class="hint">立论缺口 · 核心概念 · 理论支点 · 资格与补证</span></div>
 
     <h3 class="sub-h" id="structure-review">一、问题提出与立论缺口</h3>
@@ -1081,6 +1128,122 @@ tr:last-child td{border-bottom:none}
     <div class="intro-note" style="margin-top:16px"><b>引用口径说明：</b>上列 D 组部分英文文献的题名为资料库《生成式 AI 人文社科研究综述（季度版）》按期刊、日期与 DOI 核验后的编号条目（[Gxx]），正式列入书稿参考文献表前，请以 DOI 指向的出版版本核对完整题名、作者与卷期页码。CSSCI 刊名经 2025—2026 年真实目录核验；SSCI 目标刊为领域通行主流刊，投稿前请核对最新分区与当期选题。</div>
   </section>
 
+  </div><!-- /pane-nsfc -->
+
+  <div class="tabpane" id="pane-paper" data-pane="paper">
+    <header class="hero" style="background:linear-gradient(135deg,#3a2c5a 0%,#5b3f8c 55%,#7c3aed 100%)">
+      <div class="hero-eyebrow"><i></i>木铎研究 · 论文主线</div>
+      <h1>论文 · 双轨并行，死线 2027/11/30</h1>
+      <div class="sub">CSSCI 轨 + SSCI 轨并行推进 · 年度 2 篇硬死线到位 · 另从专著析出 6 篇 CSSCI + 3 篇 SSCI 的长线管线</div>
+      <div class="hero-meta">
+        <span>年度硬死线 <b>11/30 · 2 篇 CSSCI / SSCI 全部投稿或见刊</b></span>
+        <span>长线析出 <b>6 篇 CSSCI + 3 篇 SSCI</b></span>
+        <span>审稿机制 <b>论文圆桌（4 角色多立场）</b></span>
+      </div>
+    </header>
+
+    <div class="tldr">
+      <span class="k">结论先行</span>
+      <b>两条轨道分工明确：</b>年度硬死线是 2027/11/30 前 <b>2 篇 CSSCI / SSCI 期刊论文</b>全部投稿或见刊；长线则从国家社科专著《人智协同学习的失效机制与修复》析出 <b>6 篇 CSSCI（C1–C6）+ 3 篇 SSCI（S1–S3）</b>。所有拟题与数据条件均承接国社科专题的论文矩阵，<b>不虚构数据与引文</b>；须严防 C3 与 S1 中英自我重复，以及与在投《去痕与求真之间》的构念撞车。
+    </div>
+
+    <section id="paper-plan">
+      <div class="sec-head"><span class="sec-num">01</span><h2>论文矩阵 · 从专著析出</h2><span class="hint">C1–C6 中文 CSSCI · S1–S3 英文 SSCI</span></div>
+      <div class="grid g2">
+        <div class="card">
+          <div style="font-family:var(--serif);font-weight:800;color:var(--indigo);margin-bottom:10px">CSSCI · 6 篇</div>
+          <table style="font-size:13.5px">
+            <thead><tr><th>编号</th><th>拟题</th><th>目标刊</th><th>成稿条件</th></tr></thead>
+            <tbody>
+              <tr><td>C1</td><td>从增益到失效：人智协同学习的负向机制研究议程</td><td>电化教育研究 / 开放教育研究</td><td>立即可写</td></tr>
+              <tr><td>C2</td><td>代理权让渡：判断权的逐级滑移与阈值</td><td>中国电化教育 / 中国远程教育</td><td>需补编码</td></tr>
+              <tr><td>C3</td><td>失望吸收与缓冲性退出：采纳后行为新类型</td><td>组合 A 既定目标刊</td><td>需补真停用者</td></tr>
+              <tr><td>C4</td><td>认知卸载的隐性累积：去技能化与元认知失效</td><td>电化教育研究 / 现代远距离教育</td><td>需补客观测量</td></tr>
+              <tr><td>C5</td><td>人智协同学习失效的类型学</td><td>开放教育研究 / 现代教育技术</td><td>需补样本</td></tr>
+              <tr><td>C6</td><td>面向「可退出的人智协同」的修复机制与教育回应</td><td>中国远程教育 / 学位与研究生教育</td><td>需补干预</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <div style="font-family:var(--serif);font-weight:800;color:var(--cinnabar);margin-bottom:10px">SSCI · 3 篇</div>
+          <table style="font-size:13.5px">
+            <thead><tr><th>编号</th><th>拟题（英文）</th><th>差异化定位</th></tr></thead>
+            <tbody>
+              <tr><td>S1</td><td>Buffered exit and asymmetric thresholds: Rethinking post-adoption behavior in human–AI collaborative learning</td><td>对话国际 ECM/EDT 文献，主打理论模型与量化/混合验证；与 C3 须做中英分工</td></tr>
+              <tr><td>S2</td><td>Delegation of agency and cognitive offloading: Unpacking the performance paradox in human–AI collaborative learning</td><td>直接对话 performance paradox、deskilling、bounded complementary agency 英文前沿</td></tr>
+              <tr><td>S3</td><td>When collaboration ruptures: A typology and repair mechanism of human–AI learning failure</td><td>类型学 + 干预验证，填补国际「协同失效修复」实证空白</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:10px">须严防 C3 与 S1 自我重复，以及与在投《去痕与求真之间》的构念撞车。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="paper-ms">
+      <div class="sec-head"><span class="sec-num">02</span><h2>2027 年度推进节点</h2><span class="hint">与知行历论文主线里程碑一致</span></div>
+      <div class="card">
+        <table>
+          <thead><tr><th>日期</th><th>节点</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>2027-01-31</td><td>CSSCI 轨选题与数据锁定</td><td>生成式 AI 议题结构 / 情感回应分化</td></tr>
+            <tr><td>2027-03-31</td><td>CSSCI 第 1 篇初稿完成</td><td>论文圆桌多立场审稿</td></tr>
+            <tr><td>2027-05-31</td><td>CSSCI 第 1 篇投稿</td><td>SSCI 轨（JOLIS / SAGE Open）数据重做启动</td></tr>
+            <tr><td>2027-07-31</td><td>SSCI 第 1 篇初稿完成</td><td>按期刊 AI 政策合规标注</td></tr>
+            <tr><td>2027-09-30</td><td>CSSCI 第 2 篇 / SSCI 第 1 篇投稿</td><td>处理审稿意见</td></tr>
+            <tr><td>2027-11-30</td><td><span class="pill p0">硬死线</span> 2 篇 CSSCI / SSCI 全部到位</td><td>全部投稿 / 见刊到位</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="intro-note" style="margin-top:14px"><b>论文圆桌（4 角色）：</b>主论手 / 反方辩手 / 方法审稿 / 投稿合规，双轨盯 CSSCI 与 SSCI，拦截前后矛盾；投稿前须核对目标刊最新分区、当期选题与 AI 使用披露政策。完整方法与数据底盘见 <a href="nsfc.html#analysis" style="color:var(--cinnabar);text-decoration:underline;font-weight:700">「国家社科基金后期资助」标签 · 选题分析</a>。</div>
+    </section>
+  </div>
+
+  <div class="tabpane" id="pane-patent" data-pane="patent">
+    <header class="hero" style="background:linear-gradient(135deg,#133f4a 0%,#0e7490 55%,#0891b2 100%)">
+      <div class="hero-eyebrow"><i></i>木铎研究 · 发明专利主线</div>
+      <h1>发明专利 · 全年 ≥ 6 件并推动公开</h1>
+      <div class="sub">每 2 月 1 件 · 从网页前端、可视化、AI 教学与学生竞赛作品中挖掘可申报技术方案</div>
+      <div class="hero-meta">
+        <span>年度目标 <b>≥ 6 件发明专利并公开</b></span>
+        <span>推进节奏 <b>每 2 月 1 件</b></span>
+        <span>年末死线 <b>2027/12/31 全年 ≥6 件并推动公开</b></span>
+      </div>
+    </header>
+
+    <div class="tldr">
+      <span class="k">结论先行</span>
+      <b>专利不凭空编造，从真实课程与竞赛产出中挖掘：</b>以网页前端技术、数据可视化、AI 辅助教学与带学生竞赛作品为技术源，按「交底书 → 检索 → 权利要求打磨 → 提交 → 提前公开」流程，每 2 月推进 1 件，全年不少于 6 件并推动公开。由「专利挖掘官」从每周课程 / 竞赛素材中提炼可申报点。
+    </div>
+
+    <section id="patent-src">
+      <div class="sec-head"><span class="sec-num">01</span><h2>技术来源与挖掘方向</h2><span class="hint">课程 · 竞赛 · 课题三源合一</span></div>
+      <div class="grid g4">
+        <div class="card"><div style="font-family:var(--serif);font-weight:800;color:var(--teal);margin-bottom:6px">网页前端技术</div><p style="font-size:13.5px;color:var(--sub)">交互组件、页面渲染与性能优化、前端工程化方法，直接从课程教学产物提炼。</p></div>
+        <div class="card"><div style="font-family:var(--serif);font-weight:800;color:var(--teal);margin-bottom:6px">数据可视化</div><p style="font-size:13.5px;color:var(--sub)">面向教学评价与学习分析的可视化呈现、交互探索与图表生成方法。</p></div>
+        <div class="card"><div style="font-family:var(--serif);font-weight:800;color:var(--teal);margin-bottom:6px">AI 辅助教学</div><p style="font-size:13.5px;color:var(--sub)">结合人智协同学习研究，围绕代理权边界、阈值预警与学习支架的技术方案。</p></div>
+        <div class="card"><div style="font-family:var(--serif);font-weight:800;color:var(--teal);margin-bottom:6px">学生竞赛作品</div><p style="font-size:13.5px;color:var(--sub)">4C、文旅会展、多媒体作品等竞赛孵化成果中的创新技术点，以赛促专。</p></div>
+      </div>
+    </section>
+
+    <section id="patent-ms">
+      <div class="sec-head"><span class="sec-num">02</span><h2>2027 年度推进节点</h2><span class="hint">每 2 月 1 件 · 前 3 件请求提前公开</span></div>
+      <div class="card">
+        <table>
+          <thead><tr><th>日期</th><th>节点</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>2027-02-28</td><td>第 1 件发明专利提交</td><td>前端 / 可视化 / AI 教学方向</td></tr>
+            <tr><td>2027-04-30</td><td>第 2 件发明专利提交</td><td>持续从课程与竞赛素材挖掘</td></tr>
+            <tr><td>2027-06-30</td><td>第 3 件发明专利提交 + 前 3 件请求提前公开</td><td>上半年完成公开布局</td></tr>
+            <tr><td>2027-08-31</td><td>第 4 件发明专利提交</td><td>对接暑期竞赛与课题成果</td></tr>
+            <tr><td>2027-10-31</td><td>第 5 件发明专利提交</td><td>秋季课程新产出转化</td></tr>
+            <tr><td>2027-12-31</td><td><span class="pill p0">硬死线</span> 第 6 件提交，全年 ≥6 件并推动公开</td><td>年度专利与业绩材料归档</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="intro-note" style="margin-top:14px"><b>专利挖掘官：</b>从每周课程 / 竞赛素材中提炼 3 个可申报发明专利点，起草技术交底书与权利要求；具体技术方案与交底书成型后在本标签补入逐件档案。</div>
+    </section>
+  </div>
+
   <footer class="foot">
     <span><b>木铎的 2027 知行历</b> · 国家社科基金后期资助项目专题</span>
     <span>丁未年 · 木铎 署 · 内容以正式申报公告与原始文献为准</span>
@@ -1138,5 +1301,54 @@ tr:last-child td{border-bottom:none}
 function fcAll(open){document.querySelectorAll('#fullcards .fcard').forEach(function(d){d.open=open;});}
 </script>
 
+
+<script>
+(function(){
+  var TABS=["nsfc","paper","patent"]; /* 新增标签时把 id 追加到此处 */
+  function activate(id,scrollTop){
+    TABS.forEach(function(t){
+      var p=document.getElementById("pane-"+t), b=document.getElementById("tab-"+t);
+      if(p) p.classList.toggle("active",t===id);
+      if(b){ b.classList.toggle("active",t===id); b.setAttribute("aria-selected",t===id?"true":"false"); }
+    });
+    window.dispatchEvent(new Event("resize"));
+    if(scrollTop) window.scrollTo({top:0,behavior:"auto"});
+  }
+  var btns=document.querySelectorAll("#researchTabs .rt[data-tab]");
+  btns.forEach(function(b){
+    b.addEventListener("click",function(){
+      activate(b.getAttribute("data-tab"),true);
+      try{ history.replaceState(null,"","#"+b.getAttribute("data-tab")); }catch(e){}
+    });
+  });
+  function jumpToHash(){
+    var h=location.hash.slice(1);
+    if(!h) return;
+    var el=document.getElementById(h);
+    if(!el) return;
+    var pane=el.closest(".tabpane");
+    if(pane){ activate(pane.getAttribute("data-pane"),false); }
+    setTimeout(function(){
+      var y=el.getBoundingClientRect().top+window.scrollY-146;
+      window.scrollTo({top:Math.max(0,y),behavior:"smooth"});
+    },60);
+  }
+  window.addEventListener("hashchange",jumpToHash);
+  if(location.hash && !/^(nsfc|paper|patent)$/.test(location.hash.slice(1))) jumpToHash();
+  else activate("nsfc",false);
+
+  /* 章节跳转条当前区块高亮 */
+  var jms=Array.prototype.slice.call(document.querySelectorAll(".jumpmap a.jm"));
+  function hl(){
+    var y=window.scrollY+200, cur=null;
+    jms.forEach(function(a){
+      var t=document.getElementById(a.getAttribute("href").slice(1));
+      if(t && t.offsetTop<=y) cur=a;
+    });
+    jms.forEach(function(a){ a.classList.toggle("on",a===cur); });
+  }
+  window.addEventListener("scroll",hl,{passive:true}); hl();
+})();
+</script>
 </body>
 </html>
