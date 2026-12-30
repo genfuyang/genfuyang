@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="木铎 Logo">
   <defs>
     <linearGradient id="sealBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#A63B2D"/>
-      <stop offset="55%" stop-color="#932F23"/>
-      <stop offset="100%" stop-color="#6E2018"/>
+      <stop offset="0%" stop-color="#2B5488"/>
+      <stop offset="55%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#162C4A"/>
     </linearGradient>
     <linearGradient id="bellBody" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFF9EE"/>
-      <stop offset="100%" stop-color="#F3E3C2"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEBFA"/>
     </linearGradient>
   </defs>
-  <!-- 朱砂印底 -->
+  <!-- 藏青方章 -->
   <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#sealBg)"/>
-  <rect x="5" y="5" width="54" height="54" rx="11.5" fill="none" stroke="#D9A96A" stroke-opacity="0.5" stroke-width="1.2"/>
+  <rect x="5" y="5" width="54" height="54" rx="11.5" fill="none" stroke="#93C5FD" stroke-opacity="0.5" stroke-width="1.2"/>
   <!-- 铃钮（悬挂环） -->
-  <rect x="28.3" y="9.5" width="7.4" height="7.5" rx="3" fill="none" stroke="#F0CD8E" stroke-width="2.3"/>
+  <rect x="28.3" y="9.5" width="7.4" height="7.5" rx="3" fill="none" stroke="#F3C66B" stroke-width="2.3"/>
   <!-- 铎铃主体 -->
   <path d="M22.2 24.5 C22.2 19.8 26.4 17 32 17 C37.6 17 41.8 19.8 41.8 24.5 L43.2 36.8 C43.5 40.4 45.7 42.9 48.6 44.2 L48.6 47.2 L15.4 47.2 L15.4 44.2 C18.3 42.9 20.5 40.4 20.8 36.8 Z" fill="url(#bellBody)"/>
   <!-- 铃身弦纹 -->
-  <path d="M20.6 38.6 Q32 40.8 43.4 38.6" fill="none" stroke="#D3A768" stroke-width="1.4" opacity="0.8"/>
-  <path d="M18.6 43.4 Q32 45.6 45.4 43.4" fill="none" stroke="#B85A3C" stroke-width="1.6" opacity="0.65"/>
+  <path d="M20.6 38.6 Q32 40.8 43.4 38.6" fill="none" stroke="#93B4D8" stroke-width="1.4" opacity="0.85"/>
+  <path d="M18.6 43.4 Q32 45.6 45.4 43.4" fill="none" stroke="#3B82F6" stroke-width="1.6" opacity="0.75"/>
   <!-- 木舌与木球（木铎之“木舌”） -->
-  <path d="M32 30 L32 52.5" stroke="#DDA244" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="32" cy="53.5" r="4.1" fill="#E8B457" stroke="#6E2018" stroke-width="1.1"/>
+  <path d="M32 30 L32 52.5" stroke="#E5A93B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="53.5" r="4.1" fill="#F3C14F" stroke="#162C4A" stroke-width="1.1"/>
   <!-- 铎声波纹 -->
-  <path d="M10.2 32.5 C9.1 35 9.1 37.8 10.2 40.3" fill="none" stroke="#F0CD8E" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
-  <path d="M53.8 32.5 C54.9 35 54.9 37.8 53.8 40.3" fill="none" stroke="#F0CD8E" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M10.2 32.5 C9.1 35 9.1 37.8 10.2 40.3" fill="none" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
+  <path d="M53.8 32.5 C54.9 35 54.9 37.8 53.8 40.3" fill="none" stroke="#BFDBFE" stroke-width="2" stroke-linecap="round" opacity="0.95"/>
 </svg>

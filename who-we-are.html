@@ -8,19 +8,19 @@
 <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
 <style>
 :root{
-  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
-  --line:#E6E0D6; --line2:#D8D0C4;
-  --azure:#8C5A3C; --azure-soft:#F4EBE4;
-  --steel:#B07E52; --steel-soft:#F6EFE8;
-  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
-  --teal:#2D6A6A; --teal-soft:#E7F0EF;
-  --red:#A63D2E; --red-soft:#F6EAE7;
-  --indigo:#8C5A3C; --indigo-soft:#F4EBE4;
-  --moss:#3E6B52; --moss-soft:#E7F0EA;
-  --umber:#6E4A33; --umber-soft:#F4EBE4;
-  --plum:#8F3E36; --plum-soft:#F6ECE7;
-  --slate:#6E5F52; --slate-soft:#F1ECE4;
-  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --bg:#F4F6F9; --paper:#FFFFFF; --ink:#1A1F2B; --sub:#5B6575; --muted:#8B95A5;
+  --line:#E4E8EF; --line2:#D5DDE8;
+  --azure:#2B5B8F; --azure-soft:#EDF4FC;
+  --steel:#3B82F6; --steel-soft:#F0F6FC;
+  --ochre:#2B5B8F; --ochre-soft:#EDF4FC;
+  --teal:#0369A1; --teal-soft:#E0F2FE;
+  --red:#2563EB; --red-soft:#EAF1FF;
+  --indigo:#2B5B8F; --indigo-soft:#EDF4FC;
+  --moss:#0284C7; --moss-soft:#E6F2FF;
+  --umber:#1E40AF; --umber-soft:#EDF4FC;
+  --plum:#2563EB; --plum-soft:#EAF1FF;
+  --slate:#64748B; --slate-soft:#EDF2F8;
+  --gold:#2B6CB0; --gold-soft:#EFF6FF;
   --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
   --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
   --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
@@ -32,7 +32,7 @@ a{color:inherit;text-decoration:none}
 
 /* Layout */
 .wrap{display:flex;max-width:1440px;margin:0 auto}
-.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F8FAFC}
 .side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
 .main{flex:1;min-width:0;padding:0 0 100px}
 
@@ -56,12 +56,12 @@ a{color:inherit;text-decoration:none}
 .side-links a span.ar{font-size:11px;opacity:.6}
 
 /* Hero */
-.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F4EBE4 0%,#FAF8F4 55%,#F6EFE8 100%);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#EDF4FC 0%,#F4F6F9 55%,#F0F6FC 100%);border-bottom:1px solid var(--line)}
 .hero-in{flex:1;min-width:0;max-width:720px}
 .hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
 .hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
 .hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(141,90,60,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(43,91,143,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
 .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
 .hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
 .hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
@@ -145,7 +145,7 @@ a{color:inherit;text-decoration:none}
 .tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
 table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
 th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
-th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
 tr:last-child td{border-bottom:none}
 td b{color:var(--ink)}
 .tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
@@ -209,8 +209,8 @@ td b{color:var(--ink)}
 .q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
 .q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
-.q-opt.right{background:#E7F0EA;border-color:#B7D2BF;color:#3E6B52;font-weight:700}
-.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-opt.right{background:#E6F2FF;border-color:#BAE6FD;color:#0284C7;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#BFDBFE;color:var(--red)}
 .q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
 .q-exp.show{display:block}
 .q-exp b{color:var(--ink)}
@@ -218,7 +218,7 @@ td b{color:var(--ink)}
 .qScore.show{display:block}
 
 /* Foot */
-.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
 .foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
 .foot b{color:var(--ink)}
 .foot a{color:var(--azure);font-weight:700}
@@ -238,83 +238,83 @@ td b{color:var(--ink)}
   .flow-tag{flex-basis:100px}
 }
 
-  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E6E0D6;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-  .site-nav .brand{font-weight:760;color:#9E3B2E;font-size:14px;margin-right:14px}
-  .site-nav a.nav-link{text-decoration:none;color:#5C625D;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
-  .site-nav a.nav-link:hover{background:#F6EAE7;color:#9E3B2E}
-  .site-nav a.nav-link.active{background:#9E3B2E;color:#fff}
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E4E8EF;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#2563EB;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5B6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#EAF1FF;color:#2563EB}
+  .site-nav a.nav-link.active{background:#2563EB;color:#fff}
   .site-nav .spacer{flex:1}
-  .site-nav .badge{font-size:11px;color:#8B918B}
+  .site-nav .badge{font-size:11px;color:#8B95A5}
 
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
 <link rel="apple-touch-icon" href="logo-mark.svg">
-<meta name="theme-color" content="#9E3B2E">
+<meta name="theme-color" content="#1E3A5F">
 
 
-<!-- 木铎统一主题 -->
-<style id="muduo-brand-theme">
-/* ===== 木铎统一视觉体系（朱砂 · 宣纸 · 古铜 · 松青） ===== */
+
+
+<!-- 木铎蓝色主题 -->
+<style id="muduo-blue-theme">
+/* ===== 木铎统一蓝色视觉体系（深藏青 · 亮蓝 · 浅蓝灰） ===== */
 :root{
-  --bg:#FAF8F4; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1F2421;
-  --sub:#5C625D; --muted:#8B918B; --mute:#8B918B; --line:#E6E0D6; --line2:#D8D0C4;
-  --brand:#9E3B2E; --brand-dark:#6E241B; --accent:#9E3B2E; --accent-soft:#F6EAE7;
-  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7; --red:#A63D2E; --red-soft:#F6EAE7;
-  --ochre:#8C5A3C; --ochre-soft:#F4EBE4; --umber:#8C5A3C; --umber-soft:#F4EBE4;
-  --gold:#A6843C; --gold-soft:#F7F1E1; --amber:#A6843C; --amber-soft:#F7F1E1;
-  --teal:#2D6A6A; --teal-soft:#E7F0EF; --moss:#3E6B52; --moss-soft:#E7F0EA;
-  --indigo:#8C5A3C; --indigo-soft:#F4EBE4; --slate:#6E5F52; --slate-soft:#F1ECE4;
-  --up:#9E3B2E; --down:#3E6B52; --warn:#B37B24; --warn-soft:#FBF5E6;
-  /* 原各书/各栏目的紫、蓝、品红主题色统一收敛到同一矿物色板 */
-  --azure:#9E3B2E; --azure-soft:#F6EAE7; --steel:#8C5A3C; --steel-soft:#F4EBE4;
-  --plum:#8F3E36; --plum-soft:#F6ECE7; --violet:#B06A3B; --violet-soft:#F4EBE4;
-  --cosmos:#6E241B; --cosmos-soft:#F6EAE7; --wine:#862F24; --wine-soft:#F6EAE7;
-  --olive:#5F6F3A; --olive-soft:#EFF2E4; --berry:#9E3B2E; --berry-soft:#F6EAE7;
-  --orange:#B25A28; --orange-soft:#F8EFE6;
-  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 24px rgba(74,29,23,.05);
+  --bg:#F4F6F9; --paper:#FFFFFF; --card:#FFFFFF; --ink:#1A1F2B;
+  --sub:#5B6575; --muted:#8B95A5; --mute:#8B95A5; --line:#E4E8EF; --line2:#D5DDE8;
+  --brand:#1E3A5F; --brand-dark:#162C4A; --accent:#2563EB; --accent-soft:#EAF1FF;
+  --cinnabar:#2563EB; --cinnabar-soft:#EAF1FF; --red:#2563EB; --red-soft:#EAF1FF;
+  --ochre:#2B5B8F; --ochre-soft:#EDF4FC; --umber:#2B6CB0; --umber-soft:#EDF4FC;
+  --gold:#1D4ED8; --gold-soft:#EFF6FF; --amber:#0284C7; --amber-soft:#E0F2FE;
+  --teal:#0369A1; --teal-soft:#E0F2FE; --moss:#0284C7; --moss-soft:#E0F2FE;
+  --indigo:#1D4ED8; --indigo-soft:#EAF1FF; --slate:#64748B; --slate-soft:#F1F5F9;
+  --azure:#2563EB; --azure-soft:#EAF1FF; --steel:#3B82F6; --steel-soft:#EFF6FF;
+  --plum:#1D4ED8; --plum-soft:#EAF1FF; --violet:#2B5B8F; --violet-soft:#EDF4FC;
+  --cosmos:#1E3A5F; --cosmos-soft:#EAF1FF; --wine:#1E40AF; --wine-soft:#EAF1FF;
+  --olive:#0369A1; --olive-soft:#E0F2FE; --berry:#2563EB; --berry-soft:#EAF1FF;
+  --orange:#0284C7; --orange-soft:#E0F2FE;
+  --up:#2563EB; --down:#0284C7; --warn:#D97706; --warn-soft:#FFFBEB;
+  --shadow:0 1px 3px rgba(20,30,50,.05),0 6px 20px rgba(20,30,50,.05);
 }
-::selection{background:#F1D5CE;color:#4A1D17}
-a{outline-color:#9E3B2E}
-/* 顶部统一导航 */
+::selection{background:#DBEAFE;color:#162C4A}
+a{outline-color:#2563EB}
 .site-nav{
-  background:rgba(255,253,249,.95)!important;
-  border-bottom:1px solid #E6E0D6!important;
-  box-shadow:0 2px 10px rgba(74,29,23,.04);
+  background:rgba(255,255,255,.95)!important;
+  border-bottom:1px solid #E4E8EF!important;
+  box-shadow:0 2px 10px rgba(22,44,74,.05);
   backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
 }
 .site-nav .brand.nav-brand{
   display:inline-flex!important;align-items:center;gap:9px;
   margin-right:12px;padding:2px 0;border-bottom:none;
-  font-family:var(--serif);font-size:16px;font-weight:800;color:#8F2F23!important;
+  font-family:var(--serif);font-size:16px;font-weight:800;color:#1E3A5F!important;
   letter-spacing:.04em;text-decoration:none;white-space:nowrap;line-height:1.2;
 }
-.site-nav .brand.nav-brand:hover{background:transparent!important;color:#7A2A20!important}
-.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(74,29,23,.22)}
-.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#8F2F23}
-.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#8C5A3C;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2D8C8}
-.site-nav a.nav-link{color:#5C625D;border-radius:8px}
-.site-nav a.nav-link:hover{background:#F6EAE7!important;color:#9E3B2E!important}
+.site-nav .brand.nav-brand:hover{background:transparent!important;color:#2563EB!important}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px;box-shadow:0 1px 4px rgba(22,44,74,.22)}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px;color:#1E3A5F}
+.nav-brand-sub{font-family:var(--sans);font-size:11.5px;font-weight:650;color:#5B6575;letter-spacing:.02em;padding-left:8px;border-left:1px solid #E2E8F0}
+.site-nav a.nav-link{color:#5B6575;border-radius:8px}
+.site-nav a.nav-link:hover{background:#F0F6FF!important;color:#2563EB!important}
 .site-nav a.nav-link.active,
-.site-nav a.nav-link.active:hover{background:#9E3B2E!important;color:#FFFFFF!important}
-.site-nav .badge{font-size:11px;color:#8C6A2E;background:#F7F1E1;border:1px solid #EBE0C3;padding:3px 9px;border-radius:999px;white-space:nowrap}
-/* 页头 Hero 统一 */
-.hero{background-color:#FAF8F4!important;background-image:linear-gradient(135deg,#F6EAE7 0%,#FAF8F4 58%,#F7F1E1 100%)!important;}
-.chapter-head{background:linear-gradient(135deg,#4A1D17 0%,#8A2E23 56%,#B04833 100%)!important}
-.btn.primary:hover{background:#862F24!important;border-color:#862F24!important;color:#fff}
-/* 内容区小方章统一朱砂底 */
-.brand-mark{background:#9E3B2E!important;color:#FFFFFF!important;border:1px solid rgba(214,160,96,.35)}
-/* 回顶按钮统一 */
-.bt-btn{color:#9E3B2E!important;border-color:#D8CFC0!important}
-.bt-btn:hover{background:#9E3B2E!important;color:#FFFFFF!important;border-color:#9E3B2E!important}
-/* 首页分类胶囊统一矿物色 */
-.pill.teach{background:#F6EAE7!important;color:#9E3B2E!important}
-.pill.paper{background:#E7F0EF!important;color:#2D6A6A!important}
-.pill.book{background:#F4EBE4!important;color:#6E4A33!important}
-.pill.patent{background:#E7F0EA!important;color:#4A7352!important}
-.pill.contest{background:#F7F1E1!important;color:#9A6A1B!important}
-.pill.read{background:#F4ECEF!important;color:#7A4B62!important}
-.pill.sport{background:#E9EEF2!important;color:#4C6478!important}
-.pill.fde{background:#F8ECE7!important;color:#B04D30!important}
+.site-nav a.nav-link.active:hover{background:#1E3A5F!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6575;background:#F1F5F9;border:1px solid #E2E8F0;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.hero{background-color:#F4F6F9!important;background-image:linear-gradient(135deg,#EAF1FF 0%,#F4F6F9 55%,#FFFFFF 100%)!important;color:#1A1F2B}
+.hero .creed{color:#FFD88A}
+.cd.urgent{background:rgba(147,197,253,.22);border-color:rgba(147,197,253,.6)}
+.chapter-head{background:linear-gradient(135deg,#162C4A 0%,#1E3A5F 55%,#244A78 100%)!important}
+.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn.primary:hover{background:#162C4A!important;border-color:#162C4A!important;color:#fff}
+.brand-mark{background:#1E3A5F!important;color:#FFFFFF!important;border:1px solid rgba(147,197,253,.35)}
+.bt-btn{color:#1E3A5F!important;border-color:#D5DDE8!important}
+.bt-btn:hover{background:#2563EB!important;color:#FFFFFF!important;border-color:#2563EB!important}
+/* 首页八大主线分类胶囊（原配色） */
+.pill.teach{background:#eaf1ff!important;color:#2563eb!important}
+.pill.paper{background:#f3ebff!important;color:#7c3aed!important}
+.pill.book{background:#eef0ff!important;color:#4338ca!important}
+.pill.patent{background:#e3f7fb!important;color:#0891b2!important}
+.pill.contest{background:#fff0e6!important;color:#ea580c!important}
+.pill.read{background:#e6f8f0!important;color:#059669!important}
+.pill.sport{background:#fdeaf3!important;color:#db2777!important}
+.pill.fde{background:#fef3c7!important;color:#b45309!important}
 @media(max-width:760px){
   .site-nav{padding:8px 12px!important;gap:5px!important}
   .site-nav .brand.nav-brand{margin-right:2px;font-size:15px}
@@ -322,9 +322,9 @@ a{outline-color:#9E3B2E}
   .site-nav a.nav-link{padding:5px 9px;font-size:12px}
   .site-nav .badge{display:none}
 }
-/* ===== 木铎统一视觉体系结束 ===== */
+/* ===== 木铎统一蓝色视觉体系结束 ===== */
 </style>
-<!-- /木铎统一主题 -->
+<!-- /木铎蓝色主题 -->
 </head>
 <body>
 
@@ -534,27 +534,27 @@ a{outline-color:#9E3B2E}
         <h4>古 DNA 如何重写人群历史（概念示意）</h4>
         <div class="cs">从「采样测序」到「推翻纯种叙事」的方法链 · 据第 1–4、11–12 章梳理</div>
         <svg viewBox="0 0 760 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="古 DNA 研究方法链示意图">
-          <rect x="0" y="0" width="760" height="210" fill="#FCFAF6"/>
-          <rect x="20" y="62" width="150" height="80" rx="12" fill="#8C5A3C"/>
+          <rect x="0" y="0" width="760" height="210" fill="#FAFCFF"/>
+          <rect x="20" y="62" width="150" height="80" rx="12" fill="#2B5B8F"/>
           <text x="95" y="94" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="sans-serif">古人遗骸取样</text>
-          <text x="95" y="118" text-anchor="middle" fill="#D8D0C4" font-size="11" font-family="sans-serif">骨 / 齿 · 年代坐标</text>
-          <path d="M170 102 L214 102" stroke="#8C5A3C" stroke-width="2" marker-end="url(#arr)"/>
-          <rect x="216" y="62" width="150" height="80" rx="12" fill="#B07E52"/>
+          <text x="95" y="118" text-anchor="middle" fill="#D5DDE8" font-size="11" font-family="sans-serif">骨 / 齿 · 年代坐标</text>
+          <path d="M170 102 L214 102" stroke="#2B5B8F" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="216" y="62" width="150" height="80" rx="12" fill="#3B82F6"/>
           <text x="291" y="94" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="sans-serif">测序与统计比对</text>
-          <text x="291" y="118" text-anchor="middle" fill="#F4EBE4" font-size="11" font-family="sans-serif">主成分 · 混合信号</text>
-          <path d="M366 102 L410 102" stroke="#B07E52" stroke-width="2" marker-end="url(#arr)"/>
-          <rect x="412" y="62" width="150" height="80" rx="12" fill="#2D6A6A"/>
+          <text x="291" y="118" text-anchor="middle" fill="#EDF4FC" font-size="11" font-family="sans-serif">主成分 · 混合信号</text>
+          <path d="M366 102 L410 102" stroke="#3B82F6" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="412" y="62" width="150" height="80" rx="12" fill="#0369A1"/>
           <text x="487" y="94" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="sans-serif">反推迁徙与混合</text>
-          <text x="487" y="118" text-anchor="middle" fill="#EDF4F3" font-size="11" font-family="sans-serif">含「幽灵人群」</text>
-          <path d="M562 102 L606 102" stroke="#2D6A6A" stroke-width="2" marker-end="url(#arr)"/>
-          <rect x="608" y="62" width="132" height="80" rx="12" fill="#A6843C"/>
+          <text x="487" y="118" text-anchor="middle" fill="#E0F2FE" font-size="11" font-family="sans-serif">含「幽灵人群」</text>
+          <path d="M562 102 L606 102" stroke="#0369A1" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="608" y="62" width="132" height="80" rx="12" fill="#2B6CB0"/>
           <text x="674" y="94" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700" font-family="sans-serif">改写身份观</text>
-          <text x="674" y="118" text-anchor="middle" fill="#F7F1E1" font-size="11" font-family="sans-serif">无纯种 · 无种族</text>
-          <path d="M674 142 C674 188 95 188 95 142" fill="none" stroke="#8C5A3C" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
-          <text x="384" y="180" text-anchor="middle" fill="#8C6A2E" font-size="11" font-family="sans-serif">新增古样本不断检验、修正甚至推翻既有模型（可证伪的科学循环）</text>
+          <text x="674" y="118" text-anchor="middle" fill="#EFF6FF" font-size="11" font-family="sans-serif">无纯种 · 无种族</text>
+          <path d="M674 142 C674 188 95 188 95 142" fill="none" stroke="#2B5B8F" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
+          <text x="384" y="180" text-anchor="middle" fill="#1D4ED8" font-size="11" font-family="sans-serif">新增古样本不断检验、修正甚至推翻既有模型（可证伪的科学循环）</text>
           <defs>
-            <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8C5A3C"/></marker>
-            <marker id="arr2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8C5A3C"/></marker>
+            <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B5B8F"/></marker>
+            <marker id="arr2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#2B5B8F"/></marker>
           </defs>
         </svg>
         <div class="note">图示为编者据书内方法逻辑整理的概念示意，非书中原图；「古样本 → 统计检验 → 迁徙与混合模型 → 不断被新证据修正」是全书方法论主线。</div>
@@ -603,19 +603,19 @@ a{outline-color:#9E3B2E}
           <h3>古人类基因成分 · 近似区间</h3>
           <div class="cs">尼安德特人与丹尼索瓦人血统的地域差异（书内与研究口径的近似值，非精确单点）<span class="tag u">第 2–3 章</span></div>
           <div class="chart" id="c1"><div class="fallback">
-            <div class="fb-row"><span class="fb-l">美拉尼西亚 · 丹尼索瓦</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C5A3C"></span></span><span class="fb-v">约 3–5%</span></div>
-            <div class="fb-row"><span class="fb-l">东亚 · 丹尼索瓦</span><span class="fb-t"><span class="fb-b" style="width:20%;background:#B07E52"></span></span><span class="fb-v">少量</span></div>
-            <div class="fb-row"><span class="fb-l">欧亚大陆 · 尼安德特</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#2D6A6A"></span></span><span class="fb-v">约 1–4%</span></div>
-            <div class="fb-row"><span class="fb-l">撒哈拉以南非洲</span><span class="fb-t"><span class="fb-b" style="width:3%;background:#A6843C"></span></span><span class="fb-v">近乎 0</span></div>
+            <div class="fb-row"><span class="fb-l">美拉尼西亚 · 丹尼索瓦</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2B5B8F"></span></span><span class="fb-v">约 3–5%</span></div>
+            <div class="fb-row"><span class="fb-l">东亚 · 丹尼索瓦</span><span class="fb-t"><span class="fb-b" style="width:20%;background:#3B82F6"></span></span><span class="fb-v">少量</span></div>
+            <div class="fb-row"><span class="fb-l">欧亚大陆 · 尼安德特</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#0369A1"></span></span><span class="fb-v">约 1–4%</span></div>
+            <div class="fb-row"><span class="fb-l">撒哈拉以南非洲</span><span class="fb-t"><span class="fb-b" style="width:3%;background:#2B6CB0"></span></span><span class="fb-v">近乎 0</span></div>
           </div></div>
         </div>
         <div class="chart-box">
           <h3>全书结构 · 引言 + 3 部 12 章</h3>
           <div class="cs">按书中原有分部统计的章节数<span class="tag u">书内结构</span></div>
           <div class="chart" id="c2"><div class="fallback">
-            <div class="fb-row"><span class="fb-l">Ⅰ 人类的历史深处(1–3)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#8C5A3C"></span></span><span class="fb-v">3 章</span></div>
-            <div class="fb-row"><span class="fb-l">Ⅱ 人类的演化之路(4–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2D6A6A"></span></span><span class="fb-v">6 章</span></div>
-            <div class="fb-row"><span class="fb-l">Ⅲ 颠覆性的基因组(10–12)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#A6843C"></span></span><span class="fb-v">3 章</span></div>
+            <div class="fb-row"><span class="fb-l">Ⅰ 人类的历史深处(1–3)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2B5B8F"></span></span><span class="fb-v">3 章</span></div>
+            <div class="fb-row"><span class="fb-l">Ⅱ 人类的演化之路(4–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#0369A1"></span></span><span class="fb-v">6 章</span></div>
+            <div class="fb-row"><span class="fb-l">Ⅲ 颠覆性的基因组(10–12)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2B6CB0"></span></span><span class="fb-v">3 章</span></div>
           </div></div>
         </div>
       </div>
@@ -673,11 +673,11 @@ a{outline-color:#9E3B2E}
         <a class="blink" href="today.html"><div class="blink-ic" style="background:var(--moss)">今</div><div><h4>今日简史 · 赫拉利</h4><p>面对身份政治与后真相，赖克给出一条<b>科学而克制</b>的分辨：承认差异、拒绝种族等级、以具体混合的祖源代替虚幻的纯粹。</p></div><span class="go">→</span></a>
         <a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:var(--plum)">基</div><div><h4>自私的基因 · 道金斯</h4><p>道金斯确立<b>基因视角的底层机制</b>（复制因子、基因流动）；赖克把这套基因视角从个体与物种尺度，推到<b>人群、大陆与万年时间</b>的尺度。</p></div><span class="go">→</span></a>
       
-        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#6E241B">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>赖克用古 DNA 追人群的迁徙，克里斯蒂安追宇宙的演化：两部溯源之书，一个以万年计、一个以百亿年计，都指向「我们来自混合与延续」。</p></div><span class="go">→</span></a>
-        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#862F24">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>赖克证明人群没有纯血、只有持续混合；莫里斯指出领先也能易手，后来者还能凭「后发优势」借来技术与制度——两者都反对本质主义的宿命论。</p></div><span class="go">→</span></a>
-        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#5F6F3A">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>人有两种继承：基因的继承（赖克）与文化的继承（亨里奇）；同一群人既有祖先留下的等位基因，也有先辈留下的技能与规范。</p></div><span class="go">→</span></a>
-        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#9E3B2E">善</div><div><h4>人性中的善良天使 · 平克</h4><p>赖克说明部落界线是流动的基因产物；平克指出部落主义是一种心魔，而<b>扩大的圈</b>与理性让人能把道德关怀推向陌生人。</p></div><span class="go">→</span></a>
-        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>遗传学证明没有任何人群被写死在血统里；人类新史说明也没有任何社会形态被写死在历史里——二者都在拆解「向来如此」。</p></div><span class="go">→</span></a>
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1E3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>赖克用古 DNA 追人群的迁徙，克里斯蒂安追宇宙的演化：两部溯源之书，一个以万年计、一个以百亿年计，都指向「我们来自混合与延续」。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#1E3A5F">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>赖克证明人群没有纯血、只有持续混合；莫里斯指出领先也能易手，后来者还能凭「后发优势」借来技术与制度——两者都反对本质主义的宿命论。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#0369A1">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>人有两种继承：基因的继承（赖克）与文化的继承（亨里奇）；同一群人既有祖先留下的等位基因，也有先辈留下的技能与规范。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#2563EB">善</div><div><h4>人性中的善良天使 · 平克</h4><p>赖克说明部落界线是流动的基因产物；平克指出部落主义是一种心魔，而<b>扩大的圈</b>与理性让人能把道德关怀推向陌生人。</p></div><span class="go">→</span></a>
+        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#0284C7">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>遗传学证明没有任何人群被写死在血统里；人类新史说明也没有任何社会形态被写死在历史里——二者都在拆解「向来如此」。</p></div><span class="go">→</span></a>
       </div>
     </section>
 
@@ -699,7 +699,7 @@ a{outline-color:#9E3B2E}
         <div>本页为大卫·赖克《我们是谁，我们从哪里来》（Who We Are and How We Got Here，2018；中译本《人类起源的故事》，浙江人民出版社 2019，叶凯雄、胡正飞译）的内容结构化梳理与学习导览，依据中英文版一致的引言 + 3 部 12 章，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为浙江人民出版社／湛庐文化中文版（经豆瓣读书 book.douban.com 获取）；赖克肖像取自 Harvard Gazette 报道（Stephanie Mitchell／Harvard Staff Photographer 摄）。版权归原权利人所有，仅用于学习导览。书中概念、章节归属与数据口径均标注出处；出版年表里的学界协作背景与跨书对照为书外编者补充。</div>
         <div><a href="index.html">返回书目总览 ↗</a></div>
       </div>
-    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:13.5px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E4E8EF;font-size:13.5px;color:#8B95A5">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#0369A1;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
   </footer>
 
   </main>
@@ -748,7 +748,7 @@ a{outline-color:#9E3B2E}
 
   // ECharts (only if CDN loaded)
   if(typeof echarts === 'undefined') return;
-  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', azure='#8C5A3C', steel='#B07E52', gold='#A6843C';
+  var ink='#1A1F2B', sub='#5B6575', line='#E4E8EF', azure='#2B5B8F', steel='#3B82F6', gold='#2B6CB0';
   function render(id,option){
     var el=document.getElementById(id); if(!el) return;
     var ch=echarts.init(el);
@@ -766,7 +766,7 @@ a{outline-color:#9E3B2E}
       data:[
         {value:5,itemStyle:{color:azure}},
         {value:1,itemStyle:{color:steel}},
-        {value:4,itemStyle:{color:'#2D6A6A'}},
+        {value:4,itemStyle:{color:'#0369A1'}},
         {value:0.1,itemStyle:{color:gold}}
       ],
       label:{show:true,position:'right',color:ink,fontSize:11,formatter:function(p){
@@ -782,7 +782,7 @@ a{outline-color:#9E3B2E}
       label:{color:ink,fontSize:11,formatter:'{b}\n{c} 章'},
       data:[
         {value:3,name:'Ⅰ 人类的历史深处(1–3)',itemStyle:{color:azure}},
-        {value:6,name:'Ⅱ 人类的演化之路(4–9)',itemStyle:{color:'#2D6A6A'}},
+        {value:6,name:'Ⅱ 人类的演化之路(4–9)',itemStyle:{color:'#0369A1'}},
         {value:3,name:'Ⅲ 颠覆性的基因组(10–12)',itemStyle:{color:gold}}
       ]
     }]
@@ -792,9 +792,9 @@ a{outline-color:#9E3B2E}
 
 <!-- BACK TO TOP -->
 <style>
-.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0369A1;border:1px solid #D5DDE8;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
 .bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
-.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-btn:hover{background:#0369A1;color:#FFFFFF;border-color:#0369A1}
 .bt-arr{font-size:17px;line-height:1;font-weight:700}
 .bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
 @media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
