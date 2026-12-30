@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 尼安德特人：寻找失落的基因组 | 全书精读</title>
+<meta name="description" content="斯万特·帕博《尼安德特人：寻找失落的基因组》全书结构化精读：25年古DNA发现之旅、23章逐章要点、线粒体DNA到全基因组、基因流动、丹尼索瓦人、2022诺贝尔奖、数据可视化与自测。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --amber:#A97B3F; --amber-soft:#F8F1E4;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Layout */
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+/* Sidebar */
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--umber);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--umber-soft);color:var(--umber)}
+.nav a.on{background:var(--umber);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--umber);color:var(--umber);background:var(--umber-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+/* Hero */
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F3ECE5 0%,#FAF8F4 55%,#EAEFF3 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--umber);background:rgba(110,74,51,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--umber);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--umber);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:16.5px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+/* Sec */
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--umber)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:780px}
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--umber)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--umber);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+/* Stat strip */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--umber);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+/* Part sections */
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--umber)}
+.chap-b li b{color:var(--ink)}
+
+/* Chain / flow */
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 110px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:13px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 118px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:13px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--umber)}
+.card li b{color:var(--ink)}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:12px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+.tag.s{background:var(--slate-soft);color:var(--slate)}
+.tag.u{background:var(--umber-soft);color:var(--umber)}
+
+/* Charts */
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 12px}
+.chart-box.wide{grid-column:1/-1}
+.chart-box h3{font-size:14.5px;margin-bottom:3px}
+.chart-box .cs{font-size:11.5px;color:var(--muted);margin-bottom:10px}
+.chart{width:100%;height:270px;position:relative}
+.fallback{padding:16px 12px;font-size:12px;color:var(--sub)}
+.fb-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.fb-row .fb-l{flex:0 0 150px;font-size:11.5px;color:var(--ink);text-align:right}
+.fb-row .fb-t{flex:1;background:var(--bg);border-radius:4px;height:14px;overflow:hidden}
+.fb-row .fb-b{height:100%;border-radius:4px}
+.fb-row .fb-v{font-size:11.5px;font-weight:700;color:var(--ink);flex:0 0 62px}
+
+/* Timeline */
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--umber);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--umber)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--umber)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:12.8px;color:var(--sub);line-height:1.65}
+
+/* Concept cards */
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--umber);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+/* Profile intro */
+.profile-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch;margin-top:6px}
+.profile-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px}
+.profile-card h3{font-family:var(--serif);font-size:18px;margin-bottom:10px}
+.profile-card p{font-size:13px;color:var(--sub);line-height:1.8;margin-bottom:10px}
+.profile-card p:last-child{margin-bottom:0}
+.profile-card b{color:var(--ink)}
+.src-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.src-line .tag{font-size:10.5px}
+.schematic{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 16px 12px}
+.schematic h4{font-size:13.5px;margin-bottom:2px}
+.schematic .cs{font-size:11px;color:var(--muted);margin-bottom:8px}
+.schematic svg{width:100%;height:auto;display:block}
+.schematic .note{font-size:10.8px;color:var(--muted);margin-top:8px;line-height:1.55}
+.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.fact{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 15px}
+.fact .fl{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.4px;margin-bottom:5px}
+.fact .fv{font-family:var(--serif);font-size:17px;font-weight:800;color:var(--umber);line-height:1.3}
+.fact .fd{font-size:11.5px;color:var(--sub);line-height:1.55;margin-top:4px}
+
+/* Cross-link banner */
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--umber)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink .go{margin-left:auto;font-size:12px;color:var(--umber);font-weight:700;white-space:nowrap}
+
+/* Quiz */
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:14px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:12.8px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--umber);background:var(--umber-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--umber-soft);color:var(--umber);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+/* Foot */
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:12px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--umber);font-weight:700}
+
+@media(max-width:1080px){
+  .side{display:none}
+  .hero,.sec,.part,.foot{padding-left:28px;padding-right:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .part-head{flex-direction:column;gap:12px}
+  .chapters,.chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts,.profile-hero,.fact-grid{grid-template-columns:1fr}
+  .sec h2{font-size:24px}
+  .flow-tag{flex:0 0 92px}
+  .flow-arrow{margin-left:100px}
+  .hero{flex-direction:column;align-items:stretch;gap:28px}
+  .hero-in{max-width:none}
+  .hero-cover{order:2;flex:0 0 auto;width:172px;margin:0 auto}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+<!-- SIDEBAR -->
+<aside class="side">
+  <div class="brand">
+    <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7c3 0 4 2 8 2s5-2 8-2M4 12c3 0 4 2 8 2s5-2 8-2M4 17c3 0 4 2 8 2s5-2 8-2" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+    <div><div class="brand-t">尼安德特人</div><div class="brand-s">寻找失落的基因组 · 精读</div></div>
+  </div>
+  <nav class="nav">
+    <div class="nav-lbl">导览</div>
+    <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+    <a href="#who" data-t="who"><span class="num">识</span>认识尼安德特人</a>
+    <a href="#prologue" data-t="prologue"><span class="num">序</span>缘起：木乃伊与分子</a>
+    <a href="#stage1" data-t="stage1"><span class="num">Ⅰ</span>受挫与转向</a>
+    <a href="#stage2" data-t="stage2"><span class="num">Ⅱ</span>启动基因组计划</a>
+    <a href="#stage3" data-t="stage3"><span class="num">Ⅲ</span>基因流动的实证</a>
+    <a href="#stage4" data-t="stage4"><span class="num">Ⅳ</span>丹尼索瓦人与余波</a>
+    <div class="nav-lbl">核心机制</div>
+    <a href="#chain" data-t="chain"><span class="num">⇢</span>古 DNA 攻坚逻辑链</a>
+    <a href="#concepts" data-t="concepts"><span class="num">◎</span>六个核心概念</a>
+    <div class="nav-lbl">图谱与思辨</div>
+    <a href="#charts" data-t="charts"><span class="num">◈</span>数据可视化</a>
+    <a href="#timeline" data-t="timeline"><span class="num">◷</span>25 年发现时间线</a>
+    <a href="#correction" data-t="correction"><span class="num">!</span>订正《第三种黑猩猩》</a>
+    <a href="#critique" data-t="critique"><span class="num">↻</span>口径与争议</a>
+    <a href="#related" data-t="related"><span class="num">▤</span>与合集的关系</a>
+    <a href="#quiz" data-t="quiz"><span class="num">?</span>核心观点自测</a>
+  </nav>
+  <div class="side-foot">
+    <b>阅读提示</b><br>点击任意章节卡片可展开核心要点。全书 23 章＋前言后记，依浙江教育出版社·后浪《尼安德特人》（夏志 译）整理，并对照英文原版章节。
+    <div class="side-links">
+      <a href="index.html">十三书总览 <span class="ar">↗</span></a>
+      <a href="third-chimpanzee.html">《第三种黑猩猩》 <span class="ar">↗</span></a>
+      <a href="guns-germs-steel.html">《枪炮、病菌与钢铁》 <span class="ar">↗</span></a>
+      <a href="selfish-gene.html">《自私的基因》 <span class="ar">↗</span></a>
+      <a href="who-we-are.html">《我们是谁，我们从哪里来》 <span class="ar">↗</span></a>
+          <a href="maps-of-time.html">《时间地图》 <span class="ar">↗</span></a>
+      <a href="why-west-rules.html">《西方将主宰多久》 <span class="ar">↗</span></a>
+      <a href="secret-of-our-success.html">《人类成功统治地球的秘密》 <span class="ar">↗</span></a>
+      <a href="better-angels.html">《人性中的善良天使》 <span class="ar">↗</span></a>
+      <a href="dawn-of-everything.html">《人类新史》 <span class="ar">↗</span></a>
+    </div>
+  </div>
+</aside>
+<main class="main">
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow"><i></i>2022 诺贝尔生理学或医学奖得主亲笔 · 古基因组学开山之作 · 全书精读</div>
+    <h1>尼安德特人<span class="thin">寻找失落的基因组 · NEANDERTHAL MAN: IN SEARCH OF LOST GENOMES</span></h1>
+    <div class="hero-meta">
+      <span>作者 <b>斯万特·帕博 Svante Pääbo</b></span>
+      <span>英文原版 <b>2014</b></span>
+      <span>中文版 <b>后浪·浙教社 2018（夏志 译）</b></span>
+      <span>荣誉 <b>2022 诺贝尔生理学或医学奖</b></span>
+    </div>
+    <div class="hero-quote">
+      「我们对他们的好奇，源自于我们对自己的好奇。尼安德特人的基因是一扇独特的窗口，让我们得以一窥人族亲戚的生活，并追问：是什么，让我们成为真正的人类？」
+      <em>—— 斯万特·帕博，《尼安德特人》核心命题（据中文版自述概述）</em>
+    </div>
+  </div>
+  <div class="hero-cover"><img src="cover-neanderthal.jpg" alt="《尼安德特人》浙江教育出版社·后浪版封面（夏志 译）"><div class="cap">浙江教育出版社·后浪 · 夏志 译</div></div>
+</header>
+
+<!-- TLDR -->
+<section class="sec" id="tldr">
+  <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+  <div class="tldr">
+    <h3>一句话主线</h3>
+    <p><strong>这不是一本「尼安德特人是什么样」的科普，而是一部「我们怎么把 4 万年前骨头里的 DNA 读出来」的科研回忆录。</strong>帕博用 25 年，把古 DNA 从「被认为不可能」做成一门新学科（<strong>古基因组学</strong>）：先测出线粒体 DNA，再攻克核基因组，最终颠覆了「现代人完全替代尼安德特人」的旧说——<strong>非洲以外的现代人基因组中约 1%–4% 来自尼安德特人</strong>，而一截「非比寻常的手指」又带出了全新的<strong>丹尼索瓦人</strong>。书的落点不是「他们灭绝了」，而是<strong>「我们身体里还留着他们」</strong>。</p>
+    <div class="tldr-grid">
+      <div class="tldr-card"><div class="n">01 · 技术</div><h4>污染，是古 DNA 的头号敌人</h4><p>样本里 99% 以上是细菌与现代人 DNA；超净室、盲法独立重复、内耳骨取样，把「不可能」变成可验证。</p></div>
+      <div class="tldr-card"><div class="n">02 · 结论</div><h4>不是纯替代，而是混血同化</h4><p>2010 年基因组证明走出非洲的智人与尼安德特人有过基因交流，终结「完全替代」与「多地区起源」的二元对立。</p></div>
+      <div class="tldr-card"><div class="n">03 · 回响</div><h4>古老基因至今仍在发挥作用</h4><p>影响免疫反应、高海拔适应（丹尼索瓦人 EPAS1）等；古 DNA 直接改写了「人类何以成为人类」的答案。</p></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="v">23</div><div class="l">章＋前言后记</div></div>
+    <div class="stat"><div class="v">25<small> 年</small></div><div class="l">从木乃伊到基因组</div></div>
+    <div class="stat"><div class="v">1–4%</div><div class="l">欧亚人尼安德特人基因</div></div>
+    <div class="stat"><div class="v">~6%</div><div class="l">美拉尼西亚人丹尼索瓦基因</div></div>
+    <div class="stat"><div class="v">2022</div><div class="l">诺贝尔生理学或医学奖</div></div>
+  </div>
+  <p style="font-size:11.8px;color:var(--muted);margin-top:12px">口径说明：书中 2010 年论文初估「非洲外现代人约 2% 基因来自尼安德特人」；后续更大样本研究给出约 <b>1%–4%</b>（欧亚大陆不同人群有差异），本页以更新后的区间为准并标注差别。美拉尼西亚等地的丹尼索瓦人成分约 4%–6%。数字均为群体均值，非个体定值。</p>
+</section>
+
+<!-- WHO: 认识尼安德特人 -->
+<section class="sec" id="who">
+  <div class="sec-h"><span class="k">识</span><h2>认识尼安德特人 · 他们究竟是谁</h2></div>
+  <p class="sec-sub">帕博这本书是「如何读出古 DNA」的科研回忆录，本身并不系统介绍尼安德特人的样貌与生活。这一节把主角单独拎出来做一份立体画像，并<b>逐条标明出处边界</b>：<span class="tag u">书内</span> 为帕博书中直接给出或由其一手基因组实证的结论，<span class="tag s">书外</span> 为体质人类学、考古学与后续古基因组研究的通行补充。</p>
+
+  <div class="profile-hero">
+    <div class="profile-card">
+      <h3>一句话定义</h3>
+      <p><b>尼安德特人（Neanderthals，学名 <i>Homo neanderthalensis</i>）</b>是更新世晚期生活于欧洲、西亚至中亚的一支古人类，与智人（<i>Homo sapiens</i>）是<b>姐妹支系</b>而非直系祖先。</p>
+      <p>他们约在 <b>40 万年前</b>与智人支系分道扬镳，演化出适应欧亚寒冷气候的粗壮体格与较大脑容量，发展出成熟的石器技术、用火与复杂的照料行为；约 <b>4 万年前</b>作为独立种群消失，但并未彻底灭绝——<b>非洲以外的现代人基因组中仍保留约 1%–4% 来自他们的 DNA</b>。</p>
+      <p>也因此，今天谈「尼安德特人」要同时守住两句话：<b>作为一个独立人群，他们已经不在了；作为一段基因，他们仍活在我们身体里。</b></p>
+      <div class="src-line">
+        <span class="tag u">书内 · 姐妹支系／1%–4% 基因／约 4 万年前消失</span>
+        <span class="tag s">书外 · 40 万年前分化／适应寒冷／行为细节</span>
+      </div>
+    </div>
+    <div class="schematic">
+      <h4>人属近 40 万年的三支关系</h4>
+      <div class="cs">智人 · 尼安德特人 · 丹尼索瓦人的分化与基因交流（概念示意）</div>
+      <svg viewBox="0 0 460 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="智人、尼安德特人与丹尼索瓦人分化及基因交流示意图">
+        <rect x="0" y="0" width="460" height="250" fill="#FAF8F4"/>
+        <!-- time grid -->
+        <line x1="46" y1="34" x2="46" y2="214" stroke="#D8D0C4" stroke-width="1.2"/>
+        <line x1="46" y1="214" x2="440" y2="214" stroke="#D8D0C4" stroke-width="1.2"/>
+        <text x="46" y="232" font-size="10" fill="#8B918B" text-anchor="middle">40万年前</text>
+        <text x="243" y="232" font-size="10" fill="#8B918B" text-anchor="middle">~5–7万年前</text>
+        <text x="440" y="232" font-size="10" fill="#8B918B" text-anchor="middle">今天</text>
+        <line x1="243" y1="34" x2="243" y2="214" stroke="#E6E0D6" stroke-width="1" stroke-dasharray="3 3"/>
+        <!-- ancestor node -->
+        <circle cx="52" cy="124" r="5" fill="#6E4A33"/>
+        <text x="62" y="118" font-size="10" fill="#5C625D">共同祖先</text>
+        <!-- branches -->
+        <path d="M52 124 C 120 124, 140 56, 220 56 L 440 56" stroke="#2D6A6A" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M52 124 C 120 124, 140 126, 220 126 L 380 126" stroke="#6E4A33" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <path d="M52 124 C 120 124, 140 196, 220 196 L 380 196" stroke="#A97B3F" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <text x="440" y="60" font-size="11" font-weight="700" fill="#2D6A6A" text-anchor="end">智人</text>
+        <text x="380" y="115" font-size="11" font-weight="700" fill="#6E4A33" text-anchor="end">尼安德特人</text>
+        <text x="380" y="185" font-size="11" font-weight="700" fill="#A97B3F" text-anchor="end">丹尼索瓦人</text>
+        <!-- gene flow arrows -->
+        <path d="M300 126 C 285 100, 275 80, 262 61" stroke="#B34032" stroke-width="1.8" fill="none" stroke-dasharray="4 2"/>
+        <polygon points="262,61 269,68 258,69" fill="#B34032"/>
+        <path d="M300 196 C 290 130, 280 95, 266 62" stroke="#B34032" stroke-width="1.4" fill="none" stroke-dasharray="4 2" opacity=".7"/>
+        <polygon points="266,62 272,69 261,71" fill="#B34032" opacity=".7"/>
+        <rect x="296" y="84" width="132" height="34" rx="6" fill="#F8EAE7" stroke="#E5B4AC" stroke-width="1"/>
+        <text x="362" y="99" font-size="9.5" fill="#B34032" text-anchor="middle" font-weight="700">基因流动（混血）</text>
+        <text x="362" y="111" font-size="8.5" fill="#B34032" text-anchor="middle">欧亚人 ~1–4% · 美拉尼西亚 ~4–6%</text>
+      </svg>
+      <div class="note">示意图，非严格按年代比例；时间节点为学界通行估计。尼安德特人与丹尼索瓦人为姐妹群，二者均与现代人发生过基因交流。</div>
+    </div>
+  </div>
+
+  <div class="fact-grid">
+    <div class="fact"><div class="fl">生存年代</div><div class="fv">约 40 万 – 4 万年前</div><div class="fd">更新世中晚期；最晚遗存约 3–4 万年前</div></div>
+    <div class="fact"><div class="fl">地理分布</div><div class="fv">欧洲 · 西亚 · 中亚</div><div class="fd">西起伊比利亚、不列颠，东至西伯利亚南部与阿尔泰；未进入撒哈拉以南非洲</div></div>
+    <div class="fact"><div class="fl">脑容量</div><div class="fv">约 1200–1750 cc</div><div class="fd">均值约 1500+ cc，略大于现代人均值；主因体型更大，不等同「更聪明」</div></div>
+    <div class="fact"><div class="fl">体型</div><div class="fv">矮壮结实 · 约 160–170 cm</div><div class="fd">短肢、宽胸、粗壮骨骼，典型的寒冷气候适应（伯格曼／艾伦法则）</div></div>
+    <div class="fact"><div class="fl">命名由来</div><div class="fv">1856 · 德国尼安德河谷</div><div class="fd">Feldhofer 采石场出土头盖骨，1864 年正式定名 <i>H. neanderthalensis</i></div></div>
+    <div class="fact"><div class="fl">与现代人关系</div><div class="fv">姐妹支系 · 有混血</div><div class="fd">非直系祖先；约 5–7 万年前相遇并基因交流，留存 1%–4%</div></div>
+  </div>
+  <p style="font-size:11.6px;color:var(--muted);margin-top:11px">出处：<span class="tag u">书内</span> 姐妹支系、约 4 万年前消失、1%–4% 基因、5–7 万年前相遇；<span class="tag s">书外</span> 年代区间、分布、脑容量与体型数据、命名史为体质人类学与考古学通行结论，具体数值随新化石与测年方法持续修订。</p>
+
+  <div class="grid2" style="margin-top:20px">
+    <div class="card"><h3>体质特征 · 为寒冷而生</h3><ul>
+      <li><b>颅面</b>：低长颅骨、突出的眉脊、前突的中面部、宽而大的鼻腔（可能用于加温加湿冷空气），下颌无明显颏隆突。</li>
+      <li><b>体格</b>：四肢相对较短、躯干宽厚、骨壁粗壮，利于在冰期减少散热；男女体型差异较现代人小。</li>
+      <li><b>脑</b>：绝对脑容量大于现代人均值，但相对体重比例相近；脑形态与现代人不同，尤其顶叶与枕叶区域。</li>
+      <li><b>基因线索</b><span class="tag u" style="margin-left:4px">书内</span>：与智人在<b>调控、神经发育、语言相关基因</b>上有若干差异，但远非「截然的鸿沟」；部分免疫、皮肤相关基因被现代人保留。</li>
+    </ul></div>
+    <div class="card"><h3>行为与文化 · 远不止「野蛮人」</h3><ul>
+      <li><b>石器</b>：以<b>莫斯特（Mousterian）</b>工具组合为代表，熟练运用勒瓦娄哇预制石核技术，刃部经精细修整。</li>
+      <li><b>用火与狩猎</b>：普遍用火，猎取猛犸、披毛犀、野牛等大型动物，也加工兽皮、骨器（如刮削器、骨锥）。</li>
+      <li><b>照料与埋葬</b><span class="tag s" style="margin-left:4px">书外</span>：多处遗址发现重伤／重病个体长期存活的证据，以及疑似有意识埋葬与赭石、装饰品的使用，提示同情心与象征行为。</li>
+      <li><b>语言能力</b>：具备与现代人相近的<b>舌骨</b>与听觉相关基因；<i>FOXP2</i> 编码区与智人相同，但是否具备完整现代语言仍存争论。</li>
+    </ul></div>
+  </div>
+
+  <div class="tbl-wrap" style="margin-top:18px"><table>
+    <tr><th>对照维度</th><th>尼安德特人</th><th>智人（现代人）</th><th>出处</th></tr>
+    <tr><td><b>分类</b></td><td><i>Homo neanderthalensis</i>（或作智人亚种，存在分类争议）</td><td><i>Homo sapiens</i></td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>出现时间</b></td><td>约 40 万年前</td><td>约 30 万年前（最早化石）</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>脑容量</b></td><td>约 1200–1750 cc（均值更高）</td><td>约 1300–1450 cc</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>体质</b></td><td>矮壮、短肢、粗骨、大鼻腔、突眉脊</td><td>相对纤细、长肢、圆颅、颏部明显</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>主要石器</b></td><td>莫斯特文化（勒瓦娄哇技术）</td><td>旧石器晚期及之后多样技术</td><td><span class="tag s">书外</span></td></tr>
+    <tr><td><b>分布</b></td><td>欧洲、西亚、中亚；约 4 万年前作为独立种群消失</td><td>起源非洲，扩散全球并延续至今</td><td><span class="tag u">书内</span>／<span class="tag s">书外</span></td></tr>
+    <tr><td><b>相互关系</b></td><td colspan="2">姐妹支系，约 5–7 万年前在欧亚相遇并混血；非洲外现代人含约 1%–4% 尼安德特人基因</td><td><span class="tag u">书内</span></td></tr>
+  </table></div>
+
+  <div class="concepts" style="margin-top:18px">
+    <div class="concept"><div class="ct">为什么叫「尼安德特人」？</div><p>得名于 1856 年化石出土地——德国杜塞尔多夫附近的<b>尼安德河谷（Neandertal）</b>。它其实是<b>第一个被科学辨认的灭绝古人类</b>，比达尔文《物种起源》出版还早三年，一度动摇「人类独一无二」的观念。</p></div>
+    <div class="concept"><div class="ct">「灭绝」与「未灭绝」不矛盾</div><p>作为一个<b>独立种群／物种</b>，尼安德特人约 3–4 万年前消失；但通过混血，其部分基因融入现代人并延续至今。帕博书中把它表述为「他们并没有完全消失」<span class="tag u" style="margin-left:4px">书内</span>。</p></div>
+    <div class="concept"><div class="ct">「笨拙洞穴野人」是怎么来的？</div><p>19 世纪那具最早标本来自一位年老、伤残的个体，被复原成驼背粗野的形象；加上「低等种族」的时代偏见，固化了流行文化里的刻板印象。此后大量化石与基因组证据表明，他们<b>远比这个形象复杂</b>。</p></div>
+    <div class="concept"><div class="ct">他们为何消失？</div><p>无单一结论，主流假说包括<b>气候剧烈波动</b>导致栖息地破碎、与涌入的智人<b>竞争资源</b>，以及被智人<b>同化吸收</b>（混血本身就是一种「消失」方式）。帕博倾向把基因证据与这几种机制并置，而不下武断定论。</p></div>
+  </div>
+
+  <p style="font-size:11.8px;color:var(--muted);margin-top:16px">出处边界说明：本节的<b>混血实证、姐妹支系、1%–4% 比例、约 4 万年前作为独立人群消失、调控／神经发育／语言相关基因差异</b>均来自帕博团队一手研究（<span class="tag u">书内</span>）；<b>40 万年前分化、脑容量与体型区间、莫斯特文化、照料／埋葬／象征行为、灭绝假说</b>为考古学、体质人类学与后续研究的补充（<span class="tag s">书外</span>），其中行为与年代细节随新发现持续更新，宜作「当前通行认识」而非定论。本节不替代原著，也不把书外推测冒充帕博原话。</p>
+</section>
+
+<!-- PROLOGUE -->
+<section class="part" id="prologue">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--umber)"><span class="p">CHAP</span><span class="n">1–4</span></div>
+    <div class="part-title"><h2>缘起 · 从木乃伊到「放大历史」</h2><div class="en">A Curiosity Born in Egypt · 从埃及学到分子生物学</div>
+      <p class="thesis">帕博本来不是研究尼安德特人的。<b>13 岁随母亲去埃及</b>迷上古史，却嫌埃及学「进展太慢」；受父亲（生化家）启发改学医学，又始终放不下「用分子手段重写人类历史」的念头。这一阶段是<b>古 DNA 可行性的拓荒</b>：从木乃伊到斑驴、袋狼，PCR 带来希望，也埋下污染的祸根。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--umber)">第1章</span><div class="chap-t">从定序机降临的尼安德特人</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>1996 年深夜的电话</b>：学生 Matthias Krings 报告「找到了不是现代人的 DNA 片段」——尼安德特人线粒体 DNA 的突破时刻。</li>
+      <li><b>第一反应是怀疑</b>：帕博自述「每得到激动人心的结果，我心中便充满怀疑」，因为古 DNA 最怕污染；他已与污染打交道十余年。</li>
+      <li><b>盲法独立重复</b>：找另一家实验室复现，却<b>不告诉对方特征位点在哪</b>，以排除「无意识的偏见」——这是全书写得最用力的方法论一笔。</li>
+      <li>1856 年尼安德河谷化石发现史，与「他们究竟是不是我们的祖先」这一贯穿全书的追问。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第2章</span><div class="chap-t">木乃伊与分子</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>埃及学的挫败</b>：13 岁去埃及后连着两个夏天，发现「大家做的事都一样」，想要更鲜活、与世界更有关联的学问。</li>
+      <li><b>把 DNA 方法带进古物</b>：受埃及古生物学者 Rostislav Holthoer 点醒；用干燥抑制酶解的解释，尝试从木乃伊软骨取 DNA。</li>
+      <li><b>用德文写论文致谢</b>：为感谢德国博物馆的支持，用中学学的德文写成发表——一个科学家对合作者的致意。</li>
+      <li>从<b>小牛肝模拟实验</b>到 Alu 元件探针，逐步确证古 DNA 真实存在，而非现代污染。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--amber)">第3章</span><div class="chap-t">放大历史</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>艾伦·威尔逊（Allan Wilson）</b>：把论文寄给这位进化生物学大家，获邀访学一年——「职业生涯的转折点」。</li>
+      <li><b>1986 冷泉港会议</b>：<b>PCR（聚合酶链式反应）</b>问世，能从极微量 DNA 扩增，看似为古 DNA 打开了大门。</li>
+      <li><b>斑驴、更格卢鼠、袋狼</b>：一连串灭绝动物 DNA 研究，让「从古骨读基因」获得学界合法性。</li>
+      <li>帕博自嘲当时还只是博士，却被回信称作「教授」——技术浪潮如何把一个年轻人推到新学科门口。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第4章</span><div class="chap-t">实验室里的恐龙</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>「恐龙 DNA」的诱惑与幻灭</b>：媒体与公众期待从琥珀昆虫、恐龙骨里提取 DNA，但 DNA 的保存上限远短于恐龙年代。</li>
+      <li><b>污染如影随形</b>：PCR 太灵敏，连一根毛发、一次气溶胶都能被扩增成「假阳性」，早期古 DNA 领域因此声誉受损。</li>
+      <li>这一章定下全书的基调：<b>技术突破与假象防范必须同步</b>，否则越灵敏越危险。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- STAGE 1 -->
+<section class="part" id="stage1">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--ochre)"><span class="p">CHAP</span><span class="n">5–10</span></div>
+    <div class="part-title"><h2>受挫与转向 · 锁定尼安德特人</h2><div class="en">Human Frustrations → Going Nuclear</div>
+      <p class="thesis">一次「馆员用舌头舔骨头判断是否涂漆」的经历，让帕博意识到<b>博物馆标本被反复污染</b>，一度<b>放弃所有古人类遗骸研究</b>。但 1997 年线粒体 DNA 成功、1999 年受邀在莱比锡创建新研究所，让他重新锁定目标：<b>从线粒体转向核基因组</b>，去回答「我们与尼安德特人到底有没有混血」。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第5章</span><div class="chap-t">人类的挫败</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>舌头舔骨头</b>：伦敦自然博物馆馆员用舌头试骨头是否吸收唾液，帕博大惊——百余年来标本被无数次这样「测试」。</li>
+      <li><b>冰人奥茨</b>：污染识别与短片段 PCR 的技术磨炼；从南美地懒、树懒到冰人，方法论一步步扎实。</li>
+      <li><b>一度放弃古人类 DNA</b>：因现代人污染无法与古人类区分，他判定「大部分古人类标本不可靠」，转身回到动物样本。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--amber)">第6章</span><div class="chap-t">联络克罗地亚</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>温迪加洞穴（Vindija）</b>：克罗地亚的石灰岩洞穴碱性环境利于 DNA 保存，成为后来基因组的骨架来源。</li>
+      <li><b>1997 年线粒体 DNA</b>：379 个碱基对，与智人差异远超人类之间——证实尼安德特人是<b>遗传上截然不同的支系</b>。</li>
+      <li>但线粒体只来自母系、信息量极小，<b>「有没有混血」仍无法回答</b>：若尼安德特人男性与智人女性交配，线粒体不会留下痕迹。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--umber)">第7章</span><div class="chap-t">新家</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>1999 年马普演化人类学研究所</b>：在莱比锡从零筹建，建立世界第一个<b>古 DNA 超净室</b>，把污染控制标准化。</li>
+      <li>从「单打独斗的实验者」转为<b>带领跨学科大团队的 PI</b>：群体遗传学、生物信息学与考古学开始合流。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第8章</span><div class="chap-t">多地区起源的争议</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>两派长期对峙</b>：「近期非洲起源／完全替代说」vs「多地区连续演化说」，靠形态学争论数十年难分胜负。</li>
+      <li><b>古 DNA 是第三方裁判</b>：直接读取灭绝古人类的基因，不再依赖骨骼外形推测——这是本书对「人类起源」方法论的最大贡献。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第9章</span><div class="chap-t">细胞核测试</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>尝试从核 DNA 里找尼安德特人特异片段；核基因组每个细胞只有两份拷贝，远比线粒体（数千份）难捕。</li>
+      <li>反复遭遇「测到的到底是不是尼安德特人」的判定难题，依赖<b>序列特征与独立重复</b>去伪存真。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--umber)">第10章</span><div class="chap-t">向细胞核出发</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>焦磷酸测序（454）</b>等下一代测序技术出现，一次能读海量短片段，不再受限于「先克隆再测序」。</li>
+      <li>技术拐点：从「一个基因一个基因磨」转向<b>全基因组鸟枪法</b>，为第 11 章「公开立军令状」铺路。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- STAGE 2 -->
+<section class="part" id="stage2">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--amber)"><span class="p">CHAP</span><span class="n">11–15</span></div>
+    <div class="part-title"><h2>启动基因组计划 · 把骨头变成 30 亿碱基</h2><div class="en">Starting the Genome Project → From Bones to Genome</div>
+      <p class="thesis">这是全书最「惊险」的一段：帕博在事业正值巅峰时<b>公开承诺测出尼安德特人全基因组</b>——成功是毕生最大成就，失败则「职业生涯告终」。需要三样东西：<b>测序仪、资金、保存良好的骨头</b>；而真正的敌人，是藏在细节里的污染。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--amber)">第11章</span><div class="chap-t">启动基因组计划</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>高风险决策</b>：公开立下目标，把团队和自己押上；「成功则登顶，失败则声誉尽毁」。</li>
+      <li>三要素齐备才敢开工：大量 454 测序仪、充足经费、温迪加洞穴的优质骨样；并与 Eddy Rubin 团队并行协作推进技术。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--umber)">第12章</span><div class="chap-t">硬骨头</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>取样即破坏</b>：尼安德特人骨化石极其珍贵，每钻取一点都是不可逆损耗，需与博物馆反复权衡。</li>
+      <li>挑选<b>内耳骨（岩部）</b>等致密部位——它包裹在头骨最深处，受外界 DNA 污染最少、DNA 保存最好。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第13章</span><div class="chap-t">魔鬼藏在细节中</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>无菌操作全套</b>：无菌袋封装、消毒钻头、钻一会停一会以控温防止 DNA 热损伤、超净室正压与紫外灭菌。</li>
+      <li><b>生物信息学过滤</b>：从海量片段中剔除细菌 DNA 与现代人 DNA，只保留能判定为古人类的序列。</li>
+      <li>这一章是「科学作为一门手艺」的极致描写：<b>成败不在宏大设想，而在每个细节都不放水</b>。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第14章</span><div class="chap-t">绘制基因组图谱</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>把无数「短序列片段（reads）」拼接到参考人基因组上，处理重复序列、缺失与覆盖度不均。</li>
+      <li>建立<b>统计框架判断「某段序列确属尼安德特人」</b>，而不是污染或比对错误。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--umber)">第15章</span><div class="chap-t">从骨头到基因组</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>2010 年草图问世</b>：约 20 亿碱基、约 <b>60% 覆盖度</b>，发表于《科学》——第一个灭绝古人类的全基因组草图。</li>
+      <li>对比现代人、黑猩猩与尼安德特人，终于<b>第一次有能力直接检验「基因流动」</b>。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- STAGE 3 -->
+<section class="part" id="stage3">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--red)"><span class="p">CHAP</span><span class="n">16–21</span></div>
+    <div class="part-title"><h2>基因流动的实证 · 「他们并没有完全消失」</h2><div class="en">Gene Flow? → Publishing the Genome</div>
+      <p class="thesis">全书的高潮与反转。团队一开始倾向于「没有混血」，但数据反复指向相反结论：<b>非洲以外的现代人共享一批尼安德特人特有的变异</b>，最合理的解释只能是<b>曾经发生过基因交流</b>。这一发现推翻了「完全替代说」，也回答了帕博少年时就想问的问题。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第16章</span><div class="chap-t">有基因流动吗？</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>检验逻辑：若智人「干净地」替代尼安德特人，二者不应共享衍生变异；反之则必有混血。</li>
+      <li>帕博自述内心抗拒：作为长期主张「替代」一方，他<b>并不情愿</b>接受混血结论，反复要求排除污染与群体结构等替代解释。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第17章</span><div class="chap-t">初瞥</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>初步信号出现：欧洲、亚洲现代人相对非洲人，与尼安德特人共享更多等位基因。</li>
+      <li>关键对照：<b>非洲原住民几乎不含</b>该成分，指向混血发生在「走出非洲之后」。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第18章</span><div class="chap-t">果然有基因流动！</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>多种统计检验与独立重复后，结论稳固：<b>约 1%–4%</b> 的尼安德特人基因组留在非非洲现代人里（书中初估约 2%）。</li>
+      <li>混血地点与时间：约 5 万–7 万年前智人出非洲后，在中东／欧亚与尼安德特人相遇、交配。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第19章</span><div class="chap-t">替代人群</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>重新描绘现代人起源：不是「一刀切的清零替代」，而是<b>主体来自非洲＋少量古人类融入</b>的「同化」模型。</li>
+      <li>这既非纯粹的「近期非洲单一起源」，也非「多地区连续演化」，而是二者之间的第三条路。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--umber)">第20章</span><div class="chap-t">人类的本质？</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>借「是什么让我们成为人类」收束：与尼安德特人相比，智人在<b>调控、神经发育、语言相关基因</b>上有若干差异，但远没有想象中那条截然的鸿沟。</li>
+      <li>帕博的克制立场：基因能定位「差异在哪」，却还不能单独解释「意识、语言与文化」的全部。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第21章</span><div class="chap-t">公布基因组</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>2010 年 5 月《科学》</b>发表，数十位科学家署名；与同时期其他古基因组成果互相印证。</li>
+      <li>从「被质疑不可能」到「教科书改写」，25 年赌注落地。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- STAGE 4 -->
+<section class="part" id="stage4">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--teal)"><span class="p">CHAP</span><span class="n">22–23</span></div>
+    <div class="part-title"><h2>丹尼索瓦人与余波 · 一截手指开出新支系</h2><div class="en">A Very Unusual Finger → A Neanderthal Relative</div>
+      <p class="thesis">基因组方法一旦成熟，就能反过来「发现」未知古人类。西伯利亚丹尼索瓦洞穴里一截<b>4 万年前的指骨</b>，测序后竟既不属于智人也不属于尼安德特人——<b>丹尼索瓦人</b>由此登场，并在今天的美拉尼西亚、东亚人群里留下基因印记，甚至贡献了<b>藏族的高海拔适应基因</b>。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第22章</span><div class="chap-t">非比寻常的手指</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>2008 年丹尼索瓦洞穴</b>：一块指甲盖大小的指骨碎片，DNA 保存异常完好。</li>
+      <li>线粒体 DNA 比对结果<b>谁都不像</b>：与智人、尼安德特人、黑猩猩都显著不同，意味着一个<b>全新古人类支系</b>。</li>
+      <li>命名为<b>丹尼索瓦人（Denisova）</b>；后经全基因组确认，与尼安德特人是「姐妹群」。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--umber)">第23章</span><div class="chap-t">尼安德特人的亲戚</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>丹尼索瓦人与现代人也有基因流动：<b>美拉尼西亚人约 4%–6%</b> 丹尼索瓦成分；东亚、南亚亦有少量。</li>
+      <li><b>适应性渗入</b>的经典例证：现代藏族的 <b>EPAS1</b> 高海拔适应基因源自丹尼索瓦人，影响红细胞与氧代谢。</li>
+      <li>后记展望：古基因组学才刚起步，更多未知人族可能还埋在各地的洞穴与冻土里，等待被同样的方法逐一唤醒。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- CHAIN -->
+<section class="sec" id="chain">
+  <div class="sec-h"><span class="k">⇢</span><h2>古 DNA 攻坚的逻辑链</h2></div>
+  <p class="sec-sub">这本书的方法论价值，不亚于它的结论。看懂这条链，就看懂了「为什么 4 万年前的基因直到 2010 年才读出来」。</p>
+  <div class="flow">
+    <div class="flow-row"><div class="flow-tag" style="background:var(--umber)">技术拐点</div><div class="flow-body"><b>PCR（1986）→ 下一代测序（焦磷酸/高通量）</b>：从「极微量也能扩增」到「一次读出海量短片段」，但灵敏度越高，污染风险越大。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--red)">头号敌人</div><div class="flow-body"><b>污染与降解</b>：古骨中 99% 以上是细菌／现代人 DNA，目标 DNA 已碎成短片段、带化学损伤；「测到」不等于「测对」。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">防线</div><div class="flow-body"><b>超净室＋无菌采样＋内耳骨＋盲法独立重复＋生物信息过滤</b>：用物理隔离、材质选择、盲测与统计，把假阳性一点点挤掉。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--amber)">关键判据</div><div class="flow-body"><b>先测线粒体（多拷贝、易得）→ 再攻核基因组（全貌、可检混血）</b>；以「非洲人几乎无、欧亚人共有」的地理分布锁定基因流动。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">结论翻转</div><div class="flow-body"><b>完全替代说 → 同化／混血模型</b>；再由同一套方法发现<b>丹尼索瓦人</b>，把「人类起源」从形态之争变成可直接检验的基因组科学。</div></div>
+  </div>
+</section>
+
+<!-- CONCEPTS -->
+<section class="sec" id="concepts">
+  <div class="sec-h"><span class="k">◎</span><h2>六个核心概念</h2></div>
+  <div class="concepts">
+    <div class="concept"><div class="ct">古基因组学（Paleogenomics）</div><p>帕博开创的新学科：从灭绝生物的残留 DNA 重建基因组，直接观测演化，而非依赖骨骼形态间接推断。2022 年诺贝尔奖正授予这一开创。</p></div>
+    <div class="concept"><div class="ct">线粒体 DNA vs 核 DNA</div><p>线粒体每个细胞数千份、只经母系，<b>易测但信息窄</b>；核基因组每细胞仅两份、双亲遗传，<b>难测却能回答混血</b>——1997→2010 的关键跨越。</p></div>
+    <div class="concept"><div class="ct">污染控制与盲法重复</div><p>古 DNA 研究的生命线。超净室、内耳骨取样、<b>不告知预期结果的独立重复</b>，共同构成「可证伪、可复现」的硬标准。</p></div>
+    <div class="concept"><div class="ct">基因流动（Gene Flow）</div><p>不同人群／物种间通过交配发生的基因交换。本书以尼安德特人特异变异在非非洲现代人中的分布，实证了智人与古人类的混血。</p></div>
+    <div class="concept"><div class="ct">同化模型 vs 完全替代说</div><p>「走出非洲主体＋少量古人类融入」取代了「智人出非洲后把尼安德特人清零」；既非纯替代，也非多地区连续演化。</p></div>
+    <div class="concept"><div class="ct">适应性渗入（Adaptive Introgression）</div><p>融入的古人类基因若带来生存优势便被自然选择保留，如<b>藏族 EPAS1 来自丹尼索瓦人</b>、部分免疫相关基因来自尼安德特人。</p></div>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section class="sec" id="charts">
+  <div class="sec-h"><span class="k">◈</span><h2>数据可视化</h2></div>
+  <p class="sec-sub">四张图把「技术演进—混血证据—人群分布—起源模型」摊开；离线时自动降级为纯 CSS 条形图，不会白屏。</p>
+  <div class="chart-grid">
+    <div class="chart-box">
+      <h3>① 现代人群中的古人类基因占比</h3>
+      <div class="cs">群体均值示意 · 尼安德特人 vs 丹尼索瓦人</div>
+      <div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">美拉尼西亚人·丹尼索瓦</span><div class="fb-t"><div class="fb-b" style="width:60%;background:#2D6A6A"></div></div><span class="fb-v">~5%</span></div><div class="fb-row"><span class="fb-l">欧亚人·尼安德特</span><div class="fb-t"><div class="fb-b" style="width:36%;background:#6E4A33"></div></div><span class="fb-v">1–4%</span></div><div class="fb-row"><span class="fb-l">东亚人·尼安德特</span><div class="fb-t"><div class="fb-b" style="width:32%;background:#A97B3F"></div></div><span class="fb-v">~2–3%</span></div><div class="fb-row"><span class="fb-l">非洲原住民·尼安德特</span><div class="fb-t"><div class="fb-b" style="width:2%;background:#B34032"></div></div><span class="fb-v">≈0%</span></div></div></div>
+    </div>
+    <div class="chart-box">
+      <h3>② 古 DNA 可测序能力的技术跃迁</h3>
+      <div class="cs">关键节点定性示意（非精确里程）</div>
+      <div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">1985 木乃伊</span><div class="fb-t"><div class="fb-b" style="width:15%;background:#8C5A3C"></div></div><span class="fb-v">极微量</span></div><div class="fb-row"><span class="fb-l">1986 PCR</span><div class="fb-t"><div class="fb-b" style="width:30%;background:#A97B3F"></div></div><span class="fb-v">可扩增</span></div><div class="fb-row"><span class="fb-l">1997 线粒体</span><div class="fb-t"><div class="fb-b" style="width:48%;background:#6E4A33"></div></div><span class="fb-v">379 bp</span></div><div class="fb-row"><span class="fb-l">2010 全基因组</span><div class="fb-t"><div class="fb-b" style="width:92%;background:#2D6A6A"></div></div><span class="fb-v">~20 亿 bp</span></div></div></div>
+    </div>
+    <div class="chart-box wide">
+      <h3>③ 三大人类起源模型的证据此消彼长</h3>
+      <div class="cs">古 DNA 出现前靠形态学争论，2010 年后「同化／混血」成为新共识（定性示意）</div>
+      <div class="chart" id="c3"><div class="fallback"><div class="fb-row"><span class="fb-l">完全替代说（1990s 主流）</span><div class="fb-t"><div class="fb-b" style="width:78%;background:#8C5A3C"></div></div><span class="fb-v">→ 被修正</span></div><div class="fb-row"><span class="fb-l">多地区连续演化说</span><div class="fb-t"><div class="fb-b" style="width:52%;background:#4B5B6B"></div></div><span class="fb-v">→ 部分吸收</span></div><div class="fb-row"><span class="fb-l">同化／基因流动模型（2010—）</span><div class="fb-t"><div class="fb-b" style="width:92%;background:#2D6A6A"></div></div><span class="fb-v">新共识</span></div></div></div>
+    </div>
+    <div class="chart-box wide">
+      <h3>④ 25 年发现之旅 · 各阶段章节与实证密度</h3>
+      <div class="cs">按四段分组的章节数（柱）与「关键实证突破」累积（折线，定性示意）</div>
+      <div class="chart" id="c4"><div class="fallback"><div class="fb-row"><span class="fb-l">缘起 1–4 章</span><div class="fb-t"><div class="fb-b" style="width:44%;background:#8C5A3C"></div></div><span class="fb-v">4 章</span></div><div class="fb-row"><span class="fb-l">受挫转向 5–10 章</span><div class="fb-t"><div class="fb-b" style="width:67%;background:#A97B3F"></div></div><span class="fb-v">6 章</span></div><div class="fb-row"><span class="fb-l">基因组计划 11–15 章</span><div class="fb-t"><div class="fb-b" style="width:56%;background:#6E4A33"></div></div><span class="fb-v">5 章</span></div><div class="fb-row"><span class="fb-l">基因流动 16–21 章</span><div class="fb-t"><div class="fb-b" style="width:67%;background:#B34032"></div></div><span class="fb-v">6 章</span></div><div class="fb-row"><span class="fb-l">丹尼索瓦 22–23 章</span><div class="fb-t"><div class="fb-b" style="width:22%;background:#2D6A6A"></div></div><span class="fb-v">2 章</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec" id="timeline">
+  <div class="sec-h"><span class="k">◷</span><h2>25 年发现时间线</h2></div>
+  <div class="tl">
+    <div class="tl-i"><div class="yr">1856</div><h4>尼安德特人化石首现</h4><p>德国尼安德河谷采石场发现头盖骨；此后关于「他们与现代人关系」争论一个半世纪。</p></div>
+    <div class="tl-i"><div class="yr">1984–1986</div><h4>从木乃伊起步，遇艾伦·威尔逊</h4><p>尝试古埃及木乃伊 DNA；1986 冷泉港接触 PCR，获邀赴伯克利，确立以分子手段研究人类历史的方向。</p></div>
+    <div class="tl-i"><div class="yr">1997</div><h4>首个尼安德特人线粒体 DNA</h4><p>与同事发表 379 bp 线粒体序列（《Cell》），证实其为独立支系；盲法独立重复成为方法标杆。</p></div>
+    <div class="tl-i"><div class="yr">1999</div><h4>筹建马普演化人类学研究所</h4><p>在莱比锡建立首个古 DNA 超净室，团队化、标准化攻坚核基因组。</p></div>
+    <div class="tl-i"><div class="yr">2008</div><h4>丹尼索瓦洞穴指骨出土</h4><p>西伯利亚一块 4 万年前指骨，DNA 保存完好，后证实属于未知古人类。</p></div>
+    <div class="tl-i"><div class="yr">2010</div><h4>双响炮：尼安德特人基因组＋丹尼索瓦人</h4><p>5 月《科学》发表首个尼安德特人基因组草图，证实 1%–4% 基因流入非非洲现代人；同年确认丹尼索瓦人新支系。</p></div>
+    <div class="tl-i"><div class="yr">2014</div><h4>《尼安德特人》英文原版出版</h4><p>以回忆录笔法写下 25 年科研历程，初衷之一「让两个孩子长大后看懂父亲的工作」。</p></div>
+    <div class="tl-i"><div class="yr">2018 / 2019</div><h4>中文版问世</h4><p>浙江教育出版社·后浪《尼安德特人》（夏志 译，2018；付巧妹作序）；八旗文化《寻找失落的基因组》（邓子衿 译，2019）。</p></div>
+    <div class="tl-i"><div class="yr">2022</div><h4>诺贝尔生理学或医学奖</h4><p>「因关于已灭绝人族基因组与人类进化的发现」独享奖金，古基因组学正式加冕。</p></div>
+  </div>
+</section>
+
+<!-- CORRECTION -->
+<section class="sec" id="correction">
+  <div class="sec-h"><span class="k">!</span><h2>订正《第三种黑猩猩》的一处过时论断</h2></div>
+  <p class="sec-sub">这是把本书纳入本合集最实在的理由：它<b>用一手基因组证据，直接改写了本合集第一本书里的一句旧话</b>。老板此前也一直在追问「书内／书外、后续修正」的边界，这一节专门对账。</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>议题</th><th>《第三种黑猩猩》1991</th><th>帕博古基因组 2010 → 今</th><th>性质</th></tr>
+    <tr><td><b>尼安德特人与现代人关系</b></td><td>成书于古 DNA 诞生之前，书中采当时主流「尼安德特人是独立旁支、被智人替代、未留下后代」的看法（戴蒙德后记亦提及尼安德特人未与人类混血）</td><td><b>实证推翻</b>：欧亚现代人含约 1%–4% 尼安德特人 DNA，丹尼索瓦人亦贡献基因；「纯替代」不成立</td><td><span class="tag r">旧说被推翻</span></td></tr>
+    <tr><td><b>人猿基因差异</b></td><td>约 1.6%（DNA 杂交估计），主张人不应独立成科</td><td>全基因组测序后单碱基替换约 1%，含结构变异更高；人科／猿科分野调整</td><td><span class="tag g">方向被坐实</span></td></tr>
+    <tr><td><b>「是什么造就人类」的方法</b></td><td>提出谜题，但明言「大跃进的东风如何刮起，已无从考证」，无具体基因证据</td><td>古 DNA ＋ 全基因组提供可检验的一手证据，能定位基因流动与部分适应性位点</td><td><span class="tag t">手段升级</span></td></tr>
+  </table></div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card"><h3>为什么这条订正重要</h3><p>它不是「某本书过时了」的小修补，而是<b>范式级替换</b>：1991 年只能靠化石形态与分子钟推测「替代还是连续」，2010 年后可以直接读灭绝物种的基因组来裁决。本合集的《第三种黑猩猩》深读板块已注明「尼安德特人未混血」属被后世推翻的论断，本书正是那份推翻的原始出处。</p></div>
+    <div class="card"><h3>出处边界仍要划清</h3><p>本书是<b>一手科研回忆录</b>（作者即发现者），证据链强度高；但「1%–4%」「6%」等具体比例是<b>2010 年后的持续更新值</b>，书中初版写的是约 2%。本页把「书内原话」与「后续研究更新」分别标注，不与 1991 年旧说混账。</p></div>
+  </div>
+</section>
+
+<!-- CRITIQUE -->
+<section class="sec" id="critique">
+  <div class="sec-h"><span class="k">↻</span><h2>口径与争议</h2></div>
+  <div class="concepts">
+    <div class="concept"><div class="ct">数字口径：2% 与 1%–4%</div><p>2010 年论文初估「约 2%」；后续更大样本（含不同人群）给出约 <b>1%–4%</b>。非洲人群因无出非洲后混血，几乎不含该成分（但有极少量复杂回流的讨论）。</p></div>
+    <div class="concept"><div class="ct">「尼安德特人灭绝」的再定义</div><p>既然部分基因留在现代人里，「完全灭绝」就不准确；但作为一个<b>独立种群／物种</b>，尼安德特人约 3–4 万年前确已消失，二者不矛盾。</p></div>
+    <div class="concept"><div class="ct">混血原因与适应性意义仍有争议</div><p>哪些尼安德特／丹尼索瓦基因被保留、哪些因有害被清除、免疫与代谢位点受何种选择，仍是活跃研究；不宜把所有差异都归因于古人类基因。</p></div>
+    <div class="concept"><div class="ct">「人类的本质」未获终极答案</div><p>帕博本人克制：基因组能列出差异清单，却尚未解释语言、意识与文化的全部起源。把「FOXP2 之类基因＝语言」这类简化说法安到他头上，是不准确的。</p></div>
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin-top:16px">补充：中文两个译本并存——后浪·浙江教育出版社《尼安德特人》（夏志 译，2018，付巧妹作序）与八旗文化《寻找失落的基因组》（邓子衿 译，2019），同译一本 <i>Neanderthal Man: In Search of Lost Genomes</i>，本页章节名以前者为准、并对照英文原版。</p>
+</section>
+
+<!-- RELATED -->
+<section class="sec" id="related">
+  <div class="sec-h"><span class="k">▤</span><h2>与合集的关系</h2></div>
+  <p class="sec-sub">六本书里，这本位置很特殊：它不是「又一部大历史」，而是给整个系列的<b>「物种身世」那一层补上了最硬的一手证据</b>。</p>
+  <p class="sec-sub">2026 年增补五部：<b>《时间地图》</b>（大历史尺度）·<b>《西方将主宰多久》</b>（社会发展指数）·<b>《人类成功统治地球的秘密》</b>（文化演化）·<b>《人性中的善良天使》</b>（暴力长趋势）·<b>《人类新史》</b>（社会自由）。五部与本书构成「深时 — 制度 — 文化 — 暴力 — 自由」的互补，卡片列于下方。</p>
+      <div class="booklinks">
+    <a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:var(--ochre)">猩</div><div><h4>《第三种黑猩猩》</h4><p>戴蒙德 1991 · 提出「1.6% 差异」与人类身世之谜；本书订正其「尼安德特人未混血」旧说，并为一半谜题补上分子实证。</p></div><span class="go">前往 →</span></a>
+    <a class="blink" href="index.html"><div class="blink-ic" style="background:var(--umber)">览</div><div><h4>十三书总览页</h4><p>回到总览，一页对照十一位作者、十三部著作的科学谱系与阅读顺序。</p></div><span class="go">前往 →</span></a>
+  
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>帕博把尼安德特人的时间刻度精确到万年级；克里斯蒂安把它安放进 130 亿年的宇宙日历——4 万年前的消失，是智人同处一片大陆时的亲历事件。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯用 1.5 万年的指数曲线讲东西方；帕博的古 DNA 说明「谁属于哪个人群」本身就是持续混合的结果，不存在血统纯正的「西方人」。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>帕博在基因层面寻找语言（FOXP2）与脑发育的线索；亨里奇在文化层面寻找高保真传承——<b>基因演化与文化演化</b>是解释人类独特性的两条并行证据线。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>帕博考察尼人与智人共处数千年；平克考察同样的智人如何在大尺度上降低对同类的暴力——一个问我们与谁共祖，一个问我们为何不再互杀。</p></div><span class="go">→</span></a>
+        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>古 DNA 证明所有现代人都是迁徙与融合的产物，单一纯净的「人类史主线」并不存在；人类新史在文化上给出同样结论：社会形态从来多元。</p></div><span class="go">→</span></a>
+      </div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec" id="quiz">
+  <div class="sec-h"><span class="k">?</span><h2>核心观点自测</h2></div>
+  <div class="q-item" data-a="B"><div class="q-q">1. 帕博 1997 年首次测出的是尼安德特人的什么？</div><div class="q-opts"><span class="q-opt" data-o="A">完整核基因组</span><span class="q-opt" data-o="B">线粒体 DNA（379 bp）</span><span class="q-opt" data-o="C">蛋白质序列</span><span class="q-opt" data-o="D">Y 染色体</span></div><div class="q-exp"><b>B</b>。1997 年发表的是 379 个碱基的线粒体 DNA；核基因组草图要到 2010 年才完成，因为线粒体拷贝数多、更易获取。</div></div>
+  <div class="q-item" data-a="C"><div class="q-q">2. 古 DNA 研究中最难克服、也最致命的障碍是什么？</div><div class="q-opts"><span class="q-opt" data-o="A">经费不足</span><span class="q-opt" data-o="B">化石太硬</span><span class="q-opt" data-o="C">现代人与细菌 DNA 的污染</span><span class="q-opt" data-o="D">样本跨国运输</span></div><div class="q-exp"><b>C</b>。古骨中目标 DNA 极少且降解，99% 以上是细菌与发掘、保存、实验操作过程中带入的现代人 DNA；超净室、内耳骨取样与盲法独立重复都是为对付污染。</div></div>
+  <div class="q-item" data-a="A"><div class="q-q">3. 2010 年基因组最关键、也最出乎帕博本人意料的结论是？</div><div class="q-opts"><span class="q-opt" data-o="A">非洲外现代人与尼安德特人有过基因交流</span><span class="q-opt" data-o="B">尼安德特人与黑猩猩完全无关</span><span class="q-opt" data-o="C">尼安德特人从未与智人共存</span><span class="q-opt" data-o="D">现代人全部基因来自非洲、毫无混合</span></div><div class="q-exp"><b>A</b>。帕博原本倾向「完全替代」，却在数据逼迫下接受了混血结论：非洲外现代人约 1%–4% 基因来自尼安德特人，直接推翻纯替代说。</div></div>
+  <div class="q-item" data-a="D"><div class="q-q">4. 丹尼索瓦人是如何被发现的？</div><div class="q-opts"><span class="q-opt" data-o="A">靠头骨形态比对</span><span class="q-opt" data-o="B">靠石器风格</span><span class="q-opt" data-o="C">靠碳十四测年</span><span class="q-opt" data-o="D">对一截指骨做 DNA 测序，发现与智人、尼安德特人都不同</span></div><div class="q-exp"><b>D</b>。2008 年丹尼索瓦洞穴的 4 万年前指骨，测序后既非智人也非尼安德特人，由此确认未知古人类支系；藏族 EPAS1 高海拔适应基因即源自它。</div></div>
+  <div class="q-item" data-a="B"><div class="q-q">5. 本书对本合集哪一处旧论断构成了直接订正？</div><div class="q-opts"><span class="q-opt" data-o="A">《枪炮》的大陆轴线理论</span><span class="q-opt" data-o="B">《第三种黑猩猩》「尼安德特人未与人类混血」的旧说</span><span class="q-opt" data-o="C">《人类简史》的虚构故事论</span><span class="q-opt" data-o="D">《未来简史》的数据主义</span></div><div class="q-exp"><b>B</b>。戴蒙德 1991 年成书时无古 DNA 证据，采当时「尼安德特人被替代、未留后代」的主流看法；帕博 2010 年的基因组实证直接推翻了这一点。</div></div>
+  <div class="qScore" id="qScore"></div>
+</section>
+
+<footer class="foot">
+  <div class="ff">
+    <div><b>《尼安德特人：寻找失落的基因组》</b>结构化精读导览，依据浙江教育出版社·后浪《尼安德特人》（夏志 译，2018，23 章）整理，并对照英文原版 <i>Neanderthal Man: In Search of Lost Genomes</i>（2014）。关键数据参考帕博团队 1997／2010 年论文与 2022 年诺贝尔奖官方资料，不替代原著阅读。<br>图片来源：封面经豆瓣读书（subject 30312155，后浪·浙教社版）获取，作者肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）。版权归原权利人所有，仅用于学习导览。</div>
+    <div><a href="index.html">十三书总览 ↗</a><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="selfish-gene.html">自私的基因 ↗</a> · <a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a></div>
+  </div>
+<div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+
+</main>
+</div>
+<script>
+(function(){
+  // Chapter accordion
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+
+  // Sidebar active highlight on scroll
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+
+  // Quiz
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===5?'全对，古基因组这条线你已经拿下了。':'再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+
+  // ECharts (only if CDN loaded)
+  if(typeof echarts === 'undefined') return;
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', umber='#6E4A33', amber='#A97B3F', ochre='#8C5A3C', teal='#2D6A6A', slate='#4B5B6B', red='#B34032', gold='#A6843C';
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    el.querySelector('.fallback') && el.querySelector('.fallback').remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+  render('c1',{
+    grid:{left:170,right:60,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',max:7,axisLabel:{color:sub,fontSize:11,formatter:'{value}%'},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['非洲原住民·尼安德特','东亚人·尼安德特','欧亚人·尼安德特','美拉尼西亚人·丹尼索瓦'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:11.5}},
+    series:[{type:'bar',barWidth:20,data:[
+      {value:0.05,itemStyle:{color:red}},
+      {value:2.5,itemStyle:{color:amber}},
+      {value:3,itemStyle:{color:umber}},
+      {value:5,itemStyle:{color:teal}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(p){return ['≈0%','~2–3%','1–4%','~4–6%'][p.dataIndex];}}}]
+  });
+  render('c2',{
+    grid:{left:160,right:70,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',max:100,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['1985 木乃伊 DNA','1986 PCR 问世','1997 线粒体 379bp','2010 全基因组 ~20亿bp'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:11.5}},
+    series:[{type:'bar',barWidth:20,data:[
+      {value:8,itemStyle:{color:ochre}},
+      {value:24,itemStyle:{color:amber}},
+      {value:45,itemStyle:{color:umber}},
+      {value:95,itemStyle:{color:teal}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(p){return ['极微量','可扩增','379 bp','~20 亿 bp'][p.dataIndex];}}}]
+  });
+  render('c3',{
+    grid:{left:190,right:70,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',max:100,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['完全替代说(1990s)','多地区连续演化说','同化／基因流动(2010—)'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:11.5}},
+    series:[{type:'bar',barWidth:24,data:[
+      {value:30,itemStyle:{color:ochre}},
+      {value:48,itemStyle:{color:slate}},
+      {value:92,itemStyle:{color:teal}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(p){return ['被修正','部分吸收','新共识'][p.dataIndex];}}}]
+  });
+  render('c4',{
+    grid:{left:56,right:40,top:36,bottom:52},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'category',data:['缘起 1–4','受挫 5–10','基因组 11–15','基因流动 16–21','丹尼索瓦 22–23'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:10.5,interval:0}},
+    yAxis:[
+      {type:'value',name:'章节数',min:0,max:8,nameTextStyle:{color:sub,fontSize:11},axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+      {type:'value',name:'实证突破累积(示意)',min:0,max:100,nameTextStyle:{color:red,fontSize:11},axisLabel:{color:red,fontSize:11},splitLine:{show:false}}
+    ],
+    series:[
+      {name:'章节数',type:'bar',barWidth:34,data:[
+        {value:4,itemStyle:{color:ochre}},
+        {value:6,itemStyle:{color:amber}},
+        {value:5,itemStyle:{color:umber}},
+        {value:6,itemStyle:{color:red}},
+        {value:2,itemStyle:{color:teal}}
+      ],label:{show:true,position:'top',color:ink,fontSize:12,fontWeight:'bold'}},
+      {name:'实证突破累积(示意)',type:'line',smooth:true,symbolSize:8,data:[18,38,62,88,100],itemStyle:{color:red},lineStyle:{color:red,width:2.5},yAxisIndex:1}
+    ],
+    legend:{data:['章节数','实证突破累积(示意)'],top:0,textStyle:{color:sub,fontSize:11}}
+  });
+})();
+</script>
+</body>
+</html>

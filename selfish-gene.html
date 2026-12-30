@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 自私的基因：The Selfish Gene | 全书精读</title>
+<meta name="description" content="理查德·道金斯《自私的基因》全书结构化精读：15章逐章要点、复制因子与生存机器、亲缘选择与汉密尔顿法则、ESS、两性战争、互惠利他、觅母、延伸的表型、基因决定论之争、与其余十二书的关系、数据可视化与自测。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --violet:#7B5AA6; --violet-soft:#EFEAF7;
+  --azure:#2C5A72; --azure-soft:#E8F0F4;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Layout */
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+/* Sidebar */
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--plum);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--plum-soft);color:var(--plum)}
+.nav a.on{background:var(--plum);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--plum);color:var(--plum);background:var(--plum-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+/* Hero */
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F4ECF4 0%,#FAF8F4 55%,#EFEAF7 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--plum);background:rgba(106,61,110,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--plum);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--plum);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:16.5px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+/* Sec */
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--plum)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:780px}
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--plum)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--plum);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+/* Stat strip */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--plum);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+/* Part sections */
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--plum)}
+.chap-b li b{color:var(--ink)}
+
+/* Flow */
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 130px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:13px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 138px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:13px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--plum)}
+.card li b{color:var(--ink)}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:12px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+.tag.s{background:var(--slate-soft);color:var(--slate)}
+.tag.u{background:var(--plum-soft);color:var(--plum)}
+.tag.v{background:var(--violet-soft);color:var(--violet)}
+
+/* Charts */
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 12px}
+.chart-box.wide{grid-column:1/-1}
+.chart-box h3{font-size:14.5px;margin-bottom:3px}
+.chart-box .cs{font-size:11.5px;color:var(--muted);margin-bottom:10px}
+.chart{width:100%;height:270px;position:relative}
+.fallback{padding:16px 12px;font-size:12px;color:var(--sub)}
+.fb-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.fb-row .fb-l{flex:0 0 150px;font-size:11.5px;color:var(--ink);text-align:right}
+.fb-row .fb-t{flex:1;background:var(--bg);border-radius:4px;height:14px;overflow:hidden}
+.fb-row .fb-b{height:100%;border-radius:4px}
+.fb-row .fb-v{font-size:11.5px;font-weight:700;color:var(--ink);flex:0 0 62px}
+
+/* Timeline */
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--plum);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--plum)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--plum)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:12.8px;color:var(--sub);line-height:1.65}
+
+/* Concept cards */
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--plum);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+/* Schematic */
+.schematic{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:20px 18px 14px;margin-top:18px}
+.schematic h4{font-size:14px;margin-bottom:2px}
+.schematic .cs{font-size:11px;color:var(--muted);margin-bottom:12px}
+.schematic svg{width:100%;height:auto;display:block}
+.schematic .note{font-size:10.8px;color:var(--muted);margin-top:10px;line-height:1.55}
+
+/* Cross-link banner */
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--plum)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink .go{margin-left:auto;font-size:12px;color:var(--plum);font-weight:700;white-space:nowrap}
+
+/* Quiz */
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:14px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:12.8px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--plum);background:var(--plum-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--plum-soft);color:var(--plum);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+/* Foot */
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:12px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--plum);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .chapters{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.part,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:100px}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+
+  <!-- SIDEBAR -->
+  <aside class="side">
+    <a href="index.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">人类大历史 · 十三书精读</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本册目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#part1" data-t="part1"><span class="num">Ⅰ</span>复制因子与基因机器</a>
+      <a href="#part2" data-t="part2"><span class="num">Ⅱ</span>冲突：自私的机器</a>
+      <a href="#part3" data-t="part3"><span class="num">Ⅲ</span>合作、觅母与延伸</a>
+      <a href="#part4" data-t="part4"><span class="num">Ⅳ</span>回应争议与制约</a>
+      <a href="#chain" data-t="chain"><span class="num">链</span>基因视角的推理链</a>
+      <a href="#concepts" data-t="concepts"><span class="num">念</span>核心概念词典</a>
+      <a href="#charts" data-t="charts"><span class="num">图</span>数据可视化</a>
+      <a href="#timeline" data-t="timeline"><span class="num">史</span>学说与版本沿革</a>
+      <a href="#debate" data-t="debate"><span class="num">辩</span>争议与澄清</a>
+      <a href="#related" data-t="related"><span class="num">联</span>与其余十二书的关系</a>
+      <a href="#quiz" data-t="quiz"><span class="num">测</span>自测</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">书内</span> 道金斯 1976 原著及 40 周年增订版明确论述；<span class="tag s">书外</span> 版本沿革、学界背景与编者跨书连接，均单独标出，不冒充作者原话。
+      <div class="side-links">
+        <a href="third-chimpanzee.html">第三种黑猩猩 <span class="ar">↗</span></a>
+        <a href="guns-germs-steel.html">枪炮、病菌与钢铁 <span class="ar">↗</span></a>
+        <a href="sapiens.html">人类简史 <span class="ar">↗</span></a>
+        <a href="future.html">未来简史 <span class="ar">↗</span></a>
+        <a href="today.html">今日简史 <span class="ar">↗</span></a>
+        <a href="neanderthal.html">尼安德特人 <span class="ar">↗</span></a>
+        <a href="who-we-are.html">我们是谁，我们从哪里来 <span class="ar">↗</span></a>
+        <a href="index.html">十三书总览 <span class="ar">↗</span></a>
+            <a href="maps-of-time.html">《时间地图》 <span class="ar">↗</span></a>
+      <a href="why-west-rules.html">《西方将主宰多久》 <span class="ar">↗</span></a>
+      <a href="secret-of-our-success.html">《人类成功统治地球的秘密》 <span class="ar">↗</span></a>
+      <a href="better-angels.html">《人性中的善良天使》 <span class="ar">↗</span></a>
+      <a href="dawn-of-everything.html">《人类新史》 <span class="ar">↗</span></a>
+    </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>基因视角的演化论 · 1976 年改变世界观的经典</div>
+        <h1>自私的基因<span class="thin">THE SELFISH GENE · 理查德·道金斯</span></h1>
+        <div class="hero-meta">
+          <span>作者 <b>理查德·道金斯（Richard Dawkins）</b></span>
+          <span>首版 <b>1976 年</b></span>
+          <span>本册依据 <b>40 周年增订版 · 15 章</b></span>
+          <span>主色 <b>深梅紫</b></span>
+        </div>
+        <div class="hero-quote">
+          「它们是复制因子，我们只是它们的生存机器……在这个世界上，只有我们，我们人类，能够反抗自私的复制因子的暴政。」
+          <em>—— 道金斯《自私的基因》第 2 章、第 11 章核心命题（本册概述）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="cover-selfish.jpg" alt="《自私的基因》40周年增订版封面">
+        <div class="cap">中信出版集团 · 40 周年增订版<br>卢允中、张岱云、陈复加、罗小舟、叶盛 译</div>
+      </div>
+    </header>
+
+    <!-- TLDR -->
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住全书：<b>自然选择的真正「单位」不是物种、不是群体，甚至不是个体，而是基因</b>。理解这一点，亲代照料、利他、两性争斗、合作乃至文化，都要重新算一遍账。</p>
+      <div class="tldr">
+        <h3>「自私」不是道德评判，而是复制逻辑</h3>
+        <p>道金斯所说的「自私」，<strong>不是说基因有意识、有恶意</strong>，而是一个精确的技术比喻：基因唯一「关心」的，是尽可能多地把自己拷贝进下一代基因库。凡能提升自身复制成功率的策略，就会被自然选择保留下来。个体只是基因用来复制自己的<strong>「生存机器」（survival machine）</strong>，生命短暂，基因（作为信息）却可以跨越世代而不朽。</p>
+        <p>由此，全书用同一把尺子解释看似矛盾的现象：<strong>为什么父母会为子女牺牲</strong>（亲缘选择，子女携带自己的拷贝）、<strong>为什么雌雄互相算计</strong>（亲代投资不对称）、<strong>为什么会有互不侵犯与互惠合作</strong>（进化稳定策略、互惠利他）、<strong>为什么观念也会像基因一样传播</strong>（觅母）。最后，道金斯把「反抗」留给人类：我们看懂了这套逻辑，就有能力不照着它活。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">KEY 01 · 单位</div><h4>复制因子 vs 载体</h4><p>基因是<strong>复制因子</strong>（replicator），个体与群体是<strong>载体 / 生存机器</strong>（vehicle）。自然选择最终以复制因子的存续来计分。</p></div>
+          <div class="tldr-card"><div class="n">KEY 02 · 利他</div><h4>利他可从自私推出</h4><p>汉密尔顿法则 <strong>rB &gt; C</strong>：当受助者的亲缘系数 r × 收益 B 大于自身代价 C，利他基因就能扩散。看似无私，账仍记在基因上。</p></div>
+          <div class="tldr-card"><div class="n">KEY 03 · 反抗</div><h4>人类可以反叛</h4><p>人是唯一能看透基因自私性、并有意识地<strong>背离它</strong>的物种——避孕、节制、利他理想，都是对复制指令的主动拒绝。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v">1976</div><div class="l">首版年份</div></div>
+        <div class="stat"><div class="v">15<small>章</small></div><div class="l">40 周年增订版</div></div>
+        <div class="stat"><div class="v">rB&gt;C</div><div class="l">汉密尔顿法则</div></div>
+        <div class="stat"><div class="v">3</div><div class="l">复制因子三属性</div></div>
+        <div class="stat"><div class="v">meme</div><div class="l">本书首创词</div></div>
+      </div>
+    </section>
+
+    <!-- PART 1 -->
+    <section class="part" id="part1">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--plum)"><span class="p">PART</span><span class="n">Ⅰ</span></div>
+        <div class="part-title">
+          <h2>复制因子与基因机器</h2>
+          <div class="en">第 1–4 章 · 为什么要从基因看世界</div>
+          <p class="thesis">先立起全书的坐标系：<b>谁是演化舞台上真正持久的主角</b>。从「为什么会有人」的追问，到复制因子的定义、DNA 的不朽，再到基因如何像程序一样遥控身体。</p>
+        </div>
+      </div>
+      <div class="chapters">
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 1 章</span><div class="chap-t">为什么会有人呢？</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>用达尔文回答「生命有意义吗、人是什么」：<b>无须求助超自然</b>，自然选择即可解释生命的存在与看似的目的性。</li>
+          <li>提出全书要解答的核心：利他与自私、亲缘与社会性，都能在基因层面找到统一逻辑。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 2 章</span><div class="chap-t">复制因子</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>演化最初的门槛是<b>「复制」</b>：能自我复制、且复制得足够准确的实体才可能被选择。</li>
+          <li>成功复制因子的三大属性：<b>长寿（longevity）、多产（fecundity）、忠实（fidelity）</b>；基因正是当今最成功的复制因子。</li>
+          <li>区分<b>复制因子与载体</b>：基因制造身体，身体只是基因延续自身的「生存机器」。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 3 章</span><div class="chap-t">不朽的双螺旋</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>DNA 双螺旋如何携带遗传信息、通过碱基配对精确复制；基因是<b>一段有功能的信息片段</b>。</li>
+          <li>「不朽」的含义：个体会死，但基因作为信息可以<b>被拷贝跨越漫长世代</b>；复制的差错（突变）则提供演化原材料。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 4 章</span><div class="chap-t">基因机器</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>基因通过控制蛋白质与发育，「远程操纵」躯体；北极熊的厚毛、鸟的筑巢本能，都是基因<b>基于过往世代的统计预设</b>，而非思考。</li>
+          <li>引入「基因的程序」与<b>中枢神经系统作为决策器</b>：动物行为可视为基因为最大化复制成功率编写的策略。</li>
+          <li>点明<b>后天获得性状不可遗传</b>：一生所学不会写回基因，新一代从零开始。</li>
+        </ul></div></div>
+      </div>
+      <div class="schematic">
+        <h4>基因视角的基本框架（概念示意）</h4>
+        <div class="cs">复制因子 / 载体 / 表型 的关系 · 据第 2–4 章梳理</div>
+        <svg viewBox="0 0 760 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="复制因子与生存机器关系示意图">
+          <rect x="0" y="0" width="760" height="210" fill="#FCFAF7"/>
+          <rect x="24" y="66" width="158" height="78" rx="12" fill="#6A3D6E"/>
+          <text x="103" y="98" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">复制因子</text>
+          <text x="103" y="122" text-anchor="middle" fill="#F0E4F0" font-size="11.5" font-family="sans-serif">基因 · 信息 · 不朽</text>
+          <path d="M182 105 L232 105" stroke="#6A3D6E" stroke-width="2" marker-end="url(#arr)"/>
+          <text x="207" y="94" text-anchor="middle" fill="#6A3D6E" font-size="10" font-family="sans-serif">编写</text>
+          <rect x="234" y="66" width="158" height="78" rx="12" fill="#7B5AA6"/>
+          <text x="313" y="98" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">生存机器</text>
+          <text x="313" y="122" text-anchor="middle" fill="#EFEAF7" font-size="11.5" font-family="sans-serif">个体 · 载体 · 会死</text>
+          <path d="M392 105 L442 105" stroke="#7B5AA6" stroke-width="2" marker-end="url(#arr)"/>
+          <text x="417" y="94" text-anchor="middle" fill="#7B5AA6" font-size="10" font-family="sans-serif">表现</text>
+          <rect x="444" y="66" width="158" height="78" rx="12" fill="#2D6A6A"/>
+          <text x="523" y="98" text-anchor="middle" fill="#fff" font-size="15" font-weight="700" font-family="sans-serif">行为 / 表型</text>
+          <text x="523" y="122" text-anchor="middle" fill="#E4EFEF" font-size="11.5" font-family="sans-serif">觅食 · 求偶 · 利他</text>
+          <path d="M602 105 L652 105" stroke="#2D6A6A" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="654" y="66" width="86" height="78" rx="12" fill="#8C5A3C"/>
+          <text x="697" y="98" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="sans-serif">复制</text>
+          <text x="697" y="122" text-anchor="middle" fill="#F4EBE4" font-size="11" font-family="sans-serif">成功率</text>
+          <path d="M697 144 C697 190 103 190 103 144" fill="none" stroke="#A6843C" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
+          <text x="400" y="182" text-anchor="middle" fill="#8C6A2E" font-size="11" font-family="sans-serif">反馈：提升复制成功率的基因，在基因库中增多（自然选择）</text>
+          <defs>
+            <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#6A3D6E"/></marker>
+            <marker id="arr2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#A6843C"/></marker>
+          </defs>
+        </svg>
+        <div class="note">图示为编者据书内第 2–4 章逻辑整理的概念示意，非书中原图；「基因 → 行为 → 复制成功率 → 反馈到基因库」是全书推理主线。</div>
+      </div>
+    </section>
+
+    <!-- PART 2 -->
+    <section class="part" id="part2">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--red)"><span class="p">PART</span><span class="n">Ⅱ</span></div>
+        <div class="part-title">
+          <h2>冲突：自私的机器</h2>
+          <div class="en">第 5–9 章 · 进犯、亲缘、生育与两性</div>
+          <p class="thesis">当「基因各自追求复制最大化」落到真实世界里，冲突便无处不在：<b>同种之间的进犯、亲族之间的算计、亲子之间与雌雄之间的拉锯</b>。</p>
+        </div>
+      </div>
+      <div class="chapters">
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第 5 章</span><div class="chap-t">进犯行为：稳定性和自私的机器</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>解释为什么动物很少真的「杀光对手」：无节制的进犯对基因得不偿失。</li>
+          <li>引入梅纳德·史密斯的<b>「进化稳定策略」（ESS）</b>：若一个策略被大多数个体采用，任何少数变异策略都无法侵入，它就是稳定的；「鹰／鸽」博弈是经典模型。</li>
+          <li>「自私的机器」也会<b>演化出克制与仪式化争斗</b>，因为虚张声势比两败俱伤更划算。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第 6 章</span><div class="chap-t">基因种族</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>汉密尔顿的<b>亲缘选择</b>理论：利他程度应随亲缘系数 r 递增，即 <b>rB &gt; C</b>。</li>
+          <li>解释<b>膜翅目昆虫（如蜜蜂）的不育工蜂</b>：姐妹间亲缘度特别高，照料母后比自己繁殖更能传下相同基因。</li>
+          <li>用亲缘意识解释<b>氏族仇杀、家族偏袒与乱伦禁忌</b>；同时强调人类对亲缘的判断可被文化扭曲。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第 7 章</span><div class="chap-t">计划生育</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>动物调节窝卵数／产仔数<b>不是为群体节制资源</b>，而是为了让现有后代存活率最大化——目标与人类计划生育恰好相反。</li>
+          <li>讨论<b>性比率（雌雄比例）</b>为何常趋近 1:1：费舍尔的性比率原理，稀少性别的基因有繁殖优势，促使比例回摆。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第 8 章</span><div class="chap-t">代际之战</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>引入特里弗斯的<b>亲代投资</b>与<b>亲子冲突</b>：父母与每个子女只有 1/2 亲缘，与未来子女也是 1/2，利益并不完全一致。</li>
+          <li>断奶冲突、幼儿「装饿」、亲代与子代在<b>资源分配上的博弈</b>，都是基因层面的拉锯，而非「爱不够」或「不孝」。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第 9 章</span><div class="chap-t">两性战争</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>配子不对称（<b>精子小而多、卵子大而少</b>）造成雌性初始亲代投资更高，由此派生出择偶、竞争与育幼分工的差异。</li>
+          <li>配偶之间唯一的共同利益是子女各占一半的基因，其余处处可<b>相互利用</b>：一夫多妻、婚外策略、亲代投入的推诿都可从投资账推演。</li>
+          <li>用海象等<b>极端性别比例案例</b>说明少数雄性垄断交配、大量雄性被「浪费」的演化逻辑。</li>
+        </ul></div></div>
+      </div>
+    </section>
+
+    <!-- PART 3 -->
+    <section class="part" id="part3">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--teal)"><span class="p">PART</span><span class="n">Ⅲ</span></div>
+        <div class="part-title">
+          <h2>合作、觅母与延伸</h2>
+          <div class="en">第 10–13 章 · 自私如何生出合作，乃至文化</div>
+          <p class="thesis">全书最富翻转感的部分：<b>从纯粹自私的公理出发，竟能推出互惠、合作与忠诚</b>；并把「复制因子」推广到文化领域与个体身体之外。</p>
+        </div>
+      </div>
+      <div class="chapters">
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 10 章</span><div class="chap-t">你为我搔痒，我就骑在你头上</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>特里弗斯的<b>互惠利他</b>：在重复相遇、能识别个体、记住「谁帮过谁／谁骗过谁」的条件下，互相帮忙可以长期划算。</li>
+          <li>「骗子」（受惠而不回报）是互惠系统的最大威胁，因此演化出<b>识破与惩罚欺骗</b>的认知能力。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 11 章</span><div class="chap-t">觅母：新的复制因子</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>道金斯<b>首创「觅母」（meme）</b>：文化信息（曲调、观念、宗教、时尚）像基因一样，通过<b>模仿</b>在人脑间复制、变异与竞争。</li>
+          <li>从「基因的汤」跃迁到<b>「人类文化的汤」</b>：文化演化的速度远超生物演化。</li>
+          <li>全书最著名的落点：人类<b>能够识别并反抗</b>自私复制因子（无论基因还是觅母）的暴政。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 12 章</span><div class="chap-t">好人终有好报</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>借阿克塞尔罗德的<b>囚徒困境计算机竞赛</b>：简单、善良、记仇、宽容的<b>「一报还一报」（Tit for Tat）</b>胜出。</li>
+          <li>在重复博弈与群体结构中，<b>合作与「好人」策略可以稳定存在</b>，扭转「前 11 章让人绝望」的印象。</li>
+          <li>把合作机制与亲缘、互惠、声誉连成一条线。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 13 章</span><div class="chap-t">基因的延伸</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>提出<b>「延伸的表型」（extended phenotype）</b>：基因的影响不止于个体身体，可延伸到体外（河狸筑坝、鸟巢）甚至<b>其他生物的行为</b>（寄生虫操纵宿主）。</li>
+          <li>这是道金斯自认对生物学最重要的理论贡献，后来发展为专著《延伸的表型》（1982）。</li>
+        </ul></div></div>
+      </div>
+    </section>
+
+    <!-- PART 4 -->
+    <section class="part" id="part4">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--gold)"><span class="p">PART</span><span class="n">Ⅳ</span></div>
+        <div class="part-title">
+          <h2>回应争议与制约</h2>
+          <div class="en">第 14–15 章 · 40 周年增订版新增，约 6 万字</div>
+          <p class="thesis">面对出版四十年的误解与批评，道金斯亲自澄清：<b>「以基因为中心」≠「基因决定一切」</b>；自然选择也不是把生物推向完美的工程师。</p>
+        </div>
+      </div>
+      <div class="chapters">
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 14 章</span><div class="chap-t">基因决定论与基因选择论</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>严格区分<b>「基因选择论」</b>（自然选择以基因为单位计分，是演化事实）与<b>「基因决定论」</b>（认为基因单独、机械地决定行为，是误读）。</li>
+          <li>性状由<b>基因与环境共同塑造</b>，发育充满偶然；「自私的基因」描述的是复制逻辑，不是给人贴宿命标签，更不是为自私行为辩护。</li>
+          <li>重申「描述事实」与「提倡规范」的分野：讲清进化如何发生，不等于主张人应该怎样生活。</li>
+        </ul></div></div>
+        <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 15 章</span><div class="chap-t">对于完美化的制约</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+          <li>自然选择<b>没有远见、不追求完美</b>：它只能改动已有材料，且受历史遗留、功能权衡与物理约束限制。</li>
+          <li>今天的动物可能是<b>「过时」的</b>：其基因是为应对祖先环境而被选择的，未必适配当下。</li>
+          <li>回应「泛适应论」批评：并非每个性状都是精妙适应，漂变、约束与折中同样塑造生命。</li>
+        </ul></div></div>
+      </div>
+    </section>
+
+    <!-- CHAIN -->
+    <section class="sec" id="chain">
+      <div class="sec-h"><span class="k">链</span><h2>基因视角的推理链</h2></div>
+      <p class="sec-sub">把全书 15 章压成一条从「复制」到「反抗」的单线，每一步都只在回答上一步留下的问题。<span class="tag u">书内逻辑</span> 编者据原书论点梳理，不含书外新增事实。</p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">起点 · 复制</div><div class="flow-body">能复制才有演化 → 成功复制因子需<b>长寿、多产、忠实</b> → 基因是当今最成功的复制因子（第 2–3 章）</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">主体换位</div><div class="flow-body">个体不是主角，而是基因制造的<b>生存机器 / 载体</b>；身体会死，信息却可跨代延续（第 2、4 章）</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--red)">推出冲突</div><div class="flow-body">基因各顾各的复制 → <b>进犯与 ESS、亲缘算计、生育策略、代际与两性之战</b>（第 5–9 章）</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">推出合作</div><div class="flow-body">自私的账在<b>重复博弈与亲缘条件</b>下也能算出合作：<b>互惠利他、一报还一报、好人得好报</b>（第 10、12 章）</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">推广边界</div><div class="flow-body">复制因子不止于基因 → <b>觅母</b>在文化里复制；基因影响不止于躯体 → <b>延伸的表型</b>（第 11、13 章）</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--gold)">澄清与收束</div><div class="flow-body">反驳「基因决定论」、指出<b>完美化的制约</b> → 唯有人类能<b>看清并反抗</b>自私复制因子的暴政（第 14–15 章、第 11 章）</div></div>
+      </div>
+    </section>
+
+    <!-- CONCEPTS -->
+    <section class="sec" id="concepts">
+      <div class="sec-h"><span class="k">念</span><h2>核心概念词典</h2></div>
+      <p class="sec-sub">读懂《自私的基因》，抓住这 8 个词就够了。每条标注书内出处章节。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">复制因子 · Replicator</div><p>能自我复制并传递信息的实体，是自然选择的最终计分对象。基因是生物界的复制因子，<span class="tag u">第 2 章</span></p></div>
+        <div class="concept"><div class="ct">生存机器 / 载体 · Vehicle</div><p>基因建造的、用以提高复制成功率的个体躯体；会消亡，是「一次性」的载体。<span class="tag u">第 2、4 章</span></p></div>
+        <div class="concept"><div class="ct">亲缘选择与汉密尔顿法则</div><p><b>rB &gt; C</b>：当亲缘系数 × 受助收益超过自身代价，利他基因得以扩散。<span class="tag u">第 6 章</span></p></div>
+        <div class="concept"><div class="ct">进化稳定策略 · ESS</div><p>一旦被群体普遍采用、便无法被少数变异策略侵入的行为策略；源自梅纳德·史密斯。<span class="tag u">第 5 章</span></p></div>
+        <div class="concept"><div class="ct">亲代投资 · Parental Investment</div><p>亲代对单个后代投入的资源与时间，是解释亲子冲突与两性差异的核心变量（特里弗斯）。<span class="tag u">第 8–9 章</span></p></div>
+        <div class="concept"><div class="ct">互惠利他 · Reciprocal Altruism</div><p>在能识别个体、重复相遇的前提下，今日付出换明日回报；识破「骗子」是其前提。<span class="tag u">第 10 章</span></p></div>
+        <div class="concept"><div class="ct">觅母 · Meme</div><p>本书创造的词：通过模仿在人脑间复制、变异、竞争的文化复制因子。<span class="tag u">第 11 章</span></p></div>
+        <div class="concept"><div class="ct">延伸的表型 · Extended Phenotype</div><p>基因的表型效应可越出个体身体，影响到体外环境乃至其他生物的行为。<span class="tag u">第 13 章</span></p></div>
+      </div>
+    </section>
+
+    <!-- CHARTS -->
+    <section class="sec" id="charts">
+      <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
+      <p class="sec-sub">用两组图把书里最容易被误读的两处量化：亲缘系数如何决定利他的「划算门槛」，以及 40 周年增订版 15 章的结构分布。离线时自动降级为条形图。</p>
+      <div class="chart-grid">
+        <div class="chart-box">
+          <h3>亲缘系数 r 与利他门槛</h3>
+          <div class="cs">汉密尔顿法则 rB &gt; C：r 越高，越容易「划算」地利他 · 标准遗传学亲缘系数 <span class="tag u">第 6 章</span></div>
+          <div class="chart" id="c1"><div class="fallback">
+            <div class="fb-row"><span class="fb-l">同卵双生</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#6A3D6E"></span></span><span class="fb-v">r = 1.00</span></div>
+            <div class="fb-row"><span class="fb-l">父母 / 子女</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#7B5AA6"></span></span><span class="fb-v">r = 0.50</span></div>
+            <div class="fb-row"><span class="fb-l">全同胞</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#7B5AA6"></span></span><span class="fb-v">r = 0.50</span></div>
+            <div class="fb-row"><span class="fb-l">祖孙 / 叔侄</span><span class="fb-t"><span class="fb-b" style="width:25%;background:#9B7BBF"></span></span><span class="fb-v">r = 0.25</span></div>
+            <div class="fb-row"><span class="fb-l">表 / 堂亲</span><span class="fb-t"><span class="fb-b" style="width:12.5%;background:#C0A9DA"></span></span><span class="fb-v">r = 0.125</span></div>
+          </div></div>
+        </div>
+        <div class="chart-box">
+          <h3>40 周年增订版 · 15 章主题分布</h3>
+          <div class="cs">按主题归并的章节数（编者归类，非书中原有分部）<span class="tag s">书外编排</span></div>
+          <div class="chart" id="c2"><div class="fallback">
+            <div class="fb-row"><span class="fb-l">复制因子与基因机器(1–4)</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#6A3D6E"></span></span><span class="fb-v">4 章</span></div>
+            <div class="fb-row"><span class="fb-l">冲突：自私机器(5–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#B34032"></span></span><span class="fb-v">5 章</span></div>
+            <div class="fb-row"><span class="fb-l">合作、觅母与延伸(10–13)</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#2D6A6A"></span></span><span class="fb-v">4 章</span></div>
+            <div class="fb-row"><span class="fb-l">回应争议与制约(14–15)</span><span class="fb-t"><span class="fb-b" style="width:40%;background:#A6843C"></span></span><span class="fb-v">2 章</span></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="sec" id="timeline">
+      <div class="sec-h"><span class="k">史</span><h2>学说与版本沿革</h2></div>
+      <p class="sec-sub"><span class="tag u">书内</span>为书中论点，<span class="tag s">书外</span>为出版与学界背景。把这本书放回它自己的历史里看。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1972 <span class="tag s">书外</span></div><h4>动笔：停电中的写作起点</h4><p>英国电力削减使实验室研究中断，道金斯转而动笔写这部「从基因视角重述演化论」的书。</p></div>
+        <div class="tl-i"><div class="yr">1976 <span class="tag u">书内</span></div><h4>首版问世，11 章结束于「觅母」</h4><p>首版以第 11 章「觅母：新的复制因子」收尾，提出基因中心演化观与 meme 一词，随即引发跨学科震动。</p></div>
+        <div class="tl-i"><div class="yr">1982 / 1986 <span class="tag s">书外</span></div><h4>理论展开：《延伸的表型》《盲眼钟表匠》</h4><p>《延伸的表型》深化第 13 章；《盲眼钟表匠》回应设计论，阐释累积自然选择如何产出复杂性。</p></div>
+        <div class="tl-i"><div class="yr">1989 <span class="tag s">书外</span></div><h4>第 2 版增补两章</h4><p>增写「基因的延伸」等章节，扩充对合作与延伸表型的讨论（后成为 30 周年版基础）。</p></div>
+        <div class="tl-i"><div class="yr">2006 <span class="tag s">书外</span></div><h4>30 周年纪念版</h4><p>新增道金斯自序，回顾三十年间「自私的基因」被误解与被接受的历史。</p></div>
+        <div class="tl-i"><div class="yr">2016 / 2018 <span class="tag u">书内</span></div><h4>40 周年增订版：新增第 14、15 章</h4><p>新增约 6 万字，集中回应「基因决定论」「泛适应论」两大误解，形成今日通行的 <b>15 章</b>结构；中译本由中信出版集团推出。</p></div>
+      </div>
+    </section>
+
+    <!-- DEBATE -->
+    <section class="sec" id="debate">
+      <div class="sec-h"><span class="k">辩</span><h2>争议与澄清</h2></div>
+      <p class="sec-sub">这本书被误读的程度，在科普史上少见。道金斯本人在 40 周年增订版里专门逐条辩驳。</p>
+      <div class="grid2">
+        <div class="card"><h3>误解一：「基因决定论」</h3><p>常见批评是「道金斯说基因决定一切，抹杀环境与自由意志」。</p><ul>
+          <li><b>澄清</b> <span class="tag u">第 14 章</span>：他主张的是<b>基因选择论</b>（自然选择以基因为计分单位），不是<b>基因决定论</b>；性状由基因与环境共同发育而成。</li>
+          <li>「自私」是关于复制优势的<b>技术描述</b>，既非道德主张，也不替自私辩护。</li>
+        </ul></div>
+        <div class="card"><h3>误解二：「一切都是适应，世界冰冷无情」</h3><p>前 11 章的冷峻笔调，曾让读者觉得「人性绝望」。</p><ul>
+          <li><b>澄清</b> <span class="tag u">第 12、15 章</span>：自私的公理同样能推出<b>合作与互惠</b>；且自然选择受历史与权衡制约，<b>并不许诺完美</b>。</li>
+          <li>道金斯留给人的结语是<b>反抗</b>而非认命：看懂复制逻辑，正是为了不被它牵着走。</li>
+        </ul></div>
+      </div>
+      <div class="tbl-wrap"><table>
+        <tr><th>易混概念</th><th>正确区分</th><th>出处</th></tr>
+        <tr><td>基因「自私」</td><td>指<b>提升自身复制成功率</b>的效应，不含意识、意图或道德评价；与「个体自私」不是一回事</td><td><span class="tag u">第 1–2、14 章</span></td></tr>
+        <tr><td>复制因子 vs 载体</td><td>基因是持久的<b>信息复制因子</b>，个体是会消亡的<b>载体 / 生存机器</b>；两者同等真实，只是计分层次不同</td><td><span class="tag u">第 2 章</span></td></tr>
+        <tr><td>群体利益</td><td>道金斯反对「为物种好」式的群体选择解释；<b>「对整个物种普遍的利益」在进化论上几无意义</b></td><td><span class="tag u">第 1、5 章</span></td></tr>
+        <tr><td>meme vs 基因</td><td>同为复制因子，但<b>载体不同</b>：基因借生殖传递，觅母借模仿传递；传播速度与机制迥异</td><td><span class="tag u">第 11 章</span></td></tr>
+      </table></div>
+    </section>
+
+    <!-- RELATED -->
+    <section class="sec" id="related">
+      <div class="sec-h"><span class="k">联</span><h2>与其余十二书的关系</h2></div>
+      <p class="sec-sub">《自私的基因》在十三书合集里的位置，是<b>「基因视角的底层机制」</b>：它为《第三种黑猩猩》的物种追问补上分子逻辑，与赫拉利的「虚构故事」形成呼应，也被帕博、赖克的古 DNA 一手实证落地。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容所做的对照，不冒充作者互评。</p>
+      <p class="sec-sub">2026 年增补五部：<b>《时间地图》</b>（大历史尺度）·<b>《西方将主宰多久》</b>（社会发展指数）·<b>《人类成功统治地球的秘密》</b>（文化演化）·<b>《人性中的善良天使》</b>（暴力长趋势）·<b>《人类新史》</b>（社会自由）。五部与本书构成「深时 — 制度 — 文化 — 暴力 — 自由」的互补，卡片列于下方。</p>
+      <div class="booklinks">
+        <a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:var(--ochre)">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>同属演化生物学：戴蒙德问「1.6% 基因差异为何造就鸿沟」，并讨论隐蔽排卵、性策略与亲缘；本书提供<b>复制因子、亲缘选择、两性战争</b>的底层账本。</p></div><span class="go">→</span></a>
+        <a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:var(--umber)">尼</div><div><h4>尼安德特人 · 帕博</h4><p>帕博用古 DNA 测出非非洲现代人约 <b>1%–4%</b> 尼安德特人基因——从基因视角看，这正是<b>复制因子跨越人群流动与留存</b>的一手分子证据。</p></div><span class="go">→</span></a>
+        <a class="blink" href="sapiens.html"><div class="blink-ic" style="background:var(--red)">简</div><div><h4>人类简史 · 赫拉利</h4><p>第 11 章的<b>「觅母」</b>与赫拉利「认知革命／虚构故事」高度呼应：都是讲文化信息如何复制、聚合、驱动大规模协作；两书相差三十余年，各自独立提出。</p></div><span class="go">→</span></a>
+        <a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:var(--teal)">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德以环境禀赋反驳种族优劣，本书以基因选择论反驳「目的论／物种利益」；两者同属<b>反宿命论的科学实证</b>，只是解释层次一在大陆、一在基因。</p></div><span class="go">→</span></a>
+        <a class="blink" href="future.html"><div class="blink-ic" style="background:var(--indigo)">未</div><div><h4>未来简史 · 赫拉利</h4><p>赫拉利「生物即算法」与「数据主义」把生命还原为信息处理，与本书<b>「基因是信息复制因子」</b>一脉相承；第 14 章对基因决定论的澄清，也正是讨论 AI 时代自由意志时的必要分辨。</p></div><span class="go">→</span></a>
+        <a class="blink" href="today.html"><div class="blink-ic" style="background:var(--moss)">今</div><div><h4>今日简史 · 赫拉利</h4><p>「只有人类能反抗自私复制因子的暴政」与《今日简史》<b>「人生不是虚构的故事」「认识自己」</b>首尾相接：看清支配自己的机制，才谈得上自主选择。</p></div><span class="go">→</span></a>
+        <a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:var(--azure)">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>本书确立<b>基因作为复制因子</b>的底层逻辑；赖克把基因视角推到<b>人群与万年尺度</b>，用古 DNA 证明所有现存人群都是迁徙与混合的产物、没有「纯种」。</p></div><span class="go">→</span></a>
+      
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>道金斯把复制因子讲在分子层面，克里斯蒂安接过这支笔：从基因到文化再到行星的最大尺度，尽职的复制因子如何累积出大历史。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>道金斯解释个体为何自私又为何合作；莫里斯把「懒惰、贪婪、恐惧」立为解释变革的莫里斯定律——微观动机与宏观指数在这里接轨。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>第 11 章的「觅母」是文化演化的先声；亨里奇用实验心理学把它做成科学：<b>过度模仿、声望偏倚、文化群体选择</b>。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>「基因自私」常被误读为「人必自私」；平克的四位天使（共情、自制、道德感、理性）说明合作同样有演化根基，是对这一误读最好的澄清。</p></div><span class="go">→</span></a>
+        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>基因能解释人为何会有占有与支配的倾向，却解释不了人为何能在大尺度上重构规则；人类新史讲的「塑造社会的自由」，正是复制因子之外的历史变量。</p></div><span class="go">→</span></a>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">测</span><h2>自测 · 你读懂基因视角了吗</h2></div>
+      <p class="sec-sub">5 道题，检验最容易混淆的几处。点击选项即时显示解析。</p>
+      <div class="q-item" data-a="b"><div class="q-q">1. 道金斯说基因「自私」，最准确的含义是？</div><div class="q-opts"><div class="q-opt" data-o="a">基因有自私的意识和恶意</div><div class="q-opt" data-o="b">基因只「关心」提升自身复制成功率，是技术比喻</div></div><div class="q-exp"><b>解析：</b>「自私」不含意识与道德评价，指能提升自身在基因库中拷贝数量的效应（第 1–2、14 章）。</div></div>
+      <div class="q-item" data-a="a"><div class="q-q">2. 按汉密尔顿法则，利他行为在什么条件下更容易被自然选择保留？</div><div class="q-opts"><div class="q-opt" data-o="a">亲缘系数 r × 受助收益 B &gt; 自身代价 C</div><div class="q-opt" data-o="b">只要受助者属于同一物种即可</div></div><div class="q-exp"><b>解析：</b>rB &gt; C（第 6 章）。「为整个物种好」并非本书的利他解释。</div></div>
+      <div class="q-item" data-a="b"><div class="q-q">3. 「觅母」（meme）在书中指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">一段特定的 DNA 序列</div><div class="q-opt" data-o="b">通过模仿在人脑间复制、变异、竞争的文化复制因子</div></div><div class="q-exp"><b>解析：</b>第 11 章首创 meme，把复制因子概念推广到文化演化。</div></div>
+      <div class="q-item" data-a="a"><div class="q-q">4. 书中「一报还一报」（Tit for Tat）在哪一情境下胜出？</div><div class="q-opts"><div class="q-opt" data-o="a">重复进行的囚徒困境博弈</div><div class="q-opt" data-o="b">一次性、永不碰面的遭遇战</div></div><div class="q-exp"><b>解析：</b>第 12 章引阿克塞尔罗德竞赛：善良、可激怒、宽容、简单的策略在重复博弈中稳定胜出。</div></div>
+      <div class="q-item" data-a="b"><div class="q-q">5. 40 周年增订版新增的两章主要回应什么？</div><div class="q-opts"><div class="q-opt" data-o="a">补充更多动物觅食案例</div><div class="q-opt" data-o="b">澄清「基因决定论」误解与「完美化的制约」</div></div><div class="q-exp"><b>解析：</b>第 14 章「基因决定论与基因选择论」、第 15 章「对于完美化的制约」，是 40 周年版新增、约 6 万字的直接回应。</div></div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <!-- FOOT -->
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为理查德·道金斯《自私的基因》（The Selfish Gene，1976 首版；本册依据中信出版集团 40 周年增订版 15 章）的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团 40 周年增订版（经豆瓣读书 book.douban.com 获取）；道金斯肖像为 David Shankbone 摄于 2010 年纽约库珀联盟（Cooper Union）的 CC BY 3.0 照片，经 Wikimedia Commons 收录版本获取。版权归原权利人所有，仅用于学习导览。书中概念、法则与章节归属均标注出处；版本沿革与跨书对照为书外编者补充。</div>
+        <div><a href="index.html">返回十三书总览 ↗</a><a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a></div>
+      </div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  // Chapter accordion
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+
+  // Sidebar active highlight on scroll
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+
+  // Quiz
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===5?'全对，基因视角这条线你已经拿下了。':'再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+
+  // ECharts (only if CDN loaded)
+  if(typeof echarts === 'undefined') return;
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', plum='#6A3D6E', violet='#7B5AA6', gold='#A6843C';
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    el.querySelector('.fallback') && el.querySelector('.fallback').remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+  render('c1',{
+    grid:{left:120,right:56,top:10,bottom:24},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'value',max:1.1,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+    yAxis:{type:'category',inverse:true,axisLabel:{color:ink,fontSize:11.5},axisLine:{lineStyle:{color:line}},axisTick:{show:false},
+      data:['同卵双生','父母 / 子女','全同胞','祖孙 / 叔侄','表 / 堂亲']},
+    series:[{type:'bar',barWidth:'58%',
+      data:[
+        {value:1.00,itemStyle:{color:plum}},
+        {value:0.50,itemStyle:{color:violet}},
+        {value:0.50,itemStyle:{color:violet}},
+        {value:0.25,itemStyle:{color:'#9B7BBF'}},
+        {value:0.125,itemStyle:{color:'#C0A9DA'}}
+      ],
+      label:{show:true,position:'right',color:ink,fontSize:11,formatter:function(p){return 'r = '+p.value;}}
+    }]
+  });
+  render('c2',{
+    tooltip:{trigger:'item'},
+    legend:{bottom:0,textStyle:{color:sub,fontSize:11},itemWidth:12,itemHeight:12},
+    series:[{type:'pie',radius:['42%','70%'],center:['50%','44%'],avoidLabelOverlap:true,
+      itemStyle:{borderColor:'#fff',borderWidth:2},
+      label:{color:ink,fontSize:11,formatter:'{b}\n{c} 章'},
+      data:[
+        {value:4,name:'复制因子与基因机器(1–4)',itemStyle:{color:plum}},
+        {value:5,name:'冲突：自私机器(5–9)',itemStyle:{color:'#B34032'}},
+        {value:4,name:'合作、觅母与延伸(10–13)',itemStyle:{color:'#2D6A6A'}},
+        {value:2,name:'回应争议与制约(14–15)',itemStyle:{color:gold}}
+      ]
+    }]
+  });
+})();
+</script>
+</body>
+</html>

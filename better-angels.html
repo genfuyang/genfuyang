@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 人性中的善良天使 · 暴力为什么会减少 | 全书精读</title>
+<meta name="description" content="斯蒂芬·平克《人性中的善良天使：暴力为什么会减少》（The Better Angels of Our Nature）全书精读：10 章的逐章要点、暴力下降的六大趋势、五种心魔与四位善良天使、推动和平的五种力量，含概念词典、图表、争议与自测。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --azure:#8C3A63; --azure-soft:#F5E8EE;
+  --steel:#B0577C; --steel-soft:#F8EDF2;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F4E7ED 0%,#FAF8F4 55%,#F8EFF3 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(140,58,99,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:16.5px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:780px}
+.sec-sub b{color:var(--ink)}
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 130px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:13px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 138px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:13px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:12px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+.tag.s{background:var(--slate-soft);color:var(--slate)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 12px}
+.chart-box.wide{grid-column:1/-1}
+.chart-box h3{font-size:14.5px;margin-bottom:3px}
+.chart-box .cs{font-size:11.5px;color:var(--muted);margin-bottom:10px;line-height:1.6}
+.chart{width:100%;height:280px;position:relative}
+.fallback{padding:10px 4px;font-size:12px;color:var(--sub)}
+.fb-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.fb-row .fb-l{flex:0 0 130px;font-size:11.5px;color:var(--ink);text-align:right;line-height:1.35}
+.fb-row .fb-t{flex:1;background:var(--bg);border-radius:4px;height:14px;overflow:hidden}
+.fb-row .fb-b{display:block;height:100%;border-radius:4px}
+.fb-row .fb-v{font-size:11.5px;font-weight:700;color:var(--ink);flex:0 0 66px}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:12.8px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.schematic{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:20px 18px 14px;margin-top:22px}
+.schematic h4{font-size:14px;margin-bottom:2px}
+.schematic .cs{font-size:11px;color:var(--muted);margin-bottom:12px}
+.schematic svg{width:100%;height:auto;display:block}
+.schematic .note{font-size:10.8px;color:var(--muted);margin-top:10px;line-height:1.55}
+
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--azure)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink p b{color:var(--ink)}
+.blink .go{margin-left:auto;font-size:12px;color:var(--azure);font-weight:700;white-space:nowrap}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:14px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:12.8px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:12px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .chapters{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.part,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:100px}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="index.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">人类大历史 · 十三书精读</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本册目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#part1" data-t="part1"><span class="num">Ⅰ</span>暴力下降的六个趋势</a>
+      <a href="#part2" data-t="part2"><span class="num">Ⅱ</span>心魔与善良天使</a>
+      <a href="#part3" data-t="part3"><span class="num">Ⅲ</span>在天使的翅膀上</a>
+      <a href="#chain" data-t="chain"><span class="num">链</span>推理主线</a>
+      <a href="#concepts" data-t="concepts"><span class="num">念</span>核心概念词典</a>
+      <a href="#charts" data-t="charts"><span class="num">图</span>数据可视化</a>
+      <a href="#timeline" data-t="timeline"><span class="num">史</span>时间锚点</a>
+      <a href="#debate" data-t="debate"><span class="num">辩</span>争议与澄清</a>
+      <a href="#related" data-t="related"><span class="num">联</span>与其余各书的关系</a>
+      <a href="#quiz" data-t="quiz"><span class="num">测</span>自测</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">书内</span> 平克原著明确论述；<span class="tag s">书外</span> 学界批评、出版背景与跨书连接，均单独标出，不冒充作者原话。
+      <div class="side-links">
+        <a href="maps-of-time.html">时间地图 <span class="ar">↗</span></a><a href="why-west-rules.html">西方将主宰多久 <span class="ar">↗</span></a><a href="secret-of-our-success.html">人类成功统治地球的秘密 <span class="ar">↗</span></a><a href="dawn-of-everything.html">人类新史 <span class="ar">↗</span></a><a href="sapiens.html">人类简史 <span class="ar">↗</span></a><a href="future.html">未来简史 <span class="ar">↗</span></a><a href="index.html">十三书总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>哈佛认知心理学家的大历史 · 用数据追问「暴力为什么在减少」</div>
+        <h1>人性中的善良天使<span class="thin">THE BETTER ANGELS OF OUR NATURE · 斯蒂芬·平克</span></h1>
+        <div class="hero-meta"><span>作者 <b>斯蒂芬·平克（Steven Pinker）</b></span><span>首版 <b>2011 年</b></span><span>本册依据 <b>10 章</b></span><span>中译本 <b>中信出版集团 2014 · 安雯 译</b></span></div>
+        <div class="hero-quote">
+          「我们正生活在人类历史上最和平的时代——不是因为人性变好了，而是因为那些把暴力变得代价高昂、把他人看得更值得同情的外在力量，学会了占据上风。」
+          <em>—— 平克全书的核心论点（据前言与第 10 章「反思」概述）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="cover-better-angels.jpg" alt="《人性中的善良天使：暴力为什么会减少》中文版封面">
+        <div class="cap">中信出版集团 · 安雯 译<br>原书名 The Better Angels of Our Nature<br>副题 Why Violence Has Declined</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住全书：<b>暴力在过去几千年、尤其是过去几十年间大幅减少；人性并没有改变，改变的是「让人放下屠刀」的外部条件与心理触发。</b></p>
+      <div class="tldr">
+        <h3>用六百年数据给「人性」做一次体检</h3>
+        <p>平克用近千页的篇幅与上百张图表，去回答一个被新闻标题遮蔽的问题：<b>过去的世界究竟有多糟？</b>答案分成六个绵延的历史趋势：从国家出现后的<b>平靖进程</b>、中世纪之后的<b>文明进程</b>、17–18 世纪的<b>人道主义革命</b>，到 1945 年后的<b>长期和平</b>、1989 年后的<b>新和平</b>与 1950 年代以来的<b>权利革命</b>。</p><p>为什么暴力会下降？书里给出一套「心魔 vs 天使」的心理装置：人天生有<b>捕食、支配、复仇、施虐与意识形态</b>五种心魔，也有<b>移情、自制、道德感与理性</b>四位善良天使；真正让天平倾斜的，是<b>利维坦（国家垄断暴力）、文明商贸、女性化、扩大的移情圈与理性的滚梯</b>这五种外在力量。书末的结论克制而锋利：进步不是自动的，也不是道德凯歌——它靠制度、贸易、识字与理性一点点挣来，也能被轻易夺走。</p>
+        <div class="tldr-grid"><div class="card"><h3>澄清一：暴力减少 ≠ 人性变好了</h3><p>常被读成「人类在道德上进化了」。</p><ul><li><b>书内</b> <span class="tag u">第 9–10 章</span>：平克明确<b>否定</b>近期生物进化的说法；心魔与天使仍同时写在人性里。</li><li><b>结论</b>：下降来自外部条件（国家、商业、女性化、识字与理性）让天使更容易被激活——这些条件<b>可以逆转</b>。</li></ul></div><div class="card"><h3>澄清二：数据是不是「挑出来的」？</h3><p>批评者常质疑它的统计口径。</p><ul><li><b>书内处理</b>：平克在注释里大量交代数据来源、估算区间与替代解释，并逐章检验核武、民主、贸易等假说。</li><li><b>书外批评</b> <span class="tag s">学界讨论</span>：常见质疑有三——原始社会死亡率的<b>外推</b>是否可靠；内战、恐袭等统计的<b>定义与覆盖</b>；以及「以平均数看世界」可能掩盖局部恶化与结构性暴力。宜带着这些疑问读图表。</li></ul></div></div>
+      </div>
+      <div class="stats"><div class="stat"><div class="v">10<small>章</small></div><div class="l">全书结构</div></div><div class="stat"><div class="v">6<small>个</small></div><div class="l">暴力下降的趋势</div></div><div class="stat"><div class="v">5<small>种</small></div><div class="l">心魔 · 4 位天使</div></div><div class="stat"><div class="v">9<small>倍</small></div><div class="l">部落战争死亡率／20 世纪</div></div><div class="stat"><div class="v">30<small>倍+</small></div><div class="l">中世纪欧洲凶杀率／今天</div></div></div>
+    </section>
+
+    <section class="part" id="part1">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--azure)"><span class="p">PART</span><span class="n">Ⅰ</span></div>
+        <div class="part-title">
+          <h2>暴力的历史：六个趋势</h2>
+          <div class="en">第 1–7 章 · 从史前到 21 世纪（编者按主题分组）</div>
+          <p class="thesis">先看历史：<b>暴力并非「过去更好」，而是一路走低</b>——每一次下降，都是特定心理与制度条件的结果。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 1 章</span><div class="chap-t">陌生的国度</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>用「穿越回过去」的方式审视各时代：<b>荷马的希腊、希伯来圣经、罗马、中世纪骑士、早期现代欧洲与美国南方</b>——过去并不是田园诗。</li><li>史前人类：考古与民族志证据显示，部落间的死亡率极高；欧洲与早期美国的「荣誉观」把私斗与复仇当成美德。</li><li>20 世纪：绝对死亡人数创纪录，但<b>人均死亡率远低于史前</b>——把两个尺度分开看，是全书的方法前提。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 2 章</span><div class="chap-t">平靖进程</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li><b>国家（利维坦）登场</b>：约 5000 多年前，第一个有城市与政府的农耕文明开始垄断暴力，取消除国家之外的一切武装。</li><li>国家形态与非国家形态社会的暴力水平对比：无政府状态下的劫掠与血仇，被征税与国家暴力「置换」——总账仍然下降。</li><li>「文明及其缺陷」：早期国家也打仗、也残忍，但<b>相对于无政府的自然状态</b>，多数人活得更安全。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 3 章</span><div class="chap-t">文明进程</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>从西欧中世纪晚期到 20 世纪：欧洲各地凶杀率持续下降，<b>中世纪比今天高 30 倍以上</b>。</li><li>解释（借社会学家埃利亚斯的「文明化」理论）：中央集权、相互依赖的商业链、礼仪与<b>自我克制</b>的内化。</li><li>暴力与阶级、世界各地的落差，以及 20 世纪 60 年代的「文明倒退」与 90 年代的回归——文明进程并不自动。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 4 章</span><div class="chap-t">人道主义革命</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>17–18 世纪启蒙时代，一系列被长期接受的暴力被逐项废除：<b>人祭、巫术审判、酷刑、决斗、奴隶制与专制</b>。</li><li>根源：<b>移情能力抬头 + 「文字共和国」的启蒙人文主义</b>——书籍与新思想把遥远的陌生人拉进「可想象的人」。</li><li>「血与土」：反启蒙的浪漫主义与民族主义把暴力重新浪漫化，给出此后两个世纪的反面教训。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 5 章</span><div class="chap-t">长期和平</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>1945 年之后，超级大国和发达国家之间<b>再也没有彼此开战</b>，大国战争的频率与量级急速下降。</li><li>逐项检验解释：核威慑（核武和平）、民主（民主和平）、自由贸易（自由和平）与康德式和平——<b>没有单一原因</b>。</li><li>「长期和平是核武和平吗？是民主和平吗？」——书里的答案是多种机制叠加，且高度依赖历史的偶然路径。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 6 章</span><div class="chap-t">新和平</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>1989 年冷战结束以后，世界其他地区的<b>战争、种族清洗、政变与镇压</b>也在减少：新和平不止属于大国。</li><li>大屠杀与恐怖主义的走势：恐怖主义统计有起有伏，常被放大成「全面恶化」的错觉——要分清<b>感觉</b>与<b>统计</b>。</li><li>「天使不敢涉足的地方」：书中也承认有倒退与战争地带，和平不是普世福音。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 7 章</span><div class="chap-t">权利革命</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>1950 年代后期以来：<b>民权、女权、儿童权利、性少数权利到动物权利</b>，一波接一波的社会运动。</li><li>具体改善：私刑与种族迫害、强奸与家暴、杀婴与体罚、校园霸凌与虐待动物的下降或被否定。</li><li>根源不在「历史必然」，而在<b>从历史学到心理学</b>：价值观与心理机制的变化，让人对「圈外人」的苦难更加敏感。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part2">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--teal)"><span class="p">PART</span><span class="n">Ⅱ</span></div>
+        <div class="part-title">
+          <h2>暴力的心理：心魔与善良天使</h2>
+          <div class="en">第 8–9 章 · 人性的两面</div>
+          <p class="thesis">人性既不是天使也不是恶魔：<b>五魔四天使同时写好，暴力会不会发生，看当时的环境激活了哪一边</b>。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 8 章</span><div class="chap-t">心魔</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>五种心魔：<b>捕食</b>（为利益而动武）、<b>支配</b>（以强力换服从）、<b>复仇</b>（讨还公道）、<b>施虐</b>（以他人痛苦取乐）、<b>意识形态</b>（为信念杀人）。</li><li>「纯粹邪恶」是神话：施暴者往往是普通人，在特定情境下被道德标尺与群体忠诚推到极端。</li><li>心魔不必被「消灭」，只要被约束——制度与道德的作用，是让它们更难得到执行的机会。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 9 章</span><div class="chap-t">善良天使</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>四位善良天使：<b>移情</b>（感受他人之苦）、<b>自制</b>（压下冲动）、<b>道德感与禁忌</b>（把伤害他人视为不可为）、<b>理性</b>（从他人视角计算后果）。</li><li>「最新的生物进化？」：书里明确<b>否定</b>「人类在最近几百年发生了生物性变化」的假设——变化的是环境，而不是基因。</li><li>天使也有边界：移情偏向圈内、禁忌依文化而定、自制是稀缺资源——所以和平需要制度来帮忙。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part3">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--gold)"><span class="p">PART</span><span class="n">Ⅲ</span></div>
+        <div class="part-title">
+          <h2>在天使的翅膀上：什么推动了和平</h2>
+          <div class="en">第 10 章 · 五种历史力量与反思</div>
+          <p class="thesis">把心理装置放回历史：<b>五种力量让天使更容易得手</b>，但每一种都有前提，也会被削弱。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 10 章</span><div class="chap-t">在天使的翅膀上</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li><b>利维坦</b>：国家垄断暴力，让私斗与劫掠成本陡增；<b>文明商贸</b>：交易比抢劫更有利可图（「有礼的交易」）。</li><li><b>女性化</b>：社会对女性偏好与女性影响的尊重上升；<b>扩大的圈</b>：把陌生人、他族与他国纳入「我们」的移情圈。</li><li><b>理性的滚梯</b>：识字、信息与理性让伪装成道德的暴力越来越站不住脚；「反思」：进步需要守护，不能自满。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="chain">
+      <div class="sec-h"><span class="k">链</span><h2>一条「暴力为何下降」的推理主线</h2></div>
+      <p class="sec-sub">把 10 章压成一条单线：看数据 → 找心理机制 → 找历史力量。<span class="tag u">书内逻辑</span> 编者据原书论点梳理，不含书外新增事实。</p>
+      <div class="flow">
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">先看清过去</div><div class="flow-body">史前与古代并不太平；用<b>人均死亡率</b>的尺子看，暴力从极高水平一路下降（第 1 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">平靖进程</div><div class="flow-body">国家垄断暴力，把无政府状态下的劫掠、血仇与私斗压了下去（第 2 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">文明进程</div><div class="flow-body">中央集权 + 商业互赖 + 礼仪内化，让西欧的凶杀率一路走低（第 3 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">人道主义革命</div><div class="flow-body">启蒙与「文字共和国」让酷刑、巫术审判、奴隶制被逐项否定（第 4 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">长期和平 · 新和平</div><div class="flow-body">1945 年后大国不再互战；1989 年后其他地区的战争与屠杀也在减少（第 5–6 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">权利革命</div><div class="flow-body">民权、女权、儿童、性少数与动物权利：移情圈不断向外扩张（第 7 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--teal)">心理装置</div><div class="flow-body">五种心魔与四位天使同时写在人性里；<b>人性没有改变</b>，变的是环境（第 8–9 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--gold)">收束 · 五种力量</div><div class="flow-body">利维坦、文明商贸、女性化、扩大的圈与理性的滚梯——和平是挣来的，也会被夺走（第 10 章）</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="concepts">
+      <div class="sec-h"><span class="k">念</span><h2>核心概念词典</h2></div>
+      <p class="sec-sub">读懂这本书，抓住这 8 个词就够了。每条标注书内对应章节或说明其来源。</p>
+      <div class="concepts">
+<div class="concept"><div class="ct">六个趋势 · Six Trends</div><p>平靖进程 → 文明进程 → 人道主义革命 → 长期和平 → 新和平 → 权利革命：暴力下降分阶段、有反复。<span class="tag u">第 2–7 章</span></p></div><div class="concept"><div class="ct">平靖进程 · Pacification Process</div><p>从狩猎采集到首个农耕国家，国家垄断暴力、取消除政府外的武装，使日常暴力大幅下降。<span class="tag u">第 2 章</span></p></div><div class="concept"><div class="ct">文明进程 · Civilizing Process</div><p>中央集权、商业互赖与礼仪内化，把自我克制写进日常习惯；概念借自社会学家埃利亚斯。<span class="tag u">第 3 章</span></p></div><div class="concept"><div class="ct">五种心魔 · Five Inner Demons</div><p>捕食、支配、复仇、施虐、意识形态——人类施暴的心理来源。<span class="tag u">第 8 章</span></p></div><div class="concept"><div class="ct">四位善良天使 · Four Better Angels</div><p>移情、自制、道德感与禁忌、理性——人类约束暴力、追求合作的心理来源。<span class="tag u">第 9 章</span></p></div><div class="concept"><div class="ct">长期和平 · Long Peace</div><p>1945 年后超级大国与发达国家间不再直接开战；它不是单一原因（核武／民主／贸易）的结果。<span class="tag u">第 5 章</span></p></div><div class="concept"><div class="ct">扩大的圈 · Expanding Circle</div><p>把更多原本被排除在「我们」之外的人——陌生人、他族、动物——纳入移情与道德关怀的范围。<span class="tag u">第 10 章</span></p></div><div class="concept"><div class="ct">理性的滚梯 · Escalator of Reason</div><p>识字与理性使伪装成道德的暴力越来越难自圆其说——上升是趋势，但可以停下甚至后退。<span class="tag u">第 10 章</span></p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="charts">
+      <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
+      <p class="sec-sub">两幅图：一幅把六个趋势放回时间轴，一幅把书中最著名的两组对比摆出来。离线时自动降级为条形图。</p>
+      <div class="chart-grid">
+<div class="chart-boxwide"><h3>暴力下降的六个趋势 · 大致时段（示意）</h3><div class="cs">横轴为公元纪年（负数为公元前）；条形为各趋势的大致时段，长期和平、新和平与权利革命延续至今 <span class="tag u">第 2–7 章</span></div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">平靖进程</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C3A63"></span></span><span class="fb-v">约前 8000 起</span></div><div class="fb-row"><span class="fb-l">文明进程</span><span class="fb-t"><span class="fb-b" style="width:30%;background:#B0577C"></span></span><span class="fb-v">约 1100–1900</span></div><div class="fb-row"><span class="fb-l">人道主义革命</span><span class="fb-t"><span class="fb-b" style="width:14%;background:#2D6A6A"></span></span><span class="fb-v">约 1680–1800</span></div><div class="fb-row"><span class="fb-l">长期和平</span><span class="fb-t"><span class="fb-b" style="width:8%;background:#A6843C"></span></span><span class="fb-v">1945–今</span></div><div class="fb-row"><span class="fb-l">新和平</span><span class="fb-t"><span class="fb-b" style="width:4%;background:#8C5A3C"></span></span><span class="fb-v">1989–今</span></div><div class="fb-row"><span class="fb-l">权利革命</span><span class="fb-t"><span class="fb-b" style="width:7%;background:#3B4C8C"></span></span><span class="fb-v">1950s–今</span></div></div></div></div>
+<div class="chart-box"><h3>两组最常被引用的对比（相对现代的倍数，对数刻度）</h3><div class="cs">「部落间战事死亡率约为 20 世纪战争与大屠杀的 9 倍」「中世纪欧洲凶杀率比今天高 30 倍以上」<span class="tag u">第 2–3 章</span> · 现代＝1</div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">中世纪欧洲凶杀率</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C3A63"></span></span><span class="fb-v">约 30 倍</span></div><div class="fb-row"><span class="fb-l">部落间战事死亡率</span><span class="fb-t"><span class="fb-b" style="width:40%;background:#B0577C"></span></span><span class="fb-v">约 9 倍</span></div><div class="fb-row"><span class="fb-l">现代（基线）</span><span class="fb-t"><span class="fb-b" style="width:5%;background:#4B5B6B"></span></span><span class="fb-v">1 倍</span></div></div></div></div>
+<div class="chart-box"><h3>心魔与天使：两套心理装置</h3><div class="cs">书中第 8–9 章的分类整理（非数值图，仅示意各自位次）<span class="tag u">第 8–9 章</span></div><div class="chart" id="c3"><div class="fallback"><div class="fb-row"><span class="fb-l">心魔 · 捕食 / 支配 / 复仇 / 施虐 / 意识形态</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#8C3A63"></span></span><span class="fb-v">5 种</span></div><div class="fb-row"><span class="fb-l">天使 · 移情 / 自制 / 道德 / 理性</span><span class="fb-t"><span class="fb-b" style="width:80%;background:#2D6A6A"></span></span><span class="fb-v">4 位</span></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="timeline">
+      <div class="sec-h"><span class="k">史</span><h2>时间锚点 · 六个趋势落在哪里</h2></div>
+      <p class="sec-sub"><span class="tag u">书内</span> 为本书论述涉及的年代与事件；<span class="tag s">书外</span> 为出版背景。各趋势的起止为大致时段，原书以章节小标题与统计区间呈现。</p>
+      <div class="tl">
+<div class="tl-i"><div class="yr">约 1 万年前起 <span class="tag u">书内</span></div><h4>农业与最早的国家 → 平靖进程</h4><p>国家垄断暴力，无政府状态下的日常劫掠与私斗下降（第 2 章）。</p></div><div class="tl-i"><div class="yr">约 1100–1900 <span class="tag u">书内</span></div><h4>文明进程</h4><p>西欧凶杀率长期下降：中世纪比今天高 30 倍以上；到 20 世纪 60 年代出现倒退，90 年代回归（第 3 章）。</p></div><div class="tl-i"><div class="yr">17–18 世纪 <span class="tag u">书内</span></div><h4>人道主义革命</h4><p>启蒙、「文字共和国」与移情抬头：酷刑、巫术审判、决斗与奴隶制度被逐项否定（第 4 章）。</p></div><div class="tl-i"><div class="yr">1945 年以后 <span class="tag u">书内</span></div><h4>长期和平</h4><p>超级大国与发达国家之间停止彼此开战（第 5 章）。</p></div><div class="tl-i"><div class="yr">1989 年以后 <span class="tag u">书内</span></div><h4>新和平</h4><p>冷战结束后，其他地区的战争、种族清洗与政变也在下降（第 6 章）。</p></div><div class="tl-i"><div class="yr">1950 年代后期以来 <span class="tag u">书内</span></div><h4>权利革命</h4><p>民权、女权、儿童、性少数与动物权利接连登场，私刑、家暴、体罚与霸凌下降（第 7 章）。</p></div><div class="tl-i"><div class="yr">2011 / 2014 <span class="tag s">书外</span></div><h4>英文原版与中译本</h4><p>The Better Angels of Our Nature 2011 年出版；中译本 2014 年由中信出版社推出（安雯 译），2015 年再版。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="debate">
+      <div class="sec-h"><span class="k">辩</span><h2>争议与澄清</h2></div>
+      <p class="sec-sub">这本书名气极大，也常被误读。先把两种最常见的误读拆开，再看书外学界的批评。</p>
+      <div class="grid2"><div class="card"><h3>澄清一：暴力减少 ≠ 人性变好了</h3><p>常被读成「人类在道德上进化了」。</p><ul><li><b>书内</b> <span class="tag u">第 9–10 章</span>：平克明确<b>否定</b>近期生物进化的说法；心魔与天使仍同时写在人性里。</li><li><b>结论</b>：下降来自外部条件（国家、商业、女性化、识字与理性）让天使更容易被激活——这些条件<b>可以逆转</b>。</li></ul></div><div class="card"><h3>澄清二：数据是不是「挑出来的」？</h3><p>批评者常质疑它的统计口径。</p><ul><li><b>书内处理</b>：平克在注释里大量交代数据来源、估算区间与替代解释，并逐章检验核武、民主、贸易等假说。</li><li><b>书外批评</b> <span class="tag s">学界讨论</span>：常见质疑有三——原始社会死亡率的<b>外推</b>是否可靠；内战、恐袭等统计的<b>定义与覆盖</b>；以及「以平均数看世界」可能掩盖局部恶化与结构性暴力。宜带着这些疑问读图表。</li></ul></div></div>
+      <div class="tbl-wrap"><table>
+        <tr><th>易混概念</th><th>正确区分</th><th>出处</th></tr>
+<tr><td>暴力下降 vs 没有暴力</td><td>下降是长期趋势与统计事实，不是「暴力已消失」；书里专章承认「天使不敢涉足的地方」。</td><td><span class="tag u">第 6 章</span></td></tr><tr><td>长期和平 vs 核武和平</td><td>不是单一原因：核威慑、民主、贸易与康德式和平都被逐一检验，结论是多种机制叠加。</td><td><span class="tag u">第 5 章</span></td></tr><tr><td>人性本善 vs 人性本恶</td><td>两者都错：五种心魔与四位善良天使同时存在，环境决定哪一边被激活。</td><td><span class="tag u">第 8–9 章</span></td></tr><tr><td>「暴力减少」 vs 「道德进步」</td><td>平克谈的是暴力统计与心理机制，不宣称人类在道德上必然进步；进步需要制度与理性去守护。</td><td><span class="tag u">第 10 章</span></td></tr>
+      </table></div>
+    </section>
+
+    <section class="sec" id="related">
+      <div class="sec-h"><span class="k">联</span><h2>在十三书里的位置 · 与其余各书的关系</h2></div>
+      <p class="sec-sub">《人性中的善良天使》是合集里<b>唯一用长时段统计数据给「人类是否变好」作答</b>的一本：它给大历史的宏大叙事装上一组可核查的暴力指标。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容对照，不冒充作者互评。</p>
+      <div class="booklinks">
+<a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>克里斯蒂安讲现代革命的「加速度」；平克补上一条暗线：<b>加速度里，暴力死亡率其实在下降</b>——进步与代价要一起读。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯看国家竞争如何塑造「西方的时代」；平克看国家（利维坦）如何把暴力装进笼子——同一段历史的两面。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇解释人类为何能大规模合作（文化学习、规范、自我驯化）；平克展示这种合作能力如何体现在暴力统计的长期下降上。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#B34032">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利说「进步未必带来幸福」；平克说「至少暴力减少了」——两种对现代性的评估，正面对照。</p></div><span class="go">→</span></a><a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>未来简史 · 赫拉利</h4><p>当生物科技与 AI 进入「黑入人类」，平克笔下靠制度与理性维系的「善良天使」将面临新技术考验。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>格雷伯与温格罗提醒：史前社会比「暴力—平靖」的叙事更复杂；与平克第 1–2 章对读，正好校准「国家=救世主」的单线。</p></div><span class="go">→</span></a>
+      
+<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德写人类的本能暴力与部落倾向；平克接上后半句：这些本能从未消失，只是被国家、商业、女性化、扩大的圈与理性一层层压低。</p></div><span class="go">→</span></a>
+<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德谈国家、文字与金属如何催生大规模征服；平克统计同一进程里暴力死亡率反而长期下降——国家既是暴力的制造者，也是暴力的垄断者。</p></div><span class="go">→</span></a>
+<a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>今日简史 · 赫拉利</h4><p>恐怖主义与信息恐慌让人觉得世界越来越危险；平克用长期数据校准恐惧：局部灾难的可见度远高于缓慢的进步。</p></div><span class="go">→</span></a>
+<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#6E4A33">尼</div><div><h4>尼安德特人 · 帕博</h4><p>帕博在基因里找人类的过去，平克在统计里找人类的趋势：同一批智人，在数百年间把自己对同类的杀戮降到了历史低点。</p></div><span class="go">→</span></a>
+<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#6A3D6E">基</div><div><h4>自私的基因 · 道金斯</h4><p>「自私的基因」常被读成「人必自私」；平克的四位天使说明共情、自制、道德感与理性同样有演化依据，合作不需要超自然的假设。</p></div><span class="go">→</span></a>
+<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2C5A72">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克说明部落界线来自流动的基因史；平克指出部落主义是一种心魔，而扩大的圈与理性让我们把道德关怀延伸到陌生人。</p></div><span class="go">→</span></a>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">测</span><h2>自测 · 你读懂「暴力为什么减少」了吗</h2></div>
+      <p class="sec-sub">5 道题，检验最容易混淆的几处。点击选项即时显示解析。</p>
+<div class="q-item" data-a="a"><div class="q-q">1. 书中对「暴力在过去是否减少」的结论是？</div><div class="q-opts"><div class="q-opt" data-o="a">从史前到当下，暴力的长期趋势是下降的，但并非直线、也有倒退</div><div class="q-opt" data-o="b">暴力一直不变，只是报道更多了</div></div><div class="q-exp"><b>解析：</b>六个趋势：平靖、文明、人道主义革命、长期和平、新和平、权利革命——有反复但方向向下。</div></div><div class="q-item" data-a="b"><div class="q-q">2. 平克如何解释暴力下降？</div><div class="q-opts"><div class="q-opt" data-o="a">人性在近几百年发生了生物性进化</div><div class="q-opt" data-o="b">人性未变，是利维坦、商业、女性化、扩大的移情圈与理性等外部力量让「天使」更能发力</div></div><div class="q-exp"><b>解析：</b>第 9–10 章：明确否定近期生物进化说。</div></div><div class="q-item" data-a="b"><div class="q-q">3. 「五种心魔」不包括下列哪一项？</div><div class="q-opts"><div class="q-opt" data-o="a">捕食、支配、复仇</div><div class="q-opt" data-o="b">移情</div></div><div class="q-exp"><b>解析：</b>移情属于四位「善良天使」（移情、自制、道德与禁忌、理性）。</div></div><div class="q-item" data-a="b"><div class="q-q">4. 关于「长期和平」，书中的结论是？</div><div class="q-opts"><div class="q-opt" data-o="a">单一原因——核武器震慑了所有国家</div><div class="q-opt" data-o="b">核武、民主、贸易与康德式机制叠加，没有单一原因</div></div><div class="q-exp"><b>解析：</b>第 5 章逐一检验各种和平假说，结论是多种机制叠加。</div></div><div class="q-item" data-a="a"><div class="q-q">5. 书里最常被引用的两组对比数字是？</div><div class="q-opts"><div class="q-opt" data-o="a">部落战争死亡率约为 20 世纪的 9 倍；中世纪欧洲凶杀率比今天高 30 倍以上</div><div class="q-opt" data-o="b">20 世纪是史上最暴力的世纪，人均死亡率最高</div></div><div class="q-exp"><b>解析：</b>第 2–3 章：9 倍与 30 倍以上。</div></div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为斯蒂芬·平克《人性中的善良天使：暴力为什么会减少》（The Better Angels of Our Nature: Why Violence Has Declined；中信出版集团 2014 年版，安雯译；英文原版 2011 年）的内容结构化梳理与学习导览，依据全书 10 章，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团中文版（经豆瓣读书 book.douban.com 获取）。第 1–7 / 8–9 / 10 章的主题分组为编者所加，原书为连续 10 章；学界批评与跨书连接为书外编者补充。版权归原权利人所有，仅用于学习导览。</div>
+        <div><a href="index.html">返回十三书总览 ↗</a></div>
+      </div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这本的骨架你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+  if(typeof echarts === 'undefined') return;
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    var fb = el.querySelector('.fallback'); if(fb) fb.remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+
+})();
+</script>
+</body>
+</html>

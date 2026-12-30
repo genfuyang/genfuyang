@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 第三种黑猩猩 · 人类的身世与未来 | 全书精读</title>
+<meta name="description" content="贾雷德·戴蒙德《第三种黑猩猩》全书结构化精读：五部十九章、核心论点、关键数据、经典案例与思想地图。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Layout */
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F6F3ED}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+/* Sidebar */
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--ochre);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--ochre-soft);color:var(--ochre)}
+.nav a.on{background:var(--ochre);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+
+/* Hero */
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F3ECE2 0%,#FAF8F4 55%,#EEF2F0 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--ochre);background:rgba(140,90,60,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--ochre);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,5vw,62px);line-height:1.14;letter-spacing:1px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(16px,2vw,22px);font-weight:400;color:var(--sub);letter-spacing:3px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--ochre);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:17px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+/* TLDR */
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--ochre)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:760px}
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--ochre)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--ochre);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+/* Stat strip */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:27px;font-weight:800;color:var(--ochre);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+/* Part sections */
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--ochre)}
+.chap-b li b{color:var(--ink)}
+
+.casebox{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.case{background:var(--ochre-soft);border:1px solid #EADBCF;border-radius:10px;padding:14px 16px}
+.case.teal{background:var(--teal-soft);border-color:#D3E4E2}
+.case.red{background:var(--red-soft);border-color:#F0D7D2}
+.case.gold{background:var(--gold-soft);border-color:#EBE0C3}
+.case .ct{font-size:11px;font-weight:700;letter-spacing:1px;color:var(--ochre);margin-bottom:5px}
+.case.teal .ct{color:var(--teal)}.case.red .ct{color:var(--red)}.case.gold .ct{color:var(--gold)}
+.case h4{font-family:var(--serif);font-size:14.5px;margin-bottom:5px}
+.case p{font-size:12.5px;color:var(--sub);line-height:1.65}
+
+/* Charts */
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}
+.chart-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px;box-shadow:var(--shadow)}
+.chart-card.full{grid-column:1/-1}
+.chart-card h3{font-family:var(--serif);font-size:17px;margin-bottom:4px}
+.chart-card .cs{font-size:12px;color:var(--muted);margin-bottom:16px}
+.chart{width:100%;height:280px}
+.chart.tall{height:340px}
+.chart-note{font-size:11.5px;color:var(--muted);margin-top:10px;border-top:1px dashed var(--line);padding-top:9px}
+.fallback{padding:10px 0}
+.fb-row{display:flex;align-items:center;gap:12px;margin-bottom:13px;font-size:12.5px}
+.fb-row .fb-l{width:180px;flex:0 0 180px;color:var(--sub);text-align:right}
+.fb-row .fb-bar{flex:1;height:22px;background:var(--bg);border-radius:4px;overflow:hidden}
+.fb-row .fb-fill{height:100%;background:var(--ochre);border-radius:4px;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-size:11px;font-weight:700}
+
+/* Timeline */
+.tl{position:relative;padding-left:26px;margin-top:6px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-item{position:relative;padding:0 0 20px 0}
+.tl-item:last-child{padding-bottom:0}
+.tl-item:before{content:"";position:absolute;left:-23px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--ochre)}
+.tl-item.hi:before{background:var(--red);border-color:var(--red)}
+.tl-y{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--ochre)}
+.tl-item.hi .tl-y{color:var(--red)}
+.tl-t{font-size:14px;font-weight:700;margin:1px 0 2px}
+.tl-d{font-size:12.5px;color:var(--sub)}
+
+/* Logic chain */
+.chain{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;margin-top:8px}
+.chain-node{flex:1;min-width:130px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 14px;position:relative;text-align:center}
+.chain-node .cn{font-family:var(--serif);font-size:11px;font-weight:700;color:var(--muted);letter-spacing:1px}
+.chain-node h4{font-family:var(--serif);font-size:14.5px;margin:6px 0 5px}
+.chain-node p{font-size:11.5px;color:var(--sub);line-height:1.5}
+.chain-arrow{display:flex;align-items:center;justify-content:center;width:24px;flex:0 0 24px;font-size:16px;color:var(--ochre);font-weight:700}
+
+/* Table */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:11px;background:var(--paper);margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:#F3EFE8;text-align:left;padding:12px 15px;font-size:11.5px;letter-spacing:.6px;color:var(--sub);font-weight:700;border-bottom:1px solid var(--line2);white-space:nowrap}
+td{padding:12px 15px;border-bottom:1px solid var(--line);color:var(--sub);vertical-align:top;line-height:1.6}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:12px;white-space:nowrap}
+.tag.g{background:var(--teal-soft);color:var(--teal)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+
+/* Quiz */
+.quiz{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow)}
+.q-item{padding:14px 0;border-bottom:1px dashed var(--line)}
+.q-item:last-of-type{border-bottom:none}
+.q-title{font-size:14px;font-weight:700;margin-bottom:10px}
+.q-opts{display:flex;flex-wrap:wrap;gap:8px}
+.q-opt{border:1px solid var(--line2);background:var(--bg);padding:7px 14px;border-radius:8px;font-size:12.5px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--ochre);color:var(--ochre)}
+.q-opt.right{background:var(--teal-soft);border-color:var(--teal);color:var(--teal);font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:var(--red);color:var(--red)}
+.q-exp{font-size:12px;color:var(--muted);margin-top:8px;display:none}
+.q-exp.show{display:block}
+.q-score{margin-top:18px;padding:14px 18px;background:var(--ochre-soft);border-radius:9px;font-size:13.5px;color:var(--ochre);font-weight:700;display:none}
+.q-score.show{display:block}
+
+/* Footer */
+.foot{padding:40px 64px;border-top:1px solid var(--line);background:#F3EFE8;font-size:12.5px;color:var(--muted);line-height:1.8}
+.foot b{color:var(--sub)}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+
+/* Molecular deep-dive */
+.src{display:inline-block;font-size:10px;font-weight:700;font-style:normal;padding:1px 7px;border-radius:4px;vertical-align:middle;white-space:nowrap;margin-left:5px;letter-spacing:.2px}
+.src.book{background:var(--ochre-soft);color:var(--ochre);border:1px solid #EADBCF}
+.src.ext{background:var(--teal-soft);color:var(--teal);border:1px solid #D3E4E2}
+.mol-lead{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:0 12px 12px 0;padding:22px 26px;box-shadow:var(--shadow);margin-bottom:22px}
+.mol-lead h3{font-family:var(--serif);font-size:18px;margin-bottom:10px}
+.mol-lead p{color:var(--sub);font-size:13.5px;margin-bottom:10px}
+.mol-lead p:last-child{margin-bottom:0}
+.mol-lead strong{color:var(--ink)}
+.mol-sub{margin-top:34px;padding-top:6px}
+.mol-sub h3{font-family:var(--serif);font-size:19px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.mol-sub h3 .sn{font-size:11px;font-weight:700;color:#fff;background:var(--teal);padding:2px 8px;border-radius:5px;letter-spacing:1px}
+.mol-sub>p{color:var(--sub);font-size:13.5px;margin-bottom:18px;max-width:820px}
+.note{background:var(--gold-soft);border:1px solid #EBE0C3;border-radius:9px;padding:13px 16px;font-size:12.5px;color:var(--sub);line-height:1.7;margin-top:16px}
+.note b{color:var(--ink)}
+.legend-src{display:flex;flex-wrap:wrap;gap:16px;font-size:12px;color:var(--sub);margin-bottom:18px}
+.legend-src span{display:inline-flex;align-items:center;gap:6px}
+
+@media(max-width:1080px){
+  .side{display:none}
+  .hero,.sec,.part,.foot{padding-left:32px;padding-right:32px}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .tldr-grid{grid-template-columns:1fr}
+  .chart-grid{grid-template-columns:1fr}
+  .hero{flex-direction:column;align-items:stretch;gap:28px}
+  .hero-in{max-width:none}
+  .hero-cover{order:2;flex:0 0 auto;width:172px;margin:0 auto}
+}
+@media(max-width:680px){
+  .hero,.sec,.part,.foot{padding-left:20px;padding-right:20px}
+  .hero{padding-top:48px;padding-bottom:40px}
+  .hero-art{display:none}
+  .chapters{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .part-head{flex-direction:column;gap:12px}
+  .chain-arrow{transform:rotate(90deg);width:100%;height:20px;flex:0 0 20px}
+  .sec h2{font-size:24px}
+  .layer-grid{grid-template-columns:1fr}
+  .flow-wrap{flex-direction:column}
+  .flow-arrow{transform:rotate(90deg);width:100%;height:22px;flex:0 0 22px}
+}
+
+/* 2026 增补：十三书关联卡 */
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s;text-decoration:none;color:inherit}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--ochre)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink .go{margin-left:auto;font-size:12px;color:var(--ochre);font-weight:700;white-space:nowrap}
+@media(max-width:760px){.booklinks{grid-template-columns:1fr}}
+
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+<!-- SIDEBAR -->
+<aside class="side">
+  <div class="brand">
+    <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3c-2.2 0-3.8 1.4-4.2 3.2C6.3 6.6 5 8.3 5 10.5c0 1.2.4 2.3 1.1 3.2-.5 2.6.5 5.3 2.9 6.6.6.3 1.3.5 2 .5s1.4-.2 2-.5c2.4-1.3 3.4-4 2.9-6.6.7-.9 1.1-2 1.1-3.2 0-2.2-1.3-3.9-2.8-4.3C15.8 4.4 14.2 3 12 3z" fill="#fff" opacity=".95"/><circle cx="9.3" cy="10.2" r="1" fill="#8C5A3C"/><circle cx="14.7" cy="10.2" r="1" fill="#8C5A3C"/><path d="M10 14.2c.6.6 1.3.9 2 .9s1.4-.3 2-.9" stroke="#8C5A3C" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+    <div><div class="brand-t">第三种黑猩猩</div><div class="brand-s">全书结构化精读</div></div>
+  </div>
+  <nav class="nav">
+    <div class="nav-lbl">导览</div>
+    <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+    <a href="#part1" data-t="part1"><span class="num">Ⅰ</span>不过是另一种大型哺乳类</a>
+    <a href="#part2" data-t="part2"><span class="num">Ⅱ</span>奇异的生命循环</a>
+    <a href="#part3" data-t="part3"><span class="num">Ⅲ</span>人为万物之灵</a>
+    <a href="#part4" data-t="part4"><span class="num">Ⅳ</span>世界征服者</a>
+    <a href="#part5" data-t="part5"><span class="num">Ⅴ</span>日中则仄</a>
+    <div class="nav-lbl">深读 · 基因机制</div>
+    <a href="#dna" data-t="dna"><span class="num">◎</span>1% 差异为何造就鸿沟</a>
+    <a href="#dna-origin" data-t="dna-origin"><span class="num">▤</span>出处对照与学界其他论断</a>
+    <div class="nav-lbl">图谱与思辨</div>
+    <a href="#charts" data-t="charts"><span class="num">◈</span>数据可视化</a>
+    <a href="#timeline" data-t="timeline"><span class="num">◷</span>演化与崩溃时间线</a>
+    <a href="#chain" data-t="chain"><span class="num">⇢</span>全书思想地图</a>
+    <a href="#cases" data-t="cases"><span class="num">▤</span>经典案例档案</a>
+    <a href="#update" data-t="update"><span class="num">↻</span>争议与后续修正</a>
+    <a href="#related" data-t="related"><span class="num">联</span>与其余十二书的关系</a>
+        <a href="#quiz" data-t="quiz"><span class="num">?</span>核心观点自测</a>
+  </nav>
+  <div class="side-foot">
+    <b>阅读提示</b><br>点击任意章节卡片可展开核心要点。全站依据王道还译本（上海译文出版社）五部十九章结构整理。
+    <div style="display:flex;flex-direction:column;gap:7px;margin-top:12px">
+      <a href="index.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">十三书总览 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="sapiens.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《人类简史》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="future.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《未来简史》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="today.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《今日简史》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="neanderthal.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《尼安德特人》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="selfish-gene.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《自私的基因》 <span style="font-size:11px;opacity:.6">↗</span></a><a href="who-we-are.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《我们是谁，我们从哪里来》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="guns-germs-steel.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《枪炮、病菌与钢铁》 <span style="font-size:11px;opacity:.6">↗</span></a>
+          <a href="maps-of-time.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《时间地图》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="why-west-rules.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《西方将主宰多久》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="secret-of-our-success.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《人类成功统治地球的秘密》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="better-angels.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《人性中的善良天使》 <span style="font-size:11px;opacity:.6">↗</span></a>
+      <a href="dawn-of-everything.html" style="display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub)">《人类新史》 <span style="font-size:11px;opacity:.6">↗</span></a>
+    </div>
+  </div>
+</aside>
+
+<main class="main">
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-in">
+    <div class="eyebrow"><i></i>人类大历史三部曲 · 序曲 · 全书精读</div>
+    <h1>第三种黑猩猩<span class="thin">THE THIRD CHIMPANZEE</span></h1>
+    <div class="hero-meta">
+      <span>作者 <b>贾雷德·戴蒙德 Jared Diamond</b></span>
+      <span>副题 <b>人类的身世与未来</b></span>
+      <span>初版 <b>1991</b></span>
+      <span>荣誉 <b>英国科普图书奖</b></span>
+    </div>
+    <div class="hero-quote">
+      「若有从外太空来的动物学家，一定会毫不犹豫地将人归类成『第三种黑猩猩』。」
+      <em>—— 贾雷德·戴蒙德，绪论</em>
+    </div>
+  </div>
+  <div class="hero-cover"><img src="cover-third.jpg" alt="《第三种黑猩猩》上海译文出版社封面（王道还 译）"><div class="cap">上海译文出版社 · 王道还 译</div></div>
+</header>
+
+<!-- TLDR -->
+<section class="sec" id="tldr">
+  <div class="kicker">00 / 结论先行</div>
+  <div class="sec-h"><span class="k">TL;DR</span><h2>一句话读懂全书</h2></div>
+  <p class="sec-sub">这不是一本让人自重身份的书，而是一本能把「万物之灵」的优越感拆干净、再解释文明与毁灭如何同源的书。</p>
+  <div class="tldr">
+    <h3>人类既是极致的奇迹，也是极致的危险</h3>
+    <p>戴蒙德的核心论断只有一条：<strong>人类是不折不扣的动物</strong>。我们与黑猩猩、倭黑猩猩的基因差异不到 2%，语言、艺术、农业、道德这些「人异于禽兽」的荣耀，都能在动物性里找到根源；而<strong>仇杀同类与破坏环境</strong>这两项可能把我们送上绝路的能力，同样来自那个动物原型。文明与自毁，是一枚硬币的两面。</p>
+    <p>全书看似散落五部，实则是一条因果链：<strong>基因上的微小差异 → 生命循环的改变 → 文化与技术的爆发 → 征服世界 → 生态与核威胁反噬</strong>。作者写这本书不是判死刑，而是<strong>「我们缺的就是必要的政治意志」</strong>——追溯物种史，正是为了凝聚那份意志。</p>
+    <div class="tldr-grid">
+      <div class="tldr-card"><div class="n">01 · 身世</div><h4>我们只是第三种黑猩猩</h4><p>基因相同率约 98%，约 600–800 万年前与人猿共同祖先分道。人本位分类是偏见，不是事实。</p></div>
+      <div class="tldr-card"><div class="n">02 · 独特性</div><h4>文化也有动物原型</h4><p>隐蔽排卵、父亲育儿、更年期、语言、艺术、甚至吸毒与仇外，都能在演化逻辑里找到解释。</p></div>
+      <div class="tldr-card"><div class="n">03 · 未来</div><h4>自毁能力与力量同步膨胀</h4><p>灭族屠杀 + 生态破坏 + 核武器 + 人口翻番。「天人合一」是卢梭式幻想，出路在政治意志。</p></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="v">1.6<small>%</small></div><div class="l">书中人猿基因差异<br>（现代测定约 1%）</div></div>
+    <div class="stat"><div class="v">5<small>部 / 19章</small></div><div class="l">从演化史到生态<br>跋语的完整架构</div></div>
+    <div class="stat"><div class="v">600–800<small>万年</small></div><div class="l">人类与黑猩猩<br>分化的时间</div></div>
+    <div class="stat"><div class="v">~200<small>倍</small></div><div class="l">人类活动导致的<br>灭绝速率 / 自然本底</div></div>
+    <div class="stat"><div class="v">1991<small>年</small></div><div class="l">英文初版<br>获英国科普图书奖</div></div>
+  </div>
+</section>
+
+<!-- PART 1 -->
+<section class="part" id="part1">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--ochre)"><span class="p">PART</span><span class="n">Ⅰ</span></div>
+    <div class="part-title">
+      <h2>不过是另一种大型哺乳类罢了</h2>
+      <div class="en">Just Another Large Mammal</div>
+      <p class="thesis"><b>核心论断：</b>覆盖数百万年人类演化史，直到一万年前农业兴起前夕。分子生物学把人类从「万物之灵」的神坛上拉回灵长类的家谱——我们与另两种黑猩猩的基因几乎一样，真正需要解释的不是「人何以高贵」，而是<b>那 1.6% 的差异如何撬动了整个文明</b>。</p>
+    </div>
+  </div>
+  <div class="chapters">
+    <div class="chap" data-c="1"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">01</span><div class="chap-t">三种黑猩猩</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>分子钟测定：人、黑猩猩、倭黑猩猩 DNA 差异仅约 <b>1.6%</b>，相同率 98.4%；人猿分化仅 <b>600–800 万年前</b>，比过去古生物学家推测的年轻得多。</li>
+      <li>对照：两种长臂猿遗传距离 2.2%，北美红眼绿鹃与白眼绿鹃 2.9%——人与黑猩猩比一些「同种」鸟类还近，人类不该独立成科、甚至成属。</li>
+      <li>伦理锋芒：既然人与黑猩猩差别如此之微，为何在黑猩猩身上做人体不能做的残酷实验？<b>「若伦理在人与所有生物之间划下毫无道理的界限，那便是私心作祟。」</b></li>
+    </ul></div></div>
+    <div class="chap" data-c="2"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">02</span><div class="chap-t">大跃进</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>追问那 1.6% 中究竟哪一小部分造成了「跳跃式演化」：直立行走解放双手、工具制造、脑容量扩张、用火与狩猎。</li>
+      <li>考古与生化双证据：骨骼变化（骨盆、脊柱、颅骨）与分子记录互相印证，勾勒从猿到人的关键节点。</li>
+      <li>重新审视「大跃进」是否真的一场突兀的飞跃，还是漫长积累在化石记录中的表观加速。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case"><div class="ct">分类学冲击</div><h4>从「人科」到「第三种黑猩猩」</h4><p>旧教科书把人单列「人科」、所有猿归「猿科」。分子证据面前，这道鸿沟只是为人本位偏见背书。</p></div>
+    <div class="case teal"><div class="ct">关键推论</div><h4>差异小 ≠ 差距小</h4><p>决定重大功能差异的，可能只是 1.6% 中极小的一段调控基因；微小基因改动可撬动巨大表型跃迁。</p></div>
+  </div>
+</section>
+
+<!-- PART 2 -->
+<section class="part" id="part2">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--teal)"><span class="p">PART</span><span class="n">Ⅱ</span></div>
+    <div class="part-title">
+      <h2>奇异的生命循环</h2>
+      <div class="en">The Peculiarities of Human Life Cycle</div>
+      <p class="thesis"><b>核心论断：</b>与骨架变化同样重要的，是人类<b>生命周期的改造</b>。断奶后继续喂养、父亲参与育儿、女性绝经、长寿与老化——这些我们习以为常的特征，恰恰是人类最背离灵长类祖先之处，也是语言、艺术与文化得以发展的生物学基础。</p>
+    </div>
+  </div>
+  <div class="chapters">
+    <div class="chap" data-c="3"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">03</span><div class="chap-t">人类性行为的演化</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li><b>隐蔽排卵</b>：女性排卵无明显外在征象、发情期消失，可常年接受交配——与多数灵长类截然不同。</li>
+      <li>演化解释：隐蔽排卵与稳定配对、父系投资、减少雄性间激烈竞争密切相关，重塑了人类两性关系的基本盘。</li>
+    </ul></div></div>
+    <div class="chap" data-c="4"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">04</span><div class="chap-t">婚外情的逻辑</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>从演化博弈看配对纽带与「婚外策略」：一夫一妻制下仍存在的隐性配偶选择，背后是两性收益成本的差异。</li>
+      <li>戴蒙德结合新几内亚部落田野经验，把看似「道德问题」的行为还原为可分析的繁衍策略。</li>
+    </ul></div></div>
+    <div class="chap" data-c="5"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">05</span><div class="chap-t">择偶的逻辑</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>两性在择偶偏好上的分化：资源、地位、健康与外貌信号各自承载的繁殖价值。</li>
+      <li>文化与演化共同塑形：择偶不是纯粹自由意志，也不是纯粹本能，而是两者的交织。</li>
+    </ul></div></div>
+    <div class="chap" data-c="6"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">06</span><div class="chap-t">性的选择与人类起源</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>延伸达尔文「性选择」理论：体毛退化、体型两性差异、发声与容貌，都可能由择偶竞争驱动而非单纯生存竞争。</li>
+      <li>性选择能快速放大特征，是解释人类诸多「非适应性」外形的关键工具。</li>
+    </ul></div></div>
+    <div class="chap" data-c="7"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">07</span><div class="chap-t">死亡与老化的奥秘</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>为何人类比其他哺乳动物长寿得多，却在生殖期结束后还有漫长的寿命？</li>
+      <li><b>绝经与「祖母效应」</b>：停止生育、转而照料孙辈，提高后代存活率；老化本身也是演化力量衰减的副产物。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case teal"><div class="ct">最反祖先的特征</div><h4>父亲也带娃</h4><p>多数哺乳动物由母亲独自抚育；人类却普遍存在父系投入，配合「断奶后继续喂食」，大幅提高幼崽存活率。</p></div>
+    <div class="case teal"><div class="ct">演化谜题</div><h4>女性为什么会绝经</h4><p>在自然选择里，停止繁殖看似不利。但长寿＋祖母照料带来的间接繁殖收益，可能抵消了这一代价。</p></div>
+  </div>
+</section>
+
+<!-- PART 3 -->
+<section class="part" id="part3">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--gold)"><span class="p">PART</span><span class="n">Ⅲ</span></div>
+    <div class="part-title">
+      <h2>人为万物之灵</h2>
+      <div class="en">The Uniqueness of the Human Animal</div>
+      <p class="thesis"><b>核心论断：</b>聚焦那些被认为「人异乎禽兽」的文化特征——语言、艺术、农业，戴蒙德逐一找出它们的动物性源头；但荣光的清单里也混进了<b>污点：烟、酒与毒品</b>，以及关于「深邃的寂寞」（为何未见外星人）的推想。</p>
+    </div>
+  </div>
+  <div class="chapters">
+    <div class="chap" data-c="8"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">08</span><div class="chap-t">语言的演化</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>东非<b>长尾黑颚猴</b>能发出带有「外界指涉」且相当精确的警告呼叫——动物声音通讯与人类语言的相似度远超旧有想象。</li>
+      <li>语言不是凭空降临的神迹，而是动物通讯系统长期累积、叠加语法与抽象能力的结果。</li>
+    </ul></div></div>
+    <div class="chap" data-c="9"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">09</span><div class="chap-t">艺术的自然史</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>审美与创作冲动并非人类独有；从动物色彩、鸣唱到仪式化行为，可追溯艺术的自然史。</li>
+      <li>艺术与语言共享一套「用符号重组世界」的认知基础，其生物根源深植于灵长类心智。</li>
+    </ul></div></div>
+    <div class="chap" data-c="10"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">10</span><div class="chap-t">农业：福兮祸之倚</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>一万年前农业兴起，人口暴涨、文明奠基，却也带来<b>劳作负担加重、饮食单一、传染病扩散、社会分层</b>。</li>
+      <li>「进步」从来不是单向红利；农业是人类第一次大规模改造环境并反受其制的转折。</li>
+    </ul></div></div>
+    <div class="chap" data-c="11"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">11</span><div class="chap-t">为什么麻醉自己——烟、酒与毒品</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>人类自然史记录上的污点：主动摄入成瘾性物质，在动物界几乎找不到同等规模的例子。</li>
+      <li>戴蒙德把成瘾放在演化与文化的交叉点上审视——它利用的是大脑本就存在的奖赏回路，却由文化放大成灾难。</li>
+    </ul></div></div>
+    <div class="chap" data-c="12"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">12</span><div class="chap-t">深邃的寂寞</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>费米悖论：若宇宙中智慧生命众多，为何我们至今未遇见？「他们都在，只是沉默」还是「我们本就孤独」？</li>
+      <li>这一章把视角拉到物种尺度，为后文「人类可能自毁」埋下叩问：文明能撑多久，才不至于成为宇宙间一瞬的火花？</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case gold"><div class="ct">语言不是神迹</div><h4>长尾黑颚猴的「方言」</h4><p>不同叫声对应「豹」「鹰」「蛇」等具体威胁，同伴据此采取不同躲避动作——叫声通讯的精确性颠覆了旧分类。</p></div>
+    <div class="case"><div class="ct">双刃剑</div><h4>农业的原罪</h4><p>定居与密集人口孕育了文明，也孕育了流行病与等级制。这部书的论点日后在《枪炮、病菌与钢铁》中全面展开。</p></div>
+  </div>
+</section>
+
+<!-- PART 4 -->
+<section class="part" id="part4">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--slate)"><span class="p">PART</span><span class="n">Ⅳ</span></div>
+    <div class="part-title">
+      <h2>世界征服者</h2>
+      <div class="en">The Conquest of the World</div>
+      <p class="thesis"><b>核心论断：</b>讨论人类两项最阴暗、也最可能引向毁灭的潜能——<b>仇杀外族</b>与<b>征服扩张</b>。它们看似是文明的「不良演进」，实则都有不折不扣的动物原型；而各大陆文明命运的分野，根源在<b>地理</b>，不在遗传。</p>
+    </div>
+  </div>
+  <div class="chapters">
+    <div class="chap" data-c="13"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">13</span><div class="chap-t">人类史的新面貌：世界村</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>航海、贸易与殖民把孤立的人群连成「世界村」：作物、家畜、语言、疾病与技术全球流动。</li>
+      <li>全球化不是现代才有的现象，而是人类扩张逻辑的加速版本。</li>
+    </ul></div></div>
+    <div class="chap" data-c="14"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">14</span><div class="chap-t">问苍茫大地，谁主浮沉</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>为什么是欧亚大陆主宰近代世界，而非非洲、美洲或大洋洲？答案在<b>地理、轴线走向、可驯化动植物与传播通道</b>。</li>
+      <li>「我们住在哪里，深刻决定了我们是什么人」——这正是一年后《枪炮、病菌与钢铁》的核心命题雏形。</li>
+    </ul></div></div>
+    <div class="chap" data-c="15"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">15</span><div class="chap-t">印欧语系扩张的故事</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>从语言谱系追踪人群迁徙与征服：印欧语系今日横跨欧亚，是历史上一系列扩张与取代的活化石。</li>
+      <li>语言不是抽象符号的独立演化，它记录着战争、迁徙与权力重组。</li>
+    </ul></div></div>
+    <div class="chap" data-c="16"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">16</span><div class="chap-t">「原住民」问题：族群冲突</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>最锋利的一章：黑猩猩雄性会<b>有组织地袭击并杀死敌对群体成员</b>，甚至在食物充足时集体狩猎、同类相残。</li>
+      <li>化石亦显示猿人祖先普遍自相残杀、敲骨吸髓。<b>「灭族屠杀」直接从动物前驱衍生</b>，技术只是放大了规模。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case red"><div class="ct">动物原型</div><h4>黑猩猩的「战争」</h4><p>野外观察记录到雄性黑猩猩结队突袭邻群、不分老幼地杀戮——人类仇外潜能并非凭空发明。</p></div>
+    <div class="case teal"><div class="ct">地理决定论</div><h4>不是人种，是大陆</h4><p>文明差距源于地理条件与传播网络，而非族群遗传优劣。这一判断直接催生了戴蒙德后续的代表作。</p></div>
+  </div>
+</section>
+
+<!-- PART 5 -->
+<section class="part" id="part5">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--red)"><span class="p">PART</span><span class="n">Ⅴ</span></div>
+    <div class="part-title">
+      <h2>日中则仄</h2>
+      <div class="en">The Rise and Fall of the Third Chimpanzee</div>
+      <p class="thesis"><b>核心论断：</b>戳穿「高贵的野蛮人」与「天人合一」的卢梭式幻想——大规模毁灭物种、过度开发并非工业革命后的新鲜事，先民同样不是生态伦理的模范。当自毁能力与人口一起膨胀，<b>人类正站在使用力量的巅峰，也在逆转进步的起点</b>。</p>
+    </div>
+  </div>
+  <div class="chapters">
+    <div class="chap" data-c="17"><div class="chap-h"><span class="chap-no" style="background:var(--red)">17</span><div class="chap-t">天人合一的迷思与理念</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>批判卢梭式想象：原始部落并非天生与自然和谐共处，土著同样会过度捕猎、耗尽资源。</li>
+      <li>「生态自杀」有长长的历史，工业时代只是<b>把古老倾向按下了加速键</b>。</li>
+    </ul></div></div>
+    <div class="chap" data-c="18"><div class="chap-h"><span class="chap-no" style="background:var(--red)">18</span><div class="chap-t">哺乳类大灭绝：新世界的故事</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>人类抵达新大陆与大洋洲后，大型哺乳动物与鸟类接连灭绝；<b>过度猎杀、引入外来物种、破坏生境、涟漪效应</b>是四大机制。</li>
+      <li>案例：约公元 1000 年毛利人登陆新西兰，导致恐鸟、巨鹰等 28 种鸟类灭绝；美洲大型兽群随之崩塌。</li>
+    </ul></div></div>
+    <div class="chap" data-c="19"><div class="chap-h"><span class="chap-no" style="background:var(--red)">19</span><div class="chap-t">更大的危机：生态跋语</div><span class="chap-arrow">›</span></div><div class="chap-b"><ul>
+      <li>两条毁灭路径：<b>核战争</b>与<b>持续的环境破坏</b>。前者未必发生，后者却是「现在进行时」。</li>
+      <li>人口约每 41 年翻一番，逼近生物极限；灭绝速率飙至自然本底的约 200 倍。</li>
+      <li>跋语「前事不忘，后事之师」：作者不认为命运已注定，<b>「我们缺的就是必要的政治意志」</b>——这是全书留给人的一线希望。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case red"><div class="ct">生态崩溃样本</div><h4>复活节岛</h4><p>约公元 400 年波利尼西亚人定居时森林茂密；至 1500 年人口 7000、立起 324 座石像，而树木消失，内战与崩塌接踵而至。</p></div>
+    <div class="case red"><div class="ct">连锁灭绝</div><h4>毛利人与新西兰</h4><p>恐鸟、蟋蟀、巨鹰等 28 种鸟类在毛利人抵达后相继消失——「无人打扰的桃花源」本就是神话。</p></div>
+    <div class="case gold"><div class="ct">并非宿命</div><h4>作者的最后立场</h4><p>「若我相信毁灭已注定，就不会写这本书。」追溯物种史，是为了把政治意志凝聚起来。</p></div>
+  </div>
+</section>
+
+<!-- DNA DEEP DIVE -->
+<section class="sec" id="dna">
+  <div class="kicker">◎ / 深读 · 基因机制</div>
+  <div class="sec-h"><span class="k">DNA</span><h2>1% 的基因差异，为何造就两个物种？</h2></div>
+  <p class="sec-sub">针对全书第一部最核心的疑问做机制拆解。每条论断都标明出处：<span class="src book">书内</span> 出自《第三种黑猩猩》，<span class="src ext">书外</span> 为本书出版后的分子生物学与古人类学文献。</p>
+
+  <div class="legend-src">
+    <span><i class="src book">书内</i>戴蒙德《第三种黑猩猩》（1991）</span>
+    <span><i class="src ext">书外</i>后续学术论文 / 通识</span>
+  </div>
+
+  <div class="mol-lead">
+    <h3>先划清出处边界</h3>
+    <p><strong>书里有的</strong>：<span class="src book">书内</span> 与黑猩猩基因差异约 <b>1.6%</b>（98.4% 相同）、人应归为"第三种黑猩猩"、遗传距离比两种近缘鸟还小、约 600–800 万年前分化、人本位分类是偏见——出自第 1 章《三种黑猩猩》；第 2 章提出"大跃进/跳跃式演化"并<b>猜测</b>约 4 万年前某些基因变异改变了喉舌解剖、催生语言，但原文明言"这场大跃进的东风如何刮起，已无从考证"。</p>
+    <p><strong>书里没有的</strong>：戴蒙德当年并不掌握任何具体"哪个基因、哪段调控区"的证据。下面整套机制——调控开关、HAR1、FOXP2、增强子、随机突变加筛选——<span class="src ext">书外</span> 是书出版后二三十年的基因组学成果，用于回答戴蒙德留下的那个问题。</p>
+  </div>
+
+  <div class="mol-sub">
+    <h3><span class="sn">01</span>差异不在"多少"，在"改在了哪里"</h3>
+    <p>常见误解以为"2% 的差别均匀分布"。实际上人类基因组约 30 亿碱基中只有约 1.5% 编码蛋白，那点差异绝大部分落在<b>不造蛋白、只管开关</b>的调控区 <span class="src ext">书外</span>。而且"1%–2%"只数了单碱基替换，漏掉了更大尺度的结构变化。</p>
+    <div class="casebox">
+      <div class="case"><div class="ct">第一层 · 位置</div><h4>改开关比改零件影响大</h4><p>1975 年 King &amp; Wilson 提出：人猿大分子几乎一样，差异应来自<b>基因调控</b>而非蛋白本身 <span class="src ext">书外</span>。</p></div>
+      <div class="case teal"><div class="ct">第二层 · 总开关</div><h4>主控基因级联放大</h4><p>改一个转录因子或增强子，牵动成百上千下游基因，属非线性放大 <span class="src ext">书外</span>。</p></div>
+      <div class="case gold"><div class="ct">第三层 · 用法</div><h4>同样蛋白，表达时空不同</h4><p>表达量、时机、时长、剪接方式改变，发育期被拉长（异时性 / 幼态延续）<span class="src ext">书外</span>。</p></div>
+      <div class="case red"><div class="ct">第四层 · 结构</div><h4>序列之外的变异</h4><p>2 号染色体由两条猿染色体融合、拷贝数变异、插入缺失与重排，真实差异远超 1% <span class="src ext">书外</span>。</p></div>
+    </div>
+    <div class="note"><b>一句话：</b>乐谱里 98% 的音符（编码区）几乎没变，变的是标注节奏强弱的"指挥记号"（调控序列）与读谱的人（转录因子）——指挥有一半就写在乐谱里。</div>
+  </div>
+
+  <div class="mol-sub">
+    <h3><span class="sn">02</span>"指挥"是什么：基因调控系统的三层实体</h3>
+    <p>准确说，"指挥"= <b>基因调控系统</b>，决定"哪个基因、在哪个细胞、哪个时刻、表达多少" <span class="src ext">书外</span>：</p>
+    <div class="casebox">
+      <div class="case teal"><div class="ct">顺式调控元件</div><h4>增强子 / 启动子</h4><p>写在 DNA 上的开关插槽，本身也是 DNA 序列——所以"指挥"与"乐谱"并非两样东西。</p></div>
+      <div class="case teal"><div class="ct">反式作用因子</div><h4>转录因子 FOXP2 · 非编码 RNA</h4><p>拿着指挥棒、去启动或关闭下游基因网络的分子。</p></div>
+      <div class="case teal"><div class="ct">表观遗传层</div><h4>甲基化 / 组蛋白修饰</h4><p>不改变序列，却决定"哪一页乐谱能被翻开"。</p></div>
+    </div>
+  </div>
+
+  <div class="mol-sub">
+    <h3><span class="sn">03</span>最硬的实证：HAR1 的人类加速演化</h3>
+    <p><b>人类加速演化区（HAR）</b>：一批在脊椎动物数亿年里高度保守、偏偏在人猿分化后短短约 600 万年里剧变的片段。最著名的 HAR1（118 bp）在人类谱系发生 <b>18 处</b>固定替换，而按其他羊膜动物的保守速率，中性预期仅 <b>0.27 处</b>——加速约 60 余倍；对比鸡与黑猩猩在约 3.1 亿年里仅差 2 处 <span class="src ext">Pollard et al., Nature 443:167–172, 2006</span>。</p>
+    <div class="chart-card">
+      <h3>HAR1（118 bp）固定替换数对比</h3>
+      <div class="cs">数据出处：Pollard et al., Nature 443, 2006（预期值 0.27，本图按原文取 0.27）</div>
+      <div class="chart" id="c4" style="height:260px"><div class="fallback">
+        <div class="fb-row"><div class="fb-l">鸡 vs 黑猩猩（约 3.1 亿年）</div><div class="fb-bar"><div class="fb-fill" style="width:11%;background:var(--slate)">2</div></div></div>
+        <div class="fb-row"><div class="fb-l">人类谱系 · 中性预期（600 万年）</div><div class="fb-bar"><div class="fb-fill" style="width:2%;background:var(--gold)">0.27</div></div></div>
+        <div class="fb-row"><div class="fb-l">人类谱系 · 实际（600 万年）</div><div class="fb-bar"><div class="fb-fill" style="width:100%;background:var(--red)">18</div></div></div>
+      </div></div>
+      <div class="chart-note">HAR1 不编码蛋白，而是编码一种在胎儿新皮层 Cajal–Retzius 神经元中表达的 RNA，与 reelin 共表达、参与六层皮层的构建。</div>
+    </div>
+    <div style="margin-top:16px" class="tbl-wrap">
+      <table>
+        <thead><tr><th>关键开关</th><th>改动量</th><th>关联性状</th><th>出处</th></tr></thead>
+        <tbody>
+          <tr><td><b>FOXP2</b></td><td>人猿蛋白仅 2 个氨基酸差异（303、325 位）<span class="src ext">书外</span></td><td>言语与语言（转录因子，调控下游网络）；注意"语言基因"叙事后来被大幅修正</td><td>Lai 2001；Enard / Pääbo 2002 <i>Nature</i></td></tr>
+          <tr><td><b>HAR1 / HARE5</b></td><td>HAR1 18 处替换；HARE5 为人特异增强子 <span class="src ext">书外</span></td><td>新皮层发育；人版 HARE5 植入小鼠，脑增大约 12%</td><td>Pollard 2006 <i>Nature</i>；Boyd 2015 <i>Curr Biol</i></td></tr>
+          <tr><td><b>SRGAP2</b></td><td>人类特异片段复制（SRGAP2B/C）<span class="src ext">书外</span></td><td>树突棘密度增加、幼态延续</td><td>Charrier / Dennis 2012 <i>Cell</i></td></tr>
+          <tr><td><b>ASPM / MCPH1</b></td><td>编码区正选择 <span class="src ext">书外</span></td><td>大脑皮层容量</td><td>Zhang 2003；Evans 2004 <i>Science</i></td></tr>
+          <tr><td><b>AMY1</b></td><td>唾液淀粉酶基因拷贝数大增 <span class="src ext">书外</span></td><td>高淀粉饮食适应，农业后被进一步放大</td><td>Perry 2007 <i>Nat Genet</i></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="mol-sub">
+    <h3><span class="sn">04</span>为什么会变：盲变 + 筛选，没有"指挥家"</h3>
+    <p>变异是随机的、挡不住的（复制出错、辐射、转座子）；而调控区突变<b>大多中性、不致死</b>，因为只改某处开关、不直接改蛋白（模块化、低多效性），比动编码区更容易活下来被累积。再经环境变化与性选择的非随机筛选，有利的表达模式被逐代固定 <span class="src ext">书外 · 演化发育生物学通识</span>。</p>
+    <div class="chain flow-wrap">
+      <div class="chain-node" style="border-top:3px solid var(--gold)"><div class="cn">近因</div><h4>随机突变</h4><p>复制出错，无目的</p></div>
+      <div class="chain-arrow flow-arrow">→</div>
+      <div class="chain-node" style="border-top:3px solid var(--gold)"><div class="cn">近因</div><h4>落在调控区</h4><p>只改某处开关</p></div>
+      <div class="chain-arrow flow-arrow">→</div>
+      <div class="chain-node" style="border-top:3px solid var(--teal)"><div class="cn">关键</div><h4>不易致死</h4><p>模块化，副作用小</p></div>
+      <div class="chain-arrow flow-arrow">→</div>
+      <div class="chain-node" style="border-top:3px solid var(--red)"><div class="cn">终极因</div><h4>选择固定</h4><p>环境 + 性选择留存</p></div>
+    </div>
+    <div class="note"><b>第一性原理：</b>没有谁在谱写。"指挥变了"只是事后回望的叙事，过程里只有八个字——<b>随机变异 + 非随机留存</b>。这也正是戴蒙德全书的方法论底色：把"人之所以为人"从目的论里拽出来，还原成一台盲变加筛选的机器。</div>
+  </div>
+
+  <div class="mol-sub">
+    <h3><span class="sn">05</span>措辞澄清：600–800 万年前，还没有"人族"</h3>
+    <p>说"人族与黑猩猩分道"是因果说反了。那个时间点上只有<b>人猿共同祖先（LCA）</b>，正是"分道"这个动作，才分出后来的<b>人支（hominin）</b>与<b>黑猩猩/倭黑猩猩支（Pan）</b> <span class="src ext">书外 · 古人类学与分类学</span>。书内用"我们与黑猩猩在 600–800 万年前分家"属通俗表述，严格分类需按下表 <span class="src book">书内 / 术语澄清</span>：</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>层级</th><th>拉丁名</th><th>包含</th><th>大致起点</th></tr></thead>
+        <tbody>
+          <tr><td>人科</td><td>Hominidae</td><td>人 + 黑猩猩 + 大猩猩 + 猩猩</td><td>约 1400–1800 万年前</td></tr>
+          <tr><td>人亚科</td><td>Homininae</td><td>人 + 黑猩猩 + 大猩猩</td><td>约 800–1000 万年前</td></tr>
+          <tr><td><b>人族</b></td><td>Hominini</td><td><b>人这一支 + 黑猩猩这一支</b>（现行主流分类）</td><td>分歧点前后</td></tr>
+          <tr><td>人亚族 / 人支</td><td>Hominina / hominin</td><td>仅"人这一支"（含南方古猿、地猿等已灭绝双足祖先）</td><td>分歧<b>之后</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note"><b>两处补充：</b>① 按现行分类，"人族（Hominini）"里本就装着黑猩猩——这正是"第三种黑猩猩"在分类学上的底气。② 分子钟估 6–7 Ma 分化，而最早较确凿的人支化石（南方古猿，明确双足）约 4.2 Ma；夹在中间的乍得沙赫人（~7 Ma）、图根原人（~6 Ma）、地猿（~4.4 Ma）归属仍有争议，且两支分开后可能断续杂交至约 400 万年前 <span class="src ext">书外 · Patterson et al. 2006 等</span>。</div>
+  </div>
+</section>
+
+<!-- DNA ORIGIN -->
+<section class="sec" id="dna-origin">
+  <div class="kicker">▤ / 出处核验</div>
+  <div class="sec-h"><span class="k">SOURCE</span><h2>出处对照与学界其他论断</h2></div>
+  <p class="sec-sub">把上面每条论断还原到它的原始来源，区分"戴蒙德书里写的"与"后世文献补的"，便于逐条溯源。</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>论断</th><th>归属</th><th>原始出处</th><th>年份</th></tr></thead>
+      <tbody>
+        <tr><td>1.6% 基因差异、第三种黑猩猩、人本位分类偏见</td><td><span class="src book">书内</span></td><td>《第三种黑猩猩》第 1 章《三种黑猩猩》（当时 DNA 杂交数据）</td><td>1991</td></tr>
+        <tr><td>"大跃进 / 跳跃式演化"，约 4 万年前喉舌解剖基因微调（猜想）</td><td><span class="src book">书内</span></td><td>《第三种黑猩猩》第 2 章《大跃进》（原文明言机制"无从考证"）</td><td>1991</td></tr>
+        <tr><td>"蛋白几乎一样、差异在基因调控"的源头</td><td><span class="src ext">书外</span></td><td>King &amp; Wilson, <i>Science</i> 188:107–116</td><td>1975</td></tr>
+        <tr><td>全基因组 1.23% 碱基替换、含 indel 约 3–4%、96% 一致</td><td><span class="src ext">书外</span></td><td>Chimpanzee Sequencing and Analysis Consortium, <i>Nature</i> 437:69–87</td><td>2005</td></tr>
+        <tr><td>基因拷贝数差异约 6.4%</td><td><span class="src ext">书外</span></td><td>Hahn et al., <i>PLoS ONE</i></td><td>2006</td></tr>
+        <tr><td>HAR1：118 bp 内 18 处替换、预期 0.27、49 个 HAR</td><td><span class="src ext">书外</span></td><td>Pollard, Salama … Haussler, <i>Nature</i> 443:167–172</td><td>2006</td></tr>
+        <tr><td>FOXP2 致病 / 人猿 2 个氨基酸差异</td><td><span class="src ext">书外</span></td><td>Lai et al. <i>Nature</i> 413:519–523 / Enard, Pääbo et al. <i>Nature</i> 418:869–872</td><td>2001 / 2002</td></tr>
+        <tr><td>SRGAP2 人类特异复制、幼态延续</td><td><span class="src ext">书外</span></td><td>Charrier et al. &amp; Dennis et al., <i>Cell</i> 149</td><td>2012</td></tr>
+        <tr><td>HARE5（FZD8 增强子）转基因小鼠脑增大</td><td><span class="src ext">书外</span></td><td>Boyd, Wray, Silver et al., <i>Current Biology</i> 25:772–779</td><td>2015</td></tr>
+        <tr><td>ASPM / MCPH1 / AMY1 拷贝数</td><td><span class="src ext">书外</span></td><td>Zhang 2003 / Evans et al. <i>Science</i> 2004 / Perry et al. <i>Nat Genet</i> 2007</td><td>2003–2007</td></tr>
+        <tr><td>2 号染色体融合、Hominini/Hominina 分类、早期人支化石争议、基因流</td><td><span class="src ext">书外</span></td><td>细胞遗传学 + 古人类学（Smithsonian Human Origins；Patterson et al. 2006 等）</td><td>非书重点</td></tr>
+        <tr><td>顺式 / 反式 / 表观遗传、模块化低多效性、盲变 + 筛选</td><td><span class="src ext">书外</span></td><td>演化发育生物学（evo-devo）通识，Sean Carroll 等</td><td>通识</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mol-sub">
+    <h3><span class="sn">＋</span>除了"调控突变"，学界还有哪些论断</h3>
+    <p>关于"1% 差异为何造成鸿沟"，并不只有一种解释，各有所出 <span class="src ext">书外</span>：</p>
+    <div class="casebox">
+      <div class="case"><div class="ct">结构变异派</div><h4>Eichler / Hahn</h4><p>被低估的是大片 DNA 的复制、缺失、重排；人类基因组约 33% 序列黑猩猩没有，影响或大于点突变。</p></div>
+      <div class="case teal"><div class="ct">百分比存疑派</div><h4>Pääbo</h4><p>"1%"无法精确定义，取决于怎么算 indel、重复序列与拷贝数——"究竟差几个点"本身近乎伪命题。</p></div>
+      <div class="case gold"><div class="ct">发育异时性</div><h4>Neoteny</h4><p>不靠新基因，靠延长发育时间让神经元多增殖多连接（SRGAP2C、MEF2A 调控区支持）。</p></div>
+      <div class="case red"><div class="ct">基因—文化协同</div><h4>Boyd &amp; Richerson / Laland</h4><p>文化本身成为新的选择压力，反过来改造基因，分野有一部分是"自己造的环境"逼出来的。</p></div>
+      <div class="case teal"><div class="ct">神经连接组</div><h4>连接与髓鞘</h4><p>同样数量的神经元，连接方式与皮层结构不同即可拉开认知差距，基因层面尚未完全定位。</p></div>
+    </div>
+    <div class="note"><b>勘误记录：</b>① HAR1 中性预期值按 Pollard 2006 原文为 <b>0.27</b>（本页统一采用 0.27，早先口述中的 0.28 已更正）。② "600–800 万年前人族与黑猩猩分道"已更正为"人猿共同祖先分化，分化后才产生人支与黑猩猩支"。</div>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section class="sec" id="charts">
+  <div class="kicker">◈ / 数据可视化</div>
+  <div class="sec-h"><span class="k">DATA</span><h2>用数字看清我们的位置</h2></div>
+  <p class="sec-sub">数据取自书中引述的分子生物学、生态与人类学证据，用于还原戴蒙德的论证力度；个别数值为写作年代的估计，已在注释中标明。</p>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <h3>遗传距离对照：人到底有多「像」黑猩猩</h3>
+      <div class="cs">DNA 差异百分比，越低代表亲缘越近（书中 1991 年数据）</div>
+      <div class="chart" id="c1"><div class="fallback">
+        <div class="fb-row"><div class="fb-l">人 vs 黑猩猩（书中）</div><div class="fb-bar"><div class="fb-fill" style="width:55%">1.6%</div></div></div>
+        <div class="fb-row"><div class="fb-l">人 vs 黑猩猩（现代）</div><div class="fb-bar"><div class="fb-fill" style="width:34%">~1.0%</div></div></div>
+        <div class="fb-row"><div class="fb-l">两种长臂猿之间</div><div class="fb-bar"><div class="fb-fill" style="width:76%">2.2%</div></div></div>
+        <div class="fb-row"><div class="fb-l">红眼/白眼绿鹃之间</div><div class="fb-bar"><div class="fb-fill" style="width:100%">2.9%</div></div></div>
+      </div></div>
+      <div class="chart-note">关键反差：人与黑猩猩的遗传距离，竟小于两种长臂猿、甚至小于被归为近缘鸟类的两种绿鹃。人本位分类站不住脚。</div>
+    </div>
+    <div class="chart-card">
+      <h3>人类自毁能力的两个加速器</h3>
+      <div class="cs">书中警示的当代风险量级（三项指标量纲不同，仅作数量级对照）</div>
+      <div class="chart" id="c2"><div class="fallback">
+        <div class="fb-row"><div class="fb-l">物种灭绝速率 / 自然本底</div><div class="fb-bar"><div class="fb-fill" style="width:100%;background:var(--red)">约 200 倍</div></div></div>
+        <div class="fb-row"><div class="fb-l">全球人口翻番周期</div><div class="fb-bar"><div class="fb-fill" style="width:42%;background:var(--ochre)">约 41 年</div></div></div>
+        <div class="fb-row"><div class="fb-l">现存物种下世纪灭亡比例（书中引述）</div><div class="fb-bar"><div class="fb-fill" style="width:50%;background:var(--gold)">约 50%</div></div></div>
+      </div></div>
+      <div class="chart-note">「古已有之，于今为烈」：核武器带来瞬时自毁能力，环境破坏则是持续进行的历史惯性。二者叠加，风险非线性放大。</div>
+    </div>
+    <div class="chart-card full">
+      <h3>全书五部的问题意识分布</h3>
+      <div class="cs">从「我们是什么」到「我们将去向何方」——戴蒙德如何一步步把生物学问题推向伦理与政治</div>
+      <div class="chart tall" id="c3"></div>
+      <div class="chart-note">阅读顺序即论证顺序：先拆解优越感（Ⅰ），再找文化生物基础（ⅡⅢ），最后直面征服与自毁（ⅣⅤ）。</div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec" id="timeline">
+  <div class="kicker">◷ / 时间锚点</div>
+  <div class="sec-h"><span class="k">TIME</span><h2>从人猿分化到生态崩溃</h2></div>
+  <p class="sec-sub">把书中跨越数百万年的关键节点压到一条时间轴上，能看清「力量增长」与「自毁能力」是如何同步爬升的。</p>
+  <div class="chart-card">
+    <div class="tl">
+      <div class="tl-item"><div class="tl-y">约 600–800 万年前</div><div class="tl-t">人猿分道扬镳</div><div class="tl-d">人类与黑猩猩、倭黑猩猩的共同祖先分离，分子钟改写了人类「古老」的身世。</div></div>
+      <div class="tl-item"><div class="tl-y">约 400 万年前</div><div class="tl-t">直立行走</div><div class="tl-d">南方古猿双足直立，解放双手，为工具与脑容量扩张铺路。</div></div>
+      <div class="tl-item"><div class="tl-y">约 250 万年前起</div><div class="tl-t">石器与狩猎</div><div class="tl-d">工具制造、用火与协作狩猎推动「大跃进」，也是同类暴力被技术放大的起点。</div></div>
+      <div class="tl-item"><div class="tl-y">约 1 万年前</div><div class="tl-t">农业兴起 · 第一部终点</div><div class="tl-d">定居、人口增长、疾病与社会分层同时到来——「福兮祸之倚」。</div></div>
+      <div class="tl-item"><div class="tl-y">约公元 400 年</div><div class="tl-t">复活节岛有人定居</div><div class="tl-d">波利尼西亚人登岛，森林覆盖、资源丰沛。</div></div>
+      <div class="tl-item hi"><div class="tl-y">约公元 1000 年</div><div class="tl-t">毛利人登陆新西兰</div><div class="tl-d">此后恐鸟、巨鹰等 28 种鸟类相继灭绝，「天人合一」的幻象被化石击碎。</div></div>
+      <div class="tl-item hi"><div class="tl-y">约 1500 年</div><div class="tl-t">复活节岛生态崩溃</div><div class="tl-d">人口约 7000、立起至少 324 座石像，森林却已消失，长期内战导致社会崩塌。</div></div>
+      <div class="tl-item"><div class="tl-y">1991 年</div><div class="tl-t">《第三种黑猩猩》出版</div><div class="tl-d">戴蒙德第一部面向大众的著作，获英国科普图书奖，成为「人类大历史三部曲」序曲。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAIN -->
+<section class="sec" id="chain">
+  <div class="kicker">⇢ / 全书思想地图</div>
+  <div class="sec-h"><span class="k">MAP</span><h2>一条因果链，串起 19 章</h2></div>
+  <p class="sec-sub">戴蒙德把遗传学、人类学、语言学、生态学缝成同一个故事：起点是 1.6% 的基因差异，终点是关乎存亡的政治意志。</p>
+  <div class="chain">
+    <div class="chain-node" style="border-top:3px solid var(--ochre)"><div class="cn">PART Ⅰ</div><h4>动物根源</h4><p>1.6% 基因差异 + 直立/工具，拆掉人本位</p></div>
+    <div class="chain-arrow">→</div>
+    <div class="chain-node" style="border-top:3px solid var(--teal)"><div class="cn">PART Ⅱ</div><h4>生命循环</h4><p>隐蔽排卵、父系育儿、绝经，奠定文化生物基础</p></div>
+    <div class="chain-arrow">→</div>
+    <div class="chain-node" style="border-top:3px solid var(--gold)"><div class="cn">PART Ⅲ</div><h4>文化爆发</h4><p>语言、艺术、农业，连同烟毒品等阴影</p></div>
+    <div class="chain-arrow">→</div>
+    <div class="chain-node" style="border-top:3px solid var(--slate)"><div class="cn">PART Ⅳ</div><h4>征服世界</h4><p>地理定命运，仇外与扩张源于动物原型</p></div>
+    <div class="chain-arrow">→</div>
+    <div class="chain-node" style="border-top:3px solid var(--red)"><div class="cn">PART Ⅴ</div><h4>自毁临界</h4><p>生态破坏 + 核风险，力量与毁灭同步膨胀</p></div>
+  </div>
+
+  <div style="margin-top:28px" class="tbl-wrap">
+    <table>
+      <thead><tr><th>维度</th><th>人类引以为豪的一面</th><th>同一根源的阴暗面</th><th>对应章节</th></tr></thead>
+      <tbody>
+        <tr><td><b>基因与分类</b></td><td>1.6% 差异撬动文明</td><td>为残酷动物实验提供伦理借口</td><td>第 1–2 章</td></tr>
+        <tr><td><b>性与亲代</b></td><td>稳定配对、父系投入、祖母照料</td><td>婚外策略、性选择与冲突</td><td>第 3–7 章</td></tr>
+        <tr><td><b>文化与符号</b></td><td>语言、艺术、农业</td><td>成瘾物质、疾病与劳役</td><td>第 8–12 章</td></tr>
+        <tr><td><b>群体与扩张</b></td><td>世界村、技术传播</td><td>灭族屠杀、物种与族群取代</td><td>第 13–16 章</td></tr>
+        <tr><td><b>人与环境</b></td><td>改造自然的能力登峰造极</td><td>生态自杀、核毁灭风险</td><td>第 17–19 章</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CASES -->
+<section class="sec" id="cases">
+  <div class="kicker">▤ / 案例档案</div>
+  <div class="sec-h"><span class="k">CASES</span><h2>戴蒙德如何用田野证据说话</h2></div>
+  <p class="sec-sub">从新几内亚部落到复活节岛石像，这些具体案例是全书最有力的论证锚点。</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>案例</th><th>出处</th><th>关键事实</th><th>支撑的论点</th></tr></thead>
+      <tbody>
+        <tr><td><b>三种黑猩猩</b></td><td>第 1 章</td><td>人与黑猩猩、倭黑猩猩基因相同率约 98%，分化仅 600–800 万年前</td><td><span class="tag o">人类是动物</span></td></tr>
+        <tr><td><b>长尾黑颚猴警告呼叫</b></td><td>第 8 章</td><td>不同叫声精确指涉不同天敌，同伴据此采取差异化躲避</td><td><span class="tag g">语言有动物起源</span></td></tr>
+        <tr><td><b>黑猩猩集体猎杀</b></td><td>第 16 章</td><td>食物充足时仍协同狩猎，并有组织袭击、杀死邻群成员</td><td><span class="tag r">仇外源于动物性</span></td></tr>
+        <tr><td><b>印欧语系扩张</b></td><td>第 15 章</td><td>语言谱系记录人群迁徙、征服与取代的历史</td><td><span class="tag o">文化即权力史</span></td></tr>
+        <tr><td><b>毛利人与新西兰鸟类</b></td><td>第 18 章</td><td>约公元 1000 年登陆后，恐鸟、巨鹰等 28 种鸟类灭绝</td><td><span class="tag r">先民亦破坏生态</span></td></tr>
+        <tr><td><b>复活节岛崩溃</b></td><td>第 18–19 章</td><td>森林消失、人口 7000、324 座石像后陷入内战与崩塌</td><td><span class="tag r">生态自杀范式</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- UPDATE -->
+<section class="sec" id="update">
+  <div class="kicker">↻ / 批判性阅读</div>
+  <div class="sec-h"><span class="k">UPDATE</span><h2>三十年后的修正与争议</h2></div>
+  <p class="sec-sub">一本 1991 年的书，有些论断被新证据推翻，有些反倒被证明更具先见之明。读经典要带这层时间差。</p>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>议题</th><th>书中判断（1991）</th><th>后续研究</th><th>结论</th></tr></thead>
+      <tbody>
+        <tr><td><b>人猿基因差异</b></td><td>约 1.6%，主张人类不应独立成科</td><td>全基因组测序后碱基替换差约 1.23%，含 indel 约 3–4%，人科与猿科分野取消</td><td><span class="tag g">先见之明</span></td></tr>
+        <tr><td><b>人类分类位置</b></td><td>「第三种黑猩猩」</td><td>西非黑猩猩亚种可能独立成种，戴蒙德在 2022 年版自嘲应叫「第四种黑猩猩」</td><td><span class="tag g">进一步坐实</span></td></tr>
+        <tr><td><b>尼安德特人</b></td><td>认为与智人差异足以「不会擦出火花」，未混血</td><td>现代智人基因组含少量尼安德特人成分，确曾混血</td><td><span class="tag r">个别论断被推翻</span></td></tr>
+        <tr><td><b>灭绝速率数字</b></td><td>引述当时估计（如每小时 17 种、约 200 倍本底）</td><td>不同方法估算差异很大，但「人类显著加速灭绝」的定性共识稳固</td><td><span class="tag o">定性成立，数值需更新</span></td></tr>
+        <tr><td><b>与后续作品关系</b></td><td>地理决定文明、生态崩溃的初步提出</td><td>在《枪炮、病菌与钢铁》《崩溃》中系统展开，合称「人类大历史三部曲」</td><td><span class="tag g">序曲与伏笔</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec" id="related">
+  <div class="sec-h"><span class="k">REL</span><h2>与其余十二书的关系</h2></div>
+  <p class="sec-sub">《第三种黑猩猩》是合集里最早的一部（1991），它提出的问题——人类凭什么独特、代价是什么——此后被十二部著作从不同方向接手。以下五部为 2026 年增补的新书，其余七部见页脚与左侧链接。<span class="tag s">书外跨书连接</span></p>
+  <p class="sec-sub">2026 年增补五部：<b>《时间地图》</b>（大历史尺度）·<b>《西方将主宰多久》</b>（社会发展指数）·<b>《人类成功统治地球的秘密》</b>（文化演化）·<b>《人性中的善良天使》</b>（暴力长趋势）·<b>《人类新史》</b>（社会自由）。五部与本书构成「深时 — 制度 — 文化 — 暴力 — 自由」的互补，卡片列于下方。</p>
+  <div class="booklinks">
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>把「1.6% 的基因差异」放进 130 亿年：克里斯蒂安用<b>集体学习</b>解释戴蒙德笔下语言、艺术与工具的跃迁——文化累积才是人类跨过门槛的机制。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>同属反种族论：戴蒙德把差异归于大陆与环境，莫里斯把它量化为<b>社会发展指数</b>，并指出东西方曾多次轮流领先——成就不是血统决定的。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>戴蒙德强调人类独特的生物学装备；亨里奇指出关键在<b>「文化物种」</b>：高保真模仿与累积传承，正好补上「大跃进」发生的机制。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>戴蒙德写人类的部落本能与暴力倾向；平克追踪同一批本能在数百年间被<b>国家、商业、女性化与理性</b>层层驯服的长时段曲线。</p></div><span class="go">→</span></a>
+        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>戴蒙德称农业是「人类最大的错误」；格雷伯与温格罗反问：农业、城市与国家本无必然链条，人类曾长期<b>知晓农业却选择不务农</b>。</p></div><span class="go">→</span></a>
+  </div>
+</section>
+
+<section class="sec" id="quiz">
+  <div class="kicker">? / 核心观点自测</div>
+  <div class="sec-h"><span class="k">CHECK</span><h2>五个问题，检验有没有读进去</h2></div>
+  <p class="sec-sub">点击你认为正确的选项，即时给出解析。</p>
+  <div class="quiz" id="quizBox">
+    <div class="q-item" data-a="B"><div class="q-title">1. 「第三种黑猩猩」这个书名，依据是？</div><div class="q-opts"><span class="q-opt" data-o="A">A. 人类有三种黑猩猩近亲</span><span class="q-opt" data-o="B">B. 人与黑猩猩、倭黑猩猩基因差异不到 2%</span><span class="q-opt" data-o="C">C. 人类由黑猩猩直接演化而来</span></div><div class="q-exp">书中依据分子生物学：人与另两种黑猩猩基因相同率约 98%，外星动物学家会把人归为第三种黑猩猩。注意：不是「由现代黑猩猩演化而来」，而是共享共同祖先。</div></div>
+    <div class="q-item" data-a="A"><div class="q-title">2. 下列哪一项被戴蒙德视为「人类最背离灵长类祖先」的生命循环特征？</div><div class="q-opts"><span class="q-opt" data-o="A">A. 女性绝经与父亲参与育儿</span><span class="q-opt" data-o="B">B. 双足直立行走</span><span class="q-opt" data-o="C">C. 拥有五指</span></div><div class="q-exp">第二部聚焦生命周期：断奶后继续喂食、父亲育儿、女性更年期、长寿，都是人类偏离祖先、并支撑文化发展的关键变化。</div></div>
+    <div class="q-item" data-a="C"><div class="q-title">3. 关于「灭绝与环境破坏」，戴蒙德的核心立场是？</div><div class="q-opts"><span class="q-opt" data-o="A">A. 是工业革命后才出现的新问题</span><span class="q-opt" data-o="B">B. 原始部落天生与自然和谐共处</span><span class="q-opt" data-o="C">C. 古已有之、于今为烈，有深厚的动物与历史根源</span></div><div class="q-exp">第五部专门戳穿卢梭式幻想：毛利人灭绝新西兰鸟类、复活节岛森林消失都远早于工业革命，现代只是按下了加速键。</div></div>
+    <div class="q-item" data-a="B"><div class="q-title">4. 戴蒙德认为各大陆文明发展差异的主因是？</div><div class="q-opts"><span class="q-opt" data-o="A">A. 族群遗传天赋</span><span class="q-opt" data-o="B">B. 地理条件与传播通道</span><span class="q-opt" data-o="C">C. 纯粹偶然</span></div><div class="q-exp">第 14 章「问苍茫大地，谁主浮沉」明确反对种族遗传论，主张地理塑造文明，这一论点在《枪炮、病菌与钢铁》中完整展开。</div></div>
+    <div class="q-item" data-a="A"><div class="q-title">5. 全书结尾，作者对人类命运的态度是？</div><div class="q-opts"><span class="q-opt" data-o="A">A. 不认为注定毁灭，缺的是政治意志</span><span class="q-opt" data-o="B">B. 认定自毁已不可逆</span><span class="q-opt" data-o="C">C. 认为技术会自然解决一切</span></div><div class="q-exp">绪论与跋语都写明：「如果我相信我们毁灭的命运已经注定，也不会写这本书」，希望在于凝聚必要的政治意志。</div></div>
+    <div class="q-score" id="qScore"></div>
+  </div>
+</section>
+
+<!-- FOOT -->
+<footer class="foot">
+  <div class="ff">
+    <div><b>《第三种黑猩猩：人类的身世与未来》</b> · 贾雷德·戴蒙德 著 · 王道还 译 · 上海译文出版社<br>原作 <i>The Third Chimpanzee: The Evolution and Future of the Human Animal</i>（1991）· 「人类大历史三部曲」序曲</div>
+    <div>本页为全书内容的结构化梳理与学习导览，用于扼要呈现核心论点、章节脉络与关键案例，不替代原著阅读。 · <a href="index.html" style="color:var(--ochre);font-weight:700">十三书总览</a> · <a href="guns-germs-steel.html" style="color:var(--ochre);font-weight:700">《枪炮、病菌与钢铁》</a> · <a href="sapiens.html" style="color:var(--ochre);font-weight:700">《人类简史》</a> · <a href="future.html" style="color:var(--ochre);font-weight:700">《未来简史》</a> · <a href="today.html" style="color:var(--ochre);font-weight:700">《今日简史》</a> · <a href="neanderthal.html" style="color:var(--ochre);font-weight:700">《尼安德特人》</a> · <a href="selfish-gene.html" style="color:var(--ochre);font-weight:700">《自私的基因》</a> · <a href="who-we-are.html" style="color:var(--ochre);font-weight:700">《我们是谁，我们从哪里来》</a> · <a href="maps-of-time.html" style="color:var(--ochre);font-weight:700">《时间地图》</a> · <a href="why-west-rules.html" style="color:var(--ochre);font-weight:700">《西方将主宰多久》</a> · <a href="secret-of-our-success.html" style="color:var(--ochre);font-weight:700">《人类成功统治地球的秘密》</a> · <a href="better-angels.html" style="color:var(--ochre);font-weight:700">《人性中的善良天使》</a> · <a href="dawn-of-everything.html" style="color:var(--ochre);font-weight:700">《人类新史》</a></div>
+  </div>
+<div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+</main>
+</div>
+
+<script>
+(function(){
+  // Chapter accordion
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+
+  // Sidebar active highlight on scroll
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+
+  // Quiz
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===5?'全对，这本书的骨架你已经拿下了。':'再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+
+  // ECharts (only if CDN loaded)
+  if(typeof echarts === 'undefined') return;
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', ochre='#8C5A3C', teal='#2D6A6A', red='#B34032', gold='#A6843C', slate='#4B5B6B';
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    el.querySelector('.fallback') && el.querySelector('.fallback').remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+  render('c1',{
+    grid:{left:150,right:56,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>DNA 差异：<b>'+p[0].value+'%</b>';}},
+    xAxis:{type:'value',max:3.2,axisLabel:{color:sub,fontSize:11,formatter:'{value}%'},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['红眼/白眼绿鹃','两种长臂猿','人 vs 黑猩猩(现代)','人 vs 黑猩猩(书中)'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12}},
+    series:[{type:'bar',barWidth:18,data:[
+      {value:2.9,itemStyle:{color:slate}},
+      {value:2.2,itemStyle:{color:gold}},
+      {value:1.0,itemStyle:{color:teal}},
+      {value:1.6,itemStyle:{color:ochre}}
+    ],label:{show:true,position:'right',color:ink,fontSize:12,fontWeight:'bold',formatter:'{c}%'}}]
+  });
+  render('c2',{
+    grid:{left:190,right:60,top:12,bottom:26},
+    xAxis:{type:'value',max:265,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['现存物种下世纪灭亡比例','全球人口翻番周期','灭绝速率 / 自然本底'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12}},
+    series:[{type:'bar',barWidth:20,data:[
+      {value:50,unit:'%',itemStyle:{color:gold}},
+      {value:41,unit:' 年',itemStyle:{color:ochre}},
+      {value:200,unit:' 倍',itemStyle:{color:red}}
+    ],label:{show:true,position:'right',color:ink,fontSize:12,fontWeight:'bold',formatter:function(p){return p.value+p.data.unit;}}}] ,
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/><b>'+p[0].value+p[0].data.unit+'</b>';}}
+  });
+  render('c3',{
+    grid:{left:56,right:30,top:36,bottom:56},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'category',data:['Ⅰ 动物根源','Ⅱ 生命循环','Ⅲ 文化爆发','Ⅳ 世界征服','Ⅴ 自毁临界'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12,interval:0}},
+    yAxis:[
+      {type:'value',name:'章节数',min:0,max:6,nameTextStyle:{color:sub,fontSize:11},axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+      {type:'value',name:'风险权重(示意)',min:0,max:100,nameTextStyle:{color:red,fontSize:11},axisLabel:{color:red,fontSize:11},splitLine:{show:false}}
+    ],
+    series:[
+      {name:'章节数',type:'bar',barWidth:34,data:[
+        {value:2,itemStyle:{color:ochre}},
+        {value:5,itemStyle:{color:teal}},
+        {value:5,itemStyle:{color:gold}},
+        {value:4,itemStyle:{color:slate}},
+        {value:3,itemStyle:{color:red}}
+      ],label:{show:true,position:'top',color:ink,fontSize:12,fontWeight:'bold'}},
+      {name:'自毁风险递进(示意)',type:'line',smooth:true,symbolSize:8,data:[18,34,58,76,100],itemStyle:{color:red},lineStyle:{color:red,width:2.5},yAxisIndex:1}
+    ],
+    legend:{data:['章节数','自毁风险递进(示意)'],top:0,textStyle:{color:sub,fontSize:11}}
+  });
+  render('c4',{
+    grid:{left:235,right:64,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>固定替换数：<b>'+p[0].value+' 处</b>';}},
+    xAxis:{type:'value',max:20,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['人类谱系 · 实际（600 万年）','人类谱系 · 中性预期（600 万年）','鸡 vs 黑猩猩（约 3.1 亿年）'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12}},
+    series:[{type:'bar',barWidth:22,data:[
+      {value:18,itemStyle:{color:red}},
+      {value:0.27,itemStyle:{color:gold}},
+      {value:2,itemStyle:{color:slate}}
+    ],label:{show:true,position:'right',color:ink,fontSize:12,fontWeight:'bold',formatter:'{c} 处'}}]
+  });
+})();
+</script>
+</body>
+</html>

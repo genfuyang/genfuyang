@@ -1,0 +1,2628 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>木铎的 2027 知行历 · 十三书精读合集</title>
+
+<meta name="description" content="理查德·道金斯《自私的基因》、大卫·赖克《我们是谁，我们从哪里来》、贾雷德·戴蒙德《第三种黑猩猩》《枪炮、病菌与钢铁》、尤瓦尔·赫拉利《人类简史》《未来简史》《今日简史》与斯万特·帕博《尼安德特人》，以及大卫·克里斯蒂安《时间地图》、伊恩·莫里斯《西方将主宰多久》、约瑟夫·亨里奇《人类成功统治地球的秘密》、斯蒂芬·平克《人性中的善良天使》、大卫·格雷伯与大卫·温格罗《人类新史》的结构化精读总览：十一位作者视角、十三书对照、分页深读。">
+
+<style>
+
+:root{
+
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+
+  --line:#E6E0D6; --line2:#D8D0C4;
+
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+
+  --red:#B34032; --red-soft:#F8EAE7;
+
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+
+  --amber:#A97B3F; --amber-soft:#F8F1E4;
+
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+
+  --violet:#7B5AA6; --violet-soft:#EFEAF7;
+
+  --azure:#2C5A72; --azure-soft:#E8F0F4;
+
+  --cosmos:#1F3A5F; --cosmos-soft:#E7ECF3;
+
+  --wine:#7D2A3E; --wine-soft:#F5E7EB;
+
+  --olive:#56671F; --olive-soft:#EEF0DF;
+
+  --berry:#8C3A63; --berry-soft:#F5E8EE;
+
+  --orange:#B25A28; --orange-soft:#F9ECE2;
+
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 10px 30px rgba(31,36,33,.06);
+
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+
+a{color:inherit;text-decoration:none}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 36px 100px}
+
+
+
+/* Top bar */
+
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line);margin-bottom:0}
+
+.brand{display:flex;align-items:center;gap:11px}
+
+.brand-mark{width:36px;height:36px;border-radius:9px;background:var(--ink);display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:17px;font-weight:800;flex:0 0 36px}
+
+.brand-t{font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:.5px}
+
+.brand-s{font-size:11px;color:var(--muted)}
+
+.topnav{display:flex;gap:18px;font-size:13px;color:var(--sub);flex-wrap:wrap;justify-content:flex-end}
+
+.topnav a:hover{color:var(--ochre)}
+
+.topnav a b{color:var(--ink)}
+
+
+
+/* Hero */
+
+.hero{position:relative;overflow:hidden;padding:66px 0 54px;border-bottom:1px solid var(--line)}
+
+.hero:before{content:"";position:absolute;right:-80px;top:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(140,90,60,.09),transparent 68%);pointer-events:none}
+
+.hero:after{content:"";position:absolute;left:-100px;bottom:-160px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(59,76,140,.08),transparent 68%);pointer-events:none}
+
+.hero-in{position:relative;max-width:880px}
+
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--ochre);background:rgba(140,90,60,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--ochre);display:inline-block}
+
+.hero h1{font-family:var(--serif);font-size:clamp(34px,4.4vw,52px);line-height:1.18;font-weight:800;letter-spacing:.5px}
+
+.hero h1 .thin{display:block;font-size:clamp(15px,1.8vw,19px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:12px}
+
+.hero p{margin-top:22px;font-size:15px;color:var(--sub);max-width:800px;line-height:1.85}
+
+.hero p b{color:var(--ink)}
+
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;font-size:12.5px;color:var(--muted)}
+
+.hero-meta b{color:var(--sub)}
+
+
+
+/* Section */
+
+.sec{padding:60px 0;border-bottom:1px solid var(--line)}
+
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--ochre)}
+
+.sec h2{font-family:var(--serif);font-size:29px;font-weight:800;letter-spacing:.5px}
+
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:30px;max-width:780px}
+
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+
+
+/* Book cards */
+
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+.book{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:.2s;display:flex;flex-direction:column}
+
+.book:hover{transform:translateY(-4px);box-shadow:0 4px 8px rgba(31,36,33,.06),0 18px 44px rgba(31,36,33,.09)}
+
+.book-band{height:7px}
+
+.book.b1 .book-band{background:linear-gradient(90deg,var(--ochre),var(--gold))}
+
+.book.b2 .book-band{background:linear-gradient(90deg,var(--teal),var(--slate))}
+
+.book.b3 .book-band{background:linear-gradient(90deg,var(--red),var(--gold))}
+
+.book.b4 .book-band{background:linear-gradient(90deg,var(--indigo),var(--slate))}
+
+.book.b5 .book-band{background:linear-gradient(90deg,var(--moss),var(--teal))}
+
+.book.b6 .book-band{background:linear-gradient(90deg,var(--umber),var(--amber))}
+
+.book.b7 .book-band{background:linear-gradient(90deg,var(--plum),var(--indigo))}
+
+.book.b8 .book-band{background:linear-gradient(90deg,var(--azure),var(--teal))}
+
+.book.b7,.book.b8{grid-column:1/-1}
+
+.book.b7 .book-in,.book.b8 .book-in{display:flex;flex-direction:row;align-items:center;gap:24px;padding:20px 22px}
+
+.book.b7 .book-top,.book.b8 .book-top{flex:0 0 270px;margin-bottom:0;gap:14px}
+
+.book.b7 .book-cover,.book.b8 .book-cover{width:64px;height:92px;flex:0 0 64px}
+
+.book.b7 .book-main,.book.b8 .book-main{flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:0 26px;align-items:center}
+
+.book-in{padding:20px 17px 18px;display:flex;flex-direction:column;flex:1}
+
+.book-top{display:flex;align-items:flex-start;gap:11px;margin-bottom:14px}
+
+.book-cover{width:56px;height:80px;border-radius:4px;flex:0 0 56px;overflow:hidden;box-shadow:0 4px 14px rgba(31,36,33,.22);background:#EDE7DC}
+
+.book-cover img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+
+.book-tag{font-size:10px;font-weight:700;letter-spacing:.6px;padding:3px 8px;border-radius:5px;display:inline-block;margin-bottom:7px}
+
+.book.b1 .book-tag{background:var(--ochre-soft);color:var(--ochre)}
+
+.book.b2 .book-tag{background:var(--teal-soft);color:var(--teal)}
+
+.book.b3 .book-tag{background:var(--red-soft);color:var(--red)}
+
+.book.b4 .book-tag{background:var(--indigo-soft);color:var(--indigo)}
+
+.book.b5 .book-tag{background:var(--moss-soft);color:var(--moss)}
+
+.book.b6 .book-tag{background:var(--umber-soft);color:var(--umber)}
+
+.book.b7 .book-tag{background:var(--plum-soft);color:var(--plum)}
+
+.book.b8 .book-tag{background:var(--azure-soft);color:var(--azure)}
+
+.book h3{font-family:var(--serif);font-size:18px;font-weight:800;line-height:1.3}
+
+.book .sub{font-size:11px;color:var(--muted);margin-top:4px}
+
+.book .one{font-size:12.4px;color:var(--sub);line-height:1.72;margin:12px 0}
+
+.book .one b{color:var(--ink)}
+
+.book-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:4px 0 14px}
+
+.bs{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 4px;text-align:center}
+
+.bs .v{font-family:var(--serif);font-size:14.5px;font-weight:800}
+
+.book.b1 .bs .v{color:var(--ochre)}.book.b2 .bs .v{color:var(--teal)}.book.b3 .bs .v{color:var(--red)}
+
+.book.b4 .bs .v{color:var(--indigo)}.book.b5 .bs .v{color:var(--moss)}.book.b6 .bs .v{color:var(--umber)}.book.b7 .bs .v{color:var(--plum)}.book.b8 .bs .v{color:var(--azure)}
+
+.bs .l{font-size:9.5px;color:var(--muted);margin-top:2px;line-height:1.3}
+
+.book-points{list-style:none;margin-bottom:18px}
+
+.book-points li{position:relative;padding-left:13px;font-size:11.6px;color:var(--sub);margin-bottom:6px;line-height:1.55}
+
+.book-points li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--ochre)}
+
+.book.b2 .book-points li:before{background:var(--teal)}
+
+.book.b3 .book-points li:before{background:var(--red)}
+
+.book.b4 .book-points li:before{background:var(--indigo)}
+
+.book.b5 .book-points li:before{background:var(--moss)}
+
+.book.b6 .book-points li:before{background:var(--umber)}
+
+.book.b7 .book-points li:before{background:var(--plum)}
+
+.book.b8 .book-points li:before{background:var(--azure)}
+
+.book-points li b{color:var(--ink)}
+
+.book-cta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding:11px 12px;border-radius:9px;font-size:12px;font-weight:700;transition:.15s}
+
+.book.b1 .book-cta{background:var(--ochre);color:#fff}
+
+.book.b2 .book-cta{background:var(--teal);color:#fff}
+
+.book.b3 .book-cta{background:var(--red);color:#fff}
+
+.book.b4 .book-cta{background:var(--indigo);color:#fff}
+
+.book.b5 .book-cta{background:var(--moss);color:#fff}
+
+.book.b6 .book-cta{background:var(--umber);color:#fff}
+
+.book.b7 .book-cta{background:var(--plum);color:#fff}
+
+.book.b8 .book-cta{background:var(--azure);color:#fff}
+
+.book:hover .book-cta{filter:brightness(1.08)}
+
+.book-cta .ar{font-size:15px}
+
+
+
+/* Compare table */
+
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+
+table{width:100%;border-collapse:collapse;font-size:12.6px;min-width:1120px}
+
+th,td{text-align:left;padding:12px 13px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.65}
+
+th{background:#F6F3ED;font-size:11.8px;color:var(--ink);font-weight:700}
+
+th.c1{color:var(--ochre)}th.c2{color:var(--teal)}th.c3{color:var(--red)}th.c4{color:var(--indigo)}th.c5{color:var(--moss)}th.c6{color:var(--umber)}th.c7{color:var(--plum)}th.c8{color:var(--azure)}
+
+tr:last-child td{border-bottom:none}
+
+td:first-child{font-weight:700;color:var(--ink);white-space:nowrap;width:110px}
+
+td b{color:var(--ink)}
+
+
+
+/* Relation flow */
+
+.rel{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:22px}
+
+.rel-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 15px 14px;position:relative}
+
+.rel-card .rn{font-family:var(--serif);font-size:10px;font-weight:700;letter-spacing:.8px;color:var(--muted);margin-bottom:7px;line-height:1.4}
+
+.rel-card h4{font-family:var(--serif);font-size:14.5px;margin-bottom:6px}
+
+.rel-card .q{font-size:12px;color:var(--ink);font-weight:700;line-height:1.55;margin-bottom:6px}
+
+.rel-card p{font-size:11.8px;color:var(--sub);line-height:1.65}
+
+.rel-card.a{border-top:3px solid var(--ochre)}
+
+.rel-card.b{border-top:3px solid var(--teal)}
+
+.rel-card.c{border-top:3px solid var(--red)}
+
+.rel-card.d{border-top:3px solid var(--indigo)}
+
+.rel-card.e{border-top:3px solid var(--moss)}
+
+.rel-card.f{border-top:3px solid var(--umber)}
+
+.rel-card.g{border-top:3px solid var(--plum)}
+
+.rel-card.h{border-top:3px solid var(--azure)}
+
+
+
+/* Timeline */
+
+.tl{position:relative;margin-top:6px}
+
+.tl:before{content:"";position:absolute;left:152px;top:10px;bottom:10px;width:2px;background:var(--line2)}
+
+.tl-era{position:relative;z-index:2;background:var(--bg);width:100%;display:flex;align-items:center;gap:10px;margin:26px 0 14px;font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--ink)}
+
+.tl-era:first-child{margin-top:4px}
+
+.tl-era span{font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.4px;color:var(--muted);padding:3px 10px;border-radius:20px;background:var(--paper);border:1px solid var(--line)}
+
+.tl-item{display:grid;grid-template-columns:136px 32px 1fr;align-items:start;margin-bottom:14px}
+
+.tl-when{text-align:right;padding:12px 14px 0 0;font-family:var(--serif);font-size:13px;font-weight:800;color:var(--ink);line-height:1.35}
+
+.tl-when small{display:block;font-family:var(--sans);font-size:10.5px;font-weight:400;color:var(--muted);margin-top:2px}
+
+.tl-dot{position:relative;display:flex;justify-content:center;padding-top:17px;z-index:1}
+
+.tl-dot i{width:12px;height:12px;border-radius:50%;background:currentColor;border:2px solid var(--paper);box-shadow:0 0 0 1.5px currentColor}
+
+.tl-card{background:var(--paper);border:1px solid var(--line);border-left:3px solid currentColor;border-radius:11px;padding:13px 16px;margin-left:8px}
+
+.tl-card h4{font-size:14.5px;font-weight:700;margin-bottom:4px;color:var(--ink)}
+
+.tl-card p{font-size:12.5px;color:var(--sub);line-height:1.7}
+
+.tl-card p b{color:var(--ink)}
+
+.tl-src{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;margin:8px 6px 0 0}
+
+.tl-item.c1{color:var(--ochre)}.tl-item.c1 .tl-src{background:var(--ochre-soft);color:var(--ochre)}
+
+.tl-item.c2{color:var(--teal)}.tl-item.c2 .tl-src{background:var(--teal-soft);color:var(--teal)}
+
+.tl-item.c3{color:var(--red)}.tl-item.c3 .tl-src{background:var(--red-soft);color:var(--red)}
+
+.tl-item.c4{color:var(--indigo)}.tl-item.c4 .tl-src{background:var(--indigo-soft);color:var(--indigo)}
+
+.tl-item.c5{color:var(--moss)}.tl-item.c5 .tl-src{background:var(--moss-soft);color:var(--moss)}
+
+.tl-item.c6{color:var(--umber)}.tl-item.c6 .tl-src{background:var(--umber-soft);color:var(--umber)}
+
+.tl-item.c7{color:var(--plum)}.tl-item.c7 .tl-src{background:var(--plum-soft);color:var(--plum)}
+
+.tl-item.c8{color:var(--azure)}.tl-item.c8 .tl-src{background:var(--azure-soft);color:var(--azure)}
+
+.tl-note{margin-top:18px;padding:14px 18px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:12.4px;color:var(--sub);line-height:1.8}
+
+.tl-note b{color:var(--ink)}
+
+.tl-key{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:12px;font-size:11.5px;color:var(--muted)}
+
+.tl-key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+
+
+
+/* Reading order */
+
+.order{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+
+.ocard{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+
+.ocard h3{font-family:var(--serif);font-size:16px;margin-bottom:8px}
+
+.ocard p,.ocard li{font-size:13px;color:var(--sub);line-height:1.75}
+
+.ocard ol{margin-left:18px;margin-top:6px}
+
+.ocard li{margin-bottom:6px}
+
+.ocard li b{color:var(--ink)}
+
+
+
+/* Author section */
+
+.author-hero{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center;margin-bottom:26px}
+
+.author-art{background:linear-gradient(135deg,#F3ECE2,#FAF8F4 60%,#E7F0EF);border:1px solid var(--line);border-radius:14px;padding:10px 10px 0;overflow:hidden;position:relative}
+
+.author-art.photo{padding:10px;display:flex;align-items:center}
+
+.author-art img{display:block;width:100%;height:auto;border-radius:9px;box-shadow:0 2px 10px rgba(31,36,33,.08)}
+
+.author-art .cap{position:absolute;right:18px;bottom:18px;font-size:10.5px;color:#fff;background:rgba(31,36,33,.62);padding:4px 10px;border-radius:5px;letter-spacing:.3px;backdrop-filter:blur(2px)}
+
+.author-tax h3{font-family:var(--serif);font-size:21px;margin-bottom:4px}
+
+.author-tax .role{font-size:12.5px;color:var(--ochre);font-weight:700;letter-spacing:.4px;margin-bottom:14px}
+
+.author-tax p{font-size:13.5px;color:var(--sub);line-height:1.85;margin-bottom:12px}
+
+.author-tax p b{color:var(--ink)}
+
+.author-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+
+.af{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+
+.af .k{font-size:10.5px;color:var(--muted);letter-spacing:.3px}
+
+.af .v{font-size:12.8px;font-weight:700;color:var(--ink);margin-top:1px}
+
+.quote-band{margin:22px 0;padding:18px 22px;border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 10px 10px 0;font-family:var(--serif);font-size:15px;line-height:1.85;color:var(--ink)}
+
+.quote-band em{display:block;font-style:normal;font-family:var(--sans);font-size:11.5px;color:var(--muted);margin-top:7px}
+
+.sub-h{font-family:var(--serif);font-size:17px;font-weight:800;margin:30px 0 14px;display:flex;align-items:center;gap:10px}
+
+.sub-h:before{content:"";width:4px;height:17px;border-radius:2px;background:var(--ochre)}
+
+.sub-h.red:before{background:var(--red)}
+
+.careers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+
+.career{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;border-top:3px solid var(--ochre)}
+
+.career.c2{border-top-color:var(--teal)}.career.c3{border-top-color:var(--red)}
+
+.career .cn{font-family:var(--serif);font-size:11px;font-weight:700;letter-spacing:1px;color:var(--muted)}
+
+.career h4{font-family:var(--serif);font-size:16px;margin:6px 0 8px}
+
+.career p{font-size:12.6px;color:var(--sub);line-height:1.7}
+
+.career p b{color:var(--ink)}
+
+.author-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px}
+
+.abox{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+
+.abox h4{font-family:var(--serif);font-size:16px;margin-bottom:12px}
+
+.abox p,.abox li{font-size:12.8px;color:var(--sub);line-height:1.72}
+
+.abox ul{list-style:none}
+
+.abox li{position:relative;padding-left:15px;margin-bottom:7px}
+
+.abox li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--ochre)}
+
+.abox.red li:before{background:var(--red)}
+
+.abox li b{color:var(--ink)}
+
+.honors{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+
+.honor{font-size:11.8px;padding:6px 11px;border-radius:7px;background:var(--gold-soft);border:1px solid #EBE0C3;color:var(--ink)}
+
+.honor b{color:var(--ochre)}
+
+.books-line{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+
+.bk{padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:12px;color:var(--sub)}
+
+.bk.hi{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
+
+.bk.hi1{background:var(--ochre);border-color:var(--ochre);color:#fff;font-weight:700}
+
+.bk.hi3{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+
+.bk.hi4{background:var(--indigo);border-color:var(--indigo);color:#fff;font-weight:700}
+
+.bk.hi5{background:var(--moss);border-color:var(--moss);color:#fff;font-weight:700}
+
+.bk.hi6{background:var(--umber);border-color:var(--umber);color:#fff;font-weight:700}
+
+.bk.hi7{background:var(--plum);border-color:var(--plum);color:#fff;font-weight:700}
+
+.bk.hi8{background:var(--azure);border-color:var(--azure);color:#fff;font-weight:700}
+
+.bk .y{opacity:.7;font-size:11px;margin-left:4px}
+
+/* Harari wide portrait + cover inset */
+
+.harari-visual{display:flex;flex-direction:column;gap:12px}
+
+.harari-portrait{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#EDE7DC;box-shadow:var(--shadow);position:relative}
+
+.harari-portrait img{display:block;width:100%;height:190px;object-fit:cover;object-position:center 22%}
+
+.harari-portrait .cap{position:absolute;right:14px;bottom:12px;font-size:10.5px;color:#fff;background:rgba(31,36,33,.62);padding:4px 10px;border-radius:5px;backdrop-filter:blur(2px)}
+
+.harari-cover-row{display:flex;align-items:center;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+
+.harari-cover-row .mini{width:56px;height:82px;border-radius:4px;overflow:hidden;flex:0 0 56px;box-shadow:0 3px 10px rgba(31,36,33,.2)}
+
+.harari-cover-row .mini img{display:block;width:100%;height:100%;object-fit:contain}
+
+.harari-cover-row .t{font-size:12px;color:var(--sub);line-height:1.6}
+
+.harari-cover-row .t b{font-family:var(--serif);font-size:13.5px;color:var(--ink);display:block}
+
+/* Paabo portrait + cover */
+
+.paabo-visual{display:flex;flex-direction:column;gap:12px}
+
+.paabo-portrait{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#EDE7DC;box-shadow:var(--shadow);position:relative}
+
+.paabo-portrait img{display:block;width:100%;height:220px;object-fit:cover;object-position:center 14%}
+
+.paabo-portrait .cap{position:absolute;right:14px;bottom:12px;font-size:10.5px;color:#fff;background:rgba(31,36,33,.62);padding:4px 10px;border-radius:5px;backdrop-filter:blur(2px)}
+
+
+
+/* Foot */
+
+.foot{padding-top:34px;color:var(--muted);font-size:12px;line-height:1.85;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+
+.foot b{color:var(--sub)}
+
+.foot a{color:var(--ochre);font-weight:700;margin-left:12px}
+
+
+
+@media(max-width:1200px){
+
+  .books{grid-template-columns:repeat(2,1fr)}
+
+  .rel{grid-template-columns:repeat(3,1fr)}
+
+}
+
+@media(max-width:1000px){
+
+  .books{grid-template-columns:1fr}
+
+  .rel{grid-template-columns:1fr}
+
+  .author-hero{grid-template-columns:1fr}
+
+  .book.b7,.book.b8{grid-column:auto}
+
+  .book.b7 .book-in,.book.b8 .book-in{flex-direction:column;align-items:stretch}
+
+  .book.b7 .book-top,.book.b8 .book-top{flex:none}
+
+  .book.b7 .book-main,.book.b8 .book-main{grid-template-columns:1fr;gap:0}
+
+}
+
+@media(max-width:900px){
+
+  .wrap{padding:0 22px 70px}
+
+  .topnav{display:none}
+
+  .order,.author-grid,.careers{grid-template-columns:1fr}
+
+  .hero h1{font-size:32px}
+
+  .sec h2{font-size:23px}
+
+  .tl:before{left:8px}
+
+  .tl-item{grid-template-columns:20px 1fr;gap:0 10px;margin-bottom:16px}
+
+  .tl-era{font-size:14px;flex-wrap:wrap}
+
+  .tl-when{grid-column:2;grid-row:1;text-align:left;padding:0;font-size:12.5px}
+
+  .tl-when small{display:inline;margin-left:8px;margin-top:0}
+
+  .tl-dot{grid-column:1;grid-row:1 / span 2;padding-top:4px}
+
+  .tl-card{grid-column:2;margin-left:0}
+
+}
+
+
+
+/* New five cards (b9-b13) */
+
+.book.b9 .book-band{background:linear-gradient(90deg,var(--cosmos),#3F628C)}
+
+.book.b10 .book-band{background:linear-gradient(90deg,var(--wine),#A04B5E)}
+
+.book.b11 .book-band{background:linear-gradient(90deg,var(--olive),#7C8A3E)}
+
+.book.b12 .book-band{background:linear-gradient(90deg,var(--berry),#B0577C)}
+
+.book.b13 .book-band{background:linear-gradient(90deg,var(--orange),#C97C4A)}
+
+.book.b9,.book.b10,.book.b11,.book.b12,.book.b13{grid-column:1/-1}
+
+.book.b9 .book-in,.book.b10 .book-in,.book.b11 .book-in,.book.b12 .book-in,.book.b13 .book-in{display:flex;flex-direction:row;align-items:center;gap:24px;padding:20px 22px}
+
+.book.b9 .book-top,.book.b10 .book-top,.book.b11 .book-top,.book.b12 .book-top,.book.b13 .book-top{flex:0 0 270px;margin-bottom:0;gap:14px}
+
+.book.b9 .book-cover,.book.b10 .book-cover,.book.b11 .book-cover,.book.b12 .book-cover,.book.b13 .book-cover{width:64px;height:92px;flex:0 0 64px}
+
+.book.b9 .book-main,.book.b10 .book-main,.book.b11 .book-main,.book.b12 .book-main,.book.b13 .book-main{flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:0 26px;align-items:center}
+
+.book.b9 .book-tag{background:var(--cosmos-soft);color:var(--cosmos)}
+
+.book.b10 .book-tag{background:var(--wine-soft);color:var(--wine)}
+
+.book.b11 .book-tag{background:var(--olive-soft);color:var(--olive)}
+
+.book.b12 .book-tag{background:var(--berry-soft);color:var(--berry)}
+
+.book.b13 .book-tag{background:var(--orange-soft);color:var(--orange)}
+
+.book.b9 .bs .v{color:var(--cosmos)}.book.b10 .bs .v{color:var(--wine)}.book.b11 .bs .v{color:var(--olive)}.book.b12 .bs .v{color:var(--berry)}.book.b13 .bs .v{color:var(--orange)}
+
+.book.b9 .book-points li:before{background:var(--cosmos)}.book.b10 .book-points li:before{background:var(--wine)}.book.b11 .book-points li:before{background:var(--olive)}.book.b12 .book-points li:before{background:var(--berry)}.book.b13 .book-points li:before{background:var(--orange)}
+
+.book.b9 .book-cta{background:var(--cosmos);color:#fff}.book.b10 .book-cta{background:var(--wine);color:#fff}.book.b11 .book-cta{background:var(--olive);color:#fff}.book.b12 .book-cta{background:var(--berry);color:#fff}.book.b13 .book-cta{background:var(--orange);color:#fff}
+
+/* New author cards */
+
+.acards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
+
+.acard{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+
+.acard.wide{grid-column:1/-1}
+
+.ac-head{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+
+.ac-photo{width:84px;height:84px;flex:0 0 84px;border-radius:12px;overflow:hidden;background:var(--bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+
+.ac-photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+.ac-mono{font-family:var(--serif);font-size:25px;font-weight:800;color:#fff;width:100%;height:100%;display:flex;align-items:center;justify-content:center;letter-spacing:1px}
+
+.ac-name{font-family:var(--serif);font-size:19px;font-weight:800;line-height:1.3}
+
+.ac-name span{font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:400;margin-left:6px}
+
+.ac-role{font-size:12.5px;font-weight:700;margin-top:3px}
+
+.acard p{font-size:13px;color:var(--sub);line-height:1.8;margin-bottom:8px}
+
+.acard p b{color:var(--ink)}
+
+.ac-facts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+
+.ac-facts span{font-size:11px;color:var(--sub);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:4px 9px}
+
+.ac-link{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700}
+
+/* extra compare columns */
+
+th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.c12{color:var(--berry)}th.c13{color:var(--orange)}
+
+.tbl-note{margin-top:14px;padding:14px 18px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-size:12.8px;color:var(--sub);line-height:1.8}
+
+.tbl-note b{color:var(--ink)}
+
+/* extra relation cards */
+
+.rel.five{grid-template-columns:repeat(5,1fr);margin-top:14px}
+
+.rel-card.i{border-top:3px solid var(--cosmos)}.rel-card.j{border-top:3px solid var(--wine)}.rel-card.k{border-top:3px solid var(--olive)}.rel-card.l{border-top:3px solid var(--berry)}.rel-card.m{border-top:3px solid var(--orange)}
+
+.sub-h2{font-family:var(--serif);font-size:17px;font-weight:800;margin:30px 0 6px;display:flex;align-items:center;gap:10px}
+
+.sub-h2:before{content:"";width:4px;height:17px;border-radius:2px;background:var(--ochre)}
+
+@media(max-width:1200px){.rel.five{grid-template-columns:repeat(3,1fr)}}
+
+@media(max-width:1000px){
+
+  .rel.five{grid-template-columns:1fr}
+
+  .book.b9 .book-in,.book.b10 .book-in,.book.b11 .book-in,.book.b12 .book-in,.book.b13 .book-in{flex-direction:column;align-items:stretch}
+
+  .book.b9 .book-top,.book.b10 .book-top,.book.b11 .book-top,.book.b12 .book-top,.book.b13 .book-top{flex:none}
+
+  .book.b9 .book-main,.book.b10 .book-main,.book.b11 .book-main,.book.b12 .book-main,.book.b13 .book-main{grid-template-columns:1fr;gap:0}
+
+}
+
+@media(max-width:900px){.acards{grid-template-columns:1fr}}
+
+
+  /* 知行历统一站点导航 */
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+
+<div class="wrap">
+
+
+
+  <div class="topbar">
+
+    <div class="brand"><div class="brand-mark">H</div><div><div class="brand-t">人类大历史 · 十三书精读合集</div><div class="brand-s">十一位作者 · 十三部著作 · 一条主线</div></div></div>
+
+    <nav class="topnav">
+
+      <a href="#timeline">发展时间线</a>
+
+      <a href="#books">十三本书</a>
+
+      <a href="#author-diamond">戴蒙德</a>
+
+      <a href="#author-harari">赫拉利</a>
+
+      <a href="#author-paabo">帕博</a>
+
+      <a href="#author-dawkins">道金斯</a>
+
+      <a href="#author-reich">赖克</a>
+
+      <a href="#author-new">新增五家</a>
+
+      <a href="#compare">对照表</a>
+
+      <a href="#relation">思想脉络</a>
+
+      <a href="#order">阅读建议</a>
+
+    </nav>
+
+  </div>
+
+
+
+  <header class="hero">
+
+    <div class="hero-in">
+
+      <div class="eyebrow"><i></i>从 130 亿年深时到文化学习 · 从大陆轴线到暴力下降 · 从古 DNA 到「人类新史」</div>
+
+      <h1>我们是谁，世界为何如此，又将走向何处<span class="thin">十一位作者 × 十三部著作 · 从宇宙大爆炸到当下的抉择</span></h1>
+
+      <p>演化生物学家<b>理查德·道金斯</b>与<b>大卫·赖克</b>、<b>贾雷德·戴蒙德</b>、历史学家<b>尤瓦尔·赫拉利</b>、古遗传学家<b>斯万特·帕博</b>，加上大历史开创者<b>大卫·克里斯蒂安</b>、古典学家<b>伊恩·莫里斯</b>、人类进化生物学家<b>约瑟夫·亨里奇</b>、认知心理学家<b>斯蒂芬·平克</b>与人类学家<b>大卫·格雷伯</b>、考古学家<b>大卫·温格罗</b>——十一位作者用十三部著作，从宇宙大爆炸一路讲到基因、大陆、文明、暴力与「人类新史」，接力回答人类最根本的追问：<b>我们是谁、从哪里来？凭什么走到今天？为什么世界成了这个样子？进步又把我们带向何方？</b>本页将十三本书汇于一处，分页深读、一页对照。</p>
+
+      <div class="hero-meta">
+
+        <span>收录 <b>13 部代表作 · 共 206 章</b></span>
+
+        <span>十一位作者 <b>戴蒙德 2 · 赫拉利 3 · 帕博 1 · 道金斯 1 · 赖克 1 · 克里斯蒂安 1 · 莫里斯 1 · 亨里奇 1 · 平克 1 · 格雷伯与温格罗 1</b></span>
+
+        <span>时间跨度 <b>1976 → 2021</b></span>
+
+        <span>荣誉 <b>普利策奖 · 英国科普图书奖 · 文津图书奖 · 2022 诺贝尔奖</b></span>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- TIMELINE -->
+
+  <section class="sec" id="timeline">
+
+    <div class="sec-h"><span class="k">01</span><h2>人类发展时间线 · 从人猿分道到当下</h2></div>
+
+    <p class="sec-sub">从人支与黑猩猩支的共同祖先分离、各赴不同环境那一刻起，把十三本书里的人类发展串成一条连续时间轴；开篇先补上一段 130 亿年的「深时背景」。<b>所有年代、事件与论断均出自这十三本书</b>，每个节点标注出处；同一事件在不同书中有不同视角、后续订正甚至直接分歧的（如《人类新史》质疑农业与城市的必然叙事、《西方将主宰多久》用指数给东西方排序），一并标出。</p>
+
+    <div class="tl-key">
+
+      <span><i style="background:var(--plum)"></i>《自私的基因》</span>
+
+      <span><i style="background:var(--azure)"></i>《我们是谁，我们从哪里来》</span>
+
+      <span><i style="background:var(--ochre)"></i>《第三种黑猩猩》</span>
+
+      <span><i style="background:var(--umber)"></i>《尼安德特人》</span>
+
+      <span><i style="background:var(--red)"></i>《人类简史》</span>
+
+      <span><i style="background:var(--teal)"></i>《枪炮、病菌与钢铁》</span>
+
+      <span><i style="background:var(--indigo)"></i>《未来简史》</span>
+
+      <span><i style="background:var(--moss)"></i>《今日简史》</span>
+
+      <span><i style="background:var(--cosmos)"></i>《时间地图》</span>
+
+      <span><i style="background:var(--wine)"></i>《西方将主宰多久》</span>
+
+      <span><i style="background:var(--olive)"></i>《人类成功统治地球的秘密》</span>
+
+      <span><i style="background:var(--berry)"></i>《人性中的善良天使》</span>
+
+      <span><i style="background:var(--orange)"></i>《人类新史》</span>
+
+    </div>
+
+    <div class="tl">
+
+
+
+      <div class="tl-era">〇 · 深时背景：130 亿年的舞台 <span>大历史</span></div>
+
+      <div class="tl-item c9"><div class="tl-when">约 130 亿年前起<small>宇宙 → 地球 → 生命</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>从大爆炸到生物圈</h4><p>宇宙大爆炸后冷却、恒星「炼」出重元素，地球约 45 亿年前成形，生命约 38 亿年前出现——<b>人类史只是这部大剧的最后一章</b>；太阳与地球稳定的能量流，是后面所有故事的「预算」。</p><span class="tl-src">《时间地图》第 1–5 章</span></div></div>
+
+      <div class="tl-item c11"><div class="tl-when">贯穿全程<small>文化学习机制</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>集体知识：人类靠什么累积</h4><p>语言与符号让知识第一次可以跨代累加，成为农业、城市与现代革命的共同引擎；亨里奇进一步把它拆成可实验的心理机制——<b>声望偏倚、从众、过度模仿与教学</b>，并用「集体头脑」解释群体规模与创新速度的关系。</p><span class="tl-src">《时间地图》第 7、11 章</span><span class="tl-src">《人类成功统治地球的秘密》第 4、12 章</span></div></div>
+
+
+
+      <div class="tl-era">一 · 人猿分道：各自走进不同环境 <span>物种起点</span></div>
+
+      <div class="tl-item c7"><div class="tl-when">机制层 · 贯穿全程<small>非具体年代</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>基因视角：从复制因子到亲缘选择</h4><p>贯穿这条时间线的底层算法由《自私的基因》给出：自然选择以<b>基因为复制因子</b>计分，个体是生存机器；<b>亲缘选择（rB&gt;C）</b>、ESS 与互惠利他解释利他与合作如何从「自私」中推出，<b>觅母</b>则把复制逻辑延伸到文化。此节点为机制视角，不新增年代。</p><span class="tl-src">《自私的基因》第 2、6、10–12 章</span></div></div>
+
+      <div class="tl-item c1"><div class="tl-when">约 600–800 万年前<small>共同祖先分离</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>人猿分道扬镳</h4><p>人类与黑猩猩、倭黑猩猩的<b>共同祖先分离</b>——并非「当时已是人族」，而是分化之后才产生人支与黑猩猩支，两支自此各赴不同环境、各自演化；基因只差约 <b>1.6%</b>，结局却截然不同。</p><span class="tl-src">《第三种黑猩猩》第 1–2 章</span></div></div>
+
+      <div class="tl-item c1"><div class="tl-when">约 400 万年前<small>南方古猿</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>直立行走</h4><p>南方古猿双足直立，解放双手，为工具与脑容量扩张铺路。</p><span class="tl-src">《第三种黑猩猩》时间锚点</span></div></div>
+
+      <div class="tl-item c1"><div class="tl-when">约 250 万年前起<small>「大跃进」</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>石器、用火与协作狩猎</h4><p>工具制造、用火与协作狩猎推动文化爆发，也是同类暴力被技术放大的起点——光明与阴暗同源。</p><span class="tl-src">《第三种黑猩猩》第 2 章</span></div></div>
+
+
+
+      <div class="tl-era">二 · 走出非洲：与古人类相遇、混血 <span>智人崛起</span></div>
+
+      <div class="tl-item c3"><div class="tl-when">约前 100000 年<small>多属并存</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>六种人属并存</h4><p>智人、尼安德特人、直立人、弗洛勒斯人等共存；智人尚是非洲一隅的弱势族群。</p><span class="tl-src">《人类简史》第 1 章</span></div></div>
+
+      <div class="tl-item c3"><div class="tl-when">约前 70000 年<small>认知革命</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>虚构故事登场</h4><p>语言能力跃迁，智人能集体想象并大规模灵活协作，开始走出非洲、扩散各洲。</p><span class="tl-src">《人类简史》第 2 章</span></div></div>
+
+      <div class="tl-item c6"><div class="tl-when">约 5–7 万年前<small>基因交流</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>与尼安德特人相遇并混血</h4><p>智人出非洲后在欧亚与尼安德特人交配，非洲以外现代人留存约 <b>1%–4%</b> 其基因。<b>这一手实证订正了《第三种黑猩猩》「尼安德特人未混血」的旧说</b>——完全替代不成立，而是同化；赖克进一步指出混血多发生于近东，其后自然选择逐步抹除了部分片段。</p><span class="tl-src">《尼安德特人》第 18、19、21 章</span><span class="tl-src">《我们是谁，我们从哪里来》第 2 章</span></div></div>
+
+      <div class="tl-item c3"><div class="tl-when">约前 45000 年<small>扩散各洲</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>抵达澳洲与欧洲，「人类洪水」</h4><p>智人扩散所至，当地大型动物群与尼安德特人相继消失，生态清洗席卷各洲。</p><span class="tl-src">《人类简史》第 4 章</span></div></div>
+
+
+
+      <div class="tl-era">三 · 农业与文明：各大陆分野拉大 <span>权力版图成形</span></div>
+
+      <div class="tl-item c2"><div class="tl-when">约前 11000 年<small>同一起跑线</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>各大洲皆为狩猎采集</h4><p>末次冰期结束，美洲、澳洲大型动物相继灭绝，可驯化物种储备被提前削薄。</p><span class="tl-src">《枪炮、病菌与钢铁》第 1 章</span></div></div>
+
+      <div class="tl-item c3"><div class="tl-when">约前 10000 / 9000 年起<small>农业革命</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>农业兴起：「福兮祸之倚」与「史上最大骗局」</h4><p>新月沃地率先驯化小麦、大麦、豆类与羊牛猪山羊，东西向轴线推动扩散；定居、盈余与人口暴涨催生等级、文字与国家，<b>个体却更辛劳</b>。同一场革命，戴蒙德称「福兮祸之倚」，赫拉利称「史上最大骗局」；《第三种黑猩猩》亦以第 10 章收束这一转折；《人类新史》则追问：它本可以是另一种选择。</p><span class="tl-src">《人类简史》第 5–6 章</span><span class="tl-src">《枪炮、病菌与钢铁》第 4–7、10 章</span><span class="tl-src">《第三种黑猩猩》第 10 章</span></div></div>
+
+      <div class="tl-item c13"><div class="tl-when">约 1 万年前起<small>并非必然</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>「农业革命」的另一面：明知农业而长期不务农</h4><p>新石器时代许多人会种也会养，却把野生资源当「花园」来经营，把农耕当作可选项；同一「生产方式」下，有的社会蓄奴建等级、有的更平等。<b>农业既非必然，也非不可逆</b>——这是《人类新史》对戴蒙德、赫拉利叙事的正面质疑。</p><span class="tl-src">《人类新史》第 6–7 章（并参第 5 章）</span></div></div>
+
+      <div class="tl-item c8"><div class="tl-when">约 5000 年前<small>草原扩张</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>颜那亚人闯入欧洲与印欧语系扩散</h4><p>来自黑海北岸草原的骑马牧民<b>颜那亚人</b>大规模西迁，改变欧洲血统结构，并为<b>印欧语系的草原起源</b>提供遗传证据；古 DNA 显示人群融合中常伴随性别偏差。</p><span class="tl-src">《我们是谁，我们从哪里来》第 5、10 章</span></div></div>
+
+      <div class="tl-item c2"><div class="tl-when">约前 3000–1000 年<small>盈余溢出</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>文字、城市、国家与瘟疫</h4><p>粮食盈余养出工匠、祭司、官僚与常备军；密集人畜共居催生天花、麻疹等传染病，欧亚反复洗礼逐步积累免疫。</p><span class="tl-src">《枪炮、病菌与钢铁》第 11–14 章</span></div></div>
+
+      <div class="tl-item c13"><div class="tl-when">约 6000–4600 年前<small>无王之城</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>城市可以没有国王</h4><p>乌克兰巨型聚落、美索不达米亚、印度河与中国最早的一批城市规模惊人，却常常找不到王宫与王墓；「<b>主权、官僚制、政治</b>」三件事在历史上可以彼此分离——城市与国家不是同一件事。</p><span class="tl-src">《人类新史》第 8–10 章</span></div></div>
+
+      <div class="tl-item c10"><div class="tl-when">约 5 万年拉锯<small>社会发展指数</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>东西方轮流领跑：东方约领先 1200 年</h4><p>用能量、组织、作战、信息四项合成的社会发展指数衡量：东方约在公元 500 年后反超，直到 <b>1773 年</b>（乾隆年间）西欧才重新超过；地理决定差异，但地理的意义随社会发展而改变。</p><span class="tl-src">《西方将主宰多久》第 3–9、11 章</span></div></div>
+
+      <div class="tl-item c3"><div class="tl-when">前 3000 年—公元 1500 年<small>融合统一</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>金钱、帝国、宗教编织「全球帝国」雏形</h4><p>货币、帝国与普世宗教把分散社会逐步打通为单一互联世界，历史朝统一方向推进。</p><span class="tl-src">《人类简史》第 9–13 章</span></div></div>
+
+      <div class="tl-item c2"><div class="tl-when">1492 / 1532 年<small>两个半球碰撞</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>哥伦布抵新大陆 · 卡哈马卡</h4><p>旧大陆病菌先行登陆，美洲原住民一个多世纪内锐减约 90%–95%；1532 年皮萨罗 168 人俘获印加皇帝阿塔瓦尔帕，「枪炮、病菌与钢铁」三要素同台，回答了「耶利之问」。</p><span class="tl-src">《枪炮、病菌与钢铁》第 3、18 章</span></div></div>
+
+
+
+      <div class="tl-era">四 · 科学革命到当下：力量反过来叩问人自身 <span>进步与代价</span></div>
+
+      <div class="tl-item c3"><div class="tl-when">约 1500 年起<small>科学革命</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>承认无知 · 工业巨轮</h4><p>科学与帝国、资本结盟，哥伦布大交换打通全球，永续革命启动，直至基因与 AI 让人类逼近「变成神」的门槛。</p><span class="tl-src">《人类简史》第 14–20 章</span></div></div>
+
+      <div class="tl-item c12"><div class="tl-when">17 世纪起 / 1945 / 1989<small>六个趋势</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>暴力在长期下降</h4><p>国家的<b>平靖</b>、西欧的<b>文明进程</b>、启蒙的<b>人道主义革命</b>、1945 年后的<b>长期和平</b>、1989 年后的<b>新和平</b>、1950 年代后的<b>权利革命</b>——部落战争死亡率约为 20 世纪的 9 倍，中世纪欧洲凶杀率比今天高 30 倍以上；人性未变，变的是外在力量。</p><span class="tl-src">《人性中的善良天使》第 2–7 章</span></div></div>
+
+      <div class="tl-item c4"><div class="tl-when">21 世纪初<small>旧敌退场</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>人文主义登顶</h4><p>饥荒、瘟疫、战争被压制，人类首次有余力追求永生、快乐与神性；个人自由、人权与主观幸福感成为全球共识语言。</p><span class="tl-src">《未来简史》第 1–8 章</span></div></div>
+
+      <div class="tl-item c4"><div class="tl-when">2016 年<small>现实注脚</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>AlphaGo 4:1 胜李世石</h4><p>成为「无用阶级」与智能／意识分离论最著名的现实注脚，算法开始逼近人的认知工作。</p><span class="tl-src">《未来简史》第 9–10 章</span></div></div>
+
+      <div class="tl-item c5"><div class="tl-when">2018 年<small>当下抉择</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>三大跨国挑战与后真相</h4><p>科技颠覆、生态崩溃、核战争皆跨越国界，民族主义与文化认同把人切成对立方，后真相放大认知迷雾——旧故事失效，落回教育 4C、谦逊与观察自我。</p><span class="tl-src">《今日简史》第 1–11、17–21 章</span></div></div>
+
+      <div class="tl-item c10"><div class="tl-when">书中推算 · 约 2103 年<small>西方主导终结？</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>后发优势抹平差距：融合，还是毁灭？</h4><p>按社会发展指数的趋势外推，西方主导时代约在 <b>2103 年</b>前后终结；真正要紧的不是「谁取代谁」，而是核武、气候与资源等全球性风险能否被躲过——最可能的结局是东西方<b>融合</b>为新的共同文明。</p><span class="tl-src">《西方将主宰多久》第 12 章</span></div></div>
+
+      <div class="tl-item c4"><div class="tl-when">书中推演 · 非预言<small>开放结局</small></div><div class="tl-dot"><i></i></div><div class="tl-card"><h4>大分离与数据主义？——故事还没写完</h4><p>若信息效率成为最高价值，可能出现「无用阶级」与「神人」分化、价值从人转向「信数据得永生」的数据主义。<b>赫拉利自陈这不是预言</b>：同样的科技可长出截然不同的社会，选择权仍在人手里。</p><span class="tl-src">《未来简史》第 9–12 章</span><span class="tl-src">《今日简史》第 18–21 章</span></div></div>
+
+
+
+    </div>
+
+    <div class="tl-note"><b>关于这条时间线的四条纪律：</b>① <b>起点不因果倒置</b>——约 600–800 万年前是「共同祖先分离」，此后才有「人支」与「黑猩猩支」，并非当时已是人族；② <b>机制与年代分开</b>——《自私的基因》给出的是贯穿全程的基因机制视角，不新增具体年代，故单列为「机制层」节点；③ <b>跨书订正如实标出</b>——《尼安德特人》用古 DNA 订正了《第三种黑猩猩》1991 年「尼安德特人未混血」的旧说，节点已注明；④ <b>已发生与推演分开</b>——赫拉利的「大分离」与莫里斯的「2103 年」都是趋势判断而非确定日程。⑤ <b>新增五书的分歧照录</b>——《人类新史》对「农业—城市—国家」的必然叙事提出直接质疑，与戴蒙德、赫拉利、莫里斯构成对话；《人性中的善良天使》则用长时段统计为「现代进步」补上一条暴力下降的暗线。全部年代与论断均可点击对应书卡进入精读页核验。</div>
+
+  </section>
+
+  <!-- BOOKS -->
+
+  <section class="sec" id="books">
+
+    <div class="sec-h"><span class="k">02</span><h2>十三部著作 · 分册精读</h2></div>
+
+    <p class="sec-sub">点击任一本书的卡片，进入对应的完整精读网页（含逐章要点、数据可视化、核心概念、争议与自测）。前六部为「经典六书」：戴蒙德两部、赫拉利「简史三部曲」、帕博的古基因组学回忆录；第七、八部是道金斯的「基因视角」与赖克用古 DNA 重写人群史的《我们是谁，我们从哪里来》；后五部是互补的五个新维度——克里斯蒂安《时间地图》（深时）、莫里斯《西方将主宰多久》（量化比较）、亨里奇《人类成功统治地球的秘密》（文化学习机制）、平克《人性中的善良天使》（暴力统计）、格雷伯与温格罗《人类新史》（重审文明叙事）。</p>
+
+    <div class="books">
+
+
+
+      <a class="book b1" href="third-chimpanzee.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-third.jpg" alt="《第三种黑猩猩》封面"></div>
+
+            <div><span class="book-tag">戴蒙德 · 1991</span><h3>第三种黑猩猩</h3><div class="sub">人类的身世与未来</div></div>
+
+          </div>
+
+          <p class="one">基因上我们与黑猩猩只差约 <b>1.6%</b>，却是「第三种黑猩猩」。全书从动物根源讲到文化爆发，再到环境破坏与自毁倾向。</p>
+
+          <div class="book-stats">
+
+            <div class="bs"><div class="v">5 部</div><div class="l">19 章</div></div>
+
+            <div class="bs"><div class="v">1.6%</div><div class="l">基因差异</div></div>
+
+            <div class="bs"><div class="v">1991</div><div class="l">首版</div></div>
+
+          </div>
+
+          <ul class="book-points">
+
+            <li><b>物种尺度</b>：隐蔽排卵、祖母效应、自毁临界</li>
+
+            <li><b>深读</b>：1% 差异为何造就鸿沟 · 出处对照</li>
+
+          </ul>
+
+          <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b2" href="guns-germs-steel.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-guns.jpg" alt="《枪炮、病菌与钢铁》封面"></div>
+
+            <div><span class="book-tag">戴蒙德 · 1997</span><h3>枪炮、病菌与钢铁</h3><div class="sub">人类社会的命运 · 普利策奖</div></div>
+
+          </div>
+
+          <p class="one">从「耶利之问」出发：为何是欧亚人征服新大陆？答案不在种族优劣，而在<b>可驯化动植物多寡、大陆轴线走向</b>等环境禀赋。</p>
+
+          <div class="book-stats">
+
+            <div class="bs"><div class="v">4 部</div><div class="l">19 章</div></div>
+
+            <div class="bs"><div class="v">14/148</div><div class="l">大型动物驯化</div></div>
+
+            <div class="bs"><div class="v">1997</div><div class="l">首版</div></div>
+
+          </div>
+
+          <ul class="book-points">
+
+            <li><b>大陆尺度</b>：卡哈马卡、大陆轴线、最优分裂</li>
+
+            <li><b>深读</b>：唯一东西主轴线 · 东亚领先与停滞</li>
+
+          </ul>
+
+          <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b3" href="sapiens.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-sapiens.jpg" alt="《人类简史》封面"></div>
+
+            <div><span class="book-tag">赫拉利 · 2011/14</span><h3>人类简史</h3><div class="sub">从动物到上帝 · 简史①</div></div>
+
+          </div>
+
+          <p class="one">智人凭什么统治地球？答案是<b>创造并共同相信「虚构故事」</b>的能力。以三次革命串起从普通动物到「变成神」的七万年。</p>
+
+          <div class="book-stats">
+
+            <div class="bs"><div class="v">4 部</div><div class="l">20 章</div></div>
+
+            <div class="bs"><div class="v">~7 万</div><div class="l">认知革命(年)</div></div>
+
+            <div class="bs"><div class="v">2011</div><div class="l">首版</div></div>
+
+          </div>
+
+          <ul class="book-points">
+
+            <li><b>过去</b>：虚构故事、农业骗局、承认无知</li>
+
+            <li><b>落点</b>：赢了之后，我们到底想变成什么</li>
+
+          </ul>
+
+          <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b4" href="future.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-future.jpg" alt="《未来简史》封面"></div>
+
+            <div><span class="book-tag">赫拉利 · 2015/16</span><h3>未来简史</h3><div class="sub">从智人到智神 · 简史②</div></div>
+
+          </div>
+
+          <p class="one">旧三大敌退场，人类转向<b>永生、快乐与「神性」</b>。当生物即算法、智能与意识分离，多数人或成「无用阶级」，<b>数据主义</b>或取代人文主义。</p>
+
+          <div class="book-stats">
+
+            <div class="bs"><div class="v">3 部</div><div class="l">11 章</div></div>
+
+            <div class="bs"><div class="v">87%</div><div class="l">第9章小节</div></div>
+
+            <div class="bs"><div class="v">2015</div><div class="l">首版</div></div>
+
+          </div>
+
+          <ul class="book-points">
+
+            <li><b>未来</b>：无用阶级、大分离、数据主义</li>
+
+            <li><b>口径</b>：分析框架而非预言</li>
+
+          </ul>
+
+          <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b5" href="today.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-today.jpg" alt="《今日简史》封面"></div>
+
+            <div><span class="book-tag">赫拉利 · 2018</span><h3>今日简史</h3><div class="sub">人类命运大议题 · 简史③</div></div>
+
+          </div>
+
+          <p class="one">从远眺未来拉回当下：<b>科技颠覆、生态崩溃、核战争</b>三大挑战跨国界，旧故事失灵；在信息噪声里，<b>清晰的见解就是力量</b>。</p>
+
+          <div class="book-stats">
+
+            <div class="bs"><div class="v">5 部</div><div class="l">21 章</div></div>
+
+            <div class="bs"><div class="v">3</div><div class="l">大全球挑战</div></div>
+
+            <div class="bs"><div class="v">2018</div><div class="l">首版</div></div>
+
+          </div>
+
+          <ul class="book-points">
+
+            <li><b>当下</b>：黑入人类、后真相、教育 4C</li>
+
+            <li><b>落点</b>：谦逊、意义与冥想</li>
+
+          </ul>
+
+          <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b6" href="neanderthal.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-neanderthal.jpg" alt="《尼安德特人》封面"></div>
+
+            <div><span class="book-tag">帕博 · 2014</span><h3>尼安德特人</h3><div class="sub">寻找失落的基因组 · 2022 诺奖</div></div>
+
+          </div>
+
+          <p class="one">一部 25 年的古 DNA 攻坚回忆录：从埃及木乃伊到尼安德特人基因组，实证<b>非洲外现代人约 1%–4% 基因来自尼安德特人</b>，并发现丹尼索瓦人。</p>
+
+          <div class="book-stats">
+
+            <div class="bs"><div class="v">23 章</div><div class="l">＋前言后记</div></div>
+
+            <div class="bs"><div class="v">1–4%</div><div class="l">混血基因</div></div>
+
+            <div class="bs"><div class="v">2022</div><div class="l">诺贝尔奖</div></div>
+
+          </div>
+
+          <ul class="book-points">
+
+            <li><b>一手实证</b>：污染防控、基因流动、丹尼索瓦人</li>
+
+            <li><b>订正</b>：推翻《第三种黑猩猩》「未混血」旧说</li>
+
+          </ul>
+
+          <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b7" href="selfish-gene.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-selfish.jpg" alt="《自私的基因》封面"></div>
+
+            <div><span class="book-tag">道金斯 · 1976</span><h3>自私的基因</h3><div class="sub">The Selfish Gene · 基因视角的演化论</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">全书把自然选择的单位落到<b>基因</b>：个体只是基因复制自己的「生存机器」，<b>「自私」是不含意识与道德的技术比喻</b>。从亲缘选择（rB&gt;C）、ESS、两性战争，到互惠利他与「觅母」（meme），最后留给人一句<b>「只有我们能反抗自私复制因子的暴政」</b>。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">15 章</div><div class="l">40 周年增订版</div></div>
+
+                <div class="bs"><div class="v">rB&gt;C</div><div class="l">汉密尔顿法则</div></div>
+
+                <div class="bs"><div class="v">1976</div><div class="l">首版</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>底层机制</b>：复制因子 vs 载体、亲缘选择、进化稳定策略、延伸的表型</li>
+
+                <li><b>深读</b>：为何「自私」能推出合作 · 澄清基因决定论 · 觅母与虚构故事</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b8" href="who-we-are.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-who-we-are.jpg" alt="《我们是谁，我们从哪里来》中文版封面"></div>
+
+            <div><span class="book-tag">赖克 · 2018</span><h3>我们是谁，我们从哪里来</h3><div class="sub">Who We Are and How We Got Here · 中译本《人类起源的故事》</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">古 DNA 革命的一手人群史：把今天各大陆的血统一层层拆回远古的<b>迁徙、相遇与混合</b>。非洲以外的人带尼安德特人基因，大洋洲一些人群带约 5% 丹尼索瓦人基因，欧洲血统里有约五千年前横扫而来的<b>颜那亚人</b>——所有结论都指向同一件事：<b>没有「纯种」，只有混合</b>。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">12 章</div><div class="l">引言 + 3 部</div></div>
+
+                <div class="bs"><div class="v">~5%</div><div class="l">大洋洲丹尼索瓦基因</div></div>
+
+                <div class="bs"><div class="v">2018</div><div class="l">首版</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>核心证据</b>：尼安德特人／丹尼索瓦人混血、幽灵人群、颜那亚草原扩张、东亚与美洲起源</li>
+
+                <li><b>深读</b>：基因组里的不平等与性别偏差 · 为什么不存在「生物学种族」 · 古 DNA 的伦理</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b9" href="maps-of-time.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-maps-of-time.jpg" alt="《时间地图：大历史，130亿年前至今》封面"></div>
+
+            <div><span class="book-tag">克里斯蒂安 · 2004</span><h3>时间地图</h3><div class="sub">大历史，130亿年前至今 · Maps of Time</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">把 130 亿年压成 13 年：大爆炸在 13 年前、智人约 50 分钟前登场、工业革命只有 6 秒。全书以<b>集体知识</b>与<b>能量流</b>把宇宙、地球、生命与人类接成一条时间轴，是「大历史」学派的开山之作。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">6 部</div><div class="l">导论 ＋ 15 章</div></div>
+
+                <div class="bs"><div class="v">130 亿年</div><div class="l">时间跨度</div></div>
+
+                <div class="bs"><div class="v">2004</div><div class="l">首版</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>视角</b>：从大爆炸到「多种未来」的长时段｜集体知识 · 集约化 · 马尔萨斯循环</li>
+
+                <li><b>深读</b>：为什么「把人类史放回宇宙史」｜现代革命与 20 世纪加速度</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b10" href="why-west-rules.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-west-rules.jpg" alt="《西方将主宰多久》封面"></div>
+
+            <div><span class="book-tag">莫里斯 · 2010</span><h3>西方将主宰多久</h3><div class="sub">东方为什么会落后，西方为什么能崛起</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">斯坦福古典学家造了一把「<b>社会发展指数</b>」，量了五万年的东西方：东方约在公元 500 年后反超、领先约 1200 年，直到 <b>1773 年</b>西方才重新超过。地理决定差异，但地理的意义会随社会发展而改变。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">3 部分</div><div class="l">12 章 ＋ 附录</div></div>
+
+                <div class="bs"><div class="v">4 项</div><div class="l">指数维度</div></div>
+
+                <div class="bs"><div class="v">1773</div><div class="l">西方反超之年</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>尺子</b>：能量获取 · 组织能力 · 作战能力 · 信息技术｜莫里斯定律 · 后发优势</li>
+
+                <li><b>深读</b>：为什么是西方统治世界｜2103 年与「融合还是毁灭」</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b11" href="secret-of-our-success.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-secret-success.jpg" alt="《人类成功统治地球的秘密》封面"></div>
+
+            <div><span class="book-tag">亨里奇 · 2016</span><h3>人类成功统治地球的秘密</h3><div class="sub">文化如何驱动人类进化并使我们更聪明</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">我们统治地球不是靠单个更聪明，而是靠<b>文化学习</b>把知识跨代累积：乳糖耐受、烹饪与大脑、塔斯马尼亚孤岛的技术退步——一套可实验、可验证的「<b>集体头脑</b>」论证。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">17 章</div><div class="l">＋ 前言</div></div>
+
+                <div class="bs"><div class="v">2016</div><div class="l">首版</div></div>
+
+                <div class="bs"><div class="v">塔斯马尼亚</div><div class="l">孤岛技术退步</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>机制</b>：声望偏倚 · 过度模仿 · 文化—基因协同演化｜自我驯化 · 卢比孔河</li>
+
+                <li><b>深读</b>：为什么「集体头脑」比个人智力更重要｜探险家为何死在澳洲内陆</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b12" href="better-angels.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-better-angels.jpg" alt="《人性中的善良天使》封面"></div>
+
+            <div><span class="book-tag">平克 · 2011</span><h3>人性中的善良天使</h3><div class="sub">暴力为什么会减少 · 一部人类新史</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">六大趋势、五种心魔、四位善良天使、五种历史力量——平克用几百年的数据回答：<b>暴力为什么在长期下降</b>。结论克制而锋利：人性没有变，变的是让「天使」更能发力的制度、商业、女性化、移情圈与理性。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">10 章</div><div class="l">全书结构</div></div>
+
+                <div class="bs"><div class="v">6 个</div><div class="l">暴力下降趋势</div></div>
+
+                <div class="bs"><div class="v">9 倍</div><div class="l">部落战争死亡率／20 世纪</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>数据</b>：中世纪欧洲凶杀率比今天高 30 倍以上｜平靖 · 文明 · 人道主义革命 · 长期和平</li>
+
+                <li><b>深读</b>：心魔与天使的心理装置｜权利革命与「理性的滚梯」</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+
+
+      <a class="book b13" href="dawn-of-everything.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><img src="cover-dawn-everything.jpg" alt="《人类新史》封面"></div>
+
+            <div><span class="book-tag">格雷伯 &amp; 温格罗 · 2021</span><h3>人类新史</h3><div class="sub">一次改写人类命运的尝试 · The Dawn of Everything · 文津图书奖</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">拆掉「平等狩猎者 → 农业 → 城市 → 国家」的阶梯：有人<b>明知农业而长期不务农</b>，早期城市<b>可以没有国王</b>，主权、官僚制与政治本可彼此分离——历史不是必经之路，而是有过许多分岔的原野。</p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">12 章</div><div class="l">＋ 致读者 · 前言</div></div>
+
+                <div class="bs"><div class="v">3 种</div><div class="l">迁徙 · 不服从 · 创造</div></div>
+
+                <div class="bs"><div class="v">2025</div><div class="l">文津图书奖</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>拆神话</b>：标准叙事 · 原住民批判 · 「邪恶的自由」</li>
+
+                <li><b>深读</b>：无王之城 · 阿多尼斯的花园 · 为何国家没有起源</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入精读</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+
+
+    </div>
+
+  </section>
+
+  <!-- AUTHOR 1: DIAMOND -->
+
+  <section class="sec" id="author-diamond">
+
+    <div class="sec-h"><span class="k">03</span><h2>关于作者 · 贾雷德·戴蒙德</h2></div>
+
+    <p class="sec-sub">前两本书的作者。一位从胆囊生理学起步、最终改写人类史叙事的「博学家」——理解这两本书，先理解写书的人。</p>
+
+
+
+    <div class="author-hero">
+
+      <div class="author-art photo">
+
+        <img src="jared-diamond.png" alt="贾雷德·戴蒙德（Jared Diamond）肖像" loading="lazy">
+
+        <div class="cap">贾雷德·戴蒙德 · Jared Diamond</div>
+
+      </div>
+
+      <div class="author-tax">
+
+        <h3>贾雷德·戴蒙德 <span style="font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:400">Jared Diamond</span></h3>
+
+        <div class="role">演化生物学家 · 生理学家 · 生物地理学家 · 作家</div>
+
+        <p>1937 年 9 月 10 日生于美国波士顿，父亲是医生、母亲是钢琴家兼语言教师。3 岁识字、7 岁开始观鸟，二战期间父亲在卧室墙上用大头针逐日标注战线的两张地图，埋下了他对地理的终身兴趣。</p>
+
+        <p>1958 年获<b>哈佛大学</b>文学士，1961 年获<b>剑桥大学</b>膜生物物理与生理学博士；1960 年代中期起任<b>加州大学洛杉矶分校（UCLA）</b>医学院生理学教授，现为美国国家科学院、艺术与科学院院士。</p>
+
+        <p>科学生涯罕见地横跨三段：先做胆囊与膜生理学研究，二十多岁起在<b>新几内亚</b>研究鸟类生态（1964 年首次踏足，此后往返三十余次），五十余岁后转向环境史与人类命运的大众写作。1991 年《第三种黑猩猩》开启「人类大历史三部曲」，1997 年《枪炮、病菌与钢铁》获普利策奖。</p>
+
+        <div class="author-facts">
+
+          <div class="af"><div class="k">出生</div><div class="v">1937.09.10 · 美国波士顿</div></div>
+
+          <div class="af"><div class="k">学历</div><div class="v">哈佛 BA · 剑桥 PhD</div></div>
+
+          <div class="af"><div class="k">任职</div><div class="v">UCLA 医学院教授</div></div>
+
+          <div class="af"><div class="k">学术论文</div><div class="v">200 余篇</div></div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="quote-band">
+
+      「我这个在丛林中找不到路、也不会生火的愚钝美国人，却作为带来金属工具、文字并征服新几内亚岛的欧洲社会之代表来到此地。」
+
+      <em>—— 戴蒙德谈 1964 年首次抵达新几内亚后，与当地人同吃同住、反观自身文明处境的自述（环球人物专访）</em>
+
+    </div>
+
+
+
+    <div class="sub-h">三段学术生涯</div>
+
+    <div class="careers">
+
+      <div class="career"><div class="cn">CAREER 01 · 1958—</div><h4>生理学家</h4><p>剑桥专攻<b>膜生物物理与生理学</b>，在胆囊吸收与消化生理领域成为领军人物；1960 年代中期起执教 UCLA 医学院。</p></div>
+
+      <div class="career c2"><div class="cn">CAREER 02 · 1964—</div><h4>鸟类学家 · 生物地理学家</h4><p>多次赴<b>新几内亚及周边群岛</b>研究鸟类生态、演化与物种形成，并结识后来提出「耶利之问」的当地政治家耶利。</p></div>
+
+      <div class="career c3"><div class="cn">CAREER 03 · 1990s—</div><h4>环境史家 · 公共思想家</h4><p>转向<b>人类大历史</b>写作，融合生物学、人类学、语言学、考古学与历史，追问不平等的地理根源与文明兴衰。</p></div>
+
+    </div>
+
+
+
+    <div class="author-grid">
+
+      <div class="abox"><h4>为什么是他？「博学家」的跨学科工具箱</h4>
+
+        <ul>
+
+          <li><b>学科交叉</b>：生理学打底，叠加演化生物学、鸟类学、生物地理学、人类学、语言学、遗传学与考古学，能把「基因」「病菌」「作物」「语言」「政体」放进一条因果链。</li>
+
+          <li><b>田野经验</b>：三十余次新几内亚之行，让他既熟悉热带生态，也亲眼见过部落社会与西方工业品的落差——「耶利之问」正是这段经历的果实。</li>
+
+          <li><b>科学家式写法</b>：坚持区分「近因」与「终极因」，用自然实验与跨大陆对照做检验，把历史写成可讨论、可证伪的科学叙事。</li>
+
+        </ul>
+
+      </div>
+
+      <div class="abox"><h4>主要荣誉</h4>
+
+        <div class="honors">
+
+          <span class="honor"><b>普利策</b>非虚构奖 1998</span>
+
+          <span class="honor"><b>英国科普图书奖</b> 两度获奖 1992 / 1998</span>
+
+          <span class="honor"><b>美国国家科学奖章</b> 1999</span>
+
+          <span class="honor"><b>麦克阿瑟</b>研究基金 1985</span>
+
+          <span class="honor"><b>泰勒</b>环境贡献奖 2001</span>
+
+          <span class="honor"><b>日本 Cosmos 奖</b> 1998</span>
+
+          <span class="honor"><b>沃尔夫</b>农业奖 2013</span>
+
+        </div>
+
+        <p style="margin-top:12px">美国国家科学院院士 · 美国艺术与科学院院士。英国科普图书奖两度获奖（1992、1998），2006 年《崩溃》入围短名单，是唯一两度折桂该奖的作家。</p>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="sub-h">著作谱系</div>
+
+    <div class="books-line">
+
+      <span class="bk hi1">《第三种黑猩猩》<span class="y">1991</span></span>
+
+      <span class="bk">《性的进化》<span class="y">1997</span></span>
+
+      <span class="bk hi">《枪炮、病菌与钢铁》<span class="y">1997</span></span>
+
+      <span class="bk">《崩溃》<span class="y">2005</span></span>
+
+      <span class="bk">《昨日之前的世界》<span class="y">2012</span></span>
+
+      <span class="bk">《剧变》<span class="y">2019</span></span>
+
+    </div>
+
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">另有鸟类学专著《新几内亚东部高地鸟类区系》（1972）、与恩斯特·迈尔合著《美拉尼西亚北部鸟类》（2001）。彩色高亮为本合集收录的两部。</p>
+
+  </section>
+
+
+
+  <!-- AUTHOR 2: HARARI -->
+
+  <section class="sec" id="author-harari">
+
+    <div class="sec-h"><span class="k">04</span><h2>关于作者 · 尤瓦尔·赫拉利</h2></div>
+
+    <p class="sec-sub">《人类简史》《未来简史》《今日简史》三部曲的作者。一位从军事史博士转型为「大历史」公共思想家的以色列学者——他把戴蒙德的问题，推向「虚构」「意义」与「当下抉择」。</p>
+
+
+
+    <div class="author-hero">
+
+      <div class="harari-visual">
+
+        <div class="harari-portrait">
+
+          <img src="yuval-harari.jpg" alt="尤瓦尔·赫拉利（Yuval Noah Harari）演讲肖像" loading="lazy">
+
+          <div class="cap">尤瓦尔·赫拉利 · Yuval Noah Harari</div>
+
+        </div>
+
+        <div class="harari-cover-row">
+
+          <div class="mini"><img src="cover-sapiens.jpg" alt="《人类简史》封面"></div>
+
+          <div class="mini"><img src="cover-future.jpg" alt="《未来简史》封面"></div>
+
+          <div class="mini"><img src="cover-today.jpg" alt="《今日简史》封面"></div>
+
+          <div class="t"><b>「简史三部曲」</b>中信出版集团 · 林俊宏 译<br>本合集完整收录：过去（人类）→ 未来（智神）→ 当下（命运大议题）</div>
+
+        </div>
+
+      </div>
+
+      <div class="author-tax">
+
+        <h3>尤瓦尔·诺亚·赫拉利 <span style="font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:400">Yuval Noah Harari</span></h3>
+
+        <div class="role" style="color:var(--red)">历史学家 · 哲学家 · 全球畅销书作家</div>
+
+        <p>1976 年生于<b>以色列</b>，2002 年获<b>牛津大学</b>历史学博士（原专攻中世纪史与军事史），现为<b>耶路撒冷希伯来大学</b>历史系教授，兼<b>剑桥大学生存风险研究中心</b>特聘研究员。</p>
+
+        <p>他自称受<b>贾雷德·戴蒙德《枪炮、病菌与钢铁》</b>启发，从微观军事史转向「大历史」：历史与生物学的关系是什么？智人与其他动物的本质区别是什么？技术又将把人类带向何处？</p>
+
+        <p>2014 年《人类简史》出版后风靡全球，与《未来简史》《今日简史》并称「简史三部曲」，三部曲已被译成 65 种语言、累计销量约 4600 万册（2018 年口径；作者全部著作全球逾 5500 万册）。2019 年与长期搭档伊茨克·雅哈夫联合创立社会影响力公司<b>智慧之船（Sapienship）</b>，投身教育与叙事。</p>
+
+        <div class="author-facts">
+
+          <div class="af"><div class="k">出生</div><div class="v">1976 · 以色列</div></div>
+
+          <div class="af"><div class="k">学历</div><div class="v">牛津大学博士 2002</div></div>
+
+          <div class="af"><div class="k">任职</div><div class="v">希伯来大学历史系教授</div></div>
+
+          <div class="af"><div class="k">全球销量</div><div class="v">5500 万册 / 65 语种</div></div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="quote-band" style="border-left-color:var(--red);background:var(--red-soft)">
+
+      「人类之所以能统治地球，是因为只有智人能大规模且灵活地合作；而让陌生人协同的关键，是共同相信那些并不存在于物理世界的『虚构故事』。」
+
+      <em>—— 赫拉利《人类简史》第 2 章「知善恶树」的核心论点（本合集概述）</em>
+
+    </div>
+
+
+
+    <div class="sub-h red">学术转向与公共影响</div>
+
+    <div class="careers">
+
+      <div class="career" style="border-top-color:var(--red)"><div class="cn">STAGE 01 · 牛津时期</div><h4>中世纪史 · 军事史</h4><p>在牛津耶稣学院专攻<b>中世纪史与军事史</b>，发表多篇战争史论文，受过严格的微观史实训练。</p></div>
+
+      <div class="career c2"><div class="cn">STAGE 02 · 2000s—</div><h4>大历史 · 跨学科综合</h4><p>转向极宏观的人类史，融合<b>生物学、人类学、生态学、经济学与心理学</b>，以「虚构故事」一条主线串起七万年。</p></div>
+
+      <div class="career c3"><div class="cn">STAGE 03 · 2019—</div><h4>公共思想家 · Sapienship</h4><p>创立智慧之船，聚焦<b>教育、叙事与全球议题</b>，与政要及科技界对话，探讨 AI、生物技术与人类未来。</p></div>
+
+    </div>
+
+
+
+    <div class="author-grid">
+
+      <div class="abox red"><h4>为什么是他？把历史写成「一个大问题」</h4>
+
+        <ul>
+
+          <li><b>宏观提问能力</b>：像「外太空史学家」复盘物种，不满足于断代与考据，而是追问「人是什么、往何处去」的根本命题。</li>
+
+          <li><b>跨学科叙事</b>：把科学事实、哲学思辨与文学笔法熔于一炉，让专业读者与大众都能进入，也因此在学界引发「过度简化」之争。</li>
+
+          <li><b>过去—未来—当下</b>：从《人类简史》到《未来简史》再到《今日简史》、直至《智人之上》，持续把历史洞察对准技术带来的新抉择。</li>
+
+        </ul>
+
+      </div>
+
+      <div class="abox red"><h4>主要荣誉与影响</h4>
+
+        <div class="honors">
+
+          <span class="honor"><b>文津图书奖</b> 2015</span>
+
+          <span class="honor"><b>吴大猷科普奖</b> 翻译类金签奖 2016</span>
+
+          <span class="honor"><b>英国学术图书贸易奖</b> 年度学术图书 2019</span>
+
+          <span class="honor"><b>纽约时报</b> 21 世纪百佳好书 2024</span>
+
+          <span class="honor"><b>卫报</b> 年度最佳图书</span>
+
+          <span class="honor"><b>达沃斯</b> 主旨演讲 2018/2020/2026</span>
+
+        </div>
+
+        <p style="margin-top:12px">《人类简史》获奥巴马、比尔·盖茨、扎克伯格等推荐；《未来简史》入选比尔·盖茨夏季书单；2024 年《人类简史》入选《纽约时报》「21 世纪读者选出的 100 本好书」。</p>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="sub-h red">著作谱系 · 简史系列</div>
+
+    <div class="books-line">
+
+      <span class="bk hi3">《人类简史》<span class="y">2011/2014</span></span>
+
+      <span class="bk hi4">《未来简史》<span class="y">2016</span></span>
+
+      <span class="bk hi5">《今日简史》<span class="y">2018</span></span>
+
+      <span class="bk">《人类简史：知识漫画》<span class="y">2020—</span></span>
+
+      <span class="bk">《势不可挡的人类》<span class="y">2022—</span></span>
+
+      <span class="bk">《智人之上》<span class="y">2024</span></span>
+
+    </div>
+
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">彩色高亮为本合集完整收录的「简史三部曲」；《智人之上：从石器时代到 AI 时代的信息网络简史》为其 2024 年新作。赫拉利与戴蒙德为两位不同作者，本合集前两部出自戴蒙德，后三部出自赫拉利。</p>
+
+  </section>
+
+
+
+  <!-- AUTHOR 3: PÄÄBO -->
+
+  <section class="sec" id="author-paabo">
+
+    <div class="sec-h"><span class="k">05</span><h2>关于作者 · 斯万特·帕博</h2></div>
+
+    <p class="sec-sub">第六本书的作者。一位用 25 年把「4 万年前骨头里的 DNA」变成一门新学科的科学家——2022 年诺贝尔生理学或医学奖得主，也是本合集里唯一以「一手实证」订正了戴蒙德旧说的人。</p>
+
+
+
+    <div class="author-hero">
+
+      <div class="paabo-visual">
+
+        <div class="paabo-portrait">
+
+          <img src="svante-paabo.jpg" alt="斯万特·帕博（Svante Pääbo）肖像，诺贝尔奖官方肖像画" loading="lazy">
+
+          <div class="cap">斯万特·帕博 · Svante Pääbo</div>
+
+        </div>
+
+        <div class="harari-cover-row">
+
+          <div class="mini"><img src="cover-neanderthal.jpg" alt="《尼安德特人》封面"></div>
+
+          <div class="t"><b>《尼安德特人：寻找失落的基因组》</b>英文原版 2014 · 后浪／浙江教育出版社 2018（夏志 译）<br>本合集以 25 年科研回忆录，补上「物种身世」最硬的一手证据</div>
+
+        </div>
+
+      </div>
+
+      <div class="author-tax">
+
+        <h3>斯万特·帕博 <span style="font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:400">Svante Pääbo</span></h3>
+
+        <div class="role" style="color:var(--umber)">演化遗传学家 · 古基因组学开创者 · 2022 诺贝尔奖得主</div>
+
+        <p>1955 年 4 月 20 日生于<b>瑞典斯德哥尔摩</b>。父亲是生物化学家苏内·伯格斯特伦（Sune Bergström，因发现前列腺素获 1982 年诺贝尔生理学或医学奖），母亲是爱沙尼亚裔作家。13 岁随母亲赴埃及迷上古史，却嫌埃及学进展太慢，受父亲启发改学医学与分子生物学，立志<b>用 DNA 重写人类历史</b>。</p>
+
+        <p>1986 年在<b>加州大学伯克利分校</b>师从进化遗传学家艾伦·威尔逊（Allan Wilson），并在冷泉港会议上接触刚问世的 <b>PCR</b>；1999 年在德国莱比锡创立<b>马克斯·普朗克演化人类学研究所</b>，建立世界首个古 DNA 超净室，把污染控制做成标准。</p>
+
+        <p>1997 年测出首个尼安德特人线粒体 DNA，2010 年发表首个尼安德特人全基因组草图并证实混血，同年发现<b>丹尼索瓦人</b>。2022 年因「关于已灭绝人族基因组与人类进化的发现」独享诺贝尔生理学或医学奖，开创<b>古基因组学</b>。</p>
+
+        <div class="author-facts">
+
+          <div class="af"><div class="k">出生</div><div class="v">1955.04.20 · 瑞典斯德哥尔摩</div></div>
+
+          <div class="af"><div class="k">导师</div><div class="v">艾伦·威尔逊（伯克利）</div></div>
+
+          <div class="af"><div class="k">任职</div><div class="v">马普演化人类学研究所所长</div></div>
+
+          <div class="af"><div class="k">诺奖</div><div class="v">2022 生理学或医学奖</div></div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="quote-band" style="border-left-color:var(--umber);background:var(--umber-soft)">
+
+      「我们对他们的好奇，源自于我们对自己的好奇。尼安德特人的基因是一扇独特的窗口，让我们得以一窥人族亲戚的生活，并追问：是什么，让我们成为真正的人类？」
+
+      <em>—— 斯万特·帕博，《尼安德特人》核心命题（据中文版自述概述）</em>
+
+    </div>
+
+
+
+    <div class="sub-h">三段科研跃迁</div>
+
+    <div class="careers">
+
+      <div class="career" style="border-top-color:var(--ochre)"><div class="cn">STAGE 01 · 1980s</div><h4>可行性拓荒</h4><p>从<b>古埃及木乃伊</b>起步，用斑驴、袋狼等灭绝动物证明古 DNA 可测；PCR 带来希望，也暴露污染危机。</p></div>
+
+      <div class="career" style="border-top-color:var(--umber)"><div class="cn">STAGE 02 · 1997—2010</div><h4>向核基因组攻坚</h4><p>建超净室、保密盲法重复、攻内耳骨，25 年终成<b>尼安德特人全基因组</b>，实证 1%–4% 基因流动。</p></div>
+
+      <div class="career" style="border-top-color:var(--teal)"><div class="cn">STAGE 03 · 2010—</div><h4>新学科与新支系</h4><p>由同一套方法发现<b>丹尼索瓦人</b>，把人类起源从形态之争变成可检验的基因组科学；2022 年获诺奖。</p></div>
+
+    </div>
+
+
+
+    <div class="author-grid">
+
+      <div class="abox"><h4>为什么是他？把「不可能」做成一门学科</h4>
+
+        <ul>
+
+          <li><b>方法洁癖</b>：古 DNA 最怕污染，他以超净室、内耳骨取样、<b>不告知预期结果的独立重复</b>立下可证伪、可复现的硬标准。</li>
+
+          <li><b>技术敏锐</b>：从 PCR 到下一代测序，每一次技术拐点都被他第一时间转化为研究能力，同时警惕灵敏度带来的假阳性。</li>
+
+          <li><b>诚实的反转</b>：原本倾向「完全替代说」，却在数据逼迫下接受混血结论——书中坦承「并不情愿」，正是科学精神的写照。</li>
+
+        </ul>
+
+      </div>
+
+      <div class="abox"><h4>主要荣誉与影响</h4>
+
+        <div class="honors">
+
+          <span class="honor"><b>诺贝尔生理学或医学奖</b> 2022</span>
+
+          <span class="honor"><b>时代杂志</b> 世界百大影响人物 2009</span>
+
+          <span class="honor"><b>瑞典皇家科学院</b> 院士</span>
+
+          <span class="honor"><b>美国国家科学院</b> 外籍院士</span>
+
+          <span class="honor"><b>古基因组学</b> 学科开创者</span>
+
+        </div>
+
+        <p style="margin-top:12px">《尼安德特人》被译成十余种语言，中文版由付巧妹（中科院古脊椎所古 DNA 实验室主任、帕博弟子）作序。他的工作让「现代人起源」从形态学争论进入基因组实证时代。</p>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="sub-h">著作与代表论文</div>
+
+    <div class="books-line">
+
+      <span class="bk hi6">《尼安德特人：寻找失落的基因组》<span class="y">2014</span></span>
+
+      <span class="bk">Krings et al., 尼安德特人线粒体 DNA<span class="y">Cell 1997</span></span>
+
+      <span class="bk">Green et al., 尼安德特人基因组草图<span class="y">Science 2010</span></span>
+
+      <span class="bk">Reich et al., 丹尼索瓦人基因组<span class="y">Nature 2010</span></span>
+
+    </div>
+
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">彩色高亮为本合集收录的著作；其余为奠定古基因组学的标志性论文。帕博、赖克、道金斯、戴蒙德、赫拉利为五位不同作者，本合集前两部出自戴蒙德、中间三部出自赫拉利、第六部出自帕博、第七部出自道金斯、第八部出自赖克；合集另有克里斯蒂安、莫里斯、亨里奇、平克、格雷伯与温格罗五组作者，见下文「新增五家」。赖克与帕博正是 2010 年尼安德特人／丹尼索瓦人基因组分析的合作伙伴。</p>
+
+  </section>
+
+
+
+  <!-- AUTHOR 4: DAWKINS -->
+
+  <section class="sec" id="author-dawkins">
+
+    <div class="sec-h"><span class="k">06</span><h2>关于作者 · 理查德·道金斯</h2></div>
+
+    <p class="sec-sub">第七本书的作者。一位把「基因」确立为演化分析单位的演化生物学家与科学传播者——1976 年一本书改写了几代人对生命与自身的理解，也为本合集补上最底层的「基因视角」。</p>
+
+
+
+    <div class="author-hero">
+
+      <div class="paabo-visual">
+
+        <div class="paabo-portrait">
+
+          <img src="richard-dawkins.jpg" alt="理查德·道金斯（Richard Dawkins）肖像，David Shankbone 摄于 2010 年库珀联盟" loading="lazy">
+
+          <div class="cap">理查德·道金斯 · Richard Dawkins</div>
+
+        </div>
+
+        <div class="harari-cover-row">
+
+          <div class="mini"><img src="cover-selfish.jpg" alt="《自私的基因》封面"></div>
+
+          <div class="t"><b>《自私的基因》</b>英文原版 1976 · 中信出版集团 40 周年增订版（卢允中 等译）<br>本合集以「基因视角」为底层，串起物种身世、大陆命运与虚构故事</div>
+
+        </div>
+
+      </div>
+
+      <div class="author-tax">
+
+        <h3>理查德·道金斯 <span style="font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:400">Richard Dawkins</span></h3>
+
+        <div class="role" style="color:var(--plum)">演化生物学家 · 动物行为学家 · 科学传播者 · 作家</div>
+
+        <p>1941 年 3 月 26 日生于<b>英属肯尼亚内罗毕</b>，1949 年随家人迁回英国。1954—1959 年就读奥多中学（Oundle School），1962 年获<b>牛津大学贝利奥尔学院</b>动物学学士，师从动物行为学家、1973 年诺贝尔生理学或医学奖得主<b>尼古拉斯·廷贝亨（Nikolaas Tinbergen）</b>，1966—1967 年获牛津大学博士学位。</p>
+
+        <p>1967—1969 年任<b>加州大学伯克利分校</b>动物学助理教授，1970 年返回牛津任讲师并成为<b>新学院（New College）</b>研究员，1990 年任牛津动物学正教授。1995—2008 年出任牛津首位<b>查尔斯·西蒙尼「公众理解科学」教授</b>（由微软创始人之一查尔斯·西蒙尼捐资设立）。</p>
+
+        <p>1976 年出版处女作<b>《自私的基因》</b>，以「基因中心演化观」与自造词「觅母（meme）」轰动学界与公众；2001 年当选<b>英国皇家学会会士（FRS）</b>，1997 年当选英国皇家文学会会士（FRSL）。他也是当代最著名的无神论公共辩论者之一，与丹尼特、哈里斯、希钦斯并称「新无神论四骑士」。</p>
+
+        <div class="author-facts">
+
+          <div class="af"><div class="k">出生</div><div class="v">1941.03.26 · 肯尼亚内罗毕</div></div>
+
+          <div class="af"><div class="k">学历</div><div class="v">牛津大学 动物学 · 博士</div></div>
+
+          <div class="af"><div class="k">导师</div><div class="v">尼古拉斯·廷贝亨（诺奖）</div></div>
+
+          <div class="af"><div class="k">教席</div><div class="v">牛津首位西蒙尼科普教授</div></div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="quote-band" style="border-left-color:var(--plum);background:var(--plum-soft)">
+
+      「成功的基因的一个突出特性，就是其无情的自私性……在这个世界上，只有我们，我们人类，能够反抗自私的复制因子的暴政。」
+
+      <em>—— 道金斯《自私的基因》第 2 章、第 11 章核心命题（本合集概述）</em>
+
+    </div>
+
+
+
+    <div class="sub-h">三条思想主线</div>
+
+    <div class="careers">
+
+      <div class="career" style="border-top-color:var(--plum)"><div class="cn">LINE 01 · 1976—</div><h4>基因中心演化观</h4><p>《自私的基因》确立<b>复制因子 vs 载体</b>：自然选择以基因为计分单位，用亲缘选择、ESS、互惠利他重算利他与合作。</p></div>
+
+      <div class="career c2" style="border-top-color:var(--violet)"><div class="cn">LINE 02 · 1982—</div><h4>延伸的表型与复杂性的累积</h4><p>《延伸的表型》（1982）把基因影响扩至体外与他者；《盲眼钟表匠》（1986）解释累积自然选择如何造出复杂生命。</p></div>
+
+      <div class="career c3" style="border-top-color:var(--red)"><div class="cn">LINE 03 · 2006—</div><h4>科学传播与公共辩论</h4><p>《上帝的错觉》（2006）等作与「新无神论」辩论让其成为全球公共知识分子；2006 年创立<b>道金斯理性与科学基金会</b>。</p></div>
+
+    </div>
+
+
+
+    <div class="author-grid">
+
+      <div class="abox"><h4>为什么是他？把「视角」变成一把通用尺子</h4>
+
+        <ul>
+
+          <li><b>还原到最小单位</b>：把达尔文自然选择的计分对象从个体／物种下移到<b>基因</b>，一举统一亲代照料、利他、两性冲突与合作，被称作「基因之眼」。</li>
+
+          <li><b>造词与跨界</b>：首创 <b>meme（觅母）</b>，把复制因子逻辑推进到文化演化，影响了此后数十年的社会学、心理学与互联网语境。</li>
+
+          <li><b>澄清而非煽动</b>：面对「基因决定论」的长期误读，他在 40 周年增订版专增两章辩驳，坚持区分「描述演化」与「提倡规范」。</li>
+
+        </ul>
+
+      </div>
+
+      <div class="abox"><h4>主要荣誉与影响</h4>
+
+        <div class="honors">
+
+          <span class="honor"><b>英国皇家学会会士</b> FRS 2001</span>
+
+          <span class="honor"><b>英国皇家文学会会士</b> FRSL 1997</span>
+
+          <span class="honor"><b>法拉第科学传播奖</b> 1990</span>
+
+          <span class="honor"><b>莎士比亚奖</b> 2005</span>
+
+          <span class="honor"><b>刘易斯·托马斯科学写作奖</b> 2006</span>
+
+          <span class="honor"><b>《时代》</b> 全球百大影响人物 2007</span>
+
+        </div>
+
+        <p style="margin-top:12px">2017 年英国皇家学会科学图书奖 30 周年民意调查中，《自私的基因》被列为<b>史上最有影响力的科学书籍</b>，位列达尔文《物种起源》与牛顿《数学原理》之前；2004 年牛津贝利奥尔学院设立「道金斯奖」。他自称「达尔文的罗威纳犬」。</p>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="sub-h">著作谱系</div>
+
+    <div class="books-line">
+
+      <span class="bk hi7">《自私的基因》<span class="y">1976</span></span>
+
+      <span class="bk">《延伸的表型》<span class="y">1982</span></span>
+
+      <span class="bk">《盲眼钟表匠》<span class="y">1986</span></span>
+
+      <span class="bk">《解析彩虹》<span class="y">1998</span></span>
+
+      <span class="bk">《祖先的故事》<span class="y">2004</span></span>
+
+      <span class="bk">《上帝的错觉》<span class="y">2006</span></span>
+
+      <span class="bk">《地球上最伟大的表演》<span class="y">2009</span></span>
+
+    </div>
+
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">彩色高亮为本合集收录的著作。道金斯与赖克、戴蒙德、赫拉利、帕博为五位不同作者，本合集第七部出自道金斯、第八部出自赖克、前两部出自戴蒙德、中间三部出自赫拉利、第六部出自帕博；其余五部见下文「新增五家」。</p>
+
+  </section>
+
+
+
+  <!-- AUTHOR 5: REICH -->
+
+  <section class="sec" id="author-reich">
+
+    <div class="sec-h"><span class="k">07</span><h2>关于作者 · 大卫·赖克</h2></div>
+
+    <p class="sec-sub">第八本书的作者。一位把古 DNA 从「少数实验室的绝活」变成「可规模化的历史科学」的群体遗传学家——帕博读出第一份古基因组，赖克则用统计方法把千万年的迁徙与混合一层层算清楚。</p>
+
+
+
+    <div class="author-hero">
+
+      <div class="paabo-visual">
+
+        <div class="paabo-portrait">
+
+          <img src="david-reich.jpg" alt="大卫·赖克（David Reich）肖像，Harvard Gazette / Stephanie Mitchell 摄" loading="lazy">
+
+          <div class="cap">大卫·赖克 · David Reich</div>
+
+        </div>
+
+        <div class="harari-cover-row">
+
+          <div class="mini"><img src="cover-who-we-are.jpg" alt="《我们是谁，我们从哪里来》中文版封面"></div>
+
+          <div class="t"><b>《我们是谁，我们从哪里来》</b>英文原版 2018 · 中译本《人类起源的故事》（浙江人民出版社，叶凯雄、胡正飞译）<br>本合集以古基因组的一手人群证据，补上「人群到底怎么流动」这一层</div>
+
+        </div>
+
+      </div>
+
+      <div class="author-tax">
+
+        <h3>大卫·赖克 <span style="font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:400">David Reich</span></h3>
+
+        <div class="role" style="color:var(--azure)">群体遗传学家 · 古基因组学家 · 哈佛医学院教授</div>
+
+        <p>1974 年 7 月 14 日生于<b>美国华盛顿特区</b>。1996 年获<b>哈佛大学</b>学士学位（先修社会学与历史，后转物理，并在牛津多读一年生物化学），1999 年获<b>牛津大学圣凯瑟琳学院</b>动物学博士学位，师从群体遗传学家<b>大卫·戈尔兹坦（David Goldstein）</b>。2003 年加入哈佛医学院，现任<b>哈佛医学院遗传学与人类进化生物学教授</b>、<b>博德研究所（Broad Institute）</b>副研究员、<b>霍华德·休斯医学研究所（HHMI）</b>研究员。</p>
+
+        <p>2013 年，他的实验室建成<b>首个专用于古代人类遗传学测序与分析的设施</b>，并与数学家、曾任英国情报部门密码分析员的<b>尼古拉斯·帕特森（Nick Patterson）</b>共同开发分析人群混合的统计工具（如 ADMIXTOOLS 系列）。2015 年《自然》把他列为<b>「改变科学的十人」</b>之一，称他把古 DNA「从冷门研究变成了工业化流程」。</p>
+
+        <p>他与帕博的合作为这段历史写下关键转折：2006 年赖克关于人猿分化后仍有基因交流的研究引起帕博注意，帕博随即邀他分析刚测出的尼安德特人基因组——<b>2010 年两人团队共同确立了尼安德特人与现代人的有限混血</b>，并随后发现丹尼索瓦人。他也是<b>古 DNA 研究伦理框架</b>的重要推动者，强调尊重古人遗骸、与原住民社群合作。</p>
+
+        <div class="author-facts">
+
+          <div class="af"><div class="k">出生</div><div class="v">1974.07.14 · 美国华盛顿特区</div></div>
+
+          <div class="af"><div class="k">学历</div><div class="v">哈佛学士 · 牛津动物学博士</div></div>
+
+          <div class="af"><div class="k">任职</div><div class="v">哈佛医学院 · HHMI · Broad</div></div>
+
+          <div class="af"><div class="k">代表奖</div><div class="v">2015《自然》十人 · 2017 丹大卫奖</div></div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="quote-band" style="border-left-color:var(--azure);background:var(--azure-soft)">
+
+      「不存在任何『纯种』人群……我们每个人都是一次次远古迁徙与混合的产物，是携带在 DNA 里的幽灵。」
+
+      <em>—— 赖克关于人群混合的核心命题（据引言、第 1 章与第 11 章概述）</em>
+
+    </div>
+
+
+
+    <div class="sub-h">三条思想主线</div>
+
+    <div class="careers">
+
+      <div class="career" style="border-top-color:var(--azure)"><div class="cn">LINE 01 · 2010—</div><h4>古人类混血实证</h4><p>与帕博团队合作，用统计方法从尼安德特人、丹尼索瓦人基因组中<b>检出有限基因流动</b>，终结「完全替代说」与旧式多地区演化的二元对立。</p></div>
+
+      <div class="career c2" style="border-top-color:var(--teal)"><div class="cn">LINE 02 · 2012—</div><h4>用「幽灵人群」重绘各大陆</h4><p>从古代欧亚北部人、颜那亚草原扩张，到印度、美洲、东亚与非洲，把每片大陆的血统<b>拆成多层迁徙与混合</b>。</p></div>
+
+      <div class="career c3" style="border-top-color:var(--gold)"><div class="cn">LINE 03 · 2018—</div><h4>基因、身份与伦理</h4><p>以古 DNA 反驳「生物学种族」与「血统纯粹」，同时直面<b>不平等、性别偏差与遗骸伦理</b>，呼吁建立全人类古 DNA 地图集。</p></div>
+
+    </div>
+
+
+
+    <div class="author-grid">
+
+      <div class="abox"><h4>为什么是他？把「骨架」变成「人群史」</h4>
+
+        <ul>
+
+          <li><b>方法突破</b>：把群体遗传学的统计工具（主成分、混合信号检验）用于古代样本，让「从 DNA 反推迁徙与混血」成为可检验、可证伪的科学。</li>
+
+          <li><b>尺度扩展</b>：帕博回答「能不能读出古基因组」，赖克接着回答「读出之后，各大陆人群究竟怎么来」——两人共同撑起古 DNA 革命。</li>
+
+          <li><b>直面敏感</b>：不回避种族、身份与不平等议题，坚持用证据区分「真实存在的局部差异」与「站不住脚的种族等级」。</li>
+
+        </ul>
+
+      </div>
+
+      <div class="abox"><h4>主要荣誉与影响</h4>
+
+        <div class="honors">
+
+          <span class="honor"><b>《自然》</b> 改变科学的十人 2015</span>
+
+          <span class="honor"><b>丹大卫奖</b> 考古与自然科学 2017</span>
+
+          <span class="honor"><b>美国国家科学院分子生物学奖</b> 2019</span>
+
+          <span class="honor"><b>威利奖</b> 2019</span>
+
+          <span class="honor"><b>达尔文—华莱士奖章</b> 2019</span>
+
+          <span class="honor"><b>马斯里奖</b> 2021</span>
+
+        </div>
+
+        <p style="margin-top:12px">截至 2020 年代，其实验室已测序<b>上万例古代人类基因组</b>，是全球最大的古 DNA 数据库之一；他推动的<b>遗骸尊重与社群协作</b>规范，正成为这门学科的标准。</p>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="sub-h">代表著作与论文</div>
+
+    <div class="books-line">
+
+      <span class="bk hi8">《我们是谁，我们从哪里来》<span class="y">2018</span></span>
+
+      <span class="bk">Green et al., 尼安德特人基因组<span class="y">Science 2010</span></span>
+
+      <span class="bk">Reich et al., 丹尼索瓦人基因组<span class="y">Nature 2010</span></span>
+
+      <span class="bk">Haak et al., 草原大规模迁徙与印欧语<span class="y">Nature 2015</span></span>
+
+    </div>
+
+    <p style="font-size:12px;color:var(--muted);margin-top:10px">彩色高亮为本合集收录的著作；其余为赖克团队奠定古 DNA 人群史的标志性论文。赖克与道金斯、戴蒙德、赫拉利、帕博为五位不同作者，本合集第八部出自赖克、第七部出自道金斯、前两部出自戴蒙德、中间三部出自赫拉利、第六部出自帕博；其余五部见下文「新增五家」。</p>
+
+  </section>
+
+
+
+  <!-- AUTHOR 6: NEW FIVE -->
+
+  <section class="sec" id="author-new">
+
+    <div class="sec-h"><span class="k">08</span><h2>关于作者 · 新增五家</h2></div>
+
+    <p class="sec-sub">第九至第十三本书的六位作者。他们分别把镜头推向<b>更早的深时、更长的比较、更细的机制、更硬的数据与更彻底的怀疑</b>——理解这五本书，先认识写书的人。</p>
+
+    <div class="acards">
+
+
+
+      <div class="acard">
+
+        <div class="ac-head">
+
+          <div class="ac-photo"><div class="ac-mono" style="background:var(--cosmos)">时</div></div>
+
+          <div><div class="ac-name">大卫·克里斯蒂安 <span>David Christian</span></div><div class="ac-role" style="color:var(--cosmos)">历史学家 · 「大历史」学派创始人</div></div>
+
+        </div>
+
+        <p>1946 年生于美国，先后任教于麦考瑞大学与圣地亚哥州立大学。1989 年，他把大学历史课的第一讲改成从宇宙起源讲起，由此开创<b>「大历史」（Big History）</b>；后来与比尔·盖茨资助的「大历史项目」合作，把这套视野推向全球课堂。</p>
+
+        <p>代表作《时间地图》《极简人类史》《大历史：虚无与万物之间》与《起源故事》——把宇宙学、地质学、生物学与人类史熔成一条 130 亿年的连续叙事。</p>
+
+        <div class="ac-facts"><span>1946 年生</span><span>麦考瑞大学 · 圣地亚哥州立大学</span><span>1989 年首开「大历史」课</span><span>《时间地图》2004</span></div>
+
+        <a class="ac-link" href="maps-of-time.html" style="color:var(--cosmos)">进入《时间地图》精读 →</a>
+
+      </div>
+
+
+
+      <div class="acard">
+
+        <div class="ac-head">
+
+          <div class="ac-photo"><img src="ian-morris.jpg" alt="伊恩·莫里斯（Ian Morris）肖像" loading="lazy"></div>
+
+          <div><div class="ac-name">伊恩·莫里斯 <span>Ian Morris</span></div><div class="ac-role" style="color:var(--wine)">古典学家 · 历史学家 · 斯坦福大学教授</div></div>
+
+        </div>
+
+        <p>1958 年生于英国，现任斯坦福大学古典学与历史学教授。他长期用考古与文献数据<b>量化比较东西方</b>，独创「社会发展指数」，把「谁领先」从印象之争变成可计算的曲线。</p>
+
+        <p>除《西方将主宰多久》（2010）外，另著《文明的度量》（2013）、《战争！它有什么好处？》（2014）与《地理即命运》（2022）。</p>
+
+        <div class="ac-facts"><span>1958 年生于英国</span><span>斯坦福大学 古典学与历史学教授</span><span>社会发展指数</span><span>《西方将主宰多久》2010</span></div>
+
+        <a class="ac-link" href="why-west-rules.html" style="color:var(--wine)">进入《西方将主宰多久》精读 →</a>
+
+      </div>
+
+
+
+      <div class="acard">
+
+        <div class="ac-head">
+
+          <div class="ac-photo"><img src="joseph-henrich.jpg" alt="约瑟夫·亨里奇（Joseph Henrich）肖像" loading="lazy"></div>
+
+          <div><div class="ac-name">约瑟夫·亨里奇 <span>Joseph Henrich</span></div><div class="ac-role" style="color:var(--olive)">人类进化生物学家 · 哈佛大学教授</div></div>
+
+        </div>
+
+        <p>哈佛大学人类进化生物学系教授，长期主持跨文化实验与田野研究（包括对小型社会的博弈实验），把<b>文化学习</b>与<b>文化演化</b>做成了可检验的实证科学；2004 年获「美国总统学者奖」。</p>
+
+        <p>《人类成功统治地球的秘密》（2016）是他的集大成之作；另著《西方怪人》（The WEIRDest People in the World，2020），讨论宗教、婚姻制度如何塑造西方心理与现代社会。</p>
+
+        <div class="ac-facts"><span>哈佛大学 人类进化生物学</span><span>文化演化 · 跨文化实验</span><span>《人类成功统治地球的秘密》2016</span></div>
+
+        <a class="ac-link" href="secret-of-our-success.html" style="color:var(--olive)">进入《人类成功统治地球的秘密》精读 →</a>
+
+      </div>
+
+
+
+      <div class="acard">
+
+        <div class="ac-head">
+
+          <div class="ac-photo"><img src="steven-pinker.jpg" alt="斯蒂芬·平克（Steven Pinker）肖像，Rose Lincoln／Harvard University 摄" loading="lazy"></div>
+
+          <div><div class="ac-name">斯蒂芬·平克 <span>Steven Pinker</span></div><div class="ac-role" style="color:var(--berry)">实验心理学家 · 认知科学家 · 哈佛大学教授</div></div>
+
+        </div>
+
+        <p>1954 年生于加拿大蒙特利尔，麦吉尔大学学士、哈佛大学博士，曾任教于斯坦福与 MIT，现为哈佛心理学系 Johnstone 家族教授。研究语言、认知与社会关系，也是当代最有影响力的科学写作者之一。</p>
+
+        <p>著有《语言本能》《心智探奇》《白板》《人性中的善良天使》（2011）《当下的启蒙》《理性》等；两度入围普利策奖，入选《时代》全球百大影响人物。</p>
+
+        <div class="ac-facts"><span>1954 年生于蒙特利尔</span><span>哈佛大学 心理学教授</span><span>《人性中的善良天使》2011</span><span>两次普利策奖决选</span></div>
+
+        <a class="ac-link" href="better-angels.html" style="color:var(--berry)">进入《人性中的善良天使》精读 →</a>
+
+      </div>
+
+
+
+      <div class="acard wide">
+
+        <div class="ac-head">
+
+          <div class="ac-photo"><div class="ac-mono" style="background:linear-gradient(135deg,var(--orange),#8C3A63);font-size:20px">格·温</div></div>
+
+          <div><div class="ac-name">大卫·格雷伯 &amp; 大卫·温格罗 <span>David Graeber &amp; David Wengrow</span></div><div class="ac-role" style="color:var(--orange)">人类学家（LSE） × 考古学家（UCL）· 合作十年写成</div></div>
+
+        </div>
+
+        <p><b>格雷伯（1961–2020）</b>：美国人类学家，曾任伦敦政治经济学院教授，以批判官僚制与资本主义闻名；2011 年「占领华尔街」运动的重要发起人，「<b>狗屁工作</b>」概念的提出者。另著《债：5000 年债务史》《狗屁工作》《规则的悖论》。本书是他在去世前三周才完成的遗作。</p>
+
+        <p><b>温格罗</b>：伦敦大学学院（UCL）比较考古学教授，在非洲与中东长期从事考古发掘，另著《何以文明：古代近东与西方的未来》《怪物的起源》。两人把人类学与考古学接在一起，写成《人类新史》（2021）：<b>不是又一条「大历史」主线，而是拆掉单线叙事本身</b>——2024 年中译出版，2025 年获文津图书奖。</p>
+
+        <div class="ac-facts"><span>格雷伯 1961–2020 · LSE</span><span>温格罗 · UCL 比较考古学教授</span><span>合作十年</span><span>《人类新史》2021 · 文津奖 2025</span></div>
+
+        <a class="ac-link" href="dawn-of-everything.html" style="color:var(--orange)">进入《人类新史》精读 →</a>
+
+      </div>
+
+
+
+    </div>
+
+    <p style="font-size:12px;color:var(--muted);margin-top:12px">注：克里斯蒂安与格雷伯、温格罗三位未取得可用授权的肖像照片，故以书名字样色块代示；莫里斯、亨里奇、平克三位肖像来源见图注与页脚。以上生平信息为编者据各校官网、出版社与公开资料整理（<span class="tag s">书外</span>），仅作阅读背景。</p>
+
+  </section>
+
+
+
+  <!-- COMPARE -->
+
+  <section class="sec" id="compare">
+
+    <div class="sec-h"><span class="k">09</span><h2>一页对照</h2></div>
+
+    <p class="sec-sub">十三本书共享「反种族优越论、反目的论、跨学科实证」的底色，却分头处理从「宇宙里的位置」到「此刻如何自处」不同层次的问题。先看八本经典，再看五部新书各自补上的那一块。</p>
+
+    <div class="sub-h2">经典八书</div>
+
+    <div class="tbl-wrap"><table>
+
+      <tr><th>维度</th><th class="c7">《自私的基因》</th><th class="c8">《我们是谁，我们从哪里来》</th><th class="c1">《第三种黑猩猩》</th><th class="c2">《枪炮、病菌与钢铁》</th><th class="c3">《人类简史》</th><th class="c4">《未来简史》</th><th class="c5">《今日简史》</th><th class="c6">《尼安德特人》</th></tr>
+
+      <tr><td>作者 / 首版</td><td>道金斯 · 1976</td><td>赖克 · 2018</td><td>戴蒙德 · 1991</td><td>戴蒙德 · 1997</td><td>赫拉利 · 2011(希)/2014(中)</td><td>赫拉利 · 2015(希)/2016(英)</td><td>赫拉利 · 2018</td><td>帕博 · 2014(英)/2018(中)</td></tr>
+
+      <tr><td>分析尺度</td><td><b>基因尺度</b>：复制逻辑如何塑造行为</td><td><b>人群基因组尺度</b>：各大陆人群如何迁徙混合</td><td><b>物种尺度</b>：人从何而来</td><td><b>大陆尺度</b>：各洲为何悬殊</td><td><b>物种＋意义</b>：人为何统治</td><td><b>物种＋技术</b>：往后往何处去</td><td><b>当下全球</b>：此刻如何自处</td><td><b>基因组尺度</b>：骨头里藏着谁</td></tr>
+
+      <tr><td>核心问题</td><td>若基因为「自私」的复制因子，利他、合作与文化如何可能？</td><td>古 DNA 能否读出我们的身世？各大陆人群究竟从哪里来、谁与谁混过血？</td><td>基因仅差 1.6%，为何与黑猩猩截然不同？</td><td>为何是欧亚征服新大陆，而非相反？</td><td>智人凭什么支配地球？进步让我们更幸福吗？</td><td>旧敌退场后，人文主义会被自己的科技推翻吗？</td><td>旧故事崩塌的今天，我们该关注什么、教孩子什么？</td><td>4 万年前的 DNA 能否读出？我们与尼安德特人究竟什么关系？</td></tr>
+
+      <tr><td>主要答案</td><td>自然选择以<b>基因为单位</b>；亲缘选择、ESS、互惠利他可推导合作；<b>觅母</b>推广到文化；人可反抗复制因子</td><td>古 DNA 证实<b>普遍混血</b>：尼安德特人／丹尼索瓦人基因、幽灵人群、颜那亚草原扩张；<b>没有「纯种」与「生物学种族」</b></td><td>调控改写＋文化爆发；光明与阴暗同源</td><td>环境禀赋（物种＋轴线）经正反馈放大</td><td><b>虚构故事</b>支撑大规模合作；三次革命＋进步悖论</td><td>生物即算法、智能与意识<b>大分离</b>、<b>数据主义</b>或取代人文主义</td><td>三大挑战跨国界；<b>清晰见解</b>、谦逊与教育 4C 是个人锚点</td><td>古 DNA 实证<b>基因流动</b>：非非洲现代人含 1%–4% 尼安德特人基因，另发现丹尼索瓦人</td></tr>
+
+      <tr><td>关键概念</td><td>复制因子/载体、生存机器、亲缘选择 rB&gt;C、ESS、互惠利他、觅母、延伸的表型</td><td>古 DNA、人群混合、幽灵人群、颜那亚人、适应性渗入、性别偏差、内婚制</td><td>第三种黑猩猩、隐蔽排卵、祖母效应、自毁临界</td><td>耶利之问、终极因/近因、大陆轴线、最优分裂</td><td>虚构故事、认知革命、农业骗局、承认无知</td><td>生物即算法、无用阶级、大分离、数据主义</td><td>黑入人类、后真相、全球合作、教育 4C、冥想</td><td>古基因组学、污染控制、线粒体 vs 核 DNA、基因流动、适应性渗入</td></tr>
+
+      <tr><td>结构</td><td>15 章（40 周年增订版；首版 11 章）</td><td>引言 + 3 部 · 12 章</td><td>五部 · 19 章</td><td>四部 · 19 章</td><td>四部 · 20 章（＋后记）</td><td>三部 · 11 章（含第 1 章引子）</td><td>五部 · 21 章（＋引言）</td><td>23 章（＋前言后记，科研回忆录）</td></tr>
+
+      <tr><td>共同立场</td><td colspan="8"><b>反种族/基因优越论、反目的论</b>：用演化生物学＋人类学＋地理＋考古＋古基因组＋科技的跨学科实证，把「理所当然」的格局还原成可追溯的因果链。道金斯以基因为计分单位，同时明确反对把「自私」当成宿命论或道德主张；赖克用古 DNA 证明「纯种」与「生物学种族」皆为虚幻；赫拉利自陈受戴蒙德《枪炮、病菌与钢铁》启发；帕博的基因组实证则直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说。</td></tr>
+
+    </table></div>
+
+
+
+    <div class="sub-h2">新增五书</div>
+
+    <div class="tbl-wrap"><table>
+
+      <tr><th>维度</th><th class="c9">《时间地图》</th><th class="c10">《西方将主宰多久》</th><th class="c11">《人类成功统治地球的秘密》</th><th class="c12">《人性中的善良天使》</th><th class="c13">《人类新史》</th></tr>
+
+      <tr><td>作者 / 首版</td><td>克里斯蒂安 · 2004</td><td>莫里斯 · 2010</td><td>亨里奇 · 2016</td><td>平克 · 2011</td><td>格雷伯 &amp; 温格罗 · 2021</td></tr>
+
+      <tr><td>分析尺度</td><td><b>宇宙尺度</b>：130 亿年的复杂化</td><td><b>东西方比较</b>：五万年社会发展指数</td><td><b>群体与个体机制</b>：文化学习实验</td><td><b>长时段统计</b>：几千年的暴力数据</td><td><b>考古与民族志</b>：被压平的多样性</td></tr>
+
+      <tr><td>核心问题</td><td>人类在 130 亿年里站在哪里？凭什么走到现代？</td><td>为什么西方在近代领先？它会一直领先吗？</td><td>为什么我们单个很弱，却能统治地球？</td><td>人类暴力为什么在长期下降？</td><td>「平等狩猎者→农业→国家」真的是必由之路吗？</td></tr>
+
+      <tr><td>主要答案</td><td><b>集体知识</b>＋能量流推动复杂化；农业、现代革命是「集约化」的台阶，未来有<b>多种可能</b></td><td>同一条社会发展曲线，地理决定节奏；东方领先约 1200 年，<b>1773 年</b>西方反超，约 <b>2103 年</b>终结</td><td>秘密在<b>集体头脑</b>：跨代累积的文化学习及其与基因的协同演化</td><td>六大趋势：平靖、文明、人道主义革命、长期和平、新和平、权利革命；人性未变，外在力量让天使得手</td><td>标准叙事是近代神话；农业非必然、无王之城、国家没有单一起源；过去有多种选择</td></tr>
+
+      <tr><td>关键概念</td><td>大历史、集体知识、复杂化、集约化、马尔萨斯循环、现代革命、多种未来</td><td>社会发展指数、莫里斯定律、长期注定/短期偶然、后发优势、反事实、融合</td><td>集体头脑、累积文化演化、过度模仿、声望偏倚、文化—基因协同演化、塔斯马尼亚效应、自我驯化、卢比孔河</td><td>六个趋势、五种心魔、四位善良天使、利维坦、扩大的圈、理性的滚梯</td><td>标准叙事、原住民批判、邪恶的自由、三种自由、季节轮换、无王之城、主权/官僚/政治</td></tr>
+
+      <tr><td>结构</td><td>导论 + 6 部 · 15 章 + 三附录</td><td>前言 + 3 部分 · 12 章 + 附录</td><td>前言 + 17 章</td><td>10 章</td><td>致中国读者 + 前言 + 12 章</td></tr>
+
+    </table></div>
+
+    <div class="tbl-note"><b>横向看五条暗线：</b>《时间地图》把所有人放进同一条 130 亿年的时间轴；《西方将主宰多久》把戴蒙德的「地理」问题<strong>量化为曲线</strong>，却也悄悄承认地理会变；《人类成功统治地球的秘密》给赫拉利的「虚构故事」与克里斯蒂安的「集体知识」补上<b>可实验的心理机制</b>；《人性中的善良天使》为现代性的「进步」补上<b>暴力统计</b>这条暗线；《人类新史》则站到戴蒙德、赫拉利与莫里斯的对面——它不续写主线，而是<b>拆掉主线本身</b>。五书之间并不互相印证，反而彼此牵制：读的时候，把分歧也当作内容。</div>
+
+  </section>
+
+
+
+  <!-- RELATION -->
+
+  <section class="sec" id="relation">
+
+    <div class="sec-h"><span class="k">10</span><h2>十三书的思想脉络</h2></div>
+
+    <p class="sec-sub">道金斯先立起「基因视角」的底层算法，帕博从骨头里读出基因，赖克把这份实证扩展到各大陆人群，戴蒙德走完「从身体到文明」的两步，赫拉利接棒把问题依次推向「虚构与意义」「技术与终点」「此刻的抉择」——八本连看，是从复制因子一路铺到当代焦虑的完整光谱。新增五本则从五个方向把这张光谱<b>撑宽</b>：向上到 130 亿年的深时，横向到东西方的量化比较，向下到文化学习的机制，旁边到暴力统计的长曲线，最后低头重审这条光谱本身是怎么画出来的。</p>
+
+    <div class="rel">
+
+      <div class="rel-card g"><div class="rn">STEP 00 · 道金斯 1976</div><h4>自私的基因</h4><p class="q">「基因如何塑造一切？」</p><p>确立「基因＝复制因子、个体＝生存机器」的底层算法，用亲缘选择与互惠推导合作，并造出「觅母」通向文化。</p></div>
+
+      <div class="rel-card f"><div class="rn">STEP 01 · 帕博 2010/14</div><h4>尼安德特人</h4><p class="q">「基因里，还留着谁？」</p><p>用古基因组一手实证：我们是非洲智人，也带着尼安德特人与丹尼索瓦人的片段，为「物种身世」打底。</p></div>
+
+      <div class="rel-card h"><div class="rn">STEP 02 · 赖克 2018</div><h4>我们是谁，我们从哪里来</h4><p class="q">「各大陆人群究竟怎么来？」</p><p>把古 DNA 扩展到人群尺度：幽灵人群、颜那亚草原、混血与不平等，证明「纯种」与「生物学种族」皆为虚幻。</p></div>
+
+      <div class="rel-card a"><div class="rn">STEP 03 · 戴蒙德 1991</div><h4>第三种黑猩猩</h4><p class="q">「我们到底是个什么物种？」</p><p>从分子到行为，确立人与动物的连续性与特殊性：文化、语言、艺术、仇外与环境破坏同源而生。</p></div>
+
+      <div class="rel-card b"><div class="rn">STEP 04 · 戴蒙德 1997</div><h4>枪炮、病菌与钢铁</h4><p class="q">「为何这份爆发先在欧亚落地？」</p><p>把「文化爆发」投到地图上，用地理与物种禀赋解释一万三千年的权力与财富分配。</p></div>
+
+      <div class="rel-card c"><div class="rn">STEP 05 · 赫拉利 2011/14</div><h4>人类简史</h4><p class="q">「凭什么统治，又走向何方？」</p><p>再往上追一层到「虚构故事」，并把个体幸福、进步代价与「智人末日」拉进视野。</p></div>
+
+      <div class="rel-card d"><div class="rn">STEP 06 · 赫拉利 2015/16</div><h4>未来简史</h4><p class="q">「赢了之后，人还是主角吗？」</p><p>把人文主义的地基（自由意志、自我）交给生物科技与 AI 去拆，推演出无用阶级与数据主义。</p></div>
+
+      <div class="rel-card e"><div class="rn">STEP 07 · 赫拉利 2018</div><h4>今日简史</h4><p class="q">「那此刻，我们该怎么办？」</p><p>从远眺回到当下：三大跨国挑战、后真相与算法霸权，落回谦逊、教育与观察自我的心智。</p></div>
+
+    </div>
+
+    <div class="sub-h2" style="margin-top:34px">新增五部：五个把光谱撑宽的维度</div>
+
+    <div class="rel five">
+
+      <div class="rel-card i"><div class="rn">STEP 08 · 克里斯蒂安 2004</div><h4>时间地图</h4><p class="q">「人类在 130 亿年里站在哪里？」</p><p>把舞台拉到宇宙的开端：集体知识＋能量流，让农业、现代革命与「多种未来」各有来处。</p></div>
+
+      <div class="rel-card j"><div class="rn">STEP 09 · 莫里斯 2010</div><h4>西方将主宰多久</h4><p class="q">「谁领先，为什么，还能多久？」</p><p>发明社会发展指数量东西方：东方约领先 1200 年，1773 年西方反超；地理会变，先手也会换。</p></div>
+
+      <div class="rel-card k"><div class="rn">STEP 10 · 亨里奇 2016</div><h4>人类成功统治地球的秘密</h4><p class="q">「我们凭什么学得比别的物种多？」</p><p>把「集体知识」拆成声望偏倚、过度模仿、文化—基因协同演化与「集体头脑」的规模效应。</p></div>
+
+      <div class="rel-card l"><div class="rn">STEP 11 · 平克 2011</div><h4>人性中的善良天使</h4><p class="q">「我们真的越来越不暴力了吗？」</p><p>用几百年的统计给出六个趋势，再用五魔四天使与利维坦、商业、女性化、扩大的圈与理性去解释。</p></div>
+
+      <div class="rel-card m"><div class="rn">STEP 12 · 格雷伯 &amp; 温格罗 2021</div><h4>人类新史</h4><p class="q">「这条阶梯，真的是必经之路吗？」</p><p>拆「平等→农业→城市→国家」的标准叙事：历史上有过许多分岔与回路——过去可以不同，现在也可以。</p></div>
+
+    </div>
+
+    <p style="font-size:12.8px;color:var(--sub);margin-top:18px;line-height:1.8"><b>一条贯穿的张力：</b>道金斯把「自私」当作不含道德的技术描述，并留给人「反抗自私复制因子」的出口；赫拉利的「虚构故事」与道金斯的「觅母」隔三十余年遥相呼应，都指向文化如何复制与聚合。帕博以古基因组给出最硬的「实证地基」，甚至直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说；赖克则把这一地基铺成各大陆的人群史，以「没有纯种、没有生物学种族」击穿身份神话。戴蒙德偏「为什么是欧亚赢」的因果科学，语气克制；赫拉利则翻过胜利的一面，追问<b>「谁在为进步付代价、技术会不会反噬人类、我们到底想变成什么」</b>。<br><b>新增五部把这股张力拉成了对谈：</b>克里斯蒂安往上补一层「深时」——在 130 亿年里，人类只是最后一章；莫里斯把地理与文明变成可量的曲线，却承认「地理会变、先手会换」；亨里奇给「文化何以累积」装上了实验与机制；平克用数据说「进步是真的，但不是自动的」；格雷伯与温格罗则把质问推到底：<b>我们为什么认定那是「进步」？</b>这五本书彼此并不一致，却一起说明了一件事——<b>看清因果、承认分歧、知道选择仍在人手里</b>，才是这十三本书共同的底色。</p>
+
+  </section>
+
+
+
+  <!-- ORDER -->
+
+  <section class="sec" id="order" style="border-bottom:none">
+
+    <div class="sec-h"><span class="k">11</span><h2>怎么读</h2></div>
+
+    <div class="order">
+
+      <div class="ocard"><h3>先读哪一本？</h3><ol>
+
+        <li><b>想先立起「基因视角」的底层逻辑</b> → 《自私的基因》，第 2 章「复制因子」与第 6 章「基因种族」是全书中枢。</li>
+
+        <li><b>想知道「我们是谁、从哪里来，各大陆人群怎么混合」</b> → 《我们是谁，我们从哪里来》，第 2–3 章古人类混血与第 8 章东亚起源最贴近中文读者。</li>
+
+        <li><b>想知道「基因里留着谁的痕迹」</b> → 《尼安德特人》，第 16–18 章「基因流动」是全书高潮。</li>
+
+        <li><b>想先弄懂「人是什么」</b> → 《第三种黑猩猩》，尤其第一部与深读「1% 差异为何造就鸿沟」。</li>
+
+        <li><b>想先弄懂「世界为何不平等」</b> → 《枪炮、病菌与钢铁》，第 3 章卡哈马卡 + 第 10 章大陆轴线是最快入口。</li>
+
+        <li><b>想要最宏观、最好读的全球框架</b> → 直接进《人类简史》，第 2 章「知善恶树」是全书中枢。</li>
+
+        <li><b>关心 AI 与人类未来</b> → 《未来简史》第 8—11 章；<b>想对准当下焦虑</b> → 《今日简史》，逐题拆解。</li>
+
+        <li><b>想看清「人类在时间里的位置」</b> → 《时间地图》，导论 + 第 7 章「人类历史的起源」＋第 15 章「未来」。</li>
+
+        <li><b>想搞懂「东西方为何轮流领先」</b> → 《西方将主宰多久》，第 3 章「度量过去」＋第 9 章「西方的赶超」＋第 12 章。</li>
+
+        <li><b>想搞懂「我们凭什么学得比别的物种多」</b> → 《人类成功统治地球的秘密》，第 3 章探险家、第 6 章蓝眼睛、第 12 章集体智慧。</li>
+
+        <li><b>想给「进步」找一份硬数据</b> → 《人性中的善良天使》，第 2–3 章数字最集中，第 10 章是总结。</li>
+
+        <li><b>想被狠狠地反驳一次</b> → 《人类新史》，读完戴蒙德与赫拉利再看第 1、6、8、10 章。</li>
+
+        <li><b>十三本顺读</b> → 深时背景（时间地图）→ 基因视角 → 基因组身世 → 人群基因组史 → 物种身世 → 大陆命运 → 虚构与意义 → 技术终点 → 当下抉择 → 量化东西方 → 文化学习机制 → 暴力统计 → 重审叙事（人类新史）。</li>
+
+      </ol></div>
+
+      <div class="ocard"><h3>阅读提醒</h3><ul style="list-style:none">
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--plum)"></span>《自私的基因》的「自私」是不含意识与道德的技术比喻，并非为自私辩护；40 周年增订版新增第 14–15 章，正是为澄清「基因决定论」与「泛适应论」两大误读。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)"></span>《我们是谁，我们从哪里来》是古基因组学的一手人群史，基因证据更新很快；本站按书中口径标注近似区间，并明确区分「局部生物学差异」与「生物学种族」，宜与帕博《尼安德特人》对读。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--ochre)"></span>戴蒙德两书成于 1990 年代，部分数据已有更新，站内均标注口径与后续修正；「最优分裂」争议较大，宜配合批评一节阅读。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--teal)"></span>《第三种黑猩猩》的「1.6%」与「大跃进」是谜题，分子机制是此后二十年基因组学补上的，站内已划分书内／书外出处。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--red)"></span>《人类简史》的「认知革命」「农业骗局」洞见锋利，但学界对其时间点与「虚构」概念争议不小，宜作启发性框架；其「虚构故事」可与道金斯「觅母」对照阅读。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--indigo)"></span>《未来简史》的「无用阶级 / 1% 与 99%」是警醒性极端推演而非预言；《今日简史》成于 2018 年，具体政治案例属时代切片，宜看其框架而非当成今日定论。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--umber)"></span>《尼安德特人》是一手科研回忆录，证据链扎实；但「1%–4%」「~6%」是 2010 年后的更新值（书中初估约 2%），本页已把书内原话与后续更新分别标注。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--cosmos)"></span>《时间地图》成于 2004 年，宇宙年龄、最早生命年代等具体数值这些年已有更新（如宇宙年龄约 138 亿年），站内以书内口径为主并标注书外校正；「宇宙日历」是比喻，不是精确读数。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--wine)"></span>《西方将主宰多久》的核心是作者自创的「社会发展指数」，四个指标与等权做法本身可争论；「1773 年」「2103 年」是书中的判定与推算，不是学界共识，宜与书中附录「四大异议」一起读。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--olive)"></span>《人类成功统治地球的秘密》的「文化群体选择」与「塔斯马尼亚效应」在学界的解释仍有分歧；书中的实验案例多来自作者团队与同行研究，读时注意区分「实验结论」与「推论」。</li>
+
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--berry)"></span>《人性中的善良天使》的数据口径（尤其史前与内战部分）是争议焦点；它讲的是暴力统计的下降，不是「人类已无暴力」，也不是「道德必然进步」。</li>
+
+        <li style="position:relative;padding-left:15px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--orange)"></span>《人类新史》是对「单线文明史」最有力的批评之一，但它对考古证据的解读也受到质疑（「无王之城」的证据链、国家概念的拆解）；宜与戴蒙德、赫拉利、莫里斯对读，而不是当作替代答案。</li>
+
+      </ul></div>
+
+    </div>
+
+  </section>
+
+
+
+  <footer class="foot">
+
+    <div>本合集为理查德·道金斯、大卫·赖克、贾雷德·戴蒙德、尤瓦尔·赫拉利、斯万特·帕博、大卫·克里斯蒂安、伊恩·莫里斯、约瑟夫·亨里奇、斯蒂芬·平克、大卫·格雷伯与大卫·温格罗十三部著作的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：道金斯《自私的基因》封面为中信出版集团 40 周年增订版（经豆瓣读书获取）、肖像为 David Shankbone 摄于 2010 年库珀联盟的 CC BY 3.0 照片；赖克《我们是谁，我们从哪里来》封面为浙江人民出版社／湛庐文化《人类起源的故事》中文版、肖像取自 Harvard Gazette（Stephanie Mitchell 摄）；戴蒙德两书封面为上海译文版、肖像由用户提供；赫拉利三部曲封面经豆瓣读书（中信出版集团版）获取，肖像取自其官网 ynharari.com；帕博《尼安德特人》封面经豆瓣读书获取，肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）；新增五书封面均经豆瓣读书获取（中信出版集团／九州出版社版）；莫里斯肖像取自斯坦福大学官网、亨里奇肖像取自 Harvard Gazette（Stephanie Mitchell 摄）、平克肖像取自其官网 stevenpinker.com（Rose Lincoln／Harvard University 摄）；克里斯蒂安、格雷伯与温格罗未取得可用授权肖像，以书名字样色块代示。版权归原权利人所有，仅用于学习导览。</div>
+
+    <div><a href="maps-of-time.html">时间地图 ↗</a><a href="why-west-rules.html">西方将主宰多久 ↗</a><a href="secret-of-our-success.html">人类成功统治地球的秘密 ↗</a><a href="better-angels.html">人性中的善良天使 ↗</a><a href="dawn-of-everything.html">人类新史 ↗</a><a href="selfish-gene.html">自私的基因 ↗</a><a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a></div>
+
+  <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+  </footer>
+
+
+
+</div>
+
+</body>
+
+</html>
+

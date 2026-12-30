@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 今日简史 · 人类命运大议题 | 全书精读</title>
+<meta name="description" content="尤瓦尔·赫拉利《今日简史：人类命运大议题》全书结构化精读：五部二十一章、科技颠覆、政治挑战、后真相、黑入人类、教育与意义、数据可视化与自测。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Layout */
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F4F5F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+/* Sidebar */
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--moss);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--moss-soft);color:var(--moss)}
+.nav a.on{background:var(--moss);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--moss);color:var(--moss);background:var(--moss-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+/* Hero */
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E7F0EA 0%,#FAF8F4 55%,#F7F1E1 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--moss);background:rgba(62,107,82,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--moss);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,5vw,62px);line-height:1.14;letter-spacing:1px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(16px,2vw,22px);font-weight:400;color:var(--sub);letter-spacing:3px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--moss);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:17px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+/* Sec */
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--moss)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:760px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--moss)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--moss);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+/* Stat strip */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:27px;font-weight:800;color:var(--moss);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+/* Part sections */
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--moss)}
+.chap-b li b{color:var(--ink)}
+
+/* Chain / flow */
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 104px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:13px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 112px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:13px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--moss)}
+.card li b{color:var(--ink)}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:12px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+.tag.s{background:var(--slate-soft);color:var(--slate)}
+.tag.m{background:var(--moss-soft);color:var(--moss)}
+
+/* Charts */
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 12px}
+.chart-box.wide{grid-column:1/-1}
+.chart-box h3{font-size:14.5px;margin-bottom:3px}
+.chart-box .cs{font-size:11.5px;color:var(--muted);margin-bottom:10px}
+.chart{width:100%;height:270px;position:relative}
+.fallback{padding:16px 12px;font-size:12px;color:var(--sub)}
+.fb-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.fb-row .fb-l{flex:0 0 150px;font-size:11.5px;color:var(--ink);text-align:right}
+.fb-row .fb-t{flex:1;background:var(--bg);border-radius:4px;height:14px;overflow:hidden}
+.fb-row .fb-b{height:100%;border-radius:4px}
+.fb-row .fb-v{font-size:11.5px;font-weight:700;color:var(--ink);flex:0 0 62px}
+
+/* Timeline */
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--moss);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--moss)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--moss)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:12.8px;color:var(--sub);line-height:1.65}
+
+/* Concept cards */
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--moss);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+/* Cross-link banner */
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--moss)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink .go{margin-left:auto;font-size:12px;color:var(--moss);font-weight:700;white-space:nowrap}
+
+/* Quiz */
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:14px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:12.8px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--moss);background:var(--moss-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--moss-soft);color:var(--moss);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+/* Foot */
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:12px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--moss);font-weight:700}
+
+@media(max-width:1080px){
+  .side{display:none}
+  .hero,.sec,.part,.foot{padding-left:28px;padding-right:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .part-head{flex-direction:column;gap:12px}
+  .chapters,.chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .sec h2{font-size:24px}
+  .flow-tag{flex:0 0 88px}
+  .flow-arrow{margin-left:96px}
+  .hero{flex-direction:column;align-items:stretch;gap:28px}
+  .hero-in{max-width:none}
+  .hero-cover{order:2;flex:0 0 auto;width:172px;margin:0 auto}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+<!-- SIDEBAR -->
+<aside class="side">
+  <div class="brand">
+    <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="3.5" stroke="#fff" stroke-width="1.4"/><path d="M12 3.5v5M12 15.5v5M3.5 12h5M15.5 12h5" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+    <div><div class="brand-t">今日简史</div><div class="brand-s">全书结构化精读</div></div>
+  </div>
+  <nav class="nav">
+    <div class="nav-lbl">导览</div>
+    <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+    <a href="#part1" data-t="part1"><span class="num">Ⅰ</span>科技颠覆</a>
+    <a href="#part2" data-t="part2"><span class="num">Ⅱ</span>政治挑战</a>
+    <a href="#part3" data-t="part3"><span class="num">Ⅲ</span>绝望与希望</a>
+    <a href="#part4" data-t="part4"><span class="num">Ⅳ</span>真相</a>
+    <a href="#part5" data-t="part5"><span class="num">Ⅴ</span>生存下去</a>
+    <div class="nav-lbl">核心机制</div>
+    <a href="#chain" data-t="chain"><span class="num">⇢</span>三大挑战与回应逻辑</a>
+    <a href="#concepts" data-t="concepts"><span class="num">◎</span>六个核心概念</a>
+    <div class="nav-lbl">图谱与思辨</div>
+    <a href="#charts" data-t="charts"><span class="num">◈</span>数据可视化</a>
+    <a href="#timeline" data-t="timeline"><span class="num">◷</span>时代背景时间线</a>
+    <a href="#critique" data-t="critique"><span class="num">↻</span>争议与批评</a>
+    <a href="#related" data-t="related"><span class="num">▤</span>与简史系列的关系</a>
+    <a href="#quiz" data-t="quiz"><span class="num">?</span>核心观点自测</a>
+  </nav>
+  <div class="side-foot">
+    <b>阅读提示</b><br>点击任意章节卡片可展开核心要点。全站依据中信出版集团林俊宏译本（五部二十一章＋引言）整理。
+    <div class="side-links">
+      <a href="index.html">十三书总览 <span class="ar">↗</span></a>
+      <a href="sapiens.html">《人类简史》 <span class="ar">↗</span></a>
+      <a href="future.html">《未来简史》 <span class="ar">↗</span></a>
+      <a href="neanderthal.html">《尼安德特人》 <span class="ar">↗</span></a>
+      <a href="selfish-gene.html">《自私的基因》 <span class="ar">↗</span></a>
+      <a href="who-we-are.html">《我们是谁，我们从哪里来》 <span class="ar">↗</span></a>
+          <a href="maps-of-time.html">《时间地图》 <span class="ar">↗</span></a>
+      <a href="why-west-rules.html">《西方将主宰多久》 <span class="ar">↗</span></a>
+      <a href="secret-of-our-success.html">《人类成功统治地球的秘密》 <span class="ar">↗</span></a>
+      <a href="better-angels.html">《人性中的善良天使》 <span class="ar">↗</span></a>
+      <a href="dawn-of-everything.html">《人类新史》 <span class="ar">↗</span></a>
+    </div>
+  </div>
+</aside>
+<main class="main">
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow"><i></i>简史三部曲收官 · 面向当下 · 全书精读</div>
+    <h1>今日简史<span class="thin">人类命运大议题 · 21 LESSONS FOR THE 21ST CENTURY</span></h1>
+    <div class="hero-meta">
+      <span>作者 <b>尤瓦尔·赫拉利 Yuval Noah Harari</b></span>
+      <span>首版 <b>2018 英文 / 中文</b></span>
+      <span>译者 <b>林俊宏</b></span>
+      <span>荣誉 <b>《卫报》年度最佳图书</b></span>
+    </div>
+    <div class="hero-quote">
+      「在一个信息爆炸却多半无用的世界，清晰的见解就成了一种力量。」
+      <em>—— 尤瓦尔·赫拉利，《今日简史》引言「清晰的见解就是力量」</em>
+    </div>
+  </div>
+  <div class="hero-cover"><img src="cover-today.jpg" alt="《今日简史：人类命运大议题》中信出版集团封面（林俊宏 译）"><div class="cap">中信出版集团 · 林俊宏 译</div></div>
+</header>
+
+<!-- TLDR -->
+<section class="sec" id="tldr">
+  <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+  <div class="tldr">
+    <h3>一句话主线</h3>
+    <p><strong>《人类简史》讲过去，《未来简史》望未来，《今日简史》则把镜头拉回当下：旧故事已经失灵，新故事尚未成形，人类正同时面对科技颠覆、生态崩溃与核战争三大全球挑战。</strong>赫拉利不轻易给答案，而是拆开 21 个议题，提醒我们：<strong>民族主义、宗教与文化把人切碎，却没有任何一国能独自解决跨国问题</strong>；在噪声里守住清醒、谦逊与重学能力，才是这个时代最稀缺的力量。</p>
+    <div class="tldr-grid">
+      <div class="tldr-card"><div class="n">01 · 三重挑战</div><h4>科技颠覆 · 生态崩溃 · 核战争</h4><p>三者都跨越国界，任何一个国家都无法单独应对，旧有的国家认同不足以给出答案。</p></div>
+      <div class="tldr-card"><div class="n">02 · 权力迁移</div><h4>数据即权力，「黑入人类」</h4><p>当算法比你自己更懂你的情绪与欲望，自由选择可能只是被推送的幻觉。</p></div>
+      <div class="tldr-card"><div class="n">03 · 个人出路</div><h4>教育 4C ＋ 保持谦逊与冥想</h4><p>唯一确定的是「一切都会改变」；批判性思考、沟通、合作、创意与心智韧性，比死记知识更重要。</p></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="v">5 部</div><div class="l">21 章（＋引言）</div></div>
+    <div class="stat"><div class="v">21</div><div class="l">个当下核心议题</div></div>
+    <div class="stat"><div class="v">3</div><div class="l">大全球性挑战</div></div>
+    <div class="stat"><div class="v">4C</div><div class="l">教育重点能力</div></div>
+    <div class="stat"><div class="v">2018</div><div class="l">中英文首版年份</div></div>
+  </div>
+  <p style="font-size:11.8px;color:var(--muted);margin-top:12px">版本说明：简体中文版《今日简史：人类命运大议题》（中信出版集团，林俊宏译）与繁体版《21世纪的21堂课》（远见天下文化）在个别章节标题与归部上略有差异，如第 9 章简体作「文化认同：开放与宽容」、英文/繁体作「移民：某些文化可能就是有高下之别」，第 21 章简体作「重新认识自己」、英文/繁体作「冥想：只是观察」。本页以简体中文版目录为准，并在相应处注明。</p>
+</section>
+
+<!-- PART 1 -->
+<section class="part" id="part1">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--moss)"><span class="p">PART</span><span class="n">Ⅰ</span></div>
+    <div class="part-title"><h2>科技颠覆</h2><div class="en">The Technological Challenge · 第 1—4 章</div>
+      <p class="thesis">信息技术与生物技术的融合，是<b>人类历史上最大的挑战</b>。它同时冲击就业、自由与平等，也让曾独霸全球政治话语的<b>自由主义</b>陷入信心危机。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--moss)">第1章</span><div class="chap-t">理想的幻灭：从旧故事到新故事</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>冷战结束后，自由主义一度被视为「历史的终结」；金融危机、英国脱欧与民粹回潮打破了这一神话。</li>
+      <li>真正的问题不在某个对手，而在<b>生物技术与信息技术的结合</b>；能处理好这场科技颠覆的故事，才可能取代自由主义。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--moss)">第2章</span><div class="chap-t">就业：等你长大，可能没有工作</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>自动化不只取代体力与重复劳动，也侵入驾驶、银行、法律、医疗诊断等认知岗位；今天孩子 40 岁时所需的技能，可能尚未被发明。</li>
+      <li>比「被剥削」更难反抗的是「<b>不再被需要</b>」；书中讨论避免岗位消失、创造新岗位、以及为大量结构性失业准备新保障三条路径。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--moss)">第3章</span><div class="chap-t">自由：数据霸权与社会公平</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li><b>「黑入人类」</b>：同时掌握生物学知识、算力与个人数据者，能比当事人更懂其情绪与欲望，进而预测并引导其选择。</li>
+      <li>当「个人最了解自己、并自由做决定」这一自由主义前提崩塌，民主选举与自由市场都被重新拷问。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--moss)">第4章</span><div class="chap-t">平等：谁该拥有数据</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>数据成为 21 世纪最重要的资产；若被少数巨头垄断，将放大前所未有的权力与不平等。</li>
+      <li>赫拉利主张为数据建立规则与公共机制，让这份力量始终处于人类掌控之下，而非任由「数据独裁」生长。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- PART 2 -->
+<section class="part" id="part2">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--teal)"><span class="p">PART</span><span class="n">Ⅱ</span></div>
+    <div class="part-title"><h2>政治挑战</h2><div class="en">The Political Challenge · 第 5—9 章</div>
+      <p class="thesis">全球性问题需要全球性答案，而<b>民族主义、宗教与文化认同</b>却把人类切成彼此敌对的阵营——这正是应对科技挑战时最致命的落差。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第5章</span><div class="chap-t">社群：人类身体的价值</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>民族、宗教、国家这类共同体之所以有凝聚力，是因为它们锚定在<b>真实的人类身体</b>与共同体验上，而非抽象算法。</li>
+      <li>在算法日益接管决策的时代，重新确认「人有身体、有感受」，是守住共同体温度的前提。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第6章</span><div class="chap-t">文明：世界的大同</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>「文明冲突」的说法有误导：今天全世界其实共享<b>同一套现代科技与制度文明</b>，差异多在其表层包装。</li>
+      <li>从货币、法律到科学语言，各国财长与工程师能用同一套框架对话，这是被低估的全球共同基础。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第7章</span><div class="chap-t">民族主义：无法解决全球性问题</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>核战争、气候变化与科技颠覆，<b>没有任何一国能独立解决</b>；民族主义能提供国内忠诚，却不足以支撑跨国协作。</li>
+      <li>全球变暖甚至会让个别国家短期得利（如西伯利亚变暖），进一步瓦解共同行动的动力。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第8章</span><div class="chap-t">宗教：神祇只是为国家服务</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>宗教常为特定国家与政治秩序背书，把当代政治诉求包装成「古老传统」——而祖先已无法反驳。</li>
+      <li>神道、东正教、天主教等与民族国家的结合，说明「神圣」往往被征用为身份政治的资源。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第9章</span><div class="chap-t">文化认同：开放与宽容</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>生物科学已证明人群之间的生物差异微乎其微，但文化实践确有差异；如何在「尊重多元」与「拒绝伤害」之间划线，是移民与认同之争的核心。</li>
+      <li>英文/繁体版此章题为「移民：某些文化可能就是有高下之别」，讨论更直白，简体版标题相对缓和。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- PART 3 -->
+<section class="part" id="part3">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--ochre)"><span class="p">PART</span><span class="n">Ⅲ</span></div>
+    <div class="part-title"><h2>绝望与希望</h2><div class="en">Despair and Hope · 第 10—14 章</div>
+      <p class="thesis">面对恐怖主义、战争与自身傲慢，赫拉利的处方不是恐慌，而是<b>控制恐惧的程度、虚心面对自己的想法</b>：「永远不要低估人类的愚蠢」，也永远不要高估自己的中心地位。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第10章</span><div class="chap-t">恐怖主义：切忌反应过度</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>恐怖主义是一场「<b>戏剧</b>」：伤亡相对有限，却刻意制造震惊；真正的破坏往往来自政府的过度反应。</li>
+      <li>经典比喻：恐怖分子像一只想砸碎瓷器店的苍蝇，太小够不着，只好钻进公牛耳朵嗡嗡叫，<b>让公牛自己发狂去砸店</b>。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第11章</span><div class="chap-t">战争：永远不要低估人类的愚蠢</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>21 世纪核心经济资产是科技与体系化知识，<b>知识无法靠战争掠夺</b>，故大国战争成了「高损害、低利润」。</li>
+      <li>但领导人常把真实世界当成可计算的棋盘，理性推演仍会导出灾难性愚蠢——所以战争威胁不会自动消失。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第12章</span><div class="chap-t">谦逊：地球不是绕着你转</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>每个文明都爱宣称自己是历史中心（希腊始于荷马、中国始于炎黄、印度声称早发明飞机与核弹），多半出于无视史实与傲慢。</li>
+      <li>谦逊不是软弱，而是应对复噪音世界的第一道认知防线。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第13章</span><div class="chap-t">神：不要妄称神的名</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>以神之名行暴力，往往把具体伦理替换成绝对指令；一神论在历史上并未必然提升道德，反而常加深狭隘。</li>
+      <li>赫拉利的检验标准：<b>请说出你的信仰犯过的最大错误</b>——若一个答案都拿不出，便不该轻信其引领世界的能力。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第14章</span><div class="chap-t">世俗主义：面对你的不完美</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>做有道德的人不必依赖神：世俗伦理建立在<b>真相、同情、平等、自由</b>之上，并以「是否减少痛苦」检验每条规则。</li>
+      <li>宗教说「服从诫命」，世俗主义说「查证事实，看看会造成什么伤害」。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- PART 4 -->
+<section class="part" id="part4">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--slate)"><span class="p">PART</span><span class="n">Ⅳ</span></div>
+    <div class="part-title"><h2>真相</h2><div class="en">Truth · 第 15—18 章</div>
+      <p class="thesis">当世界复杂到任何个人都无法通盘理解，我们该如何分辨真伪？赫拉利的答案是先承认<b>「你知道的比你以为的少」</b>，再警惕权力与后真相如何系统性扭曲事实。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第15章</span><div class="chap-t">无知：你知道的比你想象的少</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>多数观点来自<b>群体思维</b>而非独立理性；我们自以为在判断，其实常在复述周围人的共识。</li>
+      <li>「<b>权力像黑洞</b>」：越靠近权力中心，事实越被讨好与索取扭曲，革命性知识很难抵达决策层。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第16章</span><div class="chap-t">正义：人类的道德困境</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>演化塑造的正义感适配<b>小型狩猎采集部落</b>，面对全球不平等、跨国战争与制度性不公时往往失灵。</li>
+      <li>道德直觉需要被放到更大尺度上重新审视，而非直接当作普世答案。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第17章</span><div class="chap-t">后真相时代：谎言万世永存</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>谎言与夸大自古就有，并非新媒体独创；变化在于<b>新技术让其传播得更快、更广、更难核查</b>。</li>
+      <li>智人从来不那么在意真相——合作依赖「真相与虚构的平衡」；建议为高质量信息付费，并对来源保持审慎。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第18章</span><div class="chap-t">未来不是科幻小说：无法逃离的母体</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>别被电影误导：真正值得担心的不是「机器人与人类开战」，而是<b>一小群掌握算法的精英与大量失去权力的普通人之间的冲突</b>——「更该读马克思，而非斯皮尔伯格」。</li>
+      <li>以「锆石行星老鼠科学家模拟人类」的思想实验追问：即便一切只是电信号，<b>痛苦依然真实</b>。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- PART 5 -->
+<section class="part" id="part5">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--red)"><span class="p">PART</span><span class="n">Ⅴ</span></div>
+    <div class="part-title"><h2>生存下去</h2><div class="en">Resilience · 第 19—21 章</div>
+      <p class="thesis">旧故事崩塌、新故事未立，个体怎么活？最后一部的落点从全球收回到个人：<b>教育、意义、重新认识自己的心智</b>——并给出赫拉利亲身实践的冥想。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第19章</span><div class="chap-t">教育：改变是唯一不变的事</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>未来唯一确定的是「<b>一切都会改变</b>」；稳定的身份、职业与世界观将越来越难依赖。</li>
+      <li>学校该教的四项能力：<b>批判性思考、沟通、合作、创意（4C）</b>，加上随机应变、学习新事物与在陌生环境中保持心智平衡。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第20章</span><div class="chap-t">意义：人生不是虚构的故事</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>「自我」本身也是一个虚构叙事；人常为了维护故事（宗教、民族、革命传奇）而拒绝认错，陷入认知失调。</li>
+      <li>与其追问「人生的意义是什么」，不如像佛教传统那样直面更真切的问题：<b>如何摆脱痛苦</b>。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第21章</span><div class="chap-t">重新认识自己：人类心智的奥秘</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>英文/繁体版此章题为「<b>冥想：只是观察</b>」；赫拉利自 2000 年起坚持禅修与每日冥想，视其为观察心灵、看清现实的工具。</li>
+      <li>在噪声与剧变中<b>专注当下、如实观察</b>，既是认识自己的方法，也是稳住心智的锚。</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- CHAIN -->
+<section class="sec" id="chain">
+  <div class="sec-h"><span class="k">⇢</span><h2>三大挑战与全书的回应逻辑</h2></div>
+  <p class="sec-sub">《今日简史》看似 21 篇散论，其实围绕「三重全球挑战 → 为何无解 → 个人如何自处」层层推进。</p>
+  <div class="flow">
+    <div class="flow-row"><div class="flow-tag" style="background:var(--moss)">① 三重挑战</div><div class="flow-body"><b>科技颠覆</b>（AI＋生物技术）、<b>生态崩溃</b>（气候）、<b>核战争</b>——共同点：全都跨越国界。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">② 政治失灵</div><div class="flow-body">民族主义、宗教、文化认同提供归属，却把人切成对立阵营，导致<b>全球合作难于登天</b>；「国家」这一层认同已不够用。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--slate)">③ 认知迷雾</div><div class="flow-body">权力扭曲事实、群体思维替代理性、后真相放大谎言；连我们自己的<b>正义感与自我叙事</b>都未必可靠。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">④ 控制恐惧</div><div class="flow-body">对恐怖主义不过度反应、对战争不低估愚蠢、对自身保持<b>谦逊</b>；把情绪从决策里剥离出来。</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--red)">⑤ 个人韧性</div><div class="flow-body">以<b>教育 4C＋终身重学</b>应对职业剧变，以<b>直面痛苦与冥想</b>安顿意义：「清晰的见解就是力量」。</div></div>
+  </div>
+</section>
+
+<!-- CONCEPTS -->
+<section class="sec" id="concepts">
+  <div class="sec-h"><span class="k">◎</span><h2>六个核心概念</h2></div>
+  <p class="sec-sub">这些词是从《未来简史》的远眺落到「今天怎么办」时最趁手的工具。</p>
+  <div class="concepts">
+    <div class="concept"><div class="ct">1 · 清晰的见解就是力量</div><p>全书引言标题。信息爆炸却多半无用，能从噪声中分辨<b>什么真正重要</b>，本身就是稀缺的竞争力。</p></div>
+    <div class="concept"><div class="ct">2 · 黑入人类（Hacking Humans）</div><p>外部力量凭生物学知识＋算力＋个人数据，<b>比你自己更懂你的情绪与欲望</b>，从而预测并引导你的选择——自由意志的现实危机。</p></div>
+    <div class="concept"><div class="ct">3 · 不再被需要，而非被剥削</div><p>21 世纪民粹反抗的对象，可能不是「精英剥削人民」，而是「<b>精英不再需要人民</b>」；反抗「无足轻重」比反抗「剥削」更难。</p></div>
+    <div class="concept"><div class="ct">4 · 全球性问题需要全球性答案</div><p>核风险、气候、技术颠覆无一能由单国解决；在保持本土归属的同时，必须建立<b>跨越国界的协作</b>。</p></div>
+    <div class="concept"><div class="ct">5 · 后真相与权力黑洞</div><p>谎言不新鲜，但传播技术放大了它；权力像黑洞扭曲周围事实，因此<b>承认无知、为优质信息付费</b>成了必要自律。</p></div>
+    <div class="concept"><div class="ct">6 · 教育 4C 与心智韧性</div><p><b>批判性思考、沟通、合作、创意</b>，加上在不确定中不断重塑自己、保持内心平衡的能力——唯一不变的就是改变。</p></div>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section class="sec" id="charts">
+  <div class="sec-h"><span class="k">◈</span><h2>数据可视化</h2></div>
+  <p class="sec-sub">四张图梳理五部结构、三大挑战、自由主义的冲击与个人的应对工具箱。除章节数与明确列举外，数值均为<b>定性示意</b>，呈现相对关系而非精确统计。</p>
+  <div class="chart-grid">
+    <div class="chart-box wide">
+      <h3>① 五部 21 章分布与视角迁移</h3>
+      <div class="cs">柱＝各部章节数；线＝视角从「全球宏观」向「个体内在」的迁移（定性示意）</div>
+      <div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">Ⅰ 科技颠覆</span><div class="fb-t"><div class="fb-b" style="width:19%;background:var(--moss)"></div></div><span class="fb-v">4 章</span></div><div class="fb-row"><span class="fb-l">Ⅱ 政治挑战</span><div class="fb-t"><div class="fb-b" style="width:24%;background:var(--teal)"></div></div><span class="fb-v">5 章</span></div><div class="fb-row"><span class="fb-l">Ⅲ 绝望与希望</span><div class="fb-t"><div class="fb-b" style="width:24%;background:var(--ochre)"></div></div><span class="fb-v">5 章</span></div><div class="fb-row"><span class="fb-l">Ⅳ 真相</span><div class="fb-t"><div class="fb-b" style="width:19%;background:var(--slate)"></div></div><span class="fb-v">4 章</span></div><div class="fb-row"><span class="fb-l">Ⅴ 生存下去</span><div class="fb-t"><div class="fb-b" style="width:14%;background:var(--red)"></div></div><span class="fb-v">3 章</span></div></div></div>
+    </div>
+    <div class="chart-box">
+      <h3>② 三大全球挑战的「跨国界性」</h3>
+      <div class="cs">跨国程度 vs 单一国家可解决度（定性示意）</div>
+      <div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">科技颠覆</span><div class="fb-t"><div class="fb-b" style="width:92%;background:var(--moss)"></div></div><span class="fb-v">极高</span></div><div class="fb-row"><span class="fb-l">生态崩溃</span><div class="fb-t"><div class="fb-b" style="width:96%;background:var(--teal)"></div></div><span class="fb-v">极高</span></div><div class="fb-row"><span class="fb-l">核战争</span><div class="fb-t"><div class="fb-b" style="width:88%;background:var(--red)"></div></div><span class="fb-v">极高</span></div></div></div>
+    </div>
+    <div class="chart-box">
+      <h3>③ 自由主义遭遇的三重冲击</h3>
+      <div class="cs">冲击强度（定性示意，第 1—4 章）</div>
+      <div class="chart" id="c3"><div class="fallback"><div class="fb-row"><span class="fb-l">就业 / 结构性失业</span><div class="fb-t"><div class="fb-b" style="width:84%;background:var(--moss)"></div></div><span class="fb-v">强</span></div><div class="fb-row"><span class="fb-l">自由 / 数据霸权</span><div class="fb-t"><div class="fb-b" style="width:88%;background:var(--red)"></div></div><span class="fb-v">强</span></div><div class="fb-row"><span class="fb-l">平等 / 数据所有权</span><div class="fb-t"><div class="fb-b" style="width:80%;background:var(--gold)"></div></div><span class="fb-v">强</span></div></div></div>
+    </div>
+    <div class="chart-box wide">
+      <h3>④ 个人应对工具箱：书中强调的能力</h3>
+      <div class="cs">第 19—21 章给出的方向（定性权重示意，非能力测评）</div>
+      <div class="chart" id="c4"><div class="fallback"><div class="fb-row"><span class="fb-l">批判性思考</span><div class="fb-t"><div class="fb-b" style="width:92%;background:var(--moss)"></div></div><span class="fb-v">4C</span></div><div class="fb-row"><span class="fb-l">合作与沟通</span><div class="fb-t"><div class="fb-b" style="width:86%;background:var(--teal)"></div></div><span class="fb-v">4C</span></div><div class="fb-row"><span class="fb-l">创意与终身重学</span><div class="fb-t"><div class="fb-b" style="width:88%;background:var(--gold)"></div></div><span class="fb-v">4C</span></div><div class="fb-row"><span class="fb-l">谦逊 / 直面无知</span><div class="fb-t"><div class="fb-b" style="width:80%;background:var(--ochre)"></div></div><span class="fb-v">认知</span></div><div class="fb-row"><span class="fb-l">冥想 / 心智平衡</span><div class="fb-t"><div class="fb-b" style="width:76%;background:var(--red)"></div></div><span class="fb-v">内在</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec" id="timeline">
+  <div class="sec-h"><span class="k">◷</span><h2>时代背景时间线</h2></div>
+  <p class="sec-sub">本书写于 2018 年，紧扣当时的政治与技术震荡；留意成书年代，便于分辨「已发生」与「前瞻」。</p>
+  <div class="tl">
+    <div class="tl-i"><div class="yr">冷战结束后</div><h4>自由主义一度「终结历史」</h4><p>福山式乐观笼罩西方，全球化与自由民主被视作终点；这也是第 1 章「理想的幻灭」的起点。</p></div>
+    <div class="tl-i"><div class="yr">2008</div><h4>金融危机动摇共识</h4><p>经济危机与随后的不平等加剧，为自由主义的信心危机埋下伏笔。</p></div>
+    <div class="tl-i"><div class="yr">2016</div><h4>英国脱欧 · 特朗普当选 · AlphaGo</h4><p>政治民粹回潮与 AI 在棋类上超越人类同年发生，正是本书反复引用的现实背景。</p></div>
+    <div class="tl-i"><div class="yr">2018</div><h4>《今日简史》出版，深圳书展全球首发</h4><p>英文版 9 月面世，简体中文版 8 月由中信出版集团推出；三部曲合计被译成 65 种语言、累计销量约 4600 万册（2018 年口径）。</p></div>
+    <div class="tl-i"><div class="yr">书中前瞻 · 2030—2050</div><h4>就业、教育与身份的持续重构</h4><p>书中以「2048 年、25 岁的你」设想终身重塑自我；此为情景推演而非确定日程，需结合此后技术进展动态看待。</p></div>
+  </div>
+</section>
+
+<!-- CRITIQUE -->
+<section class="sec" id="critique">
+  <div class="sec-h"><span class="k">↻</span><h2>争议与批评</h2></div>
+  <p class="sec-sub">作为面向大众的「21 堂课」，本书易读却也因广度、断言方式与政治立场引发讨论。</p>
+  <div class="grid2">
+    <div class="card"><h3>过于宽泛，难以深入</h3><p>21 个宏大议题压缩在短篇幅里，每章更像提纲挈领的随笔；有评论认为它提供了思考框架，却少了可操作的论证细节。</p></div>
+    <div class="card"><h3>预测被指言过其实</h3><p>AI 与劳动经济学者指出，书中对就业替代速率、算法霸权的判断有夸大之嫌，且偶有把「观点」当作「事实」陈述的倾向。</p></div>
+    <div class="card"><h3>政治与文化判断惹议</h3><p>对自由主义、民族主义、宗教与「文化高下」的讨论立场鲜明，在不同立场的读者间引发分歧；部分学者认为其「怀疑一切」的建议，比具体主张更有说服力。</p></div>
+    <div class="card"><h3>延续「大历史」的固有张力</h3><p>与前两部一样，宏观跨学科叙事的锋利与简化一体两面：适合作为问题清单与讨论入口，不宜当作各领域的专业定论。</p></div>
+  </div>
+  <div class="deep-note" style="margin-top:16px;padding:13px 17px;background:var(--gold-soft);border:1px solid #EBE0C3;border-radius:9px;font-size:12.5px;color:var(--sub);line-height:1.75"><b>口径提醒：</b>本书成于 2018 年，书中所举政治人物、事件与技术进展属于当时的时间切片；「4600 万册 / 65 语种」为三部曲截至 2018 年的口径，此后销量已继续增长。阅读时宜把具体案例当作时代注脚，把「三重挑战＋清晰见解」当作仍有效的思考框架。</div>
+</section>
+
+<!-- RELATED -->
+<section class="sec" id="related">
+  <div class="sec-h"><span class="k">▤</span><h2>与简史系列、戴蒙德两书的关系</h2></div>
+  <p class="sec-sub">三部曲在此完成「过去—未来—当下」的闭环；再往外看，它与戴蒙德的问题意识也首尾相接。</p>
+  <p class="sec-sub">2026 年增补五部：<b>《时间地图》</b>（大历史尺度）·<b>《西方将主宰多久》</b>（社会发展指数）·<b>《人类成功统治地球的秘密》</b>（文化演化）·<b>《人性中的善良天使》</b>（暴力长趋势）·<b>《人类新史》</b>（社会自由）。五部与本书构成「深时 — 制度 — 文化 — 暴力 — 自由」的互补，卡片列于下方。</p>
+      <div class="booklinks">
+    <a class="blink" href="sapiens.html"><div class="blink-ic" style="background:var(--red)">过</div><div><h4>《人类简史》· 过去</h4><p>虚构故事如何让智人崛起；今日简史接着说：如今旧故事失效，我们反而需要看清「故事」与「现实」的边界。</p></div><span class="go">↗</span></a>
+    <a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>《未来简史》· 未来</h4><p>把「无用阶级、数据主义」的远景推演，收束成今日的 21 个现实议题与「现在该教孩子什么」。</p></div><span class="go">↗</span></a>
+    <a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:var(--teal)">地</div><div><h4>《枪炮、病菌与钢铁》</h4><p>戴蒙德用地理解释历史上的大陆悬殊；赫拉利则提醒：技术颠覆正在制造一种全新的、跨国界的命运共同体。</p></div><span class="go">↗</span></a>
+    <a class="blink" href="index.html"><div class="blink-ic" style="background:var(--ink)">总</div><div><h4>十三书总览</h4><p>回到门户页，一页对照十一位作者、十三部作品的思想脉络与阅读顺序。</p></div><span class="go">↗</span></a>
+  
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>大历史把「我们从哪里来」拉长到 130 亿年，今日简史把问题翻转成「我们现在该往哪里去」；两者共享同一前提：人类已拥有改写行星的力量。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>今日简史指出自由主义故事正在松动；莫里斯的社会发展指数早已显示领先可以易手——东方曾长期领先，西方在 1773 年后反超。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>赫拉利担心「人类并不比祖先更聪明，只是更强大」；亨里奇给出证据：真正的智力来自<b>集体头脑</b>与数万年的文化积累，个体离开人群便无从聪明。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>恐怖主义与信息恐慌放大了「世界越来越危险」的直觉；平克的长期趋势数据是这直觉最好的解药：恐惧与事实并不总是同向。</p></div><span class="go">→</span></a>
+        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>今日简史问「人类还有没有别的故事可讲」；人类新史用原住民思想与考古例证回答：历史上确实有过别种秩序，想象另一种社会组织从不是空想。</p></div><span class="go">→</span></a>
+      
+      <a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德在三十多年前就追问：人类既有自我毁灭的能力，也有反思的能力；今日简史讨论的「集体自毁与意义危机」，正是这一追问的当代版本。</p></div><span class="go">→</span></a>
+    </div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec" id="quiz">
+  <div class="sec-h"><span class="k">?</span><h2>核心观点自测</h2></div>
+  <p class="sec-sub">5 道题检验你是否抓住了《今日简史》的骨架，点选即出解析。</p>
+  <div class="q-item" data-a="C"><div class="q-q">1. 书中指出 21 世纪人类面临的三大全球性挑战是？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 饥荒、瘟疫、战争</span>
+    <span class="q-opt" data-o="B">B. 失业、移民、恐怖主义</span>
+    <span class="q-opt" data-o="C">C. 科技颠覆、生态崩溃、核战争</span>
+    <span class="q-opt" data-o="D">D. 宗教冲突、贫富分化、人口老龄化</span>
+  </div><div class="q-exp">答案是 <b>C</b>。三者都跨越国界，任何单一国家都无法独立解决，因而构成全书「全球合作」论述的根基。</div></div>
+  <div class="q-item" data-a="B"><div class="q-q">2. 「黑入人类」指的是什么？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 黑客入侵政府网站</span>
+    <span class="q-opt" data-o="B">B. 凭生物学知识、算力与个人数据，比本人更懂其情绪欲望并引导选择</span>
+    <span class="q-opt" data-o="C">C. 用基因编辑改造大脑</span>
+    <span class="q-opt" data-o="D">D. 给每个人植入身份芯片</span>
+  </div><div class="q-exp">答案是 <b>B</b>。第 3 章：当外部算法比自己更了解自己，自由主义「个人最懂自己」的前提与自由选择都被侵蚀。</div></div>
+  <div class="q-item" data-a="A"><div class="q-q">3. 对恐怖主义，赫拉利主张的核心态度是？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 切忌反应过度，别把恐惧交给它</span>
+    <span class="q-opt" data-o="B">B. 无条件全面开战</span>
+    <span class="q-opt" data-o="C">C. 完全不必设防</span>
+    <span class="q-opt" data-o="D">D. 以宗教对话取代一切安全措施</span>
+  </div><div class="q-exp">答案是 <b>A</b>。第 10 章「苍蝇与公牛」之喻：恐怖袭击真正杀伤力常来自政府过度反应，冷静克制才是解法。</div></div>
+  <div class="q-item" data-a="D"><div class="q-q">4. 书中给出的教育 4C 是哪四项？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 计算、编码、沟通、竞争</span>
+    <span class="q-opt" data-o="B">B. 记忆、考试、服从、重复训练</span>
+    <span class="q-opt" data-o="C">C. 语文、数学、外语、历史</span>
+    <span class="q-opt" data-o="D">D. 批判性思考、沟通、合作、创意</span>
+  </div><div class="q-exp">答案是 <b>D</b>。第 19 章：唯一不变的是改变，故要教的是随机应变、持续重学与心智平衡，而非死记会被淘汰的知识。</div></div>
+  <div class="q-item" data-a="B"><div class="q-q">5. 关于「人生的意义」，第 20 章更倾向于把问题转换成什么？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 如何积累更多财富与地位</span>
+    <span class="q-opt" data-o="B">B. 如何摆脱痛苦（并如实观察自我与当下）</span>
+    <span class="q-opt" data-o="C">C. 如何写一个更动人的个人故事</span>
+    <span class="q-opt" data-o="D">D. 如何证明自己比他人更优秀</span>
+  </div><div class="q-exp">答案是 <b>B</b>。第 20—21 章：「自我」也是虚构故事，与其执迷宏大意义，不如直面痛苦，并以冥想专注当下、观察心灵。</div></div>
+  <div class="qScore" id="qScore"></div>
+</section>
+
+<footer class="foot">
+  <div class="ff">
+    <div><b>《今日简史：人类命运大议题》</b>结构化精读导览，依据中信出版集团林俊宏译本（五部二十一章＋引言；英文版 21 Lessons for the 21st Century，2018）整理，不替代原著阅读。<br>图片来源：封面经豆瓣读书（subject 30259720，中信 2018 版）获取；版权归原权利人所有，仅用于学习导览。</div>
+    <div><a href="index.html">十三书总览 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a><a href="selfish-gene.html">自私的基因 ↗</a> · <a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a></div>
+  </div>
+<div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+
+</main>
+</div>
+<script>
+(function(){
+  // Chapter accordion
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+
+  // Sidebar active highlight on scroll
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+
+  // Quiz
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===5?'全对，这本书的骨架你已经拿下了。':'再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+
+  // ECharts (only if CDN loaded)
+  if(typeof echarts === 'undefined') return;
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', moss='#3E6B52', gold='#A6843C', teal='#2D6A6A', slate='#4B5B6B', ochre='#8C5A3C', red='#B34032';
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    el.querySelector('.fallback') && el.querySelector('.fallback').remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+  render('c1',{
+    grid:{left:56,right:34,top:36,bottom:56},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'category',data:['Ⅰ 科技颠覆','Ⅱ 政治挑战','Ⅲ 绝望与希望','Ⅳ 真相','Ⅴ 生存下去'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:10.5,interval:0}},
+    yAxis:[
+      {type:'value',name:'章节数',min:0,max:7,nameTextStyle:{color:sub,fontSize:11},axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+      {type:'value',name:'向个体收束(示意)',min:0,max:100,nameTextStyle:{color:red,fontSize:11},axisLabel:{color:red,fontSize:11},splitLine:{show:false}}
+    ],
+    series:[
+      {name:'章节数',type:'bar',barWidth:38,data:[
+        {value:4,itemStyle:{color:moss}},
+        {value:5,itemStyle:{color:teal}},
+        {value:5,itemStyle:{color:ochre}},
+        {value:4,itemStyle:{color:slate}},
+        {value:3,itemStyle:{color:red}}
+      ],label:{show:true,position:'top',color:ink,fontSize:12,fontWeight:'bold'}},
+      {name:'向个体收束(示意)',type:'line',smooth:true,symbolSize:8,data:[12,30,52,76,100],itemStyle:{color:red},lineStyle:{color:red,width:2.5},yAxisIndex:1}
+    ],
+    legend:{data:['章节数','向个体收束(示意)'],top:0,textStyle:{color:sub,fontSize:11}}
+  });
+  render('c2',{
+    grid:{left:120,right:80,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>跨国界性(示意)：<b>'+p[0].value+'</b>';}},
+    xAxis:{type:'value',max:110,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['核战争','生态崩溃','科技颠覆'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12}},
+    series:[{type:'bar',barWidth:24,data:[
+      {value:88,itemStyle:{color:red}},
+      {value:96,itemStyle:{color:teal}},
+      {value:92,itemStyle:{color:moss}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(){return '单国无解';}}}]
+  });
+  render('c3',{
+    grid:{left:150,right:80,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>冲击(示意)：<b>'+p[0].value+'</b>';}},
+    xAxis:{type:'value',max:110,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['平等 · 数据所有权','自由 · 数据霸权','就业 · 结构失业'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:11.5}},
+    series:[{type:'bar',barWidth:22,data:[
+      {value:80,itemStyle:{color:gold}},
+      {value:88,itemStyle:{color:red}},
+      {value:84,itemStyle:{color:moss}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(){return '强冲击';}}}]
+  });
+  render('c4',{
+    grid:{left:150,right:70,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>强调度(示意)：<b>'+p[0].value+'</b>';}},
+    xAxis:{type:'value',max:110,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['冥想 / 心智平衡','谦逊 / 直面无知','创意与终身重学','合作与沟通','批判性思考'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:11.5}},
+    series:[{type:'bar',barWidth:20,data:[
+      {value:76,itemStyle:{color:red}},
+      {value:80,itemStyle:{color:ochre}},
+      {value:88,itemStyle:{color:gold}},
+      {value:86,itemStyle:{color:teal}},
+      {value:92,itemStyle:{color:moss}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(p){return ['内在','认知','4C','4C','4C'][[76,80,88,86,92].indexOf(p.value)];}}}]
+  });
+})();
+</script>
+</body>
+</html>

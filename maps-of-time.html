@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 时间地图 · 大历史，130亿年前至今 | 全书精读</title>
+<meta name="description" content="大卫·克里斯蒂安《时间地图：大历史，130亿年前至今》（Maps of Time）全书精读：导论 + 6 部 15 章的逐章要点、宇宙日历、集体知识与集约化、马尔萨斯循环、现代革命与多种未来，含概念词典、数据可视化与自测。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --azure:#1F3A5F; --azure-soft:#E7ECF3;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6ECF4 0%,#FAF8F4 55%,#EAF0F7 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(31,58,95,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:16.5px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:780px}
+.sec-sub b{color:var(--ink)}
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 130px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:13px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 138px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:13px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:12px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+.tag.s{background:var(--slate-soft);color:var(--slate)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 12px}
+.chart-box.wide{grid-column:1/-1}
+.chart-box h3{font-size:14.5px;margin-bottom:3px}
+.chart-box .cs{font-size:11.5px;color:var(--muted);margin-bottom:10px;line-height:1.6}
+.chart{width:100%;height:280px;position:relative}
+.fallback{padding:10px 4px;font-size:12px;color:var(--sub)}
+.fb-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.fb-row .fb-l{flex:0 0 130px;font-size:11.5px;color:var(--ink);text-align:right;line-height:1.35}
+.fb-row .fb-t{flex:1;background:var(--bg);border-radius:4px;height:14px;overflow:hidden}
+.fb-row .fb-b{display:block;height:100%;border-radius:4px}
+.fb-row .fb-v{font-size:11.5px;font-weight:700;color:var(--ink);flex:0 0 66px}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:12.8px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.schematic{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:20px 18px 14px;margin-top:22px}
+.schematic h4{font-size:14px;margin-bottom:2px}
+.schematic .cs{font-size:11px;color:var(--muted);margin-bottom:12px}
+.schematic svg{width:100%;height:auto;display:block}
+.schematic .note{font-size:10.8px;color:var(--muted);margin-top:10px;line-height:1.55}
+
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--azure)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink p b{color:var(--ink)}
+.blink .go{margin-left:auto;font-size:12px;color:var(--azure);font-weight:700;white-space:nowrap}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:14px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:12.8px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:12px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .chapters{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.part,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:100px}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="index.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">人类大历史 · 十三书精读</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本册目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#part1" data-t="part1"><span class="num">Ⅰ</span>无生命的宇宙</a>
+      <a href="#part2" data-t="part2"><span class="num">Ⅱ</span>地球上的生命</a>
+      <a href="#part3" data-t="part3"><span class="num">Ⅲ</span>人类与集体知识</a>
+      <a href="#part4" data-t="part4"><span class="num">Ⅳ</span>农业与农耕文明</a>
+      <a href="#part5" data-t="part5"><span class="num">Ⅴ</span>近代与现代革命</a>
+      <a href="#part6" data-t="part6"><span class="num">Ⅵ</span>未来面面观</a>
+      <a href="#chain" data-t="chain"><span class="num">链</span>推理主线</a>
+      <a href="#concepts" data-t="concepts"><span class="num">念</span>核心概念词典</a>
+      <a href="#charts" data-t="charts"><span class="num">图</span>数据可视化</a>
+      <a href="#timeline" data-t="timeline"><span class="num">史</span>时间锚点</a>
+      <a href="#debate" data-t="debate"><span class="num">辩</span>争议与澄清</a>
+      <a href="#related" data-t="related"><span class="num">联</span>与其余各书的关系</a>
+      <a href="#quiz" data-t="quiz"><span class="num">测</span>自测</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">书内</span> 克里斯蒂安原著明确论述；<span class="tag s">书外</span> 年代校正、出版背景与跨书连接，均单独标出，不冒充作者原话。
+      <div class="side-links">
+        <a href="why-west-rules.html">西方将主宰多久 <span class="ar">↗</span></a><a href="secret-of-our-success.html">人类成功统治地球的秘密 <span class="ar">↗</span></a><a href="better-angels.html">人性中的善良天使 <span class="ar">↗</span></a><a href="dawn-of-everything.html">人类新史 <span class="ar">↗</span></a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 <span class="ar">↗</span></a><a href="sapiens.html">人类简史 <span class="ar">↗</span></a><a href="index.html">十三书总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>大历史学派开山之作 · 把人类史放回 130 亿年的宇宙史</div>
+        <h1>时间地图<span class="thin">MAPS OF TIME: AN INTRODUCTION TO BIG HISTORY · 大卫·克里斯蒂安</span></h1>
+        <div class="hero-meta"><span>作者 <b>大卫·克里斯蒂安（David Christian）</b></span><span>首版 <b>2004 年</b></span><span>本册依据 <b>导论 + 6 部 15 章 + 附录</b></span><span>中译本 <b>中信出版集团 2017 · 晏可佳 等译</b></span></div>
+        <div class="hero-quote">
+          「把 130 亿年压缩成 13 年：大爆炸在 13 年前，太阳系在 4.5 年前，最早的生命在 4 年前，恐龙在 3 周前灭绝；智人约 50 分钟前登场，农业约 5 分钟前出现，工业革命只有 6 秒——两次世界大战、核武器与登月，都挤在最后 1 秒里。」
+          <em>—— 克里斯蒂安用来重塑时间尺度的「13 年宇宙日历」比喻（据本书导论与 2011 年新版序言所述）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="cover-maps-of-time.jpg" alt="《时间地图：大历史，130亿年前至今》中文版封面">
+        <div class="cap">中信出版集团 · 见识丛书<br>晏可佳、段炼、房芸芳、姚蓓琴 译<br>原书名 Maps of Time: An Introduction to Big History</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住全书：<b>人类史只是宇宙史的最后一章，只有把镜头拉到 130 亿年，才看得清我们从哪里来、凭什么走到今天、下一步又可能往哪走。</b></p>
+      <div class="tldr">
+        <h3>一部从大爆炸讲起的历史书</h3>
+        <p>克里斯蒂安 1989 年在大学课堂把历史的第一讲改成从宇宙起源开始，由此开创「大历史」（Big History）。<strong>本书的主线是「时间」本身</strong>：它把宇宙学、地质学、生物学、考古学与人类史接成一条连续时间轴，用<b>能量流</b>与<b>复杂化</b>解释新事物如何在「恰到好处的条件」下出现。</p><p>全书真正的枢纽是<b>『集体知识』（collective learning）</b>：只有人类能用符号语言把知识跨代累积，让每一代人站在上一代肩上。农业、城市、国家、商业、工业革命与 20 世纪的大加速，都是这一机制在不同条件下的展开。而<b>创新与毁灭始终并行</b>：农耕文明反复落入马尔萨斯式的兴衰循环，20 世纪又把能量消耗与技术力量推到了必须「重新找回平衡」的地步。</p>
+        <div class="tldr-grid"><div class="card"><h3>澄清一：「大历史」不是把百科缩成流水账</h3><p>常被讥为「从大爆炸一路讲到今天的年表」。</p><ul><li><b>书内处理</b> <span class="tag u">导论、第 2、7 章</span>：主线是<b>复杂化与能量流</b>，每一部都在回答「为什么在此时此地登上一个新台阶」，重点在机制而非事件罗列。</li><li><b>书内自省</b>：作者也承认大历史必须依赖各专门学科的二手结论，因此反复标注证据的不确定性与年代分歧（附录一专讲断代技术）。</li></ul></div><div class="card"><h3>澄清二：「大历史」是否在讲必然的进步？</h3><p>总有人把「复杂化」误读成「历史注定越走越好」。</p><ul><li><b>书内立场</b> <span class="tag u">第 15 章</span>：复杂化只是<b>局部的、逆熵的成就</b>，并不保证持续；未来写的是「多种可能」，不是预言。</li><li><b>书外批评</b> <span class="tag s">学界讨论</span>：常见两点质疑——一是把人类史过度纳入宇宙尺度，可能削薄<b>个体经验与文化的具体性</b>；二是「复杂化」作为评价尺子带有隐性目的论色彩。宜带着这两点警惕去读。</li></ul></div></div>
+      </div>
+      <div class="stats"><div class="stat"><div class="v">130<small>亿年</small></div><div class="l">全书时间跨度</div></div><div class="stat"><div class="v">6<small>部</small></div><div class="l">导论 ＋ 15 章</div></div><div class="stat"><div class="v">13<small>年</small></div><div class="l">宇宙日历的压缩</div></div><div class="stat"><div class="v">6–15<small>章</small></div><div class="l">人类史占十章</div></div><div class="stat"><div class="v">2004</div><div class="l">首版 · 世界史协会年度最佳图书</div></div></div>
+    </section>
+
+    <section class="part" id="part1">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--azure)"><span class="p">PART</span><span class="n">Ⅰ</span></div>
+        <div class="part-title">
+          <h2>无生命的宇宙</h2>
+          <div class="en">第 1–3 章 · 宇宙、星系与地球</div>
+          <p class="thesis">从「第一个 30 万年」到太阳系成形：物质与能量如何在膨胀、冷却与引力坍缩里，搭出<b>复杂化的头三级台阶</b>。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">第一个 30 万年：宇宙、时间、空间的起源</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li><b>大爆炸</b>：时间、空间、物质与能量一同登场；此后约 30 万年里，宇宙从一锅不透明的高能粒子汤冷却到原子形成、光得以自由穿行。</li><li>现代宇宙学（膨胀宇宙、微波背景辐射等）给出了<b>一部可检验的宇宙史</b>：宇宙并非永恒不变，而有开端、有演化。</li><li>方法上的提醒：在宇宙尺度上「看得远」就是「看得早」——<b>远方的光就是过去的历史</b>。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 2 章</span><div class="chap-t">星系和恒星的起源</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>引力把微小的密度起伏不断放大，气体云坍缩成<b>第一代恒星</b>，再聚成星系——宇宙从近乎均匀走向成团。</li><li>恒星内部把氢、氦「炼」成<b>更重的元素</b>，超新星又把它们抛回星际空间：我们身体里的碳、氧、铁，都是恒星的灰烬。</li><li>恒星像宇宙的<b>能量引擎</b>：没有它们，就没有行星、化学与后来的生命。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 3 章</span><div class="chap-t">地球的起源和历史</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>太阳系由<b>星际云坍缩</b>而成，行星在绕日轨道上吸积残骸；地球约 45 亿年前成形，经历熔融、分层，水圈逐渐稳定。</li><li>稳定的太阳、合适的轨道、液态水与活跃的板块，凑成了<b>恰到好处的条件</b>。</li><li>蓝细菌光合作用之后<b>氧气在大气中积累</b>，改写了地球化学环境，为复杂生命铺路。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part2">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--teal)"><span class="p">PART</span><span class="n">Ⅱ</span></div>
+        <div class="part-title">
+          <h2>地球上的生命</h2>
+          <div class="en">第 4–5 章 · 生命起源与生物圈</div>
+          <p class="thesis">生命如何从化学里「冒」出来，又用数十亿年把一颗行星改造成<b>生物圈</b>——并给后来的人类备好了能量与灭绝的剧本。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">生命的起源及进化论</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>生命起源的<b>化学舞台</b>：原始海洋、有机分子、自催化与原始膜结构——从非生命到生命，是复杂化的又一级台阶。</li><li>达尔文的<b>自然选择</b>：变异＋遗传＋差异生存与繁殖，给出无需设计者的解释；后来的遗传学补上了「遗传如何复制」这一环。</li><li>共同祖先与生命之树：<b>所有生物共享同一套基础机制</b>，这是生物学的统一原理。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 5 章</span><div class="chap-t">生命和生物圈的进化</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>从单细胞到多细胞、从海洋到陆地，生命与环境<b>协同演化</b>，逐渐织成一个全球尺度的体系——生物圈。</li><li>大灭绝反复重置舞台：白垩纪末的大灭绝（约 6500 万年前）清除了恐龙，为哺乳动物腾出空间——人类故事的前奏由此响起。</li><li>光合作用、食物链与碳循环把<b>太阳能锁进生态</b>；这份「太阳预算」也划定了后来农业与文明的生态边界。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part3">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--gold)"><span class="p">PART</span><span class="n">Ⅲ</span></div>
+        <div class="part-title">
+          <h2>早期人类的历史：许多世界</h2>
+          <div class="en">第 6–7 章 · 人类进化与人类历史的起源</div>
+          <p class="thesis">直立、用火、大脑与<b>符号语言</b>：一个非洲物种如何扩散到各大陆，并第一次让「知识」可以跨代累加。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 6 章</span><div class="chap-t">人类的进化</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>灵长类—人科谱系：从南方古猿到人属，<b>直立行走、脑容量扩张与工具使用</b>彼此促进。</li><li>食物多样化与用火烹饪：更易消化、更高效的能量供给支撑了更大的大脑——<b>人的身体本身就是一段文化史</b>。</li><li>智人大约一二十万年前在非洲成形，数万年前扩散到欧亚与澳洲，最终抵达美洲与太平洋诸岛。</li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 7 章</span><div class="chap-t">人类历史的起源</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>全书枢纽：<b>集体知识</b>——人类用语言与符号交换、共享、保存信息，使知识第一次能「跨代累积」，这是其他动物做不到的。</li><li>早期的采集—狩猎社会：人口稀少、群体不大、迁徙灵活、权力分散，仅凭这种生活就覆盖了全球各大陆。</li><li>约 1 万年前起，人口增长、气候变化与生态压力共同推动<b>集约化</b>；农业不是一次发明的丰碑，而是一段漫长而曲折的多中心过程。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part4">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--ochre)"><span class="p">PART</span><span class="n">Ⅳ</span></div>
+        <div class="part-title">
+          <h2>全新世：几个世界</h2>
+          <div class="en">第 8–10 章 · 集约化、城市国家与农耕文明的长期趋势</div>
+          <p class="thesis">农业把地球分成「几个世界」：它们各自走向城市、国家与文字，也各自陷入<b>创新—崩溃</b>的循环。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 8 章</span><div class="chap-t">集约化和农业的起源</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li><b>集约化</b>＝在单位土地上投入更多劳动以养活更多人；农业在多个地区分别出现：新月沃地、长江与黄河流域、新几内亚、中美洲、安第斯等。</li><li>农业的悖论：<b>总产量上去了，个体生活却更辛苦</b>——食物更单一、疾病更多、劳役更重，而人口增长又把「退路」一步步堵死。</li><li>但集约化带来了不可逆的<b>积累</b>：剩余、定居、稠密人口——这是文明跃升的前提，也是它的代价。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 9 章</span><div class="chap-t">从对自然的权力到对人类的权力：城市、国家和「文明」</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>剩余养出了分工：统治者、祭司、工匠、官僚与军队——城市与国家登场。</li><li>权力精英维持统治的三件工具：<b>暴力、意识形态（宗教与王权）与交换</b>；文字则是管理剩余与发号施令的关键技术。</li><li>从「能种地」到「能统治」——「文明」的另一面，是一套不断精细化的统治机制。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 10 章</span><div class="chap-t">农耕「文明」的长期趋势</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li><b>马尔萨斯循环</b>：人口增长 → 资源紧张 → 危机与动荡 → 人口回落，农耕文明几千年走不出这个圈。</li><li>应对之道无非几条：向外扩张、提高单位产出（集约化）、把权力组织得更复杂——但每条路都加深对资源的依赖。</li><li>稳定的另一面是保守：精英有理由压制可能破坏秩序的创新；生产力天花板与权力结构一起，决定了农耕文明的<b>长期节律</b>。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part5">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--indigo)"><span class="p">PART</span><span class="n">Ⅴ</span></div>
+        <div class="part-title">
+          <h2>近代：一个世界</h2>
+          <div class="en">第 11–14 章 · 现代化、全球化与现代世界的诞生</div>
+          <p class="thesis">商业竞争、海洋通道与科学革命撞开突破口：人类第一次跳出马尔萨斯天花板，把「几个世界」拧成「一个世界」。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 11 章</span><div class="chap-t">渐行渐近的现代化</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>1500 年之后，远洋航行与全球贸易把原本遥远的各大文明连成一体；欧洲的商人、国家与战争形成了一种竞争激烈的格局。</li><li>商业化与创新：规模市场、金融、专利与军事技术的竞争——<b>竞争逼出了破局</b>。</li><li>为什么由欧洲形成突围？书里强调地理区位（贸易交汇的中心）、国家竞争与相对开放的社会制度等条件叠加，而非某种「天赋优越」。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 12 章</span><div class="chap-t">全球化、商业化和创新</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>煤炭与蒸汽：<b>亿万年积存的「能量储蓄」被一次性打开</b>——工业革命首先发生在英国。</li><li>大西洋贸易、殖民掠夺与白银、棉花、茶叶——全球化既有互通有无，也伴随暴力与榨取。</li><li>新的投资、机器与市场：财富与知识第一次脱离土地，呈指数级积累。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 13 章</span><div class="chap-t">现代世界的诞生</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>工业革命不只是经济事件——它改写了<b>几乎每一个社会的基本结构</b>：城市、家庭、阶级、国家与殖民秩序。</li><li>19 世纪，工业国与尚未工业化地区之间的差距迅速拉大，全球格局被重新排列。</li><li>人口与城市暴涨、能源结构转型；世界观也从「受马尔萨斯限制」转向相信<b>无限进步</b>。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 14 章</span><div class="chap-t">20 世纪的巨大加速度</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>20 世纪是「加速度」的世纪：人口成倍增长、能源消耗剧增、技术更新以年计。</li><li><b>集体知识近乎失控地加速</b>，但它同时也造出了核武器、生态危机与全球性不平等。</li><li>一个悖论：人类第一次有能力<b>改变地球本身</b>，却还没有相称的全球治理能力。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part6">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--slate)"><span class="p">PART</span><span class="n">Ⅵ</span></div>
+        <div class="part-title">
+          <h2>未来面面观</h2>
+          <div class="en">第 15 章 · 多种未来</div>
+          <p class="thesis">大历史不为算命，但把时间尺度拉开之后，眼前的选择会更清楚：<b>如何让集体知识的力量与人类的自控相配</b>。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第 15 章</span><div class="chap-t">未来（多种未来）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>马尔萨斯式的压力并非只属于过去：资源、生态与人口的压力再次逼近。</li><li>技术可以放大能力，也可以放大毁灭；<b>未来不是单一必然，而是一组由选择决定的可能性</b>。</li><li>大历史留给今天的底线：<b>承认人类只是宇宙的一章</b>，重新理解我们与地球、与时间的关系。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+      <div class="schematic">
+        <h4>从大爆炸到 AI：复杂化的六级台阶（概念示意）</h4>
+        <div class="cs">据全书 6 部 15 章的推进顺序整理 · 每一级都依赖「能量流 + 恰到好处的条件」</div>
+        <svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="复杂化六级台阶示意图">
+          <rect x="0" y="0" width="760" height="196" fill="#FCFAF7"/>
+          <rect x="14" y="70" width="108" height="78" rx="11" fill="#1F3A5F"/>
+          <text x="68" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">大爆炸</text>
+          <text x="68" y="124" text-anchor="middle" fill="#DCE6F1" font-size="10.5" font-family="sans-serif">时间·空间·物质</text>
+          <rect x="138" y="70" width="108" height="78" rx="11" fill="#3F628C"/>
+          <text x="192" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">恒星与星系</text>
+          <text x="192" y="124" text-anchor="middle" fill="#E3EBF4" font-size="10.5" font-family="sans-serif">重元素·能量引擎</text>
+          <rect x="262" y="70" width="108" height="78" rx="11" fill="#2D6A6A"/>
+          <text x="316" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">地球与生命</text>
+          <text x="316" y="124" text-anchor="middle" fill="#E1EFEF" font-size="10.5" font-family="sans-serif">化学舞台·生物圈</text>
+          <rect x="386" y="70" width="108" height="78" rx="11" fill="#A6843C"/>
+          <text x="440" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">人类登场</text>
+          <text x="440" y="124" text-anchor="middle" fill="#F7F1E1" font-size="10.5" font-family="sans-serif">用火·符号语言</text>
+          <rect x="510" y="70" width="108" height="78" rx="11" fill="#8C5A3C"/>
+          <text x="564" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">农业与文明</text>
+          <text x="564" y="124" text-anchor="middle" fill="#F4EBE4" font-size="10.5" font-family="sans-serif">集约化·国家</text>
+          <rect x="634" y="70" width="112" height="78" rx="11" fill="#3B4C8C"/>
+          <text x="690" y="100" text-anchor="middle" fill="#fff" font-size="13.5" font-weight="700" font-family="sans-serif">现代革命</text>
+          <text x="690" y="124" text-anchor="middle" fill="#EAEDF7" font-size="10.5" font-family="sans-serif">化石能源·加速度</text>
+          <path d="M122 109 L138 109 M246 109 L262 109 M370 109 L386 109 M494 109 L510 109 M618 109 L634 109" stroke="#9AA3AD" stroke-width="2"/>
+          <text x="68" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 1 章</text>
+          <text x="192" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 2 章</text>
+          <text x="316" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 3–5 章</text>
+          <text x="440" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 6–7 章</text>
+          <text x="564" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 8–10 章</text>
+          <text x="690" y="52" text-anchor="middle" fill="#5C625D" font-size="11" font-family="sans-serif">第 11–15 章</text>
+          <text x="380" y="180" text-anchor="middle" fill="#8B918B" font-size="11" font-family="sans-serif">每一级都不是必然，而是「能量流 + 恰到好处的条件」在漫长时间里的偶然后果——第 15 章说，未来仍有多条岔路</text>
+        </svg>
+        <div class="note">图示为编者据全书目录与论述整理的概念示意，非书中原图；章号对应中译本的 6 部 15 章。</div>
+      </div>
+    </section>
+
+    <section class="sec" id="chain">
+      <div class="sec-h"><span class="k">链</span><h2>从 130 亿年到今天的一条推理主线</h2></div>
+      <p class="sec-sub">把 6 部 15 章压成一条单线：从宇宙的开端一路推到「我们该如何自处」。<span class="tag u">书内逻辑</span> 编者据原书论点梳理，不含书外新事实。</p>
+      <div class="flow">
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">起点 · 大爆炸</div><div class="flow-body">时间与空间开始，物质与能量在膨胀中冷却，<b>复杂化的第一级台阶</b>出现（第 1 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">恒星炼金</div><div class="flow-body">恒星聚变造出重元素并释放能量，超新星把它们撒向星际——<b>行星与生命所需的原料</b>（第 2–3 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--teal)">生命的登场</div><div class="flow-body">化学演化过渡到生物演化：自然选择与数十亿年的光合作用，把地球改造成<b>生物圈</b>（第 4–5 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--gold)">集体知识</div><div class="flow-body">人类用<b>符号语言</b>让知识可以跨代累积——演化变成文化积累，速度以百倍计（第 6–7 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">农业与文明</div><div class="flow-body">集约化把「几个世界」推向农业、城市与国家；<b>马尔萨斯天花板</b>锁住生产率，也锁住了权力结构（第 8–10 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--indigo)">现代革命</div><div class="flow-body">商业、竞争与科学打开了<b>化石能源仓库</b>：人类第一次跳出马尔萨斯循环，进入指数增长（第 11–14 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--slate)">收束 · 未来</div><div class="flow-body">加速度把人类推到前所未有的能量与风险水平；<b>未来是多种可能</b>的合集，取决于今天的选择（第 15 章）</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="concepts">
+      <div class="sec-h"><span class="k">念</span><h2>核心概念词典</h2></div>
+      <p class="sec-sub">读懂这本书，抓住这 8 个词就够了。每条标注书内对应章节或说明其来源。</p>
+      <div class="concepts">
+<div class="concept"><div class="ct">大历史 · Big History</div><p>把宇宙、地球、生命与人类视为一体化连续谱的历史视角；它不取代国别史，而是给一切专门史提供<b>总背景</b>。<span class="tag u">导论、第 1 章</span></p></div><div class="concept"><div class="ct">集体知识 · Collective Learning</div><p>人类通过符号语言互相交换、分享、储存信息，使知识能够<b>跨代累积</b>。这是全书解释「为什么是人类」的核心引擎。<span class="tag u">第 7、11 章</span></p></div><div class="concept"><div class="ct">复杂化 · Complexity</div><p>在能量流与恰当时机下，物质自组织成结构更复杂、能量更集中的系统；宇宙史就是一部复杂化不断上台阶的历史。<span class="tag u">第 1–5 章</span></p></div><div class="concept"><div class="ct">能量流 · Energy Flows</div><p>从恒星到生物圈再到工业，一切复杂系统都靠持续的能量流维持；何时动用「太阳预算」、何时动用「化石燃料储蓄」，是历史的转折点。<span class="tag u">第 1–3、14 章</span></p></div><div class="concept"><div class="ct">集约化 · Intensification</div><p>在单位土地或资源上投入更多劳动、技术与组织，以养活更多人口；农业起源就是第一波大集约化。<span class="tag u">第 8、10 章</span></p></div><div class="concept"><div class="ct">马尔萨斯循环 · Malthusian Cycle</div><p>人口增长—资源紧张—危机动荡—人口回落的循环，是农耕文明几千年走不出的圈；18 世纪的工业革命才把它打破。<span class="tag u">第 10–12 章</span></p></div><div class="concept"><div class="ct">现代革命 · Modern Revolution</div><p>蒸汽动力与科学、商业、国家竞争的结合，使经济与人口摆脱马尔萨斯天花板，进入持续增长。<span class="tag u">第 12–14 章</span></p></div><div class="concept"><div class="ct">多种未来 · Alternative Futures</div><p>未来不是命定的单线；大历史不预言具体哪一天发生什么，而是说明现在是一个<b>选择时刻</b>。<span class="tag u">第 15 章</span></p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="charts">
+      <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
+      <p class="sec-sub">两张图看清这本书的「尺度冲击」：把 130 亿年摊平之后，人类史短得像一瞬；再看 6 部 15 章怎样分配篇幅。离线时自动降级为条形图。</p>
+      <div class="chart-grid">
+<div class="chart-box"><h3>宇宙日历：关键事件距今天多久（亿年，对数刻度）</h3><div class="cs">按「130 亿年 = 13 年」折算的尺度对照；事件年代为通行科学年代（<span class="tag s">书外</span>），比喻本身见导论（<span class="tag u">书内</span>）</div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">宇宙大爆炸</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#1F3A5F"></span></span><span class="fb-v">130 亿年</span></div><div class="fb-row"><span class="fb-l">太阳系形成</span><span class="fb-t"><span class="fb-b" style="width:62%;background:#3F628C"></span></span><span class="fb-v">46 亿年</span></div><div class="fb-row"><span class="fb-l">最早生命</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#2D6A6A"></span></span><span class="fb-v">38 亿年</span></div><div class="fb-row"><span class="fb-l">恐龙灭绝</span><span class="fb-t"><span class="fb-b" style="width:20%;background:#A6843C"></span></span><span class="fb-v">0.66 亿年</span></div><div class="fb-row"><span class="fb-l">智人登场</span><span class="fb-t"><span class="fb-b" style="width:12%;background:#8C5A3C"></span></span><span class="fb-v">20 万年</span></div><div class="fb-row"><span class="fb-l">农业起源</span><span class="fb-t"><span class="fb-b" style="width:9%;background:#3B4C8C"></span></span><span class="fb-v">1 万年</span></div></div></div></div>
+<div class="chart-box"><h3>全书结构 · 6 部 15 章的篇幅分配</h3><div class="cs">按中译本原有六部统计的章数（导论与三个附录另计）<span class="tag u">书内结构</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">Ⅰ 无生命的宇宙</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#1F3A5F"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅱ 地球上的生命</span><span class="fb-t"><span class="fb-b" style="width:34%;background:#2D6A6A"></span></span><span class="fb-v">2 章</span></div><div class="fb-row"><span class="fb-l">Ⅲ 早期人类的历史</span><span class="fb-t"><span class="fb-b" style="width:34%;background:#A6843C"></span></span><span class="fb-v">2 章</span></div><div class="fb-row"><span class="fb-l">Ⅳ 全新世：几个世界</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#8C5A3C"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅴ 近代：一个世界</span><span class="fb-t"><span class="fb-b" style="width:66%;background:#3B4C8C"></span></span><span class="fb-v">4 章</span></div><div class="fb-row"><span class="fb-l">Ⅵ 未来面面观</span><span class="fb-t"><span class="fb-b" style="width:18%;background:#4B5B6B"></span></span><span class="fb-v">1 章</span></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="timeline">
+      <div class="sec-h"><span class="k">史</span><h2>时间锚点 · 从 130 亿年前到今天</h2></div>
+      <p class="sec-sub"><span class="tag u">书内</span> 是本书论述所依据的年代与事件；<span class="tag s">书外</span> 是成书与中译本的出版背景。现代科学对具体年代有修正的，一并注明。</p>
+      <div class="tl">
+<div class="tl-i"><div class="yr">约 130 亿年前 <span class="tag u">书内</span></div><h4>宇宙大爆炸</h4><p>时间、空间、物质与能量由此开始；这是全书叙事的真正起点（第 1 章）。<span class="tag s">书外</span> 现代精确测定约 138 亿年。</p></div><div class="tl-i"><div class="yr">约 45–46 亿年前 <span class="tag u">书内</span></div><h4>太阳系与地球形成</h4><p>星际云坍缩、行星吸积；地球随后经历熔融、分层与水圈稳定（第 3 章）。</p></div><div class="tl-i"><div class="yr">约 38 亿年前 <span class="tag u">书内</span></div><h4>最早的生命迹象</h4><p>化学演化跨进生物演化，蓝细菌等光合生物逐步改写大气（第 4–5 章）。</p></div><div class="tl-i"><div class="yr">约 6500 万年前 <span class="tag u">书内</span></div><h4>恐龙灭绝</h4><p>大灭绝为哺乳动物腾出生态空间，人类谱系的故事由此埋下伏笔（第 5 章）。</p></div><div class="tl-i"><div class="yr">约 20 万年前 <span class="tag u">书内</span></div><h4>智人在非洲登场</h4><p>随后数万年间走出非洲、扩散到各大洲（第 6 章）。</p></div><div class="tl-i"><div class="yr">约 1 万年前起 <span class="tag u">书内</span></div><h4>农业在多中心起源</h4><p>新月沃地、中国、新几内亚、中美洲、安第斯等地各自开始集约化（第 8 章）。</p></div><div class="tl-i"><div class="yr">约 5000 年前 <span class="tag u">书内</span></div><h4>城市、国家与文字</h4><p>剩余、分工与权力精英登场，农耕文明进入马尔萨斯循环（第 9–10 章）。</p></div><div class="tl-i"><div class="yr">约 250 年前 <span class="tag u">书内</span></div><h4>工业革命</h4><p>化石能源与蒸汽动力让人类第一次跳出马尔萨斯天花板（第 12–13 章）。</p></div><div class="tl-i"><div class="yr">20 世纪 <span class="tag u">书内</span></div><h4>巨大加速度</h4><p>人口、能源与技术全面加速，核武器与生态危机同时登场（第 14 章）。</p></div><div class="tl-i"><div class="yr">1989 / 1991 <span class="tag s">书外</span></div><h4>「大历史」开课</h4><p>克里斯蒂安在麦考瑞大学把历史课第一讲改为从宇宙起源讲起，随后正式使用「Big History」一词。</p></div><div class="tl-i"><div class="yr">2004 / 2007 / 2017 <span class="tag s">书外</span></div><h4>首版与中译</h4><p>英文原版 2004 年出版，获美国世界史协会年度最佳图书；中译本《时间地图：大历史导论》2007 年由上海社会科学院出版社推出，2017 年中信出版集团「见识丛书」再版。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="debate">
+      <div class="sec-h"><span class="k">辩</span><h2>争议与澄清</h2></div>
+      <p class="sec-sub">一本「什么都讲」的书，挨的批评也很集中。分清哪些是书里回应过的、哪些是书外的学界争议，就不容易被带偏。</p>
+      <div class="grid2"><div class="card"><h3>澄清一：「大历史」不是把百科缩成流水账</h3><p>常被讥为「从大爆炸一路讲到今天的年表」。</p><ul><li><b>书内处理</b> <span class="tag u">导论、第 2、7 章</span>：主线是<b>复杂化与能量流</b>，每一部都在回答「为什么在此时此地登上一个新台阶」，重点在机制而非事件罗列。</li><li><b>书内自省</b>：作者也承认大历史必须依赖各专门学科的二手结论，因此反复标注证据的不确定性与年代分歧（附录一专讲断代技术）。</li></ul></div><div class="card"><h3>澄清二：「大历史」是否在讲必然的进步？</h3><p>总有人把「复杂化」误读成「历史注定越走越好」。</p><ul><li><b>书内立场</b> <span class="tag u">第 15 章</span>：复杂化只是<b>局部的、逆熵的成就</b>，并不保证持续；未来写的是「多种可能」，不是预言。</li><li><b>书外批评</b> <span class="tag s">学界讨论</span>：常见两点质疑——一是把人类史过度纳入宇宙尺度，可能削薄<b>个体经验与文化的具体性</b>；二是「复杂化」作为评价尺子带有隐性目的论色彩。宜带着这两点警惕去读。</li></ul></div></div>
+      <div class="tbl-wrap"><table>
+        <tr><th>易混概念</th><th>正确区分</th><th>出处</th></tr>
+<tr><td>大历史 vs 世界史</td><td>世界史仍以人为中心；大历史把人类史<b>嵌入式地</b>放进宇宙、地质与生命史，时间跨度是前者的万倍。</td><td><span class="tag u">导论</span></td></tr><tr><td>集体知识 vs 一般「文化」</td><td>不是泛指风俗、艺术、信仰，而是特指<b>可跨代累积、共享的信息量与学习能力</b>——它让积累速度超过基因演化。</td><td><span class="tag u">第 7 章</span></td></tr><tr><td>农业起源：天才发明 vs 漫长过程</td><td>不是某地某天的发明再传遍世界，而是<b>数千年间采集与农耕反复切换、多地独立发生</b>的长期集约化。</td><td><span class="tag u">第 8 章</span></td></tr><tr><td>未来：预言 vs 多种可能</td><td>大历史不给单点预言，给的是尺度意识与一组可能路径；结局取决于人类今天的选择。</td><td><span class="tag u">第 15 章</span></td></tr>
+      </table></div>
+    </section>
+
+    <section class="sec" id="related">
+      <div class="sec-h"><span class="k">联</span><h2>在十三书里的位置 · 与其余各书的关系</h2></div>
+      <p class="sec-sub">《时间地图》是合集里<b>时间跨度最大</b>的一本：它不替你做具体学科的研究，而是把其余十二本书的问题都放进同一条 130 亿年的时间轴。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容对照，不冒充作者互评。</p>
+      <div class="booklinks">
+<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德解释<b>1.3 万年</b>的文明分野；本书把那 1.3 万年放回 130 亿年的背景里，并追问「为什么到近代才突破马尔萨斯天花板」。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#B34032">简</div><div><h4>人类简史 · 赫拉利</h4><p>同是跨学科大叙事：赫拉利以<b>虚构故事</b>为钥匙，克里斯蒂安以<b>集体知识</b>为钥匙——两把钥匙对照着看，「文化何以累积」会更立体。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯用<b>社会发展指数</b>把 5 万年量化成曲线，本书用能量流与复杂化定性 130 亿年——大历史的定量与定性两条路。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇把本书的「集体知识」拆成可实验、可验证的文化学习机制：一边是最大尺度的舞台，一边是最细颗粒度的机制。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>平克问「暴力为什么减少」，为本书的「现代加速度」补上一条<b>长时段暴力统计</b>的暗线：进步与代价要一起看。</p></div><span class="go">→</span></a><a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯与温格罗</h4><p>对「农业→城市→国家」的线性阶段论最直接的怀疑者；读完本书第 8–10 章再看它，就是一场现成的辩论。</p></div><span class="go">→</span></a>
+      
+<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德问「人类凭什么独特」，克里斯蒂安给出一个更长的回答：门槛 6 的<b>集体知识</b>靠语言跨代累积——本书第 7 章正是这套机制的系统说明。</p></div><span class="go">→</span></a>
+<a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>未来简史 · 赫拉利</h4><p>本书末篇专章讨论未来与不确定性，强调人类已成了改变地球的力量；赫拉利的「智神」是同一担忧在数百年尺度上的推演。</p></div><span class="go">→</span></a>
+<a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>今日简史 · 赫拉利</h4><p>大历史把「我们从哪里来」放进 130 亿年，今日简史把它换算成「我们现在该做什么」：两者都强调人类对行星的支配力与随之而来的责任。</p></div><span class="go">→</span></a>
+<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#6E4A33">尼</div><div><h4>尼安德特人 · 帕博</h4><p>帕博用古 DNA 测出尼人的基因组；克里斯蒂安把 4 万年前的人类同台竞争放进门槛序列——智人胜出既有生物基础，也靠文化累积。</p></div><span class="go">→</span></a>
+<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#6A3D6E">基</div><div><h4>自私的基因 · 道金斯</h4><p>本书对复制因子的表述沿用道金斯的语言，并把它推广到文化层面：<b>集体知识</b>也是可被选择、可累积的信息。</p></div><span class="go">→</span></a>
+<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2C5A72">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克用古 DNA 画出人群的迁徙与混合；克里斯蒂安把人群史接进地质与宇宙时间——两者都在回答「我们来自哪里」，只是尺度不同。</p></div><span class="go">→</span></a>
+      
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">测</span><h2>自测 · 你抓住这条 130 亿年的线索了吗</h2></div>
+      <p class="sec-sub">5 道题，检验最容易混淆的几处。点击选项即时显示解析。</p>
+<div class="q-item" data-a="b"><div class="q-q">1. 克里斯蒂安用来解释「人类凭什么走到今天」的核心引擎是？</div><div class="q-opts"><div class="q-opt" data-o="a">基因突变的持续积累</div><div class="q-opt" data-o="b">集体知识：靠符号语言跨代累积的文化信息</div></div><div class="q-exp"><b>解析：</b>第 7 章：集体知识让知识第一次可以跨代累加，是全书枢纽。</div></div><div class="q-item" data-a="a"><div class="q-q">2. 「集约化」在书中指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">在单位土地上投入更多劳动、以养活更多人口</div><div class="q-opt" data-o="b">把土地集中到少数大庄园手中</div></div><div class="q-exp"><b>解析：</b>第 8 章：集约化是农业起源与农耕文明扩张的共同机制。</div></div><div class="q-item" data-a="b"><div class="q-q">3. 关于农业的起源，本书的观点是？</div><div class="q-opts"><div class="q-opt" data-o="a">某地某天的天才发明，随后传遍世界</div><div class="q-opt" data-o="b">在多个地区经历数千年的采集—农耕混合过程</div></div><div class="q-exp"><b>解析：</b>第 8 章：农业在多地独立出现，是漫长而曲折的集约化，而非一次发明。</div></div><div class="q-item" data-a="a"><div class="q-q">4. 「马尔萨斯循环」指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">人口增长—资源紧张—危机回落—人口再增长的反复</div><div class="q-opt" data-o="b">资本积累—生产过剩—经济危机的周期</div></div><div class="q-exp"><b>解析：</b>第 10 章：农耕文明几千年走不出这个圈，直到现代革命打破它。</div></div><div class="q-item" data-a="b"><div class="q-q">5. 第 15 章对未来的态度是？</div><div class="q-opts"><div class="q-opt" data-o="a">给出一部精确的未来年表</div><div class="q-opt" data-o="b">给出「多种未来」：技术既能放大能力，也能放大毁灭，结局取决于选择</div></div><div class="q-exp"><b>解析：</b>第 15 章题为「未来」，讲的是多种可能，而非单一预言。</div></div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为大卫·克里斯蒂安《时间地图：大历史，130亿年前至今》（Maps of Time: An Introduction to Big History；中信出版集团 2017 年版，晏可佳、段炼、房芸芳、姚蓓琴译；英文原版 2004 年）的内容结构化梳理与学习导览，依据导论 + 6 部 15 章与附录，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团「见识丛书」版（经豆瓣读书 book.douban.com 获取）。文中年代校正、出版背景与跨书连接为书外编者补充，已在页内标注。版权归原权利人所有，仅用于学习导览。</div>
+        <div><a href="index.html">返回十三书总览 ↗</a></div>
+      </div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这本的骨架你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+  if(typeof echarts === 'undefined') return;
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    var fb = el.querySelector('.fallback'); if(fb) fb.remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+
+})();
+</script>
+</body>
+</html>

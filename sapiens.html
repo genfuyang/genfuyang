@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 人类简史 · 从动物到上帝 | 全书精读</title>
+<meta name="description" content="尤瓦尔·赫拉利《人类简史：从动物到上帝》全书结构化精读：四部二十章、认知革命、农业革命、人类的融合统一、科学革命、虚构故事、数据可视化与自测。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Layout */
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F6F3ED}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+/* Sidebar */
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--red);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--red-soft);color:var(--red)}
+.nav a.on{background:var(--red);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--red);color:var(--red);background:var(--red-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+/* Hero */
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F8EAE7 0%,#FAF8F4 55%,#F7F1E1 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--red);background:rgba(179,64,50,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--red);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,5vw,62px);line-height:1.14;letter-spacing:1px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(16px,2vw,22px);font-weight:400;color:var(--sub);letter-spacing:3px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--red);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:17px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+/* Sec */
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--red)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:760px}
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--red)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--red);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+/* Stat strip */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:27px;font-weight:800;color:var(--red);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+/* Part sections */
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--red)}
+.chap-b li b{color:var(--ink)}
+
+.casebox{margin-top:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.case{background:var(--red-soft);border:1px solid #F0D7D2;border-radius:10px;padding:14px 16px}
+.case.gold{background:var(--gold-soft);border-color:#EBE0C3}
+.case.teal{background:var(--teal-soft);border-color:#D3E4E2}
+.case.slate{background:var(--slate-soft);border-color:#D7E0E7}
+.case .ct{font-size:11px;font-weight:700;letter-spacing:1px;color:var(--red);margin-bottom:5px}
+.case.gold .ct{color:var(--gold)}.case.teal .ct{color:var(--teal)}.case.slate .ct{color:var(--slate)}
+.case p{font-size:12.8px;color:var(--sub);line-height:1.68}
+
+/* Chain / flow */
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 96px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:13px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 104px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:13px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--red)}
+.card li b{color:var(--ink)}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:12px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+.tag.s{background:var(--slate-soft);color:var(--slate)}
+
+/* Charts */
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 12px}
+.chart-box.wide{grid-column:1/-1}
+.chart-box h3{font-size:14.5px;margin-bottom:3px}
+.chart-box .cs{font-size:11.5px;color:var(--muted);margin-bottom:10px}
+.chart{width:100%;height:270px;position:relative}
+.fallback{padding:16px 12px;font-size:12px;color:var(--sub)}
+.fb-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.fb-row .fb-l{flex:0 0 150px;font-size:11.5px;color:var(--ink);text-align:right}
+.fb-row .fb-t{flex:1;background:var(--bg);border-radius:4px;height:14px;overflow:hidden}
+.fb-row .fb-b{height:100%;border-radius:4px}
+.fb-row .fb-v{font-size:11.5px;font-weight:700;color:var(--ink);flex:0 0 62px}
+
+/* Timeline */
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--red)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--red)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:12.8px;color:var(--sub);line-height:1.65}
+
+/* Concept cards */
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+/* Cross-link banner */
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--red)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink .go{margin-left:auto;font-size:12px;color:var(--red);font-weight:700;white-space:nowrap}
+
+/* Quiz */
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:14px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:12.8px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--red);background:var(--red-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--red-soft);color:var(--red);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+/* Foot */
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:12px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--red);font-weight:700}
+
+@media(max-width:1080px){
+  .side{display:none}
+  .hero,.sec,.part,.foot{padding-left:28px;padding-right:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .part-head{flex-direction:column;gap:12px}
+  .chapters,.chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .sec h2{font-size:24px}
+  .flow-tag{flex:0 0 78px}
+  .flow-arrow{margin-left:86px}
+  .hero{flex-direction:column;align-items:stretch;gap:28px}
+  .hero-in{max-width:none}
+  .hero-cover{order:2;flex:0 0 auto;width:172px;margin:0 auto}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+<!-- SIDEBAR -->
+<aside class="side">
+  <div class="brand">
+    <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="7" r="3.2" stroke="#fff" stroke-width="1.7"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/><path d="M9.3 10.4c1.7 1.3 3.7 1.3 5.4 0" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+    <div><div class="brand-t">人类简史</div><div class="brand-s">全书结构化精读</div></div>
+  </div>
+  <nav class="nav">
+    <div class="nav-lbl">导览</div>
+    <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+    <a href="#part1" data-t="part1"><span class="num">Ⅰ</span>认知革命</a>
+    <a href="#part2" data-t="part2"><span class="num">Ⅱ</span>农业革命</a>
+    <a href="#part3" data-t="part3"><span class="num">Ⅲ</span>人类的融合统一</a>
+    <a href="#part4" data-t="part4"><span class="num">Ⅳ</span>科学革命</a>
+    <div class="nav-lbl">核心机制</div>
+    <a href="#chain" data-t="chain"><span class="num">⇢</span>三次革命递进逻辑</a>
+    <a href="#concepts" data-t="concepts"><span class="num">◎</span>五个核心概念</a>
+    <div class="nav-lbl">图谱与思辨</div>
+    <a href="#charts" data-t="charts"><span class="num">◈</span>数据可视化</a>
+    <a href="#timeline" data-t="timeline"><span class="num">◷</span>七万年时间线</a>
+    <a href="#critique" data-t="critique"><span class="num">↻</span>争议与批评</a>
+    <a href="#related" data-t="related"><span class="num">▤</span>与戴蒙德两书的关系</a>
+    <a href="#quiz" data-t="quiz"><span class="num">?</span>核心观点自测</a>
+  </nav>
+  <div class="side-foot">
+    <b>阅读提示</b><br>点击任意章节卡片可展开核心要点。全站依据中信出版社林俊宏译本（四部二十章＋后记）整理。
+    <div class="side-links">
+      <a href="index.html">十三书总览 <span class="ar">↗</span></a>
+      <a href="third-chimpanzee.html">《第三种黑猩猩》 <span class="ar">↗</span></a>
+      <a href="guns-germs-steel.html">《枪炮、病菌与钢铁》 <span class="ar">↗</span></a>
+      <a href="future.html">《未来简史》 <span class="ar">↗</span></a>
+      <a href="today.html">《今日简史》 <span class="ar">↗</span></a>
+      <a href="neanderthal.html">《尼安德特人》 <span class="ar">↗</span></a>
+      <a href="selfish-gene.html">《自私的基因》 <span class="ar">↗</span></a>
+      <a href="who-we-are.html">《我们是谁，我们从哪里来》 <span class="ar">↗</span></a>
+          <a href="maps-of-time.html">《时间地图》 <span class="ar">↗</span></a>
+      <a href="why-west-rules.html">《西方将主宰多久》 <span class="ar">↗</span></a>
+      <a href="secret-of-our-success.html">《人类成功统治地球的秘密》 <span class="ar">↗</span></a>
+      <a href="better-angels.html">《人性中的善良天使》 <span class="ar">↗</span></a>
+      <a href="dawn-of-everything.html">《人类新史》 <span class="ar">↗</span></a>
+    </div>
+  </div>
+</aside>
+<main class="main">
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow"><i></i>全球畅销 5500 万册 · 简史三部曲开篇 · 全书精读</div>
+    <h1>人类简史<span class="thin">从动物到上帝 · SAPIENS: A BRIEF HISTORY OF HUMANKIND</span></h1>
+    <div class="hero-meta">
+      <span>作者 <b>尤瓦尔·赫拉利 Yuval Noah Harari</b></span>
+      <span>首版 <b>2011 希伯来文 / 2014 中文</b></span>
+      <span>译者 <b>林俊宏</b></span>
+      <span>荣誉 <b>文津图书奖</b></span>
+    </div>
+    <div class="hero-quote">
+      「历史从无正义，但历史有方向——智人靠着谈论『虚构故事』的能力，成了唯一能大规模且灵活合作的物种，从非洲角落一步步成为地球的主宰。」
+      <em>—— 尤瓦尔·赫拉利，《人类简史》核心论点综述</em>
+    </div>
+  </div>
+  <div class="hero-cover"><img src="cover-sapiens.jpg" alt="《人类简史：从动物到上帝》中信出版社封面（林俊宏 译）"><div class="cap">中信出版社 · 林俊宏 译</div></div>
+</header>
+
+<!-- TLDR -->
+<section class="sec" id="tldr">
+  <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+  <div class="tldr">
+    <h3>一句话主线</h3>
+    <p><strong>真正让智人统治地球的，不是大脑、工具或体格，而是「创造并共同相信虚构故事」的能力。</strong>神、国家、货币、法律、公司、人权——这些都不存在于物理世界，却让互不认识的成千上万人能协同行动。赫拉利用<strong>认知革命、农业革命、科学革命</strong>三次转折，串起智人从「一种也没什么特别的动物」到「变成神的这种动物」的七万年。</p>
+    <div class="tldr-grid">
+      <div class="tldr-card"><div class="n">01 · 跃升</div><h4>虚构故事 → 大规模合作</h4><p>约 7 万年前认知革命，智人能讨论「不存在之物」，由此击败尼安德特人等其他人类物种。</p></div>
+      <div class="tldr-card"><div class="n">02 · 悖论</div><h4>农业革命是「史上最大骗局」</h4><p>不是我们驯化了小麦，而是小麦驯化了我们：人口暴涨，个体却更辛苦、更单调。</p></div>
+      <div class="tldr-card"><div class="n">03 · 收束</div><h4>承认无知 → 科学—帝国—资本</h4><p>约 500 年前科学革命以「承认无知」为起点，与帝国、资本主义结成回馈循环，并把人类推向「智人末日」。</p></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="v">~7 万<small>年</small></div><div class="l">认知革命（约前 70000 年）</div></div>
+    <div class="stat"><div class="v">~1.2 万<small>年</small></div><div class="l">农业革命（约前 10000 年）</div></div>
+    <div class="stat"><div class="v">6 → 1</div><div class="l">十万年前的人属物种 → 今日</div></div>
+    <div class="stat"><div class="v">4 部<small>20 章</small></div><div class="l">全书结构＋后记</div></div>
+    <div class="stat"><div class="v">5500 万<small>册</small></div><div class="l">作者著作全球销量 / 65 语种</div></div>
+  </div>
+</section>
+
+<!-- PART 1 -->
+<section class="part" id="part1">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--red)"><span class="p">PART</span><span class="n">Ⅰ</span></div>
+    <div class="part-title"><h2>认知革命</h2><div class="en">The Cognitive Revolution · 约 7 万年前</div>
+      <p class="thesis">智人本是一种<b>「也没什么特别的动物」</b>，却在这一阶段获得讨论虚构事物的语言能力，得以<b>大规模、灵活地合作</b>，并迅速扩散全球、造成其他大型动物与近亲人种的灭绝。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第1章</span><div class="chap-t">人类：一种也没什么特别的动物</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>十万年前地球上至少有<b>六种不同人属</b>，智人只是非洲角落一个不起眼族群，对生态的影响力「和萤火虫、猩猩或水母相差无几」。</li>
+      <li>人类由演化而来，并非神创或与其他动物截然断裂；<b>生物学划定了极限，文化塑造了极限内的作为</b>。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第2章</span><div class="chap-t">知善恶树</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>全书最关键一章：认知革命的核心是<b>「虚构故事」</b>——智人能谈论从未见过、摸不到、闻不到的实体。</li>
+      <li>虚构不只是「想象」，而是<b>「集体想象」</b>：只要一群人共同相信，神、国家、货币、法律就能组织起陌生人的大规模协作。</li>
+      <li>对比：<b>黑猩猩只能靠熟人间的等级与梳毛维持小群体</b>；智人靠共同神话可让数千乃至数百万人协同。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第3章</span><div class="chap-t">亚当和夏娃的一天</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>复原狩猎采集者的日常：食物来源多样、工时相对短、社会平等、闲暇充足，并非想象中「民不聊生」。</li>
+      <li>为第二部分「农业革命是不是进步」埋下对照基线。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--red)">第4章</span><div class="chap-t">毁天灭地的人类洪水</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>智人扩散到哪里，当地大型动物与其他人种便相继灭绝（<b>澳大利亚、美洲的大型动物群</b>几乎被一扫而空）。</li>
+      <li>「现在的人类不是无辜的园丁」，这场生态冲击早在农业出现前就已开始。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case"><div class="ct">关键概念 · 虚构即力量</div><p>标致汽车、有限公司、人权、国界都不在物理世界里，却真实地约束着亿万人的行为。<b>「虚构」的反面不是「真实」，而是「物质」</b>——这正是本书最被称道、也最受学界争议的洞察。</p></div>
+    <div class="case gold"><div class="ct">和戴蒙德的呼应</div><p>赫拉利自陈受《枪炮、病菌与钢铁》影响：戴蒙德用「物种禀赋＋轴线」解释欧亚为何领先，赫拉利则往上追问一步——<b>智人这个物种凭什么脱颖而出</b>？答案是虚构故事。</p></div>
+  </div>
+</section>
+
+<!-- PART 2 -->
+<section class="part" id="part2">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--gold)"><span class="p">PART</span><span class="n">Ⅱ</span></div>
+    <div class="part-title"><h2>农业革命</h2><div class="en">The Agricultural Revolution · 约 1 万年前</div>
+      <p class="thesis">农业让<b>物种（小麦、牛、人口）的数量暴增</b>，却让<b>个体的生活质量下降</b>。赫拉利称之为「史上最大一桩骗局」：<b>不是我们驯化了小麦，而是小麦驯化了我们</b>。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第5章</span><div class="chap-t">史上最大骗局</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>小麦「成功」了：从一小撮野草扩张成覆盖全球、养活数十亿人的作物；但农民却<b>腰酸背痛、饮食单一、被牢牢绑在土地上</b>。</li>
+      <li>演化视角看的是<b>基因拷贝数</b>而非个体幸福：人口越多，「小麦与智人」这个共生系统的基因越成功，个体却未必更快乐。</li>
+      <li>「奢侈陷阱」：每新增一项便利（犁、水井、轮作）都带来更多劳作与依赖，层层加码再也回不去。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第6章</span><div class="chap-t">盖起金字塔</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>定居与粮食盈余催生<b>储存、防御、等级与集权</b>；「想象秩序」让成千上万人服从国王、纳税、服役。</li>
+      <li>两种因果观之争：到底是「为了建金字塔才要有农民」，还是「农民定居后才可能建金字塔」？<b>虚构故事把偶然的秩序固化成看似天经地义的等级</b>。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第7章</span><div class="chap-t">记忆过载</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>部落靠人脑记不住庞大帝国的赋税、法律与人口，于是催生<b>文字与数字</b>。</li>
+      <li>文字最初多为<b>账目与清单</b>，而非诗歌或哲理；信息处理方式反过来重塑了人类思维与官僚制度。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第8章</span><div class="chap-t">历史从无正义</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>等级与歧视并非天生，而是<b>想象秩序的产物</b>： 种姓、性别分工、族群优劣一旦写入神话与法律，便代代复制。</li>
+      <li>「历史从无正义」不是愤慨，而是冷静指出：<b>几乎所有不平等都源于偶然的初始分工被后代正当化</b>。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case gold"><div class="ct">全书最著名的反直觉句</div><p>「不是我们驯化了小麦，而是小麦驯化了我们。」农业革命不是一次免费的进步，而是<b>物种层面的成功、个体层面的陷阱</b>。</p></div>
+    <div class="case"><div class="ct">与《枪炮》的分歧</div><p>戴蒙德把农业看作<b>催生枪炮、病菌与钢铁的引擎</b>，语气偏「为什么欧亚赢」；赫拉利则故意唱反调，追问<b>「赢的代价是谁付的」</b>——两书恰成互补。</p></div>
+  </div>
+</section>
+
+<!-- PART 3 -->
+<section class="part" id="part3">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--teal)"><span class="p">PART</span><span class="n">Ⅲ</span></div>
+    <div class="part-title"><h2>人类的融合统一</h2><div class="en">The Unification of Humankind</div>
+      <p class="thesis">原本彼此隔绝的人类社会，在经济、政治与信仰三条线上逐渐收敛为一个「全球帝国」。推动融合的三大动力：<b>金钱、帝国、宗教</b>——它们本质上都是<b>主体间共享的虚构故事</b>。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第9章</span><div class="chap-t">历史的方向</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>历史虽有无数偶然，但长期存在一个<b>「合流」方向</b>：独立小社群被更大的秩序不断吞并、打通。</li>
+      <li>三大统一力量：<b>经济（货币与市场）、政治（帝国与法律）、文化（普世宗教与意识形态）</b>。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第10章</span><div class="chap-t">金钱的味道</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>金钱是<b>最成功、最普世的「互信系统」</b>：它不要求你信任某个国王或神，只需信任「别人也认这张钞票」。</li>
+      <li>货币把「不可通约」的万物换算成同一个数字，因而能穿透文化、宗教与国界的壁垒。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第11章</span><div class="chap-t">帝国的愿景</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>帝国＝<b>统治多族群、疆域跨文化的政治实体</b>，靠武力建立、靠想象秩序维系，历史上绝大多数人曾生活在某个帝国之中。</li>
+      <li>帝国虽伴随征服与压迫，却也<b>强行打通了法律、货币、技术与物种的流通</b>，是融合的强力引擎。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第12章</span><div class="chap-t">宗教的法则</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>宗教是<b>将超人类秩序合法化</b>的虚构体系；从多神教到一神教，普世主义让跨族群的大规模统一成为可能。</li>
+      <li>一神教为何传播最广？其「唯一真理」赋予传教与改宗强大的组织动员力。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第13章</span><div class="chap-t">成功的秘密</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>为什么有的文化、帝国、宗教胜出？赫拉利给的答案近乎冷酷：<b>不是因为它更「真」或更「好」，而是因为它更善于复制、扩散并让人相信</b>。</li>
+      <li>「成功」并不等于幸福或正义，只是<b>传播学意义上的成功率</b>——呼应全书对「进步」的持续怀疑。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case teal"><div class="ct">三大融合动力</div><p><b>金钱</b>（经济互信）＋<b>帝国</b>（政治强制）＋<b>宗教</b>（文化正当性），共同把分散的人群压进同一个日益连通的世界。</p></div>
+    <div class="case slate"><div class="ct">主体间现实（intersubjective）</div><p>货币、国家、公司既非纯物质，也非纯个人幻想，而是<b>「只要足够多的人共同相信就真实生效」</b>的秩序——这是赫拉利解释人类协作的枢纽概念。</p></div>
+  </div>
+</section>
+
+<!-- PART 4 -->
+<section class="part" id="part4">
+  <div class="part-head">
+    <div class="part-badge" style="background:var(--slate)"><span class="p">PART</span><span class="n">Ⅳ</span></div>
+    <div class="part-title"><h2>科学革命</h2><div class="en">The Scientific Revolution · 约 500 年前至今</div>
+      <p class="thesis">前现代相信「世上所有重要的事都已被人或神知晓」；科学革命起于一次谦卑的翻转——<b>承认人类的无知</b>，并以观察、数学与实验去修补无知，进而与帝国、资本结盟，造出工业巨轮，最终把人类推向「变成神」的门槛。</p></div>
+  </div>
+  <div class="chapters">
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第14章</span><div class="chap-t">发现自己的无知</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>现代科学三大特征：<b>承认无知 → 观察与数学 → 获得新能力</b>，并允许「以理论推翻旧理论」的自我修正。</li>
+      <li>与前现代「经典即完备」的知识观彻底断裂；这一「愿意说不知道」的心态，是近代爆发的精神起点。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第15章</span><div class="chap-t">科学与帝国的联姻</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>科学与<b>欧洲帝国主义</b>互相喂养：航海、测绘、枪炮、医学需要帝国出资，帝国靠科学获取征服与统治的新工具。</li>
+      <li>「为什么是欧洲」：并非欧洲人更聪明，而是<b>分裂竞争＋承认无知＋资本与帝国</b>的历史巧合叠合（此处与《枪炮》的「最优分裂」直接对话）。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第16章</span><div class="chap-t">资本主义教条</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>资本主义的底层信仰：<b>把未来的收益抵押给当下，用利润再投入扩大生产</b>——「信贷」是现代经济的心脏。</li>
+      <li>资本与科学形成<b>正回馈循环</b>：利润资助研发，新技术带来新利润，滚雪球般加速。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第17章</span><div class="chap-t">工业的巨轮</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>蒸汽机、化石能源（煤）、流水线把人类从<b>生物能量</b>的限制中解放出来，进入「能量与物质极大丰裕」的时代。</li>
+      <li>代价：温室气体、生态耗竭、工作异化——「进步」首次显出可能自毁的一面。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第18章</span><div class="chap-t">一场永远的革命</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>现代性不是「一次完成」，而是<b>永不停歇的革新</b>：家庭、社群、身份、职业被不断拆解重组，人始终处在「还在变成」的状态。</li>
+      <li>核心悖论：能力越强、选择越多，却越难获得稳定的意义与安定。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第19章</span><div class="chap-t">从此过着幸福快乐的日子</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>有点反高潮：财富、医疗、安全大幅增长，<b>人类却未必比农夫或采集者更幸福</b>。</li>
+      <li>赫拉利的幸福公式：<b>主观幸福感 ≈ 客观条件 − 主观期望</b>；期望随能力提升水涨船高，于是「得到越多、想要更多」，并引佛教「放下对感受的执着」作对照。</li>
+    </ul></div></div>
+    <div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--slate)">第20章</span><div class="chap-t">智人末日</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul>
+      <li>基因工程、仿生工程、无机生命（人工智能）正让智人获得<b>「设计生命」的神般能力</b>，自然选择可能被智慧设计取代。</li>
+      <li>后记「变成神的这种动物」：从动物到上帝的旅程，终点或许是<b>智人自身的终结</b>——这也是《未来简史》的入口。</li>
+    </ul></div></div>
+  </div>
+  <div class="casebox">
+    <div class="case slate"><div class="ct">科学 × 帝国 × 资本</div><p>三者咬合成<b>「回馈循环」</b>：帝国出钱、资本逐利、科学供货，共同把近代欧洲推向全球，也把世界卷入一场永不停歇的革命。</p></div>
+    <div class="case"><div class="ct">幸福悖论</div><p>「从此过着幸福快乐的日子」是全书最冷静的一章：<b>进步许诺了更多可能，却没有许诺更多快乐</b>——客观条件与主观期望的赛跑，人类永远没赢。</p></div>
+  </div>
+</section>
+
+<!-- CHAIN -->
+<section class="sec" id="chain">
+  <div class="sec-h"><span class="k">⇢</span><h2>三次革命的递进逻辑</h2></div>
+  <p class="sec-sub">赫拉利把七万年压成一条极简的因果链：每一次「能力跃升」都同时埋下下一次转型与新的代价。</p>
+  <div class="flow">
+    <div class="flow-row"><div class="flow-tag" style="background:var(--red)">认知革命</div><div class="flow-body"><b>虚构故事 → 大规模灵活合作</b>：智人击败其他人种、扩散全球，却也开启对大型动物的生态清洗</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--gold)">农业革命</div><div class="flow-body">定居、盈余、人口暴涨 → <b>等级、文字、帝国</b>；代价是个体生活质量下降（「最大骗局」）</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">融合统一</div><div class="flow-body"><b>金钱 + 帝国 + 宗教</b> 把分散社会打通为单一互联世界，人类走向「全球帝国」</div></div>
+    <div class="flow-arrow">↓</div>
+    <div class="flow-row"><div class="flow-tag" style="background:var(--slate)">科学革命</div><div class="flow-body"><b>承认无知 → 科学 × 帝国 × 资本</b> → 工业巨轮、永续革命，直至基因与 AI 让人类「变成神」</div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>贯穿全书的暗线：虚构 → 秩序 → 代价</h3><p>每一个让人类「更强大」的发明，几乎都是一把双刃剑：<b>虚构故事</b>带来协作也带来神话暴力；<b>农业</b>带来人口也带来劳役；<b>科学</b>带来力量也带来自毁风险。赫拉利反复追问的不是「我们能不能」，而是<b>「我们到底想变成什么」</b>。</p></div>
+    <div class="card"><h3>方法论：外太空史学家视角</h3><p>刻意跳出一国一族的立场，像<b>「外太空来的观察者」</b>复盘人类这一物种，把朝代、战争、英雄压缩成几段结构性转折；并横跨生物学、人类学、生态学、经济学与心理学，这正是它既畅销又招致「过度简化」批评的原因。</p></div>
+  </div>
+</section>
+
+<!-- CONCEPTS -->
+<section class="sec" id="concepts">
+  <div class="sec-h"><span class="k">◎</span><h2>五个必须记住的核心概念</h2></div>
+  <p class="sec-sub">这五个词是全书最锋利的工具，也是它被反复讨论与争论的焦点。</p>
+  <div class="concepts">
+    <div class="concept"><div class="ct">虚构故事 / 集体想象</div><p>智人独有的能力：<b>共同相信并不存在于物理世界的事物</b>。神、国家、货币、公司、人权皆属此类，是大规模陌生人协作的地基。</p></div>
+    <div class="concept"><div class="ct">认知革命</div><p>约 7 万年前的一次跃迁，语言从「传递信息」升级为「<b>讨论虚构</b>」，让智人得以灵活结盟、击败近亲人种——学界对其是否「一次突发革命」争议很大。</p></div>
+    <div class="concept"><div class="ct">农业革命 = 史上最大骗局</div><p><b>「小麦驯化了智人」</b>：以物种基因的成功换个体生活的困顿，是全书最著名的反直觉论断，也是「进步未必等于幸福」的第一次点题。</p></div>
+    <div class="concept"><div class="ct">主体间现实</div><p>货币、帝国、宗教既非客观物质、也非纯主观幻想，而是<b>「众人共同相信即生效」</b>的第三类实在，解释了人类秩序为何既强大又脆弱。</p></div>
+    <div class="concept"><div class="ct">承认无知 + 幸福公式</div><p>科学革命的起点是<b>「承认我们不知道」</b>；而结尾的幸福公式 <b>幸福感 ≈ 客观条件 − 主观期望</b>，为「更富强却未必更快乐」给出了解释。</p></div>
+    <div class="concept"><div class="ct">智人末日 / 变成神</div><p>基因工程、仿生与 AI 让智人掌握「造物」能力，<b>自然或将被智慧设计取代</b>；从动物到上帝的故事，可能在「不再是智人」处收尾。</p></div>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section class="sec" id="charts">
+  <div class="sec-h"><span class="k">◈</span><h2>数据可视化</h2></div>
+  <p class="sec-sub">把书中几组最有冲击力的对比画出来。数值源自原书与其引用的考古／人口研究，用于呈现结构性反差而非精确计量。</p>
+  <div class="chart-grid">
+    <div class="chart-box"><h3>三次革命的时间尺度（距今年数）</h3><div class="cs">注意间隔越来越短：7 万 → 1.2 万 → 500 年，体现「加速」</div>
+      <div class="chart" id="c1"><div class="fallback">
+        <div class="fb-row"><span class="fb-l">认知革命</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#B34032"></span></span><span class="fb-v">~7 万年</span></div>
+        <div class="fb-row"><span class="fb-l">农业革命</span><span class="fb-t"><span class="fb-b" style="width:17%;background:#A6843C"></span></span><span class="fb-v">~1.2 万年</span></div>
+        <div class="fb-row"><span class="fb-l">科学革命</span><span class="fb-t"><span class="fb-b" style="width:3%;background:#4B5B6B"></span></span><span class="fb-v">~500 年</span></div>
+      </div></div>
+    </div>
+    <div class="chart-box"><h3>农业革命的「个体 vs 物种」悖论</h3><div class="cs">示意原书核心论断：人口与作物总量上升，个体生活质量与饮食多样性下降</div>
+      <div class="chart" id="c2"><div class="fallback">
+        <div class="fb-row"><span class="fb-l">人口 / 小麦量</span><span class="fb-t"><span class="fb-b" style="width:92%;background:#B34032"></span></span><span class="fb-v">大幅上升</span></div>
+        <div class="fb-row"><span class="fb-l">个体工时</span><span class="fb-t"><span class="fb-b" style="width:78%;background:#8C5A3C"></span></span><span class="fb-v">增加</span></div>
+        <div class="fb-row"><span class="fb-l">饮食多样性</span><span class="fb-t"><span class="fb-b" style="width:32%;background:#2D6A6A"></span></span><span class="fb-v">下降</span></div>
+        <div class="fb-row"><span class="fb-l">闲暇 / 平等</span><span class="fb-t"><span class="fb-b" style="width:26%;background:#4B5B6B"></span></span><span class="fb-v">下降</span></div>
+      </div></div>
+    </div>
+    <div class="chart-box wide"><h3>人类融合统一的三大动力</h3><div class="cs">示意三大「主体间秩序」各自穿透的壁垒与规模（定性示意，非精确计量）</div>
+      <div class="chart" id="c3" style="height:250px"><div class="fallback">
+        <div class="fb-row"><span class="fb-l">金钱 · 经济互信</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#A6843C"></span></span><span class="fb-v">最普世</span></div>
+        <div class="fb-row"><span class="fb-l">帝国 · 政治强制</span><span class="fb-t"><span class="fb-b" style="width:82%;background:#B34032"></span></span><span class="fb-v">最强力</span></div>
+        <div class="fb-row"><span class="fb-l">宗教 · 文化正当性</span><span class="fb-t"><span class="fb-b" style="width:76%;background:#2D6A6A"></span></span><span class="fb-v">最持久</span></div>
+      </div></div>
+    </div>
+    <div class="chart-box wide"><h3>四部的章节数与论证重心</h3><div class="cs">柱为各部章数，折线为「从物种跃升到神性门槛」的推演强度（示意）</div>
+      <div class="chart" id="c4" style="height:270px"><div class="fallback">
+        <div class="fb-row"><span class="fb-l">Ⅰ 认知革命</span><span class="fb-t"><span class="fb-b" style="width:57%;background:#B34032"></span></span><span class="fb-v">4 章</span></div>
+        <div class="fb-row"><span class="fb-l">Ⅱ 农业革命</span><span class="fb-t"><span class="fb-b" style="width:57%;background:#A6843C"></span></span><span class="fb-v">4 章</span></div>
+        <div class="fb-row"><span class="fb-l">Ⅲ 融合统一</span><span class="fb-t"><span class="fb-b" style="width:71%;background:#2D6A6A"></span></span><span class="fb-v">5 章</span></div>
+        <div class="fb-row"><span class="fb-l">Ⅳ 科学革命</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#4B5B6B"></span></span><span class="fb-v">7 章</span></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="sec" id="timeline">
+  <div class="sec-h"><span class="k">◷</span><h2>七万年时间线</h2></div>
+  <p class="sec-sub">从非洲角落的一个普通物种，到改写生命规则「变成神」的门槛。</p>
+  <div class="tl">
+    <div class="tl-i"><div class="yr">约前 100000 年</div><h4>六种人属并存</h4><p>智人、尼安德特人、直立人、弗洛勒斯人等共存；智人尚是非洲一隅的弱势族群。</p></div>
+    <div class="tl-i"><div class="yr">约前 70000 年</div><h4>认知革命：虚构故事登场</h4><p>语言能力跃迁，智人能集体想象并大规模协作，开始走出非洲、扩散各洲。</p></div>
+    <div class="tl-i"><div class="yr">约前 45000 年</div><h4>抵达澳洲与欧洲</h4><p>智人扩散所至，当地大型动物群与尼安德特人相继消失；「人类洪水」席卷生态。</p></div>
+    <div class="tl-i"><div class="yr">约前 10000 年</div><h4>农业革命：史上最大骗局</h4><p>小麦、稻米、牲畜被驯化，定居与盈余催生等级、文字与最早国家，个体却更辛劳。</p></div>
+    <div class="tl-i"><div class="yr">前 3000 年 — 公元 1500 年</div><h4>金钱、帝国、宗教推动融合</h4><p>货币、帝国与普世宗教把零散社会逐步编织成互联的「全球帝国」雏形。</p></div>
+    <div class="tl-i"><div class="yr">约 1500 年起</div><h4>科学革命：承认无知</h4><p>科学与帝国、资本结盟，哥伦布大交换打通全球，工业巨轮启动，历史进入永续革命。</p></div>
+    <div class="tl-i"><div class="yr">2011 → 至今</div><h4>成书与「智人末日」之问</h4><p>2011 希伯来文版、2014 中译本畅销全球；基因工程与 AI 让「从动物到上帝」的结局成为当代最紧迫的命题。</p></div>
+  </div>
+</section>
+
+<!-- CRITIQUE -->
+<section class="sec" id="critique">
+  <div class="sec-h"><span class="k">↻</span><h2>争议与批评</h2></div>
+  <p class="sec-sub">《人类简史》叫好又叫座，却在学界评价两极。把批评摆上，才能既享受它的洞察、又不把它当定论。</p>
+  <div class="tbl-wrap"><table>
+    <tr><th>争议点</th><th>批评方说法</th><th>较平衡的看待</th></tr>
+    <tr><td><b>「认知革命」是否成立</b></td><td>人类学家质疑「约 7 万年前一次突发革命」过于戏剧化：符号行为与抽象思维可能更早、更渐进地积累，而非单点突变。</td><td>「虚构故事 → 大规模合作」的洞察很有解释力，但「革命」的时间点与突发性仍是假说，不宜当既定事实。</td></tr>
+    <tr><td><b>「虚构」概念被指混淆</b></td><td>加拿大人类学家 Hallpike 认为本书「无重大知识贡献」：把「文化是共享观念」包装成「虚构」只是反常措辞，且混淆了「物质／非物质」与「真实／虚构」。</td><td>批评有技术道理，但「主体间现实」对大众理解国家、货币、公司的本质仍极具启发，宜作入门框架而非严格哲学定义。</td></tr>
+    <tr><td><b>辉格史观与史料取舍</b></td><td>被指以今日自由主义与进步／反进步框架反推历史，为「虚构故事」「农业骗局」等结论选择性取材，把复杂历史压成一条漂亮叙事。</td><td>作为「大历史」通识读物，简化在所难免；读时宜配合具体区域史与考古证据交叉验证。</td></tr>
+    <tr><td><b>「农业革命是骗局」之争</b></td><td>考古与人类学研究表明，早期农业与采集的边界模糊、各地路径差异极大，且「个体更辛苦」难以普遍量化，幸福比较缺乏直接证据。</td><td>它的价值是<b>反「进步必然论」</b>的思维锤子，提醒「总量增长 ≠ 个体变好」，而非一个可精确证伪的实证结论。</td></tr>
+    <tr><td><b>生物决定论 vs 道德批判</b></td><td>书中一边强调生物学限定、一切皆演化产物，一边又对等级、苦难作强烈道德评判，两者之间存在张力。</td><td>这种张力恰是本书的思想魅力，也是它难以被单一学科收编的原因。</td></tr>
+  </table></div>
+</section>
+
+<!-- RELATED -->
+<section class="sec" id="related">
+  <div class="sec-h"><span class="k">▤</span><h2>与戴蒙德两书的关系</h2></div>
+  <p class="sec-sub">戴蒙德与赫拉利的这几部著作常被并列为「人类大历史」入门经典，赫拉利更公开承认《枪炮、病菌与钢铁》是自己写作的直接灵感，但各自的追问层次并不相同。</p>
+  <div class="grid2">
+    <div class="card"><h3>《第三种黑猩猩》（1991）· 物种身世</h3><p>问「<b>人究竟是什么</b>」：基因仅差约 1.6%，为何与黑猩猩分道？落脚在人类这个物种的<b>演化根源与自毁倾向</b>——戴蒙德自视为三部曲「序曲」。</p></div>
+    <div class="card"><h3>《枪炮、病菌与钢铁》（1997）· 大陆命运</h3><p>问「<b>为什么各大陆不同</b>」：把「文化爆发」投到地图上，用<b>可驯化物种＋大陆轴线＋正反馈</b>解释一万三千年的权力版图。赫拉利在此书中找到了「大历史」的范式。</p></div>
+    <div class="card"><h3>《人类简史》（2011/2014）· 虚构与意义</h3><p>问「<b>智人凭什么统治、又将走向何方</b>」：把戴蒙德的「环境禀赋」再往上追一层到<b>「虚构故事」这一物种特质</b>，并把<b>个体幸福与未来胁迫</b>拉进视野，从「解释胜负」转向「追问意义」。</p></div>
+    <div class="card"><h3>关键分歧：赢了，然后呢？</h3><p>戴蒙德偏向<b>「为什么是欧亚赢」</b>的因果科学，语气克制；赫拉利则更爱翻过胜利的一面，追问<b>「进步的代价、谁在受苦、人类到底想变成什么」</b>。合读最能避免把「大历史」读成单一的胜者叙事。</p></div>
+  </div>
+  <p class="sec-sub">2026 年增补五部：<b>《时间地图》</b>（大历史尺度）·<b>《西方将主宰多久》</b>（社会发展指数）·<b>《人类成功统治地球的秘密》</b>（文化演化）·<b>《人性中的善良天使》</b>（暴力长趋势）·<b>《人类新史》</b>（社会自由）。五部与本书构成「深时 — 制度 — 文化 — 暴力 — 自由」的互补，卡片列于下方。</p>
+      <div class="booklinks">
+    <a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:var(--ochre)">猩</div><div><h4>《第三种黑猩猩》</h4><p>物种尺度 ·人的身世与自毁倾向</p></div><span class="go">前往 →</span></a>
+    <a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:var(--teal)">枪</div><div><h4>《枪炮、病菌与钢铁》</h4><p>大陆尺度 · 环境禀赋与权力版图</p></div><span class="go">前往 →</span></a>
+    <a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>《未来简史》</h4><p>承接本书：虚构故事与人文主义如何被自己的科技推翻</p></div><span class="go">前往 →</span></a>
+    <a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>《今日简史》</h4><p>拉回当下：三大全球挑战与清晰见解</p></div><span class="go">前往 →</span></a>
+  
+        <a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>赫拉利的「认知革命」约在 7 万年前；克里斯蒂安把它放进大历史门槛序列，并给同一机制一个名字——<b>集体知识</b>；宇宙日历让智人史只占最后一天。</p></div><span class="go">→</span></a>
+        <a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>「智人如何胜出」与「西方如何领先」是同一类大问题；莫里斯的社会发展指数给赫拉利的叙事装上可比较的刻度，也提醒领先从非永久。</p></div><span class="go">→</span></a>
+        <a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>赫拉利说靠<b>虚构故事</b>让陌生人合作；亨里奇说靠<b>集体头脑</b>让技能累积。想象提供协作，传承提供能力，二者互为正反面。</p></div><span class="go">→</span></a>
+        <a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>赫拉利判定农业是「史上最大骗局」——人口增、苦难增；平克用数据论证暴力在同一进程中持续下降。一个问幸福，一个问生死，结论并不冲突。</p></div><span class="go">→</span></a>
+        <a class="blink" href="dawn-of-everything.html"><div class="blink-ic" style="background:#B25A28">新</div><div><h4>人类新史 · 格雷伯 & 温格罗</h4><p>《人类简史》的「农业—帝国—不平等」进步叙事，正是《人类新史》的主要批评对象；后者以原住民思想与考古个案，指出单线故事漏掉了多少岔路。</p></div><span class="go">→</span></a>
+      </div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec" id="quiz">
+  <div class="sec-h"><span class="k">?</span><h2>核心观点自测</h2></div>
+  <p class="sec-sub">5 道题检验你是否真抓住了这本书的骨架，点选即出解析。</p>
+  <div class="q-item" data-a="B"><div class="q-q">1. 赫拉利认为智人得以统治地球的关键能力是？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 体格更强、工具更精</span>
+    <span class="q-opt" data-o="B">B. 创造并共同相信虚构故事，实现大规模灵活合作</span>
+    <span class="q-opt" data-o="C">C. 大脑容量绝对最大</span>
+    <span class="q-opt" data-o="D">D. 最早驯化了小麦</span>
+  </div><div class="q-exp">答案是 <b>B</b>。第 2 章「知善恶树」是全书中枢：语言升级为「集体想象」，让陌生人也能为共同神话协作。</div></div>
+  <div class="q-item" data-a="A"><div class="q-q">2. 「不是我们驯化了小麦，而是小麦驯化了我们」想表达什么？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 农业在物种层面成功，却让个体生活质量下降</span>
+    <span class="q-opt" data-o="B">B. 小麦比人类更聪明</span>
+    <span class="q-opt" data-o="C">C. 采集社会没有农业社会幸福，应尽快转向农业</span>
+    <span class="q-opt" data-o="D">D. 农业革命从未真正发生</span>
+  </div><div class="q-exp">答案是 <b>A</b>。演化看的是基因拷贝数：人口与小麦暴增＝「成功」，但农民更辛劳、饮食更单一，故称「史上最大骗局」。</div></div>
+  <div class="q-item" data-a="C"><div class="q-q">3. 推动人类走向融合统一的三大动力是？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 语言、工具、火</span>
+    <span class="q-opt" data-o="B">B. 基因、病菌、钢铁</span>
+    <span class="q-opt" data-o="C">C. 金钱、帝国、宗教</span>
+    <span class="q-opt" data-o="D">D. 民主、科学、市场</span>
+  </div><div class="q-exp">答案是 <b>C</b>。第 9–13 章分别对应经济互信、政治强制与文化正当性，三者都是「主体间共享的虚构秩序」。</div></div>
+  <div class="q-item" data-a="D"><div class="q-q">4. 按赫拉利的说法，科学革命的精神起点是？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 认定古人已掌握全部真理</span>
+    <span class="q-opt" data-o="B">B. 发明了蒸汽机</span>
+    <span class="q-opt" data-o="C">C. 发现了新大陆</span>
+    <span class="q-opt" data-o="D">D. 承认人类的无知，并愿以观察与数学去弥补</span>
+  </div><div class="q-exp">答案是 <b>D</b>。第 14 章「发现自己的无知」：与前现代「重要的事已知」断裂，才有自我修正的现代科学。</div></div>
+  <div class="q-item" data-a="B"><div class="q-q">5. 书中解释「更富强却未必更快乐」的幸福公式是？</div><div class="q-opts">
+    <span class="q-opt" data-o="A">A. 幸福 = 财富 ÷ 人口</span>
+    <span class="q-opt" data-o="B">B. 主观幸福感 ≈ 客观条件 − 主观期望</span>
+    <span class="q-opt" data-o="C">C. 幸福 = 基因优势 × 社会地位</span>
+    <span class="q-opt" data-o="D">D. 幸福与客观条件完全无关</span>
+  </div><div class="q-exp">答案是 <b>B</b>。第 19 章：期望随能力提升而水涨船高，于是「得到越多、想要更多」，并借佛教「放下执着」作对照。</div></div>
+  <div class="qScore" id="qScore"></div>
+</section>
+
+<footer class="foot">
+  <div class="ff">
+    <div><b>《人类简史：从动物到上帝》</b>结构化精读导览，依据中信出版社林俊宏译本（四部二十章＋后记）整理，不替代原著阅读。<br>图片来源：封面经豆瓣读书（subject 25985021，中信 2014 版）获取，作者肖像取自赫拉利官网 ynharari.com；版权归原权利人所有，仅用于学习导览。</div>
+    <div><a href="index.html">十三书总览 ↗</a><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a><a href="selfish-gene.html">自私的基因 ↗</a> · <a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a></div>
+  </div>
+<div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+
+</main>
+</div>
+<script>
+(function(){
+  // Chapter accordion
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+
+  // Sidebar active highlight on scroll
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+
+  // Quiz
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===5?'全对，这本书的骨架你已经拿下了。':'再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+
+  // ECharts (only if CDN loaded)
+  if(typeof echarts === 'undefined') return;
+  var ink='#1F2421', sub='#5C625D', line='#E6E0D6', red='#B34032', gold='#A6843C', teal='#2D6A6A', slate='#4B5B6B', ochre='#8C5A3C';
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    el.querySelector('.fallback') && el.querySelector('.fallback').remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+  render('c1',{
+    grid:{left:130,right:70,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>距今：<b>约 '+p[0].value+' 年</b>';}},
+    xAxis:{type:'value',max:80000,axisLabel:{color:sub,fontSize:11,formatter:function(v){return (v/10000)+'万';}},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['科学革命','农业革命','认知革命'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12}},
+    series:[{type:'bar',barWidth:24,data:[
+      {value:500,itemStyle:{color:slate}},
+      {value:12000,itemStyle:{color:gold}},
+      {value:70000,itemStyle:{color:red}}
+    ],label:{show:true,position:'right',color:ink,fontSize:12,fontWeight:'bold',formatter:function(p){return (p.value>=10000?(p.value/10000)+' 万年':p.value+' 年');}}}]
+  });
+  render('c2',{
+    grid:{left:130,right:90,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>'+p[0].value;}},
+    xAxis:{type:'value',max:100,show:false},
+    yAxis:{type:'category',data:['闲暇 / 平等','饮食多样性','个体工时','人口 / 小麦总量'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12}},
+    series:[{type:'bar',barWidth:22,data:[
+      {value:26,itemStyle:{color:slate}},
+      {value:32,itemStyle:{color:teal}},
+      {value:74,itemStyle:{color:ochre}},
+      {value:94,itemStyle:{color:red}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(p){return ['下降','下降','增加','大幅上升'][[26,32,74,94].indexOf(p.value)];}}}]
+  });
+  render('c3',{
+    grid:{left:150,right:70,top:12,bottom:26},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:function(p){return p[0].name+'<br/>穿透力(示意)：<b>'+p[0].value+'</b>';}},
+    xAxis:{type:'value',max:110,axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}},axisLine:{show:false}},
+    yAxis:{type:'category',data:['宗教 · 文化正当性','帝国 · 政治强制','金钱 · 经济互信'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:12}},
+    series:[{type:'bar',barWidth:24,data:[
+      {value:76,itemStyle:{color:teal}},
+      {value:82,itemStyle:{color:red}},
+      {value:100,itemStyle:{color:gold}}
+    ],label:{show:true,position:'right',color:ink,fontSize:11.5,fontWeight:'bold',formatter:function(p){return ['最持久','最强力','最普世'][[76,82,100].indexOf(p.value)];}}}]
+  });
+  render('c4',{
+    grid:{left:56,right:30,top:36,bottom:56},
+    tooltip:{trigger:'axis',axisPointer:{type:'shadow'}},
+    xAxis:{type:'category',data:['Ⅰ 认知革命','Ⅱ 农业革命','Ⅲ 融合统一','Ⅳ 科学革命'],axisLine:{lineStyle:{color:line}},axisTick:{show:false},axisLabel:{color:ink,fontSize:11,interval:0}},
+    yAxis:[
+      {type:'value',name:'章节数',min:0,max:8,nameTextStyle:{color:sub,fontSize:11},axisLabel:{color:sub,fontSize:11},splitLine:{lineStyle:{color:line,type:'dashed'}}},
+      {type:'value',name:'推演强度(示意)',min:0,max:100,nameTextStyle:{color:red,fontSize:11},axisLabel:{color:red,fontSize:11},splitLine:{show:false}}
+    ],
+    series:[
+      {name:'章节数',type:'bar',barWidth:38,data:[
+        {value:4,itemStyle:{color:red}},
+        {value:4,itemStyle:{color:gold}},
+        {value:5,itemStyle:{color:teal}},
+        {value:7,itemStyle:{color:slate}}
+      ],label:{show:true,position:'top',color:ink,fontSize:12,fontWeight:'bold'}},
+      {name:'推演强度(示意)',type:'line',smooth:true,symbolSize:8,data:[30,55,75,100],itemStyle:{color:red},lineStyle:{color:red,width:2.5},yAxisIndex:1}
+    ],
+    legend:{data:['章节数','推演强度(示意)'],top:0,textStyle:{color:sub,fontSize:11}}
+  });
+})();
+</script>
+</body>
+</html>

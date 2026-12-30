@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 人类新史 · 一次改写人类命运的尝试 | 全书精读</title>
+<meta name="description" content="大卫·格雷伯、大卫·温格罗《人类新史：一次改写人类命运的尝试》（The Dawn of Everything）全书精读：12 章逐章要点、对线性进步叙事的批判、原住民批判、农业与城市的多重可能、为何国家没有起源，含概念词典、图表、争议与自测。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --azure:#B25A28; --azure-soft:#F9ECE2;
+  --steel:#C97C4A; --steel-soft:#FAF0E8;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --red:#B34032; --red-soft:#F8EAE7;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --umber:#6E4A33; --umber-soft:#F3ECE5;
+  --plum:#6A3D6E; --plum-soft:#F4ECF4;
+  --slate:#4B5B6B; --slate-soft:#EAEFF3;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:11.5px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#F7E9DE 0%,#FAF8F4 55%,#FAF1E9 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover img{display:block;width:100%;height:auto;border-radius:3px;border:1px solid rgba(31,36,33,.13);box-shadow:0 14px 30px rgba(31,36,33,.16)}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(178,90,40,.12);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:13px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:16.5px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:14px;margin-bottom:28px;max-width:780px}
+.sec-sub b{color:var(--ink)}
+.kicker{font-size:11px;font-weight:700;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase;margin-bottom:12px}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:12.8px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.part{padding:56px 64px;border-top:1px solid var(--line)}
+.part-head{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}
+.part-badge{flex:0 0 62px;height:62px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--serif)}
+.part-badge .p{font-size:10px;letter-spacing:1.5px;opacity:.85}
+.part-badge .n{font-size:26px;font-weight:800;line-height:1}
+.part-title h2{font-family:var(--serif);font-size:26px;font-weight:800;letter-spacing:.5px}
+.part-title .en{font-size:12px;color:var(--muted);letter-spacing:.6px;margin-top:2px}
+.part-title .thesis{margin-top:10px;font-size:14px;color:var(--sub);max-width:820px;line-height:1.75}
+.part-title .thesis b{color:var(--ink)}
+
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:13px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 130px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:13px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 138px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:13px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F6F3ED;font-weight:700;color:var(--ink);font-size:12px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.r{background:var(--red-soft);color:var(--red)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+.tag.s{background:var(--slate-soft);color:var(--slate)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 12px}
+.chart-box.wide{grid-column:1/-1}
+.chart-box h3{font-size:14.5px;margin-bottom:3px}
+.chart-box .cs{font-size:11.5px;color:var(--muted);margin-bottom:10px;line-height:1.6}
+.chart{width:100%;height:280px;position:relative}
+.fallback{padding:10px 4px;font-size:12px;color:var(--sub)}
+.fb-row{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.fb-row .fb-l{flex:0 0 130px;font-size:11.5px;color:var(--ink);text-align:right;line-height:1.35}
+.fb-row .fb-t{flex:1;background:var(--bg);border-radius:4px;height:14px;overflow:hidden}
+.fb-row .fb-b{display:block;height:100%;border-radius:4px}
+.fb-row .fb-v{font-size:11.5px;font-weight:700;color:var(--ink);flex:0 0 66px}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:12.8px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:12.8px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.schematic{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:20px 18px 14px;margin-top:22px}
+.schematic h4{font-size:14px;margin-bottom:2px}
+.schematic .cs{font-size:11px;color:var(--muted);margin-bottom:12px}
+.schematic svg{width:100%;height:auto;display:block}
+.schematic .note{font-size:10.8px;color:var(--muted);margin-top:10px;line-height:1.55}
+
+.booklinks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.blink{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px;transition:.18s}
+.blink:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:var(--azure)}
+.blink-ic{width:46px;height:46px;border-radius:10px;flex:0 0 46px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--serif);font-size:19px;font-weight:800}
+.blink h4{font-size:14.5px;margin-bottom:3px}
+.blink p{font-size:12px;color:var(--sub);line-height:1.55}
+.blink p b{color:var(--ink)}
+.blink .go{margin-left:auto;font-size:12px;color:var(--azure);font-weight:700;white-space:nowrap}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:14px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:12.8px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#E5B4AC;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:12.5px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F6F3ED;color:var(--sub);font-size:12px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .chart-grid,.grid2,.concepts,.booklinks,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .chapters{grid-template-columns:1fr}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.part,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:100px}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#8b95a5}
+
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <span class="brand">🧭 木铎 · 2027 知行历</span>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="reading.html">人类发展阅读</a>
+    <a class="nav-link active" href="books.html">十三书精读合集</a>
+    <span class="spacer"></span>
+    <span class="badge">与知行历同一入口</span>
+  </nav>
+
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="index.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">人类大历史 · 十三书精读</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本册目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#part1" data-t="part1"><span class="num">Ⅰ</span>神话与原住民批判</a>
+      <a href="#part2" data-t="part2"><span class="num">Ⅱ</span>农业、城市与自由</a>
+      <a href="#part3" data-t="part3"><span class="num">Ⅲ</span>国家没有起源</a>
+      <a href="#chain" data-t="chain"><span class="num">链</span>推理主线</a>
+      <a href="#concepts" data-t="concepts"><span class="num">念</span>核心概念词典</a>
+      <a href="#charts" data-t="charts"><span class="num">图</span>数据可视化</a>
+      <a href="#timeline" data-t="timeline"><span class="num">史</span>时间锚点</a>
+      <a href="#debate" data-t="debate"><span class="num">辩</span>争议与澄清</a>
+      <a href="#related" data-t="related"><span class="num">联</span>与其余各书的关系</a>
+      <a href="#quiz" data-t="quiz"><span class="num">测</span>自测</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">书内</span> 格雷伯与温格罗原著明确论述；<span class="tag s">书外</span> 考古年代校正、学界批评与跨书连接，均单独标出，不冒充作者原话。
+      <div class="side-links">
+        <a href="maps-of-time.html">时间地图 <span class="ar">↗</span></a><a href="why-west-rules.html">西方将主宰多久 <span class="ar">↗</span></a><a href="secret-of-our-success.html">人类成功统治地球的秘密 <span class="ar">↗</span></a><a href="better-angels.html">人性中的善良天使 <span class="ar">↗</span></a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 <span class="ar">↗</span></a><a href="sapiens.html">人类简史 <span class="ar">↗</span></a><a href="index.html">十三书总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>人类学家 × 考古学家 · 拆掉「从狩猎采集到国家」的单线阶梯</div>
+        <h1>人类新史<span class="thin">THE DAWN OF EVERYTHING: A NEW HISTORY OF HUMANITY · 格雷伯 & 温格罗</span></h1>
+        <div class="hero-meta"><span>作者 <b>大卫·格雷伯、大卫·温格罗</b></span><span>首版 <b>2021 年</b></span><span>本册依据 <b>致中国读者 + 前言 + 12 章</b></span><span>中译本 <b>九州出版社 2024 · 张帆、张雨欣 译</b></span></div>
+        <div class="hero-quote">
+          「人类社会曾经有过远比我们想象中更多的可能：人们轮换着生活、拒绝过君王、在没有国家的条件下建起城市——历史不是一条通往今日的阶梯。」
+          <em>—— 全书核心命题的编者概述（据第一、三、八、十章）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="cover-dawn-everything.jpg" alt="《人类新史：一次改写人类命运的尝试》中文版封面">
+        <div class="cap">九州出版社 · 后浪 · 张帆、张雨欣 译<br>原书名 The Dawn of Everything<br>2025 年第二十届文津图书奖</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住全书：<b>「从平等的狩猎采集到农业、城市、国家」不是人类必经的阶梯；远古社会有过远比这更丰富的选择，我们今天也未必只能沿这条路走。</b></p>
+      <div class="tldr">
+        <h3>把「进步阶梯」拆开重装</h3>
+        <p>人类学家格雷伯（2020 年去世，本书是他的遗作）与考古学家温格罗合作十年写成此书。他们先拆同一件事：我们耳熟能详的<b>「标准叙事」</b>——小游群平等 → 农业革命 → 城市 → 国家 → 不平等——其实是一个近代神话；而它的源头，恰恰是 18 世纪<b>北美原住民对欧洲社会的批评</b>（原住民觉得欧洲人怪：为什么有人拥有土地、为什么有人统治别人），以及欧洲人对此的保守反击。</p><p>接着，他们用近几十年的考古证据逐章「解冻」这段历史：冰期之后的人类懂得在不同季节轮换不同的社会安排；<b>新石器时代许多人明知农业却长期不务农</b>；亚欧大陆第一批城市（美索不达米亚、印度河、乌克兰巨型聚落、中国）可以<b>在没有国王的情况下</b>建成；美洲原住民也有过大规模的城市社会与自己的民主传统。结论并非「过去是天堂」，而是：<b>社会形态是可变的、可选择的，人们曾经拥有「迁徙、不服从、创造新社会现实」的自由——这些自由今天仍然可以重新主张。</b></p>
+        <div class="tldr-grid"><div class="card"><h3>澄清一：作者在说「原始社会是天堂」？</h3><p>书名与论点常被读成「回到平等的童年」。</p><ul><li><b>书内</b> <span class="tag u">第 1、11 章</span>：作者明确拒绝卢梭式的浪漫化——过去既有平等也有奴役、既有自由也有征服。</li><li><b>真正的论点</b>：过去的社会形式<b>远比单线叙事多样</b>，而且人们在其中做选择；不是「回去」，而是「还有别的可能」。</li></ul></div><div class="card"><h3>澄清二：「农业是陷阱/错误」？</h3><p>常被当成反农业宣言。</p><ul><li><b>书内</b> <span class="tag u">第 6–7 章</span>：作者没把农业叫作错误；他们论证的是农业<b>既非必然也非不可逆</b>，新石器时代的人对它有真实的选择空间。</li><li><b>书外批评</b> <span class="tag s">学界讨论</span>：批评者认为作者对考古证据的解读带有<b>选择性</b>（把尚无定论的遗址当作「无王城市」的证据），对「国家」的拆解也过于宽泛；还有学者质疑其对原住民批评影响力的估计。宜与考古学综述对读。</li></ul></div></div>
+      </div>
+      <div class="stats"><div class="stat"><div class="v">12<small>章</small></div><div class="l">＋致读者 · 前言</div></div><div class="stat"><div class="v">2021</div><div class="l">英文原版</div></div><div class="stat"><div class="v">10<small>年</small></div><div class="l">两位作者合作写作</div></div><div class="stat"><div class="v">3<small>种自由</small></div><div class="l">迁徙 · 不服从 · 创造</div></div><div class="stat"><div class="v">2025</div><div class="l">文津图书奖</div></div></div>
+    </section>
+
+    <section class="part" id="part1">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--azure)"><span class="p">PART</span><span class="n">Ⅰ</span></div>
+        <div class="part-title">
+          <h2>告别童年的神话：标准叙事从何而来</h2>
+          <div class="en">第 1–3 章 · 神话、原住民批判与「解冻」的可能</div>
+          <p class="thesis">先把「标准叙事」拆开：它并不是科学的产物，而是一个源自 18 世纪思想论战的<b>现代神话</b>——而拆它的钥匙，是原住民的批评。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">告别人类的童年（为什么这不是一本关于不平等起源的书）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>拒绝两种老故事：<b>卢梭式</b>「原始社会天生平等、天真」与<b>霍布斯式</b>「没有国家就人人相斗」——两者都不是历史。</li><li>也不接受「从平等小游群→农业→私有财产→国家→不平等」的<b>线性阶梯</b>；这个问法预设了答案，所以本书不是来写「不平等起源」的。</li><li>全书的目标：用考古与民族志证据，重新打开「人类过去有过哪些社会形式」这个问题。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 2 章</span><div class="chap-t">邪恶的自由（原住民批评与进步神话）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>18 世纪北美原住民——如休伦族外交家<b>孔迪亚朗克（Kondiaronk）</b>——对欧洲社会提出尖锐批评：贫富差距、私有土地、法律与教士的统治；这些言论通过拉洪坦与其他人的著作传入欧洲，成为<b>原住民批判</b>。</li><li>「邪恶的自由」：欧洲保守派的反击——说原住民之所以「自由」，是因为他们野蛮放纵；后来「自由」被重新定义为「以私有财产和主权为边界的自由」。</li><li>结果：进步叙事被固化——「文明＝把自由之地变为有序国家」。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 3 章</span><div class="chap-t">解封冰河时代（锁链内外：人类政治的多重可能）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>末次冰期之后，人类社会不是单向过渡到农业：许多群体在<b>不同季节轮换不同的社会安排</b>（夏季松散、冬季集中，反之亦然）。</li><li>三种「自由」：<b>迁徙的自由</b>、<b>不服从命令的自由</b>、<b>创造新社会现实的自由</b>；古代社会常在「有权威/无权威」之间来回切换。</li><li>「解封」的意思：把冰期之后这段被当作「史前史」的漫长岁月重新当作历史来读——里面有选择、有实验、有拒绝。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part2">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--teal)"><span class="p">PART</span><span class="n">Ⅱ</span></div>
+        <div class="part-title">
+          <h2>自由、农业与城市：被改写的四千年</h2>
+          <div class="en">第 4–9 章 · 新石器时代的拒绝、多元农耕与无王之城</div>
+          <p class="thesis">逐条拆掉三个「必然」：<b>农业不是必然、城市不需要王、民主不是西方特产</b>。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">自由民、文化的起源和私有财产的出现（未必循此顺序）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>「文化的起源」：族群身份与生活方式不是自然给定，而是<b>被政治性地选择、制造与竞争</b>的。</li><li>私有财产并非从「自私本性」里自然长出来；考古里能看到各式各样「属于谁」的安排：共有、分配、轮换。</li><li>「自由民」（free persons）的说法也是历史的产物：谁被算作「人」，取决于当时的社会。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 5 章</span><div class="chap-t">多季以前（为何加拿大觅食者蓄奴而他们的加州邻居却没有；「生产方式」问题）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>同被叫作「狩猎采集者」，<b>西北海岸的觅食者蓄奴、建起等级社会</b>，而同时期的加州邻居却更平等、更松散。</li><li>这说明「生产方式」（采集/农耕）并不能决定社会形态：<b>同一个标签下，政治与伦理的差异巨大</b>。</li><li>「多季以前」指向一种多样的、季节性的生活：不是一个阶段，而是许多季节的组合。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 6 章</span><div class="chap-t">阿多尼斯的花园（从未发生的革命：新石器时代的人们如何避开农业）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>近东新石器时代的人们已经会种、会养，却长期选择<b>不只做农民</b>：他们管理果园、野生资源与家园式的景观。</li><li>「阿多尼斯的花园」：一个关于美、诱惑与花园的希腊神话意象——用来比喻人有能力经营植物，却未必愿意成为「农民」。</li><li>结论：农业不是「一旦学会就回不去的陷阱」；选择<b>不务农</b>同样可以是深思熟虑的策略。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 7 章</span><div class="chap-t">自由生态（农耕最初是如何跌跌撞撞、虚张声势地走向世界的）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>农业的扩张是<b>分散、动荡、来回拉锯</b>的过程：有些地方放弃了农耕回到采集/渔猎，过了几代人又再试一次。</li><li>农业并不总意味着「失去自由」：小规模的农耕可与流动、平等与社会流动并存。</li><li>把「农业革命」写成一夜之间的转折，是后世叙事对考古细节的简化。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 8 章</span><div class="chap-t">想象的城市（第一批城市居民如何在没有国王的情况下建起城市）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>亚欧大陆最早一批城市——<b>美索不达米亚、印度河、乌克兰巨型聚落、中国</b>——规模惊人，却常常看不到王宫、王墓与常备军的痕迹。</li><li>乌克兰约六千年前的新石器时代巨型聚落（如塔尔扬基一带）是本书最有力的例子之一：<b>大量人口＋无中央统治者</b>。</li><li>城市不等于国家：在「城市」与「专制」之间，历史给出过许多条中间道路。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 9 章</span><div class="chap-t">视而不见（社会住房和民主在美洲的本土起源）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>美洲原住民并非只有「部落」：<b>卡霍基亚</b>、<b>特奥蒂瓦坎</b>等城市社会规模巨大，有自己的规划与公共工程。</li><li>「社会住房」：一些美洲城市里以共同的建筑与礼仪维系着大量居民，并非靠王权与监狱。</li><li>「视而不见」：考古学常把这些无等级、无王的城市形态当作「非城市」或「未到国家」而忽略。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+    </section>
+
+    <section class="part" id="part3">
+      <div class="part-head">
+        <div class="part-badge" style="background:var(--gold)"><span class="p">PART</span><span class="n">Ⅲ</span></div>
+        <div class="part-title">
+          <h2>为何国家没有起源 · 万物的黎明</h2>
+          <div class="en">第 10–12 章 · 主权、官僚与政治的拆解，以及结论</div>
+          <p class="thesis">「国家」不是某一天诞生的怪物：<b>主权、官僚制与政治本可以分开出现、分别组合</b>——所以「没有国家」的过去与「不必有国家」的未来都值得想象。</p>
+        </div>
+      </div>
+      <div class="chapters">
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 10 章</span><div class="chap-t">为何国家没有起源（主权、官僚制与政治不起眼的开端）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>「国家」常被当成一个不可分割的东西；作者把它拆成三件：<b>主权</b>（谁有权命令）、<b>官僚制</b>（如何管理）、<b>政治</b>（如何争论公共事务）。</li><li>历史上这三者<b>常常分离</b>：有官僚而无凌驾的主权者、有主权而无官僚、有政治而无国家——所以「国家」没有单一「起源」。</li><li>推论：国家既不是人类演化的终点，也不是唯一能管理大型社会的形式。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 11 章</span><div class="chap-t">回到起点（论原住民批评的历史根基）</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>作者自我设问：把「原住民批评」当钥匙，是否也是另一种浪漫化？</li><li>回答：他们要的不是「原始人更自由」的乌托邦，而是<b>承认过去的多样性</b>——有平等也有奴役，有交换也有征服。</li><li>「回到起点」：把原住民重新当作有思想、能批评、能行动的历史主体，而不是被动的「史前人」。<span class="tag u">书内</span></li></ul></div></div>
+<div class="chap"><div class="chap-h"><span class="chap-no" style="background:var(--gold)">第 12 章</span><div class="chap-t">结论 · 万物的黎明</div><span class="chap-arrow">▸</span></div><div class="chap-b"><ul><li>如果人类过去有过那么多样的社会安排，那么「现代化只有一条路」的说法就站不住脚。</li><li>本书拒绝把「不平等」当作文明的代价；也拒绝把「自由」当作失去的童年：<b>自由是可以重新发明的</b>。</li><li>「万物的黎明」：历史尚未关闭——重新理解过去，是为了重新打开对未来的想象。<span class="tag u">书内</span></li></ul></div></div>
+      </div>
+      <div class="schematic">
+        <h4>「标准叙事」 vs 本书的图景（概念对比）</h4>
+        <div class="cs">据第 1、3、8、10 章整理的概念示意 · 非书中原图</div>
+        <svg viewBox="0 0 760 236" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="标准叙事与本书图景对比示意图">
+          <rect x="0" y="0" width="760" height="236" fill="#FCFAF7"/>
+          <text x="20" y="26" fill="#5C625D" font-size="12" font-weight="700" font-family="sans-serif">流行的「标准叙事」——一条单向阶梯</text>
+          <rect x="20" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
+          <text x="90" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">平等小游群</text>
+          <path d="M160 65 L186 65" stroke="#9AA3AD" stroke-width="2" marker-end="url(#ar1)"/>
+          <rect x="188" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
+          <text x="258" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">农业革命</text>
+          <path d="M328 65 L354 65" stroke="#9AA3AD" stroke-width="2" marker-end="url(#ar1)"/>
+          <rect x="356" y="40" width="140" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
+          <text x="426" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">城市与分工</text>
+          <path d="M496 65 L522 65" stroke="#9AA3AD" stroke-width="2" marker-end="url(#ar1)"/>
+          <rect x="524" y="40" width="150" height="50" rx="9" fill="#EDE7DC" stroke="#D8D0C4"/>
+          <text x="599" y="70" text-anchor="middle" fill="#1F2421" font-size="12" font-family="sans-serif">国家与不平等</text>
+          <text x="700" y="70" fill="#8B918B" font-size="11" font-family="sans-serif">（？）</text>
+          <text x="20" y="128" fill="#B25A28" font-size="12" font-weight="700" font-family="sans-serif">本书的图景——一片可以来回走的原野</text>
+          <rect x="20" y="142" width="130" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
+          <text x="85" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">季节轮换的社会</text>
+          <text x="85" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">夏散冬聚 · 可逆</text>
+          <rect x="162" y="142" width="130" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
+          <text x="227" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">明知农业而不务农</text>
+          <text x="227" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">拒绝 · 部分采纳</text>
+          <rect x="304" y="142" width="130" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
+          <text x="369" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">无王之城</text>
+          <text x="369" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">规模大 · 无王宫</text>
+          <rect x="446" y="142" width="140" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
+          <text x="516" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">主权 / 官僚 / 政治</text>
+          <text x="516" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">可以彼此分离</text>
+          <rect x="598" y="142" width="142" height="46" rx="9" fill="#F9ECE2" stroke="#E2B697"/>
+          <text x="669" y="164" text-anchor="middle" fill="#1F2421" font-size="11.5" font-family="sans-serif">三种自由</text>
+          <text x="669" y="180" text-anchor="middle" fill="#5C625D" font-size="10" font-family="sans-serif">迁徙 · 不服从 · 创造</text>
+          <path d="M85 196 C85 226 669 226 669 196" fill="none" stroke="#B25A28" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#ar2)"/>
+          <text x="380" y="228" text-anchor="middle" fill="#8C5A3C" font-size="10.5" font-family="sans-serif">可前进、可后退、可另选一条：历史不是台阶，而是分岔与回路</text>
+          <defs>
+            <marker id="ar1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#9AA3AD"/></marker>
+            <marker id="ar2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#B25A28"/></marker>
+          </defs>
+        </svg>
+        <div class="note">图示为编者据全书论点整理的概念示意，非书中原图；各色块仅示「多种可能并存」，不按时间先后排列。</div>
+      </div>
+    </section>
+
+    <section class="sec" id="chain">
+      <div class="sec-h"><span class="k">链</span><h2>一条「拆神话 → 看证据 → 重新主张自由」的推理主线</h2></div>
+      <p class="sec-sub">把 12 章压成一条单线：先证明标准叙事是神话，再用考古证据逐项拆掉「必然」，最后回到今天。<span class="tag u">书内逻辑</span> 编者据原书论点梳理，不含书外新增事实。</p>
+      <div class="flow">
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">拆神话</div><div class="flow-body">「平等→农业→国家」的阶梯不是历史，而是 18 世纪的<b>现代神话</b>（第 1 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">找来源</div><div class="flow-body">神话源自<b>原住民批判</b>与欧洲保守派的反击：「邪恶的自由」被污名化（第 2 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--azure)">看多样性</div><div class="flow-body">冰期之后的人们轮换社会安排，拥有迁徙、不服从与创造的<b>三种自由</b>（第 3 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--teal)">拆必然</div><div class="flow-body">同一「生产方式」下有蓄奴也有平等；新石器时代的人<b>明知农业而拒绝务农</b>（第 5–7 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--teal)">看城市</div><div class="flow-body">第一批城市可以没有王；美洲也有巨型城市社会与自己的民主传统（第 8–9 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--gold)">拆国家</div><div class="flow-body"><b>主权、官僚制、政治</b>可以彼此分离——「国家」没有单一「起源」（第 10 章）</div></div>
+<div class="flow-arrow">↓</div>
+<div class="flow-row"><div class="flow-tag" style="background:var(--slate)">收束 · 黎明</div><div class="flow-body">过去有多样可能，所以现在也可以有多种可能：<b>自由可以重新发明</b>（第 11–12 章）</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="concepts">
+      <div class="sec-h"><span class="k">念</span><h2>核心概念词典</h2></div>
+      <p class="sec-sub">读懂这本书，抓住这 8 个词就够了。每条标注书内对应章节或说明其来源。</p>
+      <div class="concepts">
+<div class="concept"><div class="ct">标准叙事 · The Standard Narrative</div><p>「平等小游群→农业→私有财产→城市→国家→不平等」的线性阶梯；本书论证它是一个近代神话。<span class="tag u">第 1 章</span></p></div><div class="concept"><div class="ct">原住民批判 · Indigenous Critique</div><p>18 世纪北美原住民对欧洲社会的批评（贫富、私有土地、法律、宗教），经拉洪坦等人传入欧洲并影响了启蒙思想。<span class="tag u">第 2、11 章</span></p></div><div class="concept"><div class="ct">邪恶的自由 · Wicked Liberty</div><p>欧洲保守派对原住民批评的反击：把原住民的自由说成「野蛮的放纵」，以此把「文明」重新定义为有序的强制。<span class="tag u">第 2 章</span></p></div><div class="concept"><div class="ct">三种自由 · Three Freedoms</div><p>迁徙的自由、不服从命令的自由、创造新社会现实的自由——作者用来衡量一个社会「自由程度」的尺子。<span class="tag u">第 3 章</span></p></div><div class="concept"><div class="ct">季节轮换 · Seasonal Alternation</div><p>许多群体在一年中不同季节采用不同的社会安排（分散与集中、平等与等级），说明社会形态<b>可以来回切换</b>。<span class="tag u">第 3、5 章</span></p></div><div class="concept"><div class="ct">阿多尼斯的花园 · Adonis’s Garden</div><p>用希腊神话意象说明：新石器时代的人有能力经营植物，却长期选择<b>不做农民</b>——农业不是必然。<span class="tag u">第 6 章</span></p></div><div class="concept"><div class="ct">无王之城 · City Without a King</div><p>规模巨大却没有王宫、王墓或常备军的早期城市（如乌克兰巨型聚落、印度河城市等）。<span class="tag u">第 8 章</span></p></div><div class="concept"><div class="ct">主权 / 官僚制 / 政治</div><p>作者把「国家」拆成的三件东西；历史上它们可以分别出现、彼此分离，因此国家没有单一起源。<span class="tag u">第 10 章</span></p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="charts">
+      <div class="sec-h"><span class="k">图</span><h2>数据可视化</h2></div>
+      <p class="sec-sub">两幅图：一幅把书中反复引用的关键遗址放到同一条时间轴上，一幅展示 12 章的结构。遗址年代为考古通行的近似值，用于定位，不用于「证明」任何论点。离线时自动降级为条形图。</p>
+      <div class="chart-grid">
+<div class="chart-box"><h3>关键遗址距今年代（约，年）</h3><div class="cs">遗址为书中讨论的案例；具体年代为考古通行的近似区间（<span class="tag s">书外</span>），以放射性碳测年与地层学为准</div><div class="chart" id="c1"><div class="fallback"><div class="fb-row"><span class="fb-l">哥贝克力石阵</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#B25A28"></span></span><span class="fb-v">约 1.1 万年</span></div><div class="fb-row"><span class="fb-l">恰塔霍裕克</span><span class="fb-t"><span class="fb-b" style="width:86%;background:#C97C4A"></span></span><span class="fb-v">约 0.95 万年</span></div><div class="fb-row"><span class="fb-l">乌克兰巨型聚落</span><span class="fb-t"><span class="fb-b" style="width:55%;background:#2D6A6A"></span></span><span class="fb-v">约 0.6 万年</span></div><div class="fb-row"><span class="fb-l">乌鲁克</span><span class="fb-t"><span class="fb-b" style="width:47%;background:#A6843C"></span></span><span class="fb-v">约 0.52 万年</span></div><div class="fb-row"><span class="fb-l">摩亨佐-达罗</span><span class="fb-t"><span class="fb-b" style="width:42%;background:#8C5A3C"></span></span><span class="fb-v">约 0.46 万年</span></div><div class="fb-row"><span class="fb-l">卡霍基亚</span><span class="fb-t"><span class="fb-b" style="width:9%;background:#3B4C8C"></span></span><span class="fb-v">约 0.1 万年</span></div></div></div></div>
+<div class="chart-box"><h3>全书 12 章 · 三个主题组的章数</h3><div class="cs">原书 12 章不设分部，按编者主题分组统计（第 1–3 / 4–9 / 10–12 章）<span class="tag s">编者整理</span></div><div class="chart" id="c2"><div class="fallback"><div class="fb-row"><span class="fb-l">Ⅰ 神话与原住民批判 (1–3)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#B25A28"></span></span><span class="fb-v">3 章</span></div><div class="fb-row"><span class="fb-l">Ⅱ 农业、城市与自由 (4–9)</span><span class="fb-t"><span class="fb-b" style="width:100%;background:#2D6A6A"></span></span><span class="fb-v">6 章</span></div><div class="fb-row"><span class="fb-l">Ⅲ 国家没有起源与结论 (10–12)</span><span class="fb-t"><span class="fb-b" style="width:50%;background:#A6843C"></span></span><span class="fb-v">3 章</span></div></div></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="timeline">
+      <div class="sec-h"><span class="k">史</span><h2>时间锚点 · 从原住民批判到万物的黎明</h2></div>
+      <p class="sec-sub"><span class="tag u">书内</span> 为书中论述涉及的事件与年代；<span class="tag s">书外</span> 为遗址年代校正与出版背景。</p>
+      <div class="tl">
+<div class="tl-i"><div class="yr">约 1.15 万年前 <span class="tag u">书内</span></div><h4>哥贝克力石阵</h4><p>狩猎采集者建起的巨型石柱建筑，说明「先有纪念性建筑、后有农业」也并非不可能。<span class="tag s">书外</span> 年代为考古通行区间。</p></div><div class="tl-i"><div class="yr">约 9500 年前 <span class="tag u">书内</span></div><h4>恰塔霍裕克</h4><p>没有王宫与明显等级的大聚落，长期并存着多种房屋与生活方式（第 6 章）。</p></div><div class="tl-i"><div class="yr">约 6000 年前 <span class="tag u">书内</span></div><h4>乌克兰巨型聚落</h4><p>塔尔扬基一带的巨型新石器聚落：数万人规模，却看不到中央统治者（第 8 章）。</p></div><div class="tl-i"><div class="yr">约 5200–4600 年前 <span class="tag u">书内</span></div><h4>乌鲁克与印度河城市</h4><p>美索不达米亚与印度河的城市：有规划、有水利、有贸易，却没有明确的王墓与王宫（第 8 章）。</p></div><div class="tl-i"><div class="yr">18 世纪初 <span class="tag u">书内</span></div><h4>原住民批判传入欧洲</h4><p>拉洪坦等著作把北美原住民对欧洲社会的批评带到读者眼前，影响了启蒙时代的思想论战（第 2 章）。</p></div><div class="tl-i"><div class="yr">约 1000 年前 <span class="tag u">书内</span></div><h4>卡霍基亚</h4><p>北美密西西比河谷的巨型土丘城市：没有国家机器，却有大规模公共工程（第 9 章）。</p></div><div class="tl-i"><div class="yr">2021 / 2024 <span class="tag s">书外</span></div><h4>英文原版与中译本</h4><p>The Dawn of Everything 2021 年出版；中译本 2024 年由九州出版社（后浪·智慧宫）推出（张帆、张雨欣 译）。</p></div><div class="tl-i"><div class="yr">2025 年 <span class="tag s">书外</span></div><h4>文津图书奖</h4><p>中译本获第二十届文津图书奖社科类图书奖。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="debate">
+      <div class="sec-h"><span class="k">辩</span><h2>争议与澄清</h2></div>
+      <p class="sec-sub">这本书一出版就引发激烈争论。先把两种最常见的误读拆开，再看书外的学界批评。</p>
+      <div class="grid2"><div class="card"><h3>澄清一：作者在说「原始社会是天堂」？</h3><p>书名与论点常被读成「回到平等的童年」。</p><ul><li><b>书内</b> <span class="tag u">第 1、11 章</span>：作者明确拒绝卢梭式的浪漫化——过去既有平等也有奴役、既有自由也有征服。</li><li><b>真正的论点</b>：过去的社会形式<b>远比单线叙事多样</b>，而且人们在其中做选择；不是「回去」，而是「还有别的可能」。</li></ul></div><div class="card"><h3>澄清二：「农业是陷阱/错误」？</h3><p>常被当成反农业宣言。</p><ul><li><b>书内</b> <span class="tag u">第 6–7 章</span>：作者没把农业叫作错误；他们论证的是农业<b>既非必然也非不可逆</b>，新石器时代的人对它有真实的选择空间。</li><li><b>书外批评</b> <span class="tag s">学界讨论</span>：批评者认为作者对考古证据的解读带有<b>选择性</b>（把尚无定论的遗址当作「无王城市」的证据），对「国家」的拆解也过于宽泛；还有学者质疑其对原住民批评影响力的估计。宜与考古学综述对读。</li></ul></div></div>
+      <div class="tbl-wrap"><table>
+        <tr><th>易混概念</th><th>正确区分</th><th>出处</th></tr>
+<tr><td>卢梭 vs 霍布斯</td><td>两者都是神话：过去的狩猎采集社会既不天生平等，也不是人人相斗；真实情况是<b>多样且可变</b>。</td><td><span class="tag u">第 1 章</span></td></tr><tr><td>农业革命</td><td>不是一夜之间的转折，而是分散、反复、可逆的漫长过程；有人明知农业而长期不务农。</td><td><span class="tag u">第 6–7 章</span></td></tr><tr><td>城市 = 国家？</td><td>不一定：早期城市可以没有王宫与常备军；城市规模与国家形式不是同一件事。</td><td><span class="tag u">第 8–9 章</span></td></tr><tr><td>国家的起源</td><td>没有单一起源：「主权、官僚制、政治」三件事在历史上常彼此分离、自由组合。</td><td><span class="tag u">第 10 章</span></td></tr>
+      </table></div>
+    </section>
+
+    <section class="sec" id="related">
+      <div class="sec-h"><span class="k">联</span><h2>在十三书里的位置 · 与其余各书的关系</h2></div>
+      <p class="sec-sub">《人类新史》是合集里<b>最直接唱反调</b>的一本：它不提供另一条大历史主线，而是专门拆解「单线大历史」本身。和戴蒙德、赫拉利、莫里斯放在一起读，才见得出它的分量。<span class="tag s">书外跨书连接</span> 以下为编者据各书内容对照，不冒充作者互评。</p>
+      <div class="booklinks">
+<a class="blink" href="guns-germs-steel.html"><div class="blink-ic" style="background:#2D6A6A">枪</div><div><h4>枪炮、病菌与钢铁 · 戴蒙德</h4><p>戴蒙德给出一条<b>环境决定</b>的因果链；本书则质疑「农业—国家」这条阶梯本身——两书对读，正是「结构解释」与「选择叙事」的交锋。</p></div><span class="go">→</span></a><a class="blink" href="sapiens.html"><div class="blink-ic" style="background:#B34032">简</div><div><h4>人类简史 · 赫拉利</h4><p>赫拉利以「农业骗局」写同一段历史；本书更进一步：不是「骗局」与否，而是——<b>本来有别的选法</b>。</p></div><span class="go">→</span></a><a class="blink" href="maps-of-time.html"><div class="blink-ic" style="background:#1F3A5F">时</div><div><h4>时间地图 · 克里斯蒂安</h4><p>克里斯蒂安把农业与文明写成「复杂化的台阶」；本书提醒：台阶是回头看才像台阶的，当时的人走在原野上。</p></div><span class="go">→</span></a><a class="blink" href="why-west-rules.html"><div class="blink-ic" style="background:#7D2A3E">西</div><div><h4>西方将主宰多久 · 莫里斯</h4><p>莫里斯有一条清晰的「社会发展指数」曲线；格雷伯与温格罗恰恰反对用单一指标给社会排队。</p></div><span class="go">→</span></a><a class="blink" href="secret-of-our-success.html"><div class="blink-ic" style="background:#56671F">秘</div><div><h4>人类成功统治地球的秘密 · 亨里奇</h4><p>亨里奇解释人为何能累积文化；本书则追问：为什么我们说「人类演化只有一条路」？——机制的确定性与历史的多歧性可以共存。</p></div><span class="go">→</span></a><a class="blink" href="better-angels.html"><div class="blink-ic" style="background:#8C3A63">善</div><div><h4>人性中的善良天使 · 平克</h4><p>平克说国家（利维坦）让暴力下降；本书冷冷提醒：<b>国家并非一开始就存在，也未必只有一种样子</b>。</p></div><span class="go">→</span></a>
+      
+<a class="blink" href="third-chimpanzee.html"><div class="blink-ic" style="background:#8C5A3C">猩</div><div><h4>第三种黑猩猩 · 戴蒙德</h4><p>戴蒙德称农业是「人类最大的错误」；格雷伯与温格罗把话推得更远：农业、城市与国家之间从来没有必然链条，人们曾在多种生活方式之间来回摆荡。</p></div><span class="go">→</span></a>
+<a class="blink" href="future.html"><div class="blink-ic" style="background:#3B4C8C">未</div><div><h4>未来简史 · 赫拉利</h4><p>未来简史问「人类还有别的故事可讲吗」；人类新史回答：过去的社会形态远比教科书多样，重新设计秩序的自由一直存在。</p></div><span class="go">→</span></a>
+<a class="blink" href="today.html"><div class="blink-ic" style="background:#3E6B52">今</div><div><h4>今日简史 · 赫拉利</h4><p>今日简史关心「意义与认同」；人类新史追溯意义的多元——原住民思想家早就提出过关于自由、平等与个人权利的另一种论述。</p></div><span class="go">→</span></a>
+<a class="blink" href="neanderthal.html"><div class="blink-ic" style="background:#6E4A33">尼</div><div><h4>尼安德特人 · 帕博</h4><p>古 DNA 显示人群混融不清；人类新史显示社会形态同样混融不清——两者都在反对「纯种」与「单线」的神话。</p></div><span class="go">→</span></a>
+<a class="blink" href="selfish-gene.html"><div class="blink-ic" style="background:#6A3D6E">基</div><div><h4>自私的基因 · 道金斯</h4><p>道金斯解释人为何难以摆脱自利倾向；人类新史解释人如何能在大尺度上改写规则——基因给了底色，制度的选择给出了空间。</p></div><span class="go">→</span></a>
+<a class="blink" href="who-we-are.html"><div class="blink-ic" style="background:#2C5A72">谁</div><div><h4>我们是谁，我们从哪里来 · 赖克</h4><p>赖克用古 DNA 拆掉「纯血人群」，格雷伯与温格罗用考古与人类学拆掉「纯正秩序」：没有哪个群体或社会形态是被天生写定的。</p></div><span class="go">→</span></a>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">测</span><h2>自测 · 你读懂这场「拆神话」了吗</h2></div>
+      <p class="sec-sub">5 道题，检验最容易混淆的几处。点击选项即时显示解析。</p>
+<div class="q-item" data-a="a"><div class="q-q">1. 本书反对的「标准叙事」最接近哪一项？</div><div class="q-opts"><div class="q-opt" data-o="a">从平等小游群到农业、城市、国家与不平等的单向阶梯</div><div class="q-opt" data-o="b">人类从非洲走向各洲的扩散过程</div></div><div class="q-exp"><b>解析：</b>第 1 章：标准叙事把历史写成一条必然的阶梯，本书论证它是现代神话。</div></div><div class="q-item" data-a="b"><div class="q-q">2. 「原住民批判」指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">考古学家对遗址的批评</div><div class="q-opt" data-o="b">18 世纪北美原住民对欧洲社会（私有财产、法律、贫富）的批评，影响了启蒙思想</div></div><div class="q-exp"><b>解析：</b>第 2、11 章：孔迪亚朗克等人的批评经拉洪坦等人传入欧洲。</div></div><div class="q-item" data-a="b"><div class="q-q">3. 第 8 章「想象的城市」想说明？</div><div class="q-opts"><div class="q-opt" data-o="a">最早的城市必须依靠国王与军队才能建立</div><div class="q-opt" data-o="b">第一批城市可以规模巨大，却没有王宫与中央统治者</div></div><div class="q-exp"><b>解析：</b>第 8 章：美索不达米亚、印度河、乌克兰巨型聚落、中国等案例。</div></div><div class="q-item" data-a="a"><div class="q-q">4. 作者把「国家」拆成哪三样东西？</div><div class="q-opts"><div class="q-opt" data-o="a">主权、官僚制、政治</div><div class="q-opt" data-o="b">军队、税收、法律</div></div><div class="q-exp"><b>解析：</b>第 10 章：三者可以彼此分离，因此国家没有单一「起源」。</div></div><div class="q-item" data-a="b"><div class="q-q">5. 本书对「自由」的结论是？</div><div class="q-opts"><div class="q-opt" data-o="a">原始人天生自由，后来失去了</div><div class="q-opt" data-o="b">过去有多种社会安排与三种自由，自由是可以重新主张和创造的</div></div><div class="q-exp"><b>解析：</b>第 3、12 章：作者拒绝浪漫化过去，强调「自由可以重新发明」。</div></div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为大卫·格雷伯、大卫·温格罗《人类新史：一次改写人类命运的尝试》（The Dawn of Everything: A New History of Humanity；九州出版社 2024 年版，后浪·智慧宫，张帆、张雨欣译；英文原版 2021 年）的内容结构化梳理与学习导览，依据「致中国读者」+ 前言 + 12 章，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为九州出版社中文版（经豆瓣读书 book.douban.com 获取）。第 4–9 章的主题分组为编者所加；遗址年代、学界批评与跨书连接为书外编者补充。版权归原权利人所有，仅用于学习导览。</div>
+        <div><a href="index.html">返回十三书总览 ↗</a></div>
+      </div>
+    <div style="margin-top:12px;padding-top:10px;border-top:1px solid #e6e0d6;font-size:12px;color:#8b918b">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#2d6a6a;text-decoration:none;font-weight:600">← 返回十三书精读合集</a></div>
+  </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这本的骨架你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+  if(typeof echarts === 'undefined') return;
+  function render(id,option){
+    var el=document.getElementById(id); if(!el) return;
+    var ch=echarts.init(el);
+    ch.setOption(option);
+    var fb = el.querySelector('.fallback'); if(fb) fb.remove();
+    window.addEventListener('resize',function(){ch.resize();});
+  }
+
+})();
+</script>
+</body>
+</html>
