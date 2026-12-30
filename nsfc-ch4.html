@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 第四章 · 代理权让渡：从「人定目标」到「机定目标」的滑移</title>
+<meta name="description" content="国家社科基金后期资助专著《人智协同学习的失效机制与修复》第四章初稿：代理权让渡：从「人定目标」到「机定目标」的滑移。可改写底稿，引文均为可核验真实文献，实证数据留占位。">
+<style>
+:root{
+  --bg:#FAF8F4; --paper:#FFFFFF; --ink:#1F2421; --sub:#5C625D; --muted:#8B918B;
+  --line:#E6E0D6; --line2:#D8D0C4;
+  --cinnabar:#9E3B2E; --cinnabar-soft:#F6EAE7;
+  --ochre:#8C5A3C; --ochre-soft:#F4EBE4;
+  --teal:#2D6A6A; --teal-soft:#E7F0EF;
+  --indigo:#3B4C8C; --indigo-soft:#EAEDF7;
+  --moss:#3E6B52; --moss-soft:#E7F0EA;
+  --gold:#A6843C; --gold-soft:#F7F1E1;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.78;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* Site nav */
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #e4e8ef;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1e3a5f;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#5b6575;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+.site-nav a.nav-link.active{background:#1e3a5f;color:#fff}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11px;color:#8b95a5}
+
+.wrap{max-width:1160px;margin:0 auto;padding:26px 24px 100px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#5a3c4a 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.14);padding:5px 13px;border-radius:20px;margin-bottom:14px}
+.hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffd88a;display:inline-block}
+.hero h1{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin-bottom:6px}
+.hero .sub{font-size:15px;color:rgba(255,255,255,.82);margin-bottom:14px}
+.hero .sign{font-size:12px;color:rgba(255,255,255,.6);letter-spacing:.08em;margin-top:4px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero-meta span{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:8px 14px;font-size:12.5px}
+.hero-meta b{color:#ffd88a}
+
+/* TL;DR */
+.tldr{border-left:4px solid var(--cinnabar);background:#fdf6f4;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15px;line-height:1.8}
+.tldr .k{display:inline-block;background:var(--cinnabar);color:#fff;font-size:11px;padding:2px 9px;border-radius:5px;margin-right:9px;font-weight:700}
+
+/* Section */
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line2);padding-bottom:10px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:800;color:var(--cinnabar);background:var(--cinnabar-soft);padding:3px 9px;border-radius:6px;letter-spacing:.05em}
+.sec-head h2{font-family:var(--serif);font-size:21px;font-weight:800}
+.sec-head .hint{font-size:12.5px;color:var(--muted);margin-left:auto}
+.sub-h{font-family:var(--serif);font-size:16.5px;font-weight:750;color:var(--indigo);margin:22px 0 10px;padding-left:11px;border-left:3px solid var(--indigo)}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:20px 22px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.stat{text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--cinnabar);line-height:1.2}
+.stat .l{font-size:12.5px;color:var(--sub);margin-top:5px}
+.stat .n{font-size:11.5px;color:var(--muted);margin-top:3px}
+
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f4f1ea;color:var(--sub);font-weight:700;font-size:13px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:700;white-space:nowrap}
+.pill.done{background:var(--moss-soft);color:var(--moss)}
+.pill.part{background:var(--gold-soft);color:var(--gold)}
+.pill.skel{background:var(--indigo-soft);color:var(--indigo)}
+.pill.p0{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.pill.p1{background:var(--ochre-soft);color:var(--ochre)}
+.pill.p2{background:var(--teal-soft);color:var(--teal)}
+
+.concept{border:1px solid var(--line);border-radius:11px;padding:15px 17px;background:var(--paper)}
+.concept .t{font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--cinnabar);margin-bottom:4px}
+.concept .t small{font-family:var(--sans);font-weight:500;color:var(--muted);font-size:11.5px;margin-left:5px}
+.concept p{font-size:14px;color:var(--sub);line-height:1.75}
+.concept .op{font-size:12.5px;color:var(--muted);margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+
+/* TOC */
+.chap{border:1px solid var(--line);border-radius:12px;background:var(--paper);margin-bottom:11px;overflow:hidden;box-shadow:var(--shadow)}
+.chap summary{cursor:pointer;list-style:none;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.chap summary::-webkit-details-marker{display:none}
+.chap .cn{font-family:var(--serif);font-size:13px;font-weight:800;color:#fff;background:var(--indigo);padding:4px 10px;border-radius:7px;white-space:nowrap}
+.chap .ct{font-family:var(--serif);font-size:16px;font-weight:750;flex:1;min-width:220px}
+.chap .cw{font-size:12px;color:var(--muted);font-family:var(--sans);white-space:nowrap}
+.chap .body{padding:0 18px 16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--sub);line-height:1.8}
+.chap .body p{margin-top:10px}
+.chap .body .k{font-weight:750;color:var(--ink)}
+.chap .body .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:9px 13px;border-radius:0 8px 8px 0;margin-top:10px;font-size:13.5px;color:#7a3228}
+.chap[open] summary{background:#faf8f4}
+
+/* Intro draft */
+.intro-box{background:var(--paper);border:1px solid var(--line2);border-radius:14px;padding:28px 34px;box-shadow:var(--shadow)}
+.intro-box h3{font-family:var(--serif);font-size:19px;font-weight:800;margin:24px 0 12px;color:var(--ink)}
+.intro-box h4{font-size:15.5px;font-weight:750;margin:16px 0 7px;color:var(--indigo)}
+.intro-box p{font-size:15px;line-height:1.9;margin-bottom:11px;text-align:justify}
+.intro-box ul,.intro-box ol{margin:8px 0 12px 22px;font-size:15px;line-height:1.85}
+.intro-box li{margin-bottom:6px}
+.intro-note{background:var(--gold-soft);border-left:3px solid var(--gold);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#6b5426;margin:14px 0}
+.intro-tip{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);border-radius:0 9px 9px 0;padding:11px 15px;font-size:13.5px;color:#7a3228;margin:14px 0}
+.btn{display:inline-flex;align-items:center;gap:7px;background:var(--cinnabar);color:#fff;font-size:13.5px;font-weight:700;padding:10px 18px;border-radius:9px;transition:.18s}
+.btn:hover{background:#862f24;transform:translateY(-1px)}
+.btn.ghost{background:var(--paper);color:var(--cinnabar);border:1px solid var(--cinnabar)}
+.btn.ghost:hover{background:var(--cinnabar-soft)}
+.btn-row{display:flex;gap:11px;flex-wrap:wrap;margin:14px 0}
+
+/* References */
+.ref-group{margin-bottom:22px}
+.ref-group .gt{font-family:var(--serif);font-size:15.5px;font-weight:800;color:var(--cinnabar);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.ref-group .gt span{font-family:var(--sans);font-size:11.5px;font-weight:600;color:var(--muted)}
+.ref{display:grid;grid-template-columns:34px 1fr;gap:13px;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.ref .ri{font-family:var(--serif);font-size:14px;font-weight:800;color:#fff;background:var(--indigo-soft);color:var(--indigo);width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.ref .cite{font-size:14.5px;font-weight:700;line-height:1.65}
+.ref .cite em{color:var(--indigo);font-style:italic}
+.ref .link{display:inline-block;font-size:12px;color:var(--teal);border:1px solid #c9dedc;background:var(--teal-soft);padding:2px 9px;border-radius:6px;margin:6px 8px 0 0;word-break:break-all;transition:.15s}
+.ref .link:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.ref .desc{font-size:14px;color:var(--sub);line-height:1.78;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.ref .desc b{color:var(--ink)}
+.ref .role{font-size:12.5px;color:var(--cinnabar);margin-top:5px}
+
+/* Chart */
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 20px;box-shadow:var(--shadow)}
+.chart{width:100%;height:400px}
+
+.foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+.foot b{color:var(--sub)}
+
+
+/* 章节独立页专用 */
+.chapter-head{background:linear-gradient(135deg,#25314e 0%,#3b4c8c 55%,#5a3c4a 100%);color:#fff;border-radius:16px;padding:26px 32px;box-shadow:var(--shadow);margin-bottom:16px}
+.chapter-head .eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.1em;background:rgba(255,255,255,.14);padding:4px 12px;border-radius:20px;margin-bottom:12px}
+.chapter-head h1{font-family:var(--serif);font-size:25px;font-weight:800;line-height:1.4;margin-bottom:12px}
+.chapter-head h1 .cno{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.28);font-size:15px;padding:3px 11px;border-radius:8px;margin-right:10px;vertical-align:middle}
+.chapter-head .meta{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:rgba(255,255,255,.8)}
+.chapter-head .meta .pill{background:rgba(255,255,255,.16);color:#fff}
+.ph-inline{background:var(--cinnabar-soft);color:#9E3B2E;padding:1px 5px;border-radius:4px;font-size:.94em}
+.intro-box h3,.intro-box h4{scroll-margin-top:70px}
+.intro-box table{margin:10px 0 14px}
+.intro-box .ph{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar);padding:11px 15px;border-radius:0 8px 8px 0;margin:12px 0;font-size:14.5px;color:#7a3228}
+.chapter-nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:26px}
+.chapter-nav a{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line2);border-radius:10px;padding:11px 16px;font-size:13.5px;font-weight:700;color:var(--indigo);box-shadow:var(--shadow);transition:.15s;max-width:48%}
+.chapter-nav a:hover{background:var(--indigo-soft);border-color:var(--indigo)}
+.chapter-nav a small{display:block;font-size:11px;color:var(--muted);font-weight:500;margin-top:2px}
+.chapter-nav .sp{flex:1}
+@media print{.site-nav,.btn-row,.chapter-nav,.bt-btn{display:none!important}.wrap{padding-top:0}.chapter-head{background:#25314e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+</style>
+</head>
+<body>
+<nav class="site-nav">
+  <span class="brand">🧭 木铎 · 2027 知行历</span>
+  <a class="nav-link" href="index.html">2027 知行历</a>
+  <a class="nav-link" href="books.html">木铎读书馆</a>
+  <a class="nav-link active" href="nsfc.html">国社科后期资助</a>
+  <span class="spacer"></span>
+  <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+<div class="wrap">
+  <div class="btn-row" style="margin-top:4px;margin-bottom:16px">
+    <a class="btn ghost" href="nsfc.html#toc">← 返回内容目录</a>
+    <a class="btn ghost" href="nsfc.html#refs">查看参考文献</a>
+    <button class="btn" type="button" onclick="window.print()">打印 / 存为 PDF</button>
+  </div>
+
+  <div class="chapter-head">
+    <div class="eyebrow">国家社科基金后期资助 · 《人智协同学习的失效机制与修复》</div>
+    <h1><span class="cno">第四章</span>代理权让渡：从「人定目标」到「机定目标」的滑移</h1>
+    <div class="meta"><span class="pill">骨架 + 数据占位</span><span>成书目标 3.2 万字</span><span>丁未年 · 木铎 署</span></div>
+  </div>
+
+  <div class="intro-note"><b>本章状态：</b>写作底稿骨架 + 数据占位。核心论点与建议结构已列明；<b>【待补】</b> 为须由你填入的真实访谈编码、样本统计与一手材料，本书不代笔任何虚构数据。</div>
+
+  <div class="intro-box">
+<ul><li><b>核心论点</b>：代理权沿"工具性调用→辅助性裁量→委托性判断→让渡性决策"阶梯逐级滑移，短期增益掩盖长期代价。</li><li><b>结构</b>：4.1 代理权的概念与层级；4.2 代理权阶梯的建构；4.3 判断/决策任务的负协同证据（对接 performance paradox）；4.4 代理权让渡阈值的经验刻画。</li><li><b>数据占位</b>：<span class="ph-inline">【待补：COMP26/HZ32 中关于"从自己做到让 AI 定"的转向序列、典型个案与编码频次；拟补的代理权行为日志或提示词分析】</span>。</li></ul>
+  </div>
+
+<div class="chapter-nav"><a href="nsfc-ch3.html"><span>← <b>第三章</b><small>研究设计与证据来源</small></span></a><a href="nsfc-ch5.html" style="margin-left:auto;text-align:right"><span><b>第五章</b> →<small>认知卸载与技能退化：外包、去技能化与元认知失效</small></span></a></div>
+
+  <footer class="foot">
+    <span><b>木铎的 2027 知行历</b> · 国家社科基金后期资助 · 第四章初稿</span>
+    <span>丁未年 · 木铎 署 · 内容以正式申报公告与原始文献为准</span>
+  </footer>
+</div>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#2D6A6A;border:1px solid #D8D0C4;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#2D6A6A;color:#FFFFFF;border-color:#2D6A6A}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>
