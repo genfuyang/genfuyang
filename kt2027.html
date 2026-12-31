@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木铎教学 · 2027 届毕业设计开题评阅与整改建议</title>
+<meta name="description" content="逐份精读 7 位学生最新开题报告，按内容概述、存在问题、具体建议三栏评阅，归纳三大共性问题与答辩前整改清单。">
+<meta name="theme-color" content="#1B365D">
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --amber:#D97706; --amber-soft:#FFFBEB;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --orange:#C2410C; --orange-soft:#FFF7ED;
+  --shadow:0 6px 22px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;font-size:15.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:9px 26px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 1px 6px rgba(15,23,42,.03)}
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:14px;padding:2px 0;color:var(--brand)!important;font-weight:780;font-size:15px;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{text-decoration:none}
+.brand-logo{width:30px;height:30px;border-radius:7px;display:block;flex:0 0 30px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:12px;font-weight:600;opacity:.8;padding-left:8px;border-left:1px solid var(--line2)}
+.site-nav a.nav-link{color:#475569;font-size:13.5px;font-weight:650;padding:6px 12px;border-radius:8px;white-space:nowrap}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important;text-decoration:none}
+.site-nav a.nav-link.active{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11.5px;color:var(--mute);background:#F1F5F9;border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 70px}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:32px 36px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden;margin-bottom:18px}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.11),transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;font-size:12.5px;letter-spacing:.08em;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:600}
+.hero h1{font-size:33px;line-height:1.25;margin:0 0 10px;font-weight:780;letter-spacing:-.02em}
+.hero .lead{font-size:16px;color:rgba(255,255,255,.9);max-width:980px;line-height:1.8;margin:0}
+.hero .creed{margin-top:14px;color:#FCD34D;font-weight:650;font-size:15px}
+.hero-actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-actions a{display:inline-block;padding:7px 15px;border-radius:9px;font-size:13.5px;font-weight:650;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero-actions a.primary{background:#FCD34D;color:#1B365D;border-color:#FCD34D}
+.hero-actions a:hover{text-decoration:none;background:rgba(255,255,255,.24);color:#fff}
+.hero-actions a.primary:hover{background:#FDE68A;color:#14294B}
+.jumpbar{position:sticky;top:49px;z-index:45;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 3px 12px rgba(15,23,42,.05)}
+.jumpbar .jb-label{font-size:12.5px;font-weight:750;color:var(--brand);margin:0 6px 0 4px}
+.jumpbar a{font-size:12.5px;font-weight:650;color:var(--sub);padding:4px 10px;border-radius:7px}
+.jumpbar a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.jumpbar a.on{background:var(--accent);color:#fff}
+.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;margin:14px 0 18px;line-height:1.85;font-size:15.5px;color:var(--ink);box-shadow:var(--shadow)}
+.tldr .k{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:750;padding:1px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.tldr.gold{border-left-color:var(--amber);background:#FFFCF5}
+.tldr.gold .k{background:var(--amber);color:#1B365D}
+section.sec{margin:26px 0}
+.sec-head{display:flex;align-items:baseline;gap:11px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.sec-num{font-size:15px;font-weight:780;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:7px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.sec-head h2{margin:0;font-size:22px;font-weight:760;color:var(--brand);letter-spacing:-.01em}
+.sec-head .hint{margin-left:auto;font-size:13px;color:var(--mute)}
+h3.sub-h{font-size:18px;font-weight:740;color:var(--brand);margin:22px 0 10px}
+h4{font-size:16px;font-weight:720;margin:14px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);margin-bottom:14px}
+.grid{display:grid;gap:14px}
+.grid > *{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:25px;font-weight:800;color:var(--accent);line-height:1.2;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.kpi.g .v{color:var(--gold)} .kpi.t .v{color:var(--teal)} .kpi.m .v{color:var(--moss)}
+.kpi .l{font-size:13.5px;font-weight:700;margin-top:6px;color:var(--ink)}
+.kpi .s{font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.55}
+.ct{font-size:16.5px;font-weight:740;color:var(--brand);margin:0 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs{font-size:13px;color:var(--mute);margin-bottom:10px;line-height:1.65}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.tag.gold{background:#FEF3C7;color:#B45309} .tag.teal{background:#ECFEFF;color:#0E7490} .tag.moss{background:#ECFDF5;color:#047857}
+.tag.indigo{background:#EEF2FF;color:#4338CA} .tag.orange{background:#FFF7ED;color:#C2410C} .tag.gray{background:#F1F5F9;color:#475569}
+.badge-soft{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#F1F5F9;color:var(--sub);font-weight:650}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;line-height:1.65}
+th{background:#F1F5F9;color:#1B365D;font-weight:750;text-align:left;padding:10px 11px;border-bottom:1px solid var(--line2);white-space:nowrap;font-size:13.5px}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#F8FAFC}
+tr.hl td{background:#EFF6FF!important}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{color:var(--mute)} .sub{color:var(--sub)}
+.btn{display:inline-block;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:8px;padding:6px 14px;font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.gold{background:#FFFBEB;border-color:#FCD34D;color:#92400E}
+.btn.gold:hover{background:#FEF3C7;border-color:#D97706;color:#92400E}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.tab-btn{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:10px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:all .15s}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(27,54,93,.18)}
+.panel{display:none}
+.panel.on{display:block}
+.filter-pills{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.fp{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:20px;padding:4px 12px;font:inherit;font-size:12.5px;font-weight:650;cursor:pointer}
+.fp.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.callout{background:var(--accent-soft);border:1px solid #BFDBFE;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.callout.gold{background:#FFFBEB;border-color:#FDE68A;border-left-color:#D97706}
+.callout.orange{background:#FFF7ED;border-color:#FED7AA;border-left-color:#C2410C}
+.callout.teal{background:#ECFEFF;border-color:#A5F3FC;border-left-color:#0891B2}
+blockquote{margin:12px 0;padding:11px 16px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:0 10px 10px 0;color:var(--ink);font-weight:550}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flow .step{flex:1;min-width:140px;background:#fff;border:1px solid var(--line2);border-top:4px solid var(--accent);border-radius:10px;padding:10px 12px}
+.flow .step.gold{border-top-color:var(--amber)}
+.flow .step .n{font-size:12px;font-weight:800;color:var(--accent);font-family:ui-monospace,monospace}
+.flow .step.gold .n{color:var(--gold)}
+.flow .step .t{font-size:15px;font-weight:750;margin:2px 0 4px}
+.flow .step .d{font-size:12.5px;color:var(--sub);line-height:1.55}
+.ck-item{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.65}
+.ck-item:last-child{border-bottom:none}
+.ck-item:hover{background:#F8FAFC}
+.ck-item input{margin-top:5px;width:16px;height:16px;accent-color:#1D4ED8;flex:0 0 16px;cursor:pointer}
+.ck-item.done label{text-decoration:line-through;color:var(--mute)}
+.ck-item label{cursor:pointer;flex:1}
+.pbar{height:8px;background:#E2E8F0;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar > i{display:block;height:100%;background:linear-gradient(90deg,#1D4ED8,#0E7490);border-radius:99px;transition:width .25s}
+.mat-lv{display:inline-block;min-width:42px;text-align:center;font-size:12.5px;font-weight:750;border-radius:6px;padding:2px 6px;cursor:pointer;border:none;font-family:inherit}
+.mat-3{background:#1D4ED8;color:#fff}.mat-2{background:#DBEAFE;color:#1E40AF}.mat-1{background:#FEF3C7;color:#92400E}
+.wk-row{cursor:pointer}
+.wk-row.selected td{background:#DBEAFE!important;border-top:1px solid #93C5FD;border-bottom:1px solid #93C5FD}
+.rng-row{display:grid;grid-template-columns:170px 1fr 48px;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.rng-row input[type=range]{width:100%;accent-color:#1D4ED8}
+.chart{width:100%;height:360px}
+.chart-lg{width:100%;height:420px}
+.fb{display:none;padding:14px;background:#F8FAFC;border:1px dashed var(--line2);border-radius:10px;color:var(--sub);font-size:13.5px}
+details.fold{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:10px;overflow:hidden}
+details.fold summary{cursor:pointer;padding:12px 16px;font-weight:720;color:var(--brand);background:#F8FAFC;list-style:none;display:flex;align-items:center;gap:8px}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::before{content:"▸";color:var(--accent);font-size:15px}
+details.fold[open] summary::before{content:"▾"}
+details.fold .fold-body{padding:14px 18px;border-top:1px solid var(--line)}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ref-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.ref-card .rc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ref-card .rc-title{font-size:15px;font-weight:730;color:var(--ink);line-height:1.45}
+.ref-card .rc-meta{font-size:12px;color:var(--mute);margin:4px 0 8px}
+.ref-card .rc-pts{font-size:13.5px;color:var(--sub);line-height:1.7}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+code.inline{background:#F1F5F9;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0F172A}
+@media(max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ref-grid{grid-template-columns:1fr}
+  .jumpbar{position:static}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:16px 14px 60px}
+  .hero{padding:24px 20px}
+  .hero h1{font-size:26px}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rng-row{grid-template-columns:1fr;gap:4px}
+  .site-nav{padding:8px 12px}
+  .nav-brand-sub{display:none}
+}
+@media print{
+  .site-nav,.jumpbar,.bt-btn,.tabs,.filter-pills,.btn{display:none!important}
+  .panel{display:block!important}
+  .hero{background:#fff!important;color:#000!important;border:1px solid #ccc}
+  .hero .lead,.hero .creed{color:#111!important}
+  body{background:#fff;font-size:12px}
+}
+</style>
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{--brand:#1B365D;--accent:#1D4ED8;--bg:#F4F7FB;--ink:#1E293B;--sub:#475569;--mute:#5B6B7F;--gold:#B45309;--amber:#D97706}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+<style>
+html,body{overflow-x:clip}
+.subj-block h4{font-size:15.5px;font-weight:780;color:var(--brand);margin:0 0 8px;padding-left:10px;border-left:4px solid var(--brand)}
+.subj-block ol li{margin-bottom:6px}
+#sources .table-wrap table{min-width:640px}
+@media(max-width:640px){#reviews h3{font-size:18px}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link active" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+<div class="wrap">
+<div class="jumpbar"><span class="jb-label">本页跳转</span><a href="#overview">总览对照</a><a href="#common">共性问题</a><a href="#reviews">逐人评阅</a><a href="#checklist">整改清单</a><a href="#sources">依据口径</a></div>
+<header class="hero">
+  <span class="hero-tag">木铎教学 · 2027 届毕业设计 · 开题报告评阅</span>
+  <h1>2027 届毕业设计 · 开题评阅与整改建议</h1>
+  <p class="lead">逐份精读 7 位学生<b>最新开题报告</b>（含 12/31 修订版），按「内容概述 → 存在问题 → 具体建议」三栏评阅：结论先行、按整改优先级排序，所有判断落到具体题号、维度、文献与阈值，不空泛表态。</p>
+  <p class="creed">一句话结论：选题聚焦、文献达标、方案可用，但<b>「可测判据」与「前后一致」是共同的最后一公里</b>——把方向词换成通过线，开题即可一次过。</p>
+  <div class="hero-actions">
+    <a class="primary" href="#overview">总览对照</a>
+    <a href="#common">三大共性问题</a>
+    <a href="#reviews">逐人评阅</a>
+    <a href="#checklist">整改清单</a>
+    <a href="teaching.html">返回木铎教学</a>
+  </div>
+</header>
+<div class="tldr"><span class="k">结论先行</span>
+<b>7 份报告全部达到模板底线（正文≥3000 字、参考文献≥10 篇、外文≥2 篇、期刊论文≥4 篇），课题集中在「AIGC／大模型＋交互／可视化」，方向对、文献新、工程闭环基本成立。</b>分层看：<b>朱浩然（已按批注修订到位）、沈译文（实验设计最严谨）、舒一雄（已按批注修订）</b>为第一梯队；<b>陈嘉泳、朱宸莹、何子琰</b>框架扎实但各有硬伤待补；<b>胡圣唯</b>选题有价值但 16 步全栈范围失控，须优先做减法。三大共性问题：<b>① 量化验收判据缺失（仅朱浩然完整）② 数据合规与伦理偏薄 ③ 文献规范与前后一致性</b>。
+</div>
+<div class="kpis">
+  <div class="kpi"><div class="v">7</div><div class="l">份最新开题报告</div><div class="s">12/27–12/31 提交，含 1 份最新修订</div></div>
+  <div class="kpi m"><div class="v">3</div><div class="l">类共性硬伤</div><div class="s">判据 / 合规伦理 / 文献一致性</div></div>
+  <div class="kpi g"><div class="v">2</div><div class="l">份已按批注闭环</div><div class="s">朱浩然、舒一雄完成「批注→修订」</div></div>
+  <div class="kpi t"><div class="v">1/6</div><div class="l">开题答辩节点</div><div class="s">2027.1.6，答辩前完成整改</div></div>
+</div>
+<section class="sec" id="overview"><div class="sec-head"><span class="sec-num">01</span><h2>报告总览 · 一页对照</h2><span class="hint">按成熟度由高到低，整改优先级见末列</span></div>
+<div class="table-wrap"><table><thead><tr><th>学生</th><th>课题题目</th><th>文献数</th><th>成熟度</th><th>首要动作</th></tr></thead><tbody><tr><td><b>朱浩然</b></td><td>基于 NFC 与大模型的实体物品 AI 交互系统设计与实现</td><td>32 篇</td><td><span class="tag moss">A · 已按批注修订到位</span></td><td>保持，答辩前锁样本</td></tr><tr><td><b>沈译文</b></td><td>交互智能阅读系统设计与实现</td><td>24 篇</td><td><span class="tag moss">A- · 实验设计最严谨</span></td><td>补表格空格与规模收敛</td></tr><tr><td><b>舒一雄</b></td><td>轻量化 AI 智能客服交互系统设计与实现</td><td>14 篇</td><td><span class="tag moss">A- · 已按批注修订</span></td><td>补量化阈值与班级号核对</td></tr><tr><td><b>陈嘉泳</b></td><td>基于评论文本的大语言模型谄媚行为影响分析与可视化</td><td>15 篇</td><td><span class="tag teal">B+ · 创新点突出</span></td><td>量化判据与差异化边界</td></tr><tr><td><b>朱宸莹</b></td><td>基于评论文本的医疗大模型风险感知分析与可视化</td><td>17 篇</td><td><span class="tag teal">B+ · 框架完整</span></td><td>口径一致与数据采集方案</td></tr><tr><td><b>何子琰</b></td><td>基于AIGC的个性化儿童绘本快速生成系统设计与实现</td><td>11 篇</td><td><span class="tag teal">B+ · 综述充分</span></td><td>补编号、量化评价与模型选型</td></tr><tr><td><b>胡圣唯</b></td><td>基于AI辅助的寻宠微信小程序设计与开发</td><td>15 篇</td><td><span class="tag orange">B · 工作量需聚焦</span></td><td>P0 收缩范围、补判据</td></tr></tbody></table></div>
+<div class="callout gold"><b>评阅口径：</b>成熟度依据「问题界定／综述支撑／方法可行性／量化判据／格式规范」五项综合判定，非答辩评分；A／A- 表示可直答辩、B+ 表示补关键点后通过、B 表示需先收缩范围。所有分析仅依据学生提交文本，未预设分数。</div>
+</section>
+<section class="sec" id="common"><div class="sec-head"><span class="sec-num">02</span><h2>三大共性问题与整体建议</h2><span class="hint">一次改到位，七份同时受益</span></div>
+<div class="grid g3">
+<div class="card"><div class="ct"><span class="tag orange">01</span> 量化验收判据普遍缺失</div><p class="cs"><b>问题：</b>7 份中仅朱浩然给出完整可测阈值（首次识别≥95%、指代错误率≤5%、事实正确率≥90%、SUS≥70 等）；其余多用「提高准确率」「降低时延」「评估可用性」等方向词，未写「多少算通过」。开题答辩最易被追问的正是这一条。</p><div class="callout orange" style="margin:8px 0 0;font-size:13.5px"><b>建议：</b>统一要求：每个主问题／子问题配「指标＋阈值＋测法＋通过条件」四要素；SUS 写参照分（约 68 或 70），分类任务写宏平均 F1／κ 一致性，检索写 Recall@k／Top-k 命中率，时延写峰值内存与首字时延上限。</div></div>
+<div class="card"><div class="ct"><span class="tag gold">02</span> 数据合规与伦理边界偏薄</div><p class="cs"><b>问题：</b>涉及评论爬虫（朱宸莹、陈嘉泳）、宠物图片采集（胡圣唯）、儿童阅读反馈（何子琰）、用户测试（沈译文、舒一雄、朱浩然）的报告，多数只写「公开数据、脱敏」，缺平台协议、采集规模、知情同意、未成年人授权与 AIGC 使用披露。</p><div class="callout gold" style="margin:8px 0 0;font-size:13.5px"><b>建议：</b>统一补一小节「数据与伦理」：写明来源平台与字段、采集频率与规模、匿名化/脱敏规则、用户测试知情同意与退出方式、儿童任务的家长授权、AIGC 辅助声明；可参照沈译文「不据停留时间推断理解」与朱浩然「默认不保存原始语音」的克制口径。</div></div>
+<div class="card"><div class="ct"><span class="tag teal">03</span> 文献规范与前后一致性</div><p class="cs"><b>问题：</b>已发现的具体硬伤：何子琰参考文献缺 [1]–[11] 序号且问题「2.」漏编号；朱宸莹八维风险在方法部分漏「可用可及」；沈译文指导教师栏空白；舒一雄班级号 7 位疑漏一位；胡圣唯 [3] 缺作者、[11][12] 关联弱；多篇 2026 年预刊／[J/OL] 文献待核可检索性。</p><div class="callout teal" style="margin:8px 0 0;font-size:13.5px"><b>建议：</b>答辩前逐条核对 GB/T 7714 著录与正文引用编号一一对应，统一术语与维度名称，填全封面栏目，并对每条 2026 年预刊／网络首发文献做一次可检索性核验，未正式见刊者标注「预刊／网络首发」。</div></div>
+</div></section>
+<section class="sec" id="reviews"><div class="sec-head"><span class="sec-num">03</span><h2>逐人评阅 · 内容 / 问题 / 建议</h2><span class="hint">按成熟度排序，一人一卡四段式</span></div>
+<div class="card" id="st-01" style="border-top:5px solid var(--brand);margin-bottom:18px">
+<div class="subj-head" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line2)"><div class="subj-no" style="background:var(--brand);color:#fff;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 40px">01</div><div style="flex:1;min-width:200px"><h3 style="margin:0 0 3px;font-size:20px;color:var(--brand)">朱浩然 · 基于 NFC 与大模型的实体物品 AI 交互系统设计与实现</h3><div class="cs" style="font-size:12.5px;color:var(--mute)">开题报告_NFC与大模型的实体物品AI交互系统.docx（12/31 15:30，本批最新） ｜ 32 篇（含 2026 年新文献）</div></div><span class="tag moss">A · 已按批注修订到位</span></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>① 内容概述</h4><p style="margin:0">以博物馆连续观展为验证场景，用 NFC 触碰选定展品、切换对象后仍就“它”提问。综述按国内／国外／NFC 与二维码选型／评述四段展开，补上了此前批注指出的「为何用 NFC 而非二维码」论证与 iOS Safari 不支持 Web NFC 的兼容方案；主问题＋三子问题均配可测阈值（首次识别≥95%、指代错误率≤5%、事实正确率≥90%、引用充分率≥95%、SUS≥70、任务完成率≥90%）。</p></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>② 存在问题</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>测试矩阵偏重：8 种手机×标签组合共 160 次、120 道可答题＋20 道资料不足题、24 名参与者交叉实验＋双评阅者盲评，一个学期内能否全部落地存疑。</li><li>量化判据以「8 种组合每组≥95%」一刀切，但 iOS 走系统后台读卡通知、Android 走 Web NFC，两端机制不同，不宜共用同一通过线。</li><li>六件展品需外观相近、关键事实可区分且馆藏资料可查，权威出处与配图授权尚未落实。</li></ol></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>③ 具体建议</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>把「切换展品后首问合格率」收敛为唯一主判据，终端兼容测试先做 2 Android＋2 iPhone 的最小矩阵，避免设备组合爆炸。</li><li>Android/iOS 分端设通过线并单列首次任务学习成本；正式测试前固定题集、判据与评分表并做预试。</li><li>立即锁定六件展品的权威馆藏出处与图文授权，建立「资料卡—原文片段—适用展品」对照表，作为答案核查的唯一依据。</li></ol></div>
+<div class="callout teal" style="margin:0"><b>溯源与定位：</b>对照朱浩然/问题.txt 三条批注（文献断层、判据缺失、iOS Web NFC）已逐条补全，是 7 份中唯一完成一轮「批注→修订」闭环的报告。</div>
+</div>
+<div class="card" id="st-02" style="border-top:5px solid var(--brand);margin-bottom:18px">
+<div class="subj-head" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line2)"><div class="subj-no" style="background:var(--brand);color:#fff;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 40px">02</div><div style="flex:1;min-width:200px"><h3 style="margin:0 0 3px;font-size:20px;color:var(--brand)">沈译文 · 交互智能阅读系统设计与实现</h3><div class="cs" style="font-size:12.5px;color:var(--mute)">沈译文-交互智能阅读系统设计与实现-开题报告.docx（12/27 18:37） ｜ 24 篇（外文 15，含 CHI/CHI EA/TOCHI/ACM）</div></div><span class="tag moss">A- · 实验设计最严谨</span></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>① 内容概述</h4><p style="margin:0">以带文字层 PDF 为输入，围绕同一疑问研究「原文定位→理解检验→跨次恢复」。以 Winne & Hadwin 自我调节学习模型＋外部认知为理论支点，把「提问处」与「依据处」分开保存；三项用户任务（原文定位与续读、独立解释与理解自评、跨次找回）均给出对照条件、评分要点与统计口径，并明确「不从停留时间推断理解状态」，学术克制值得肯定。</p></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>② 存在问题</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>封面「指导教师」栏空白，属形式硬伤，须补填。</li><li>用户测试为 12–16 人×两次（间隔约三天）×三项任务＋配对比较，招募与执行周期偏长，且需统一材料与伦理告知。</li><li>文献中 2026 年预刊 DOI 较多（如 Studies in Higher Education、Human–Computer Interaction 等），个别条目的卷期页码尚未完整，需核验可检索性。</li></ol></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>③ 具体建议</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>补填指导教师栏；先把「选中原文—提问—查看依据—返回续读」打通并做 3–4 人预试，再决定是否保留全部三项正式任务。</li><li>将「解析准确率、定位成功率、引用一致率、回答正确率」落到具体数值目标（如定位成功率≥90%），与 SUS 一并作为验收线。</li><li>逐条核对 2026 年预刊文献的 DOI／卷期，未正式见刊者标注「预刊」；用户测试补知情同意与数据匿名方案。</li></ol></div>
+<div class="callout teal" style="margin:0"><b>溯源与定位：</b>文献覆盖阅读中断恢复（EyeBookmark、SearchBar）、AI 辅助阅读（Paper Plain、SARA）与理解监控（Liu 等两项实验），综述与后续实验一一对应。</div>
+</div>
+<div class="card" id="st-03" style="border-top:5px solid var(--brand);margin-bottom:18px">
+<div class="subj-head" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line2)"><div class="subj-no" style="background:var(--brand);color:#fff;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 40px">03</div><div style="flex:1;min-width:200px"><h3 style="margin:0 0 3px;font-size:20px;color:var(--brand)">舒一雄 · 轻量化 AI 智能客服交互系统设计与实现</h3><div class="cs" style="font-size:12.5px;color:var(--mute)">舒一雄-开题报告1.docx（12/27 18:37）＋舒一雄-毕设技术栈.docx ｜ 14 篇（外文 8，含 IEEE SPM / TOIS / AAAI / NeurIPS）</div></div><span class="tag moss">A- · 已按批注修订</span></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>① 内容概述</h4><p style="margin:0">面向电商售后，把意图识别、RAG 知识检索、情感感知、4/8 bit 量化与转人工集成到同一本地原型。对照舒一雄/问题.txt 四条批注已补人机协同／转人工／评测文献，研究问题改为文献归纳后提出，术语前后统一；技术栈附表给出 Vue3＋FastAPI＋Qwen2.5-3B-Instruct＋llama.cpp/GGUF＋BGE/FAISS＋SQLite，工程闭环清晰。</p></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>② 存在问题</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>四个研究问题（意图准确率、回答准确性、资源占用与质量平衡、人机协同）仍以方向词表述，缺可验收的数值门槛。</li><li>量化实验依赖本地设备跑 3B 模型，需先实测 4/8 bit 的峰值内存与首字时延，确认实验室机器可行。</li><li>封面班级号「2333111」仅 7 位，与同班 8 位学号口径不一致，疑漏一位，须核对。</li></ol></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>③ 具体建议</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>为每个研究问题补一条可测判据：意图识别宏平均 F1、Recall@k、量化后内存/首字时延上限、转人工精确率/召回率与 SUS 参照分。</li><li>开题后两周内在目标机器上完成 3B 基座 4/8 bit 预跑，若时延不可接受则下调模型规模或改为云端对照。</li><li>核对班级号；转人工标注补双人一致性与转接轮次偏差口径，并明确知识来源展示与人工接管证据链的 FDE 落点。</li></ol></div>
+<div class="callout teal" style="margin:0"><b>溯源与定位：</b>对照舒一雄/问题.txt 四条批注（补文献、研究问题后置、分点阐述、术语统一）已逐条修订，问题表述不再堆砌词汇。</div>
+</div>
+<div class="card" id="st-04" style="border-top:5px solid var(--brand);margin-bottom:18px">
+<div class="subj-head" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line2)"><div class="subj-no" style="background:var(--brand);color:#fff;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 40px">04</div><div style="flex:1;min-width:200px"><h3 style="margin:0 0 3px;font-size:20px;color:var(--brand)">陈嘉泳 · 基于评论文本的大语言模型谄媚行为影响分析与可视化</h3><div class="cs" style="font-size:12.5px;color:var(--mute)">陈嘉泳开题报告.doc（12/27 18:38） ｜ 15 篇（外文 9，含 ICLR/ACL/NAACL/OpenAI 官方说明）</div></div><span class="tag teal">B+ · 创新点突出</span></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>① 内容概述</h4><p style="margin:0">把谄媚研究从「模型是否谄媚」推向「用户如何感知与评价谄媚」。创新点是评论驱动的谄媚探测：把评论观点转写为用户立场，构造观点顺应、立场翻转、事实让步三类测试，再与评论情感/观点关联。方法链条完整（AnnoLLM 先解释再标注→Cohen's κ→MacBERT 微调→BERTopic→顺应率/翻转率/让步率＋中立对照），并明确只做相关分析、不作因果判断。</p></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>② 存在问题</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>与朱宸莹课题同属「评论文本＋大模型＋情感/主题＋可视化」范式，数据集、流程与图表形态高度相近，需防同质化。</li><li>「评论观点转写为用户立场」主观性强，转写规则与一致性检验尚未写明；事实让步类需可核实参考答案。</li><li>标注准确率、κ 阈值、三类谄媚率的区分度与 SUS 目标均未设数值；商用模型 API 调用成本与可用性风险缺备选。</li></ol></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>③ 具体建议</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>明确与朱宸莹的边界：本课题以「评论驱动的行为探测＋三类谄媚率」为核心，数据集聚焦大模型谄媚讨论，可视化围绕行为指标而非风险感知维度。</li><li>为观点转写制定操作化规则并做双人一致性检验；事实让步题预置可核实参考答案，评测全程保留中立对照。</li><li>设标注准确率与 κ 达标线、列开源可本地部署模型作为 API 受限时的备选，并核验 [12]–[15] 网络首发文献。</li></ol></div>
+<div class="callout teal" style="margin:0"><b>溯源与定位：</b>综述覆盖 GPT-4o 回滚事件、Sharma/Perez/Cheng 及国内邓郁南、王一洲等，文献支撑与「评论—评测—关联」链路匹配度高。</div>
+</div>
+<div class="card" id="st-05" style="border-top:5px solid var(--brand);margin-bottom:18px">
+<div class="subj-head" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line2)"><div class="subj-no" style="background:var(--brand);color:#fff;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 40px">05</div><div style="flex:1;min-width:200px"><h3 style="margin:0 0 3px;font-size:20px;color:var(--brand)">朱宸莹 · 基于评论文本的医疗大模型风险感知分析与可视化</h3><div class="cs" style="font-size:12.5px;color:var(--mute)">朱宸莹开题报告.doc（12/27 18:37） ｜ 17 篇（外文 8，含 NPJ Digital Medicine / JMIR / EMNLP）</div></div><span class="tag teal">B+ · 框架完整</span></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>① 内容概述</h4><p style="margin:0">以「用户怎么说」补齐现有医疗大模型研究多依赖专家判断与测试题库的空白，构建「风险类型—情感—主题」要素体系（准确性、隐私安全、算法黑箱、责任归属、人文关怀、伦理公平、过度依赖、可用可及八维），融合情感分析、方面级情感分析与主题建模，产出雷达图／主题—情感矩阵／时间演化可视化，并给出数据、概念、技术三层难点的对策。</p></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>② 存在问题</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>基本内容列八维风险要素，研究方法第（二）节归纳维度时只列七个，漏「可用可及」，前后口径不一致。</li><li>「评论短、噪声多」已识别，但未给出具体采集平台、预计样本量、时间窗与平台协议合规依据。</li><li>标注一致性系数、宏平均 F1、SUS 等只写「计算／评价」，均无达标阈值；八维多标签叠加还需说明最小样本量。</li></ol></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>③ 具体建议</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>统一维度口径，补齐「可用可及」或明确合并理由，全文用同一套八维名称与句子描述。</li><li>写明数据源（在线医疗平台／应用商店／社交平台）、采集字段、预计规模、去重与脱敏流程，并预估双人标注工作量。</li><li>为标注一致性（如 κ≥0.7）、方面级情感宏平均 F1 与 SUS 设定通过线，并与陈嘉泳在数据与可视化主题上做区分。</li></ol></div>
+<div class="callout teal" style="margin:0"><b>溯源与定位：</b>风险感知理论溯源＋医疗人工智能风险维度来源清晰，技术保障（基线对比、交叉验证、信息保真）写得较实。</div>
+</div>
+<div class="card" id="st-06" style="border-top:5px solid var(--brand);margin-bottom:18px">
+<div class="subj-head" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line2)"><div class="subj-no" style="background:var(--brand);color:#fff;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 40px">06</div><div style="flex:1;min-width:200px"><h3 style="margin:0 0 3px;font-size:20px;color:var(--brand)">何子琰 · 基于AIGC的个性化儿童绘本快速生成系统设计与实现</h3><div class="cs" style="font-size:12.5px;color:var(--mute)">何子琰-开题报告.doc（12/27 18:38） ｜ 11 篇（外文 3：Ratner/DreamBooth/Jiang）</div></div><span class="tag teal">B+ · 综述充分</span></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>① 内容概述</h4><p style="margin:0">针对 AIGC 单幅生成强、跨页叙事弱的问题，设计「故事生成→分镜→角色设定→分页插画→整书编排」工作流，在文案确认、角色设定与单页版式保留人工干预。以角色一致性（固定特征＋参考图）和分页图文版式为两大拟解决问题，引用 FairyLandAI、DreamBooth 与儿童眼动实验支撑，评价拟用 SUS＋任务完成率＋操作耗时。</p></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>② 存在问题</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>「拟解决的主要问题」第 2 条「设计合适的绘本分页与图文版式」漏编号「2.」，与第 1 条「1.」不并列。</li><li>文末参考文献未加 [1]–[11] 序号，而正文以 [1][3][7] 等引用，无法一一对应，不符 GB/T 7714 与模板要求。</li><li>效果评价偏主观（SUS、耗时），缺角色一致性与图文匹配的量化指标；是否微调 DreamBooth、用何种文生图模型未定。</li><li>涉及儿童阅读反馈，知情同意、家长授权与图像内容安全审核的伦理条款未写明。</li></ol></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>③ 具体建议</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>补齐问题编号与参考文献序号，逐条核对正文引用与文末著录一一对应。</li><li>为角色一致性设对照（普通提示词／固定特征提示词／参考图），用人工评分＋一致性系数量化跨页特征保持；为图文匹配设可核查指标。</li><li>确定具体大模型与文生图模型版本（明确是否微调及算力预算），补家长知情同意、儿童数据匿名与内容安全审核规则。</li></ol></div>
+<div class="callout teal" style="margin:0"><b>溯源与定位：</b>综述同时覆盖技术侧（DreamBooth、可控扩散）与儿童发展侧（皮亚杰、眼动实验、亲子共读），选题依据充分。</div>
+</div>
+<div class="card" id="st-07" style="border-top:5px solid var(--brand);margin-bottom:18px">
+<div class="subj-head" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line2)"><div class="subj-no" style="background:var(--brand);color:#fff;font-size:15px;font-weight:800;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 40px">07</div><div style="flex:1;min-width:200px"><h3 style="margin:0 0 3px;font-size:20px;color:var(--brand)">胡圣唯 · 基于AI辅助的寻宠微信小程序设计与开发</h3><div class="cs" style="font-size:12.5px;color:var(--mute)">胡圣唯_开题报告 (1).doc（12/27 18:37）＋胡圣唯.txt 可扩展清单 ｜ 15 篇（外文 6，含 TPAMI / IJCV / Information Fusion）</div></div><span class="tag orange">B · 工作量需聚焦</span></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>① 内容概述</h4><p style="margin:0">以微信小程序承载「走失—发现」闭环：YOLOv8 检测＋DINOv2 ViT-S/14 提特征＋FAISS 相似召回，配合「品种判别—个体匹配」两阶段推理、LBS 区域匹配、AI 文字助手与举报审核后台。综述对细粒度识别与动物个体重识别的空白论证扎实，四个拟解决问题（小样本成像、两阶段协同效率、端到端集成、闭环状态一致）界定清楚。</p></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>② 存在问题</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>研究步骤列到（十六），覆盖需求分析、PRD、UI、云开发、YOLOv8/DINOv2/FAISS、消融实验、举报后台等全栈，工作量明显超出本科毕设一个学期的合理体量。</li><li>自建猫狗走失数据集的规模、来源授权与「同一宠物身份」标注口径未量化；小样本个体重识别的可行性缺少基线验证。</li><li>识别准确率、相似匹配 Top-k 命中率、误报率、响应时延与 SUS 均无达标阈值；参考文献 [3] 缺作者，[11][12]（遥感小目标、行人检索）与宠物场景关联较弱。</li></ol></div>
+<div class="subj-block" style="margin:10px 0 16px"><h4>③ 具体建议</h4><ol style="margin:0;padding-left:22px;line-height:1.75"><li>把范围收缩到「照片比对＋走失/寻主发布＋地图卡片」最小闭环，将举报审核后台、AI 文字助手、品种消融列为可选扩展（可参照胡圣唯.txt 的三组可扩展清单分级）。</li><li>先做 50–100 张授权样本的小规模基线，测清 DINOv2＋FAISS 的 Top-5/Top-10 命中率与时延，再决定是否上两阶段品种判别。</li><li>为检测、检索、端到端时延与 SUS 设定通过线；补齐 [3] 作者，替换或说明 [11][12] 与课题的关联，并明确图片授权与隐私保护。</li></ol></div>
+<div class="callout teal" style="margin:0"><b>溯源与定位：</b>12/16 旧版与「可扩展选择」清单显示方案已多轮扩充，当前主要风险不是方向而是范围失控，宜做减法。</div>
+</div>
+</section>
+<section class="sec" id="checklist"><div class="sec-head"><span class="sec-num">04</span><h2>开题答辩前整改清单</h2><span class="hint">勾选仅存本机浏览器，实时显示完成度</span></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><b>整改进度</b><div class="pbar" style="flex:1;min-width:160px;margin:0"><i id="ktbar" style="width:0%"></i></div><span id="ktstat" class="muted" style="font-size:13px">0 / 8</span></div>
+<div id="ktlist" style="margin-top:10px">
+<div class="ck-item"><input type="checkbox" id="ktc0"><label for="ktc0"><b>量化判据</b> — <span class="sub">每个主/子问题补齐「指标＋阈值＋测法＋通过条件」，消灭纯方向词</span></label></div>
+<div class="ck-item"><input type="checkbox" id="ktc1"><label for="ktc1"><b>主次收敛</b> — <span class="sub">每份报告明确 1 个主问题＋若干子问题，胡圣唯收缩全栈范围、朱浩然收敛终端矩阵</span></label></div>
+<div class="ck-item"><input type="checkbox" id="ktc2"><label for="ktc2"><b>参考文献</b> — <span class="sub">按 GB/T 7714 统一编号、补作者、核对正文引用一一对应；核验 2026 预刊文献</span></label></div>
+<div class="ck-item"><input type="checkbox" id="ktc3"><label for="ktc3"><b>前后一致</b> — <span class="sub">统一风险维度名称与数量、问题表述用词、封面指导教师与班级号</span></label></div>
+<div class="ck-item"><input type="checkbox" id="ktc4"><label for="ktc4"><b>数据合规</b> — <span class="sub">补平台协议、采集规模、脱敏匿名、用户测试知情同意与儿童家长授权</span></label></div>
+<div class="ck-item"><input type="checkbox" id="ktc5"><label for="ktc5"><b>技术可行</b> — <span class="sub">本地 3B 量化、DINOv2＋FAISS 小样本基线、六件展品权威出处先做预跑验证</span></label></div>
+<div class="ck-item"><input type="checkbox" id="ktc6"><label for="ktc6"><b>批注闭环</b> — <span class="sub">对照 舒一雄/问题.txt、朱浩然/问题.txt、胡圣唯.txt 逐条核销并留存修订痕迹</span></label></div>
+<div class="ck-item"><input type="checkbox" id="ktc7"><label for="ktc7"><b>防撞车</b> — <span class="sub">朱宸莹与陈嘉泳在数据集、核心构念与可视化主题上划清边界</span></label></div>
+</div></div></section>
+<section class="sec" id="sources"><div class="sec-head"><span class="sec-num">05</span><h2>依据文件与口径说明</h2><span class="hint">7 份最新报告 ＋ 3 份批注/扩展记录</span></div>
+<div class="table-wrap"><table><thead><tr><th>学生</th><th>最新报告文件（修改时间）</th><th>辅助记录</th></tr></thead><tbody><tr><td>朱浩然</td><td>开题报告_NFC与大模型的实体物品AI交互系统.docx（12/31 15:30）</td><td>朱浩然/问题.txt、开题报告_前两部分_修.docx（12/16 旧版）</td></tr><tr><td>沈译文</td><td>沈译文-交互智能阅读系统设计与实现-开题报告.docx（12/27 18:37）</td><td>—</td></tr><tr><td>舒一雄</td><td>舒一雄-开题报告1.docx（12/27 18:37）</td><td>舒一雄/问题.txt、舒一雄-毕设技术栈.docx、舒一雄-开题报告.docx（12/16 旧版）</td></tr><tr><td>陈嘉泳</td><td>陈嘉泳开题报告.doc（12/27 18:38）</td><td>—</td></tr><tr><td>朱宸莹</td><td>朱宸莹开题报告.doc（12/27 18:37）</td><td>—</td></tr><tr><td>何子琰</td><td>何子琰-开题报告.doc（12/27 18:38）</td><td>—</td></tr><tr><td>胡圣唯</td><td>胡圣唯_开题报告 (1).doc（12/27 18:37）</td><td>胡圣唯.txt、胡圣唯/胡圣唯__开题报告.doc（12/16 旧版）</td></tr></tbody></table></div>
+<div class="callout gold"><b>口径说明：</b>本页仅依据目录内 7 位学生各自<b>最新一份</b>开题报告正文逐份精读形成，12/16 旧版与 3 份 txt 记录仅作版本演进与批注闭环佐证；不虚构分数、不臆测未写明的数据规模或阈值。为保护个人信息，页面不收录学号、班级等字段，仅保留姓名与课题作为教学评阅的必要标识；涉及 2026 年预刊／网络首发文献的可检索性需学生答辩前自行核验。</div>
+</section>
+<div class="foot"><span><b>木铎</b> · 2027 知行历 ｜ 资料整理与课程方案仅供教学规划参考</span><span>交互数据仅存本机浏览器 localStorage · 丁未年 木铎 署</span></div>
+</div>
+
+<script>
+(function(){
+  var links=Array.prototype.slice.call(document.querySelectorAll(".jumpbar a[href^='#']"));
+  if(!links.length) return;
+  function onScroll(){
+    var pos=window.scrollY+150, cur=null;
+    links.forEach(function(a){
+      var el=document.getElementById(a.getAttribute("href").slice(1));
+      if(el && el.offsetTop<=pos) cur=a;
+    });
+    links.forEach(function(a){ a.classList.toggle("on", a===cur); });
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+
+<script>
+(function(){
+  var KEY="muduo_kt2027_check_v1";
+  var boxes=[].slice.call(document.querySelectorAll("#ktlist input[type=checkbox]"));
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}");}catch(e){return {};}}
+  function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+  function render(){
+    var o=load(), done=0;
+    boxes.forEach(function(b,i){
+      var on=!!o[i]; b.checked=on; if(on)done++;
+      b.parentElement.classList.toggle("done",on);
+    });
+    var pct=boxes.length?Math.round(done/boxes.length*100):0;
+    var bar=document.getElementById("ktbar"), st=document.getElementById("ktstat");
+    if(bar)bar.style.width=pct+"%";
+    if(st)st.textContent=done+" / "+boxes.length+"（"+pct+"%）";
+  }
+  boxes.forEach(function(b,i){b.addEventListener("change",function(){
+    var o=load();o[i]=b.checked;save(o);render();
+  });});
+  render();
+})();
+</script>
+
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(15,23,42,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,background .18s,color .18s}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.bt-arr{font-size:18px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;font-weight:600}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop"); if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+</body>
+</html>
