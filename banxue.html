@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木铎伴学 · 高一五科知识点 · 学情 · 辅导台账</title>
+<meta name="description" content="木铎伴学：高一数学、生物、地理、物理、英语的知识点体系、12月月考学情诊断与家长辅导执行方案，一科一张独立卡片。">
+<meta name="theme-color" content="#1B365D">
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --amber:#D97706; --amber-soft:#FFFBEB;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --orange:#C2410C; --orange-soft:#FFF7ED;
+  --shadow:0 6px 22px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;font-size:15.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:9px 26px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 1px 6px rgba(15,23,42,.03)}
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:14px;padding:2px 0;color:var(--brand)!important;font-weight:780;font-size:15px;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{text-decoration:none}
+.brand-logo{width:30px;height:30px;border-radius:7px;display:block;flex:0 0 30px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:12px;font-weight:600;opacity:.8;padding-left:8px;border-left:1px solid var(--line2)}
+.site-nav a.nav-link{color:#475569;font-size:13.5px;font-weight:650;padding:6px 12px;border-radius:8px;white-space:nowrap}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important;text-decoration:none}
+.site-nav a.nav-link.active{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11.5px;color:var(--mute);background:#F1F5F9;border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 70px}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:32px 36px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden;margin-bottom:18px}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.11),transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;font-size:12.5px;letter-spacing:.08em;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:600}
+.hero h1{font-size:33px;line-height:1.25;margin:0 0 10px;font-weight:780;letter-spacing:-.02em}
+.hero .lead{font-size:16px;color:rgba(255,255,255,.9);max-width:980px;line-height:1.8;margin:0}
+.hero .creed{margin-top:14px;color:#FCD34D;font-weight:650;font-size:15px}
+.hero-actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-actions a{display:inline-block;padding:7px 15px;border-radius:9px;font-size:13.5px;font-weight:650;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero-actions a.primary{background:#FCD34D;color:#1B365D;border-color:#FCD34D}
+.hero-actions a:hover{text-decoration:none;background:rgba(255,255,255,.24);color:#fff}
+.hero-actions a.primary:hover{background:#FDE68A;color:#14294B}
+.jumpbar{position:sticky;top:49px;z-index:45;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 3px 12px rgba(15,23,42,.05)}
+.jumpbar .jb-label{font-size:12.5px;font-weight:750;color:var(--brand);margin:0 6px 0 4px}
+.jumpbar a{font-size:12.5px;font-weight:650;color:var(--sub);padding:4px 10px;border-radius:7px}
+.jumpbar a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.jumpbar a.on{background:var(--accent);color:#fff}
+.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;margin:14px 0 18px;line-height:1.85;font-size:15.5px;color:var(--ink);box-shadow:var(--shadow)}
+.tldr .k{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:750;padding:1px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.tldr.gold{border-left-color:var(--amber);background:#FFFCF5}
+.tldr.gold .k{background:var(--amber);color:#1B365D}
+section.sec{margin:26px 0}
+.sec-head{display:flex;align-items:baseline;gap:11px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.sec-num{font-size:15px;font-weight:780;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:7px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.sec-head h2{margin:0;font-size:22px;font-weight:760;color:var(--brand);letter-spacing:-.01em}
+.sec-head .hint{margin-left:auto;font-size:13px;color:var(--mute)}
+h3.sub-h{font-size:18px;font-weight:740;color:var(--brand);margin:22px 0 10px}
+h4{font-size:16px;font-weight:720;margin:14px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);margin-bottom:14px}
+.grid{display:grid;gap:14px}
+.grid > *{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:25px;font-weight:800;color:var(--accent);line-height:1.2;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.kpi.g .v{color:var(--gold)} .kpi.t .v{color:var(--teal)} .kpi.m .v{color:var(--moss)}
+.kpi .l{font-size:13.5px;font-weight:700;margin-top:6px;color:var(--ink)}
+.kpi .s{font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.55}
+.ct{font-size:16.5px;font-weight:740;color:var(--brand);margin:0 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs{font-size:13px;color:var(--mute);margin-bottom:10px;line-height:1.65}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.tag.gold{background:#FEF3C7;color:#B45309} .tag.teal{background:#ECFEFF;color:#0E7490} .tag.moss{background:#ECFDF5;color:#047857}
+.tag.indigo{background:#EEF2FF;color:#4338CA} .tag.orange{background:#FFF7ED;color:#C2410C} .tag.gray{background:#F1F5F9;color:#475569}
+.badge-soft{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#F1F5F9;color:var(--sub);font-weight:650}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;line-height:1.65}
+th{background:#F1F5F9;color:#1B365D;font-weight:750;text-align:left;padding:10px 11px;border-bottom:1px solid var(--line2);white-space:nowrap;font-size:13.5px}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#F8FAFC}
+tr.hl td{background:#EFF6FF!important}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{color:var(--mute)} .sub{color:var(--sub)}
+.btn{display:inline-block;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:8px;padding:6px 14px;font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.gold{background:#FFFBEB;border-color:#FCD34D;color:#92400E}
+.btn.gold:hover{background:#FEF3C7;border-color:#D97706;color:#92400E}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.tab-btn{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:10px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:all .15s}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(27,54,93,.18)}
+.panel{display:none}
+.panel.on{display:block}
+.filter-pills{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.fp{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:20px;padding:4px 12px;font:inherit;font-size:12.5px;font-weight:650;cursor:pointer}
+.fp.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.callout{background:var(--accent-soft);border:1px solid #BFDBFE;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.callout.gold{background:#FFFBEB;border-color:#FDE68A;border-left-color:#D97706}
+.callout.orange{background:#FFF7ED;border-color:#FED7AA;border-left-color:#C2410C}
+.callout.teal{background:#ECFEFF;border-color:#A5F3FC;border-left-color:#0891B2}
+blockquote{margin:12px 0;padding:11px 16px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:0 10px 10px 0;color:var(--ink);font-weight:550}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flow .step{flex:1;min-width:140px;background:#fff;border:1px solid var(--line2);border-top:4px solid var(--accent);border-radius:10px;padding:10px 12px}
+.flow .step.gold{border-top-color:var(--amber)}
+.flow .step .n{font-size:12px;font-weight:800;color:var(--accent);font-family:ui-monospace,monospace}
+.flow .step.gold .n{color:var(--gold)}
+.flow .step .t{font-size:15px;font-weight:750;margin:2px 0 4px}
+.flow .step .d{font-size:12.5px;color:var(--sub);line-height:1.55}
+.ck-item{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.65}
+.ck-item:last-child{border-bottom:none}
+.ck-item:hover{background:#F8FAFC}
+.ck-item input{margin-top:5px;width:16px;height:16px;accent-color:#1D4ED8;flex:0 0 16px;cursor:pointer}
+.ck-item.done label{text-decoration:line-through;color:var(--mute)}
+.ck-item label{cursor:pointer;flex:1}
+.pbar{height:8px;background:#E2E8F0;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar > i{display:block;height:100%;background:linear-gradient(90deg,#1D4ED8,#0E7490);border-radius:99px;transition:width .25s}
+.mat-lv{display:inline-block;min-width:42px;text-align:center;font-size:12.5px;font-weight:750;border-radius:6px;padding:2px 6px;cursor:pointer;border:none;font-family:inherit}
+.mat-3{background:#1D4ED8;color:#fff}.mat-2{background:#DBEAFE;color:#1E40AF}.mat-1{background:#FEF3C7;color:#92400E}
+.wk-row{cursor:pointer}
+.wk-row.selected td{background:#DBEAFE!important;border-top:1px solid #93C5FD;border-bottom:1px solid #93C5FD}
+.rng-row{display:grid;grid-template-columns:170px 1fr 48px;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.rng-row input[type=range]{width:100%;accent-color:#1D4ED8}
+.chart{width:100%;height:360px}
+.chart-lg{width:100%;height:420px}
+.fb{display:none;padding:14px;background:#F8FAFC;border:1px dashed var(--line2);border-radius:10px;color:var(--sub);font-size:13.5px}
+details.fold{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:10px;overflow:hidden}
+details.fold summary{cursor:pointer;padding:12px 16px;font-weight:720;color:var(--brand);background:#F8FAFC;list-style:none;display:flex;align-items:center;gap:8px}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::before{content:"▸";color:var(--accent);font-size:15px}
+details.fold[open] summary::before{content:"▾"}
+details.fold .fold-body{padding:14px 18px;border-top:1px solid var(--line)}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ref-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.ref-card .rc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ref-card .rc-title{font-size:15px;font-weight:730;color:var(--ink);line-height:1.45}
+.ref-card .rc-meta{font-size:12px;color:var(--mute);margin:4px 0 8px}
+.ref-card .rc-pts{font-size:13.5px;color:var(--sub);line-height:1.7}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+code.inline{background:#F1F5F9;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0F172A}
+@media(max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ref-grid{grid-template-columns:1fr}
+  .jumpbar{position:static}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:16px 14px 60px}
+  .hero{padding:24px 20px}
+  .hero h1{font-size:26px}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rng-row{grid-template-columns:1fr;gap:4px}
+  .site-nav{padding:8px 12px}
+  .nav-brand-sub{display:none}
+}
+@media print{
+  .site-nav,.jumpbar,.bt-btn,.tabs,.filter-pills,.btn{display:none!important}
+  .panel{display:block!important}
+  .hero{background:#fff!important;color:#000!important;border:1px solid #ccc}
+  .hero .lead,.hero .creed{color:#111!important}
+  body{background:#fff;font-size:12px}
+}
+</style>
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{--brand:#1B365D;--accent:#1D4ED8;--bg:#F4F7FB;--ink:#1E293B;--sub:#475569;--mute:#5B6B7F;--gold:#B45309;--amber:#D97706}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+<style>
+html,body{overflow-x:clip}
+.subj-head{display:flex;align-items:center;gap:13px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--line2)}
+.subj-no{color:#fff;font-size:16px;font-weight:800;width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 44px}
+.subj-title{flex:1;min-width:200px}
+.subj-title h3{font-size:24px;margin:0 0 3px;font-weight:800}
+.subj-title .cs{font-size:13px;color:var(--mute);margin:0}
+.subj-score{display:flex;align-items:baseline;gap:6px;border-radius:10px;padding:7px 14px;font-weight:800}
+.subj-score b{font-size:26px;line-height:1;font-family:ui-monospace,monospace}
+.subj-score span{font-size:12.5px;font-weight:650;opacity:.85}
+.subj-block{margin:16px 0 20px}
+.subj-block h4{font-size:16.5px;font-weight:780;color:var(--brand);margin:0 0 10px;padding-left:10px;border-left:4px solid var(--brand)}
+.subj .table-wrap{margin-top:0}
+.flow .step{border-top-color:var(--brand)}
+@media(max-width:640px){.subj-score b{font-size:22px}.subj-title h3{font-size:21px}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+<div class="wrap">
+<div class="jumpbar"><span class="jb-label">本页跳转</span><a href="#overview">成绩总览</a><a href="#subjects">五科卡片</a><a href="#s-math">数学</a><a href="#s-bio">生物</a><a href="#s-geo">地理</a><a href="#s-phy">物理</a><a href="#s-eng">英语</a><a href="#method">共性方法</a><a href="#parent">家长陪跑</a><a href="#docs">资料索引</a></div>
+<header class="hero">
+  <span class="hero-tag">木铎伴学 · 高一五科专题</span>
+  <h1>高一五科 · 知识点 · 学情 · 辅导台账</h1>
+  <p class="lead">把数学、生物、地理、物理、英语五科的<b>知识体系</b>、<b>孩子 12 月月考学情</b>与<b>我辅导孩子的执行方案</b>收在一处：一科一张独立卡片，结论先行、按失分权重排优先级，全部依据资料库诊断与知识体系报告，不虚构分数与题型。</p>
+  <p class="creed">共同病灶：不是「基础全面差」，而是「点状记忆能拿分，过程推导 / 规范输出成片失守」——补法不是多刷题，是搭可迁移的母模型。</p>
+  <div class="hero-actions">
+    <a class="primary" href="#overview">成绩总览</a>
+    <a href="#s-math">数学</a><a href="#s-bio">生物</a><a href="#s-geo">地理</a><a href="#s-phy">物理</a><a href="#s-eng">英语</a>
+    <a href="#parent">家长陪跑</a><a href="#docs">资料库索引</a>
+  </div>
+</header>
+<div class="tldr"><span class="k">结论先行</span>
+<b>五科同一病根：会「记结论」、不会「搭过程」。</b>12 月月考（杭州学军中学桐庐学校 · 高一 102 考场）成绩：英语 107.5/150（72%）相对稳，数学 87/150（58%）两极分化，地理 37/100、生物 32/100 板块塌陷，物理暂无独立月考诊断待建档。数学崩在<b>函数主线</b>（填空 0/15），生物崩在<b>细胞代谢＋有丝分裂</b>（22 题 2/11），地理崩在<b>大气整章</b>，英语崩在<b>非谓语/定语从句/主动词汇</b>这三条输出线。<b>我的辅导原则：一科只抓第一优先板块，按 7 天节奏默画过程图、规范输出、限时闭环，其余板块先维持。</b>
+</div>
+<section class="sec" id="overview"><div class="sec-head"><span class="sec-num">01</span><h2>成绩总览 · 12 月月考一页对照</h2><span class="hint">按失分权重与可补性排优先</span></div>
+<div class="kpis">
+  <div class="kpi"><div class="v">87<span style="font-size:15px">/150</span></div><div class="l">数学 · 58%</div><div class="s">填空 0/15，函数主线塌陷</div></div>
+  <div class="kpi m"><div class="v">32<span style="font-size:15px">/100</span></div><div class="l">生物 · 32%</div><div class="s">代谢主线＋有丝分裂 2/11</div></div>
+  <div class="kpi g"><div class="v">37<span style="font-size:15px">/100</span></div><div class="l">地理 · 37%</div><div class="s">大气整章系统性塌陷</div></div>
+  <div class="kpi t"><div class="v">107.5<span style="font-size:15px">/150</span></div><div class="l">英语 · 72%</div><div class="s">输入能懂、输出崩盘</div></div>
+</div>
+<div class="table-wrap"><table class=""><thead><tr><th>学科</th><th>月考分数</th><th>得分率</th><th>首要薄弱板块</th><th>第一优先补强</th><th>状态</th></tr></thead><tbody><tr><td>数学</td><td>87 / 150</td><td>58%</td><td>函数主线（填空 0/15、19题 4/17）</td><td>指对运算→恒成立/存在性→新定义建模</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>生物</td><td>32 / 100</td><td>32%</td><td>细胞代谢主线＋有丝分裂</td><td>酶→ATP→呼吸→光合 过程图</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>地理</td><td>37 / 100</td><td>37%</td><td>大气热力作用＋热力环流</td><td>大气受热三步链＋热力环流四步法</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>物理</td><td>待建档</td><td>—</td><td>矢量意识＋受力分析（体系预习）</td><td>先补数学工具，再立受力分析</td><td><span class="tag gray">待月考数据</span></td></tr><tr><td>英语</td><td>107.5 / 150</td><td>72%</td><td>非谓语＋定语从句＋主动词汇</td><td>语法规律内化＋写作五级阶梯</td><td><span class="tag indigo">稳中提输出</span></td></tr></tbody></table></div>
+<div class="callout gold"><b>口径说明：</b>数学总分以《个体学情诊断研究报告》答题卡确证口径 <b>87/150（58%）</b>为准（单选30＋多选10＋填空0＋解答47＝87，逐项相加无矛盾）；另有报告写作「87/100」系早期口径不一，此处统一采用 150 分制。地理 37 分来自卷面教师红笔批注，建议与系统登记分核对；物理暂无独立月考学情诊断报告，故不虚构分数。</div>
+<h3 class="sub-h">得分率横向对比</h3>
+<div class="card">
+<div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>英语</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:72%;height:100%;background:#4338CA;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">72% · 输入型稳，输出待补</span></div>
+<div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>数学</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:58%;height:100%;background:#1D4ED8;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">58% · 中档可靠，填空/压轴失守</span></div>
+<div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>地理</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:37%;height:100%;background:#B45309;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">37% · 大气整章塌陷</span></div>
+<div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>生物</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:32%;height:100%;background:#047857;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">32% · 代谢主线＋有丝分裂塌陷</span></div>
+<div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>物理</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:0%;height:100%;background:#0E7490;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">待建档 · 暂无月考诊断，不虚构</span></div>
+</div></section>
+<section class="sec" id="subjects"><div class="sec-head"><span class="sec-num">02</span><h2>五科独立卡片 · 知识点 / 学情 / 辅导 / 资料</h2><span class="hint">每科一张，四段式结构</span></div>
+<div class="card subj" id="s-math" style="border-top:5px solid #1D4ED8">
+<div class="subj-head"><div class="subj-no" style="background:#1D4ED8">01</div><div class="subj-title"><h3 style="color:#1D4ED8">数学</h3><div class="cs">人教版 2019 · 必修一 / 必修二 · 高一上绝对重心＝函数</div></div><div class="subj-score" style="background:#EFF6FF;color:#1D4ED8"><b>87</b><span>/ 150 · 58%</span></div><span class="tag orange">函数主线塌陷</span></div>
+<div class="subj-block"><h4>① 知识点体系与高频陷阱</h4>
+<div class="table-wrap"><table class=""><thead><tr><th>章节 / 模块</th><th>核心知识点</th><th>易错 / 地位</th></tr></thead><tbody><tr><td>01 集合与常用逻辑用语</td><td>集合运算、充分必要条件、全称/存在量词</td><td>A⊆B 包含关系与端点验证</td></tr><tr><td>02 一元二次函数、方程和不等式</td><td>含参二次不等式、基本不等式（一正二定三相等）、恒成立↔最值</td><td>取等条件未验证、任意/存在方向写反</td></tr><tr><td>03 函数的概念与性质（最大难点）</td><td>定义域/值域/解析式、单调性、奇偶性、对称性周期性、抽象函数</td><td>所有性质讨论前先看定义域；奇偶漏定义域对称</td></tr><tr><td>04 指数函数与对数函数</td><td>分数指数与负指数、换底公式、指对图像与定点、复合函数、零点二分法</td><td>换元忘写新元范围；真数&gt;0、底数&gt;0且≠1</td></tr><tr><td>05 三角函数</td><td>弧度制、诱导公式、同角关系、和差角/二倍角/辅助角、解三角形</td><td>终边相同角漏 k∈Z；诱导与二倍角符号</td></tr><tr><td>06–10 必修二</td><td>平面向量、复数、立体几何初步、直线与圆、概率统计</td><td>立体几何证明须写清「平面内两条相交直线」</td></tr><tr><td>11 数列（春季提前嵌入）</td><td>等差/等比通项与前 n 项和、裂项相消、错位相减</td><td>由 aₙ=Sₙ−Sₙ₋₁ 求通项须单独验 n=1</td></tr></tbody></table></div>
+<div class="callout" style="margin-top:10px"><b>方法主线：</b>胡源体系内核＝「命题人视角 + 步骤化」：定义法证单调性五步（取值→作差→变形→定号→结论）、奇偶性三步、恒成立「找最值→分参→解不等式」。把隐性思维显性化，比背技巧更有效。</div>
+</div>
+<div class="subj-block"><h4>② 孩子学情诊断</h4>
+<p>12 月月考 87/150（58%，答题卡确证；较期中 64 分大幅进步）。单选 30/40、多选 10/18、填空 <b>0/15</b>、解答 47/77（第16题 15/15 满分、第19题 4/17）。得分呈「高台＋深谷」两极：有明确套路的稳拿，需独立构造与多步运算的成片失守。</p>
+<div class="callout teal"><b>优势区（务必守住）：</b>常规运算与概念在线：第16题三角求值满分、单选集合/定义域/充分条件稳定、第17题分段建模 10/15。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>优先级</th><th>薄弱知识点 / 模块</th><th>题号 / 表现</th><th>失分本质</th></tr></thead><tbody><tr><td>P0</td><td>指数与对数运算（分数指数幂、换底公式、对数恒等式）</td><td>填空12、18 → 0 分</td><td>混合运算未自动化，见复合式即卡</td></tr><tr><td>P0</td><td>同构法 / 构造函数解指数方程</td><td>填空14 → 0 分</td><td>不会把 aeᵃ=e² 化为同构形式</td></tr><tr><td>P0</td><td>恒成立 / 存在性 → 值域包含 → 最值</td><td>18(3)、19(2)(3)</td><td>「量词→值域→最值」三级模型缺失</td></tr><tr><td>P0</td><td>新定义函数题建模（k 倍值区间）</td><td>第19题 4/17</td><td>读定义→列方程→验证的存在性论证不完整</td></tr><tr><td>P1</td><td>对数函数定义域与单调性、集合求参</td><td>18(1)(2)、15</td><td>参数分类漏端点、端点验证不严谨</td></tr></tbody></table></div>
+<div class="callout orange"><b>第一优先补强：</b>打通<b>函数主线</b>：指数对数运算 → 对数函数 → 恒成立/存在性转化 → 新定义建模。一项贡献约 34 分失分（填空15＋19题13＋18题6）。不是多刷题，而是掌握可复用模型。</div>
+</div>
+<div class="subj-block"><h4>③ 我辅导孩子的执行方案</h4>
+<div class="flow" style="margin-top:6px">
+<div class="step"><div class="n">STEP 1</div><div class="d">第1–2天 · 打通运算：分数指数幂＋换底公式＋对数恒等式，每天10道混合运算，5分钟内全对；重做填空12</div></div>
+<div class="step"><div class="n">STEP 2</div><div class="d">第3天 · 同构法：专练 x·eˣ=c 与 x+ln x=c，各5道，写出「构造函数→验证单调→脱壳」三步</div></div>
+<div class="step"><div class="n">STEP 3</div><div class="d">第4天 · 对数函数：定义域/单调性/复合参数讨论，重做18(1)(2)，分类讨论写成表格</div></div>
+<div class="step"><div class="n">STEP 4</div><div class="d">第5天 · 量词转化：整理「任意/存在」四种组合的最值对照表，重做18(3)，口头讲清为何取该最值</div></div>
+<div class="step"><div class="n">STEP 5</div><div class="d">第6天 · 新定义建模：三步法（翻译定义→转化方程→验证存在）重做19题，补(2)(3)论证</div></div>
+<div class="step"><div class="n">STEP 6</div><div class="d">第7天 · 闭环检验：限时重做填空12–14与18、19题，目标填空拿满15分、19题≥10分</div></div>
+</div>
+<div class="callout gold"><b>家长陪跑动作：</b>① 强制「两步草稿法」：填空先写公式变形再写结果、特殊值验算，禁止心算直填；② 贴「先化角」「换元写定义域」两张检查卡；③ 多选逐项写一句理由；④ 双周小测只批「结果正确率＋步骤完整度」两个维度。</div>
+</div>
+<div class="subj-block"><h4>④ 资料库原文直达 <span class="muted" style="font-weight:400;font-size:12.5px">（需本人账号登录）</span></h4>
+<div class="ref-grid">
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/jwGFjHcWel75dvArZr4u0Z" target="_blank" rel="noopener">高一数学12月月考_个体学情诊断研究报告（终版·答题卡确证） ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/DZCipgVIs3HQIitLYNe2OZ" target="_blank" rel="noopener">高一数学12月月考-学情诊断与补强报告 ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/pSHnWbBqnx0mKCvJQ9uZtC" target="_blank" rel="noopener">高一数学12月月考_逐题精讲（第13/14/19/10/11题） ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/U8IdWO4HOHv3XuGbxqJk3E" target="_blank" rel="noopener">胡源高一数学章节知识与方法研究报告 ↗</a></div></div>
+</div></div>
+</div>
+<div class="card subj" id="s-bio" style="border-top:5px solid #047857">
+<div class="subj-head"><div class="subj-no" style="background:#047857">02</div><div class="subj-title"><h3 style="color:#047857">生物</h3><div class="cs">人教版 2019 · 必修一《分子与细胞》· 六章一条「分子→细胞命运」主线</div></div><div class="subj-score" style="background:#ECFDF5;color:#047857"><b>32</b><span>/ 100 · 32%</span></div><span class="tag orange">代谢主线＋有丝分裂塌陷</span></div>
+<div class="subj-block"><h4>① 知识点体系与高频陷阱</h4>
+<div class="table-wrap"><table class=""><thead><tr><th>章节 / 模块</th><th>核心知识点</th><th>易错 / 地位</th></tr></thead><tbody><tr><td>第1章 走近细胞</td><td>细胞学说、生命系统9层次、原核/真核区别、高倍显微镜「偏哪移哪」</td><td>概念辨析高频，难度低但易错</td></tr><tr><td>第2章 组成细胞的分子</td><td>元素与化合物、蛋白质（氨基酸脱水缩合）、核酸、三类有机物检测</td><td>蛋白质多样性原因、检测颜色与操作</td></tr><tr><td>第3章 细胞的基本结构</td><td>流动镶嵌模型、八大细胞器分工、细胞核、分泌蛋白路径、生物膜系统</td><td>结构—功能—成分三者未对应</td></tr><tr><td>第4章 物质输入和输出</td><td>渗透作用、质壁分离与复原、自由/协助/主动运输比较</td><td>葡萄糖进红细胞=协助、进小肠上皮=主动</td></tr><tr><td>第5章 细胞的能量供应和利用</td><td>酶（降低活化能）、ATP⇄ADP、有氧呼吸三阶段、光合作用、色素提取分离</td><td>全册地基；本次最大失分源</td></tr><tr><td>第6章 细胞的生命历程</td><td>有丝分裂各时期特征与数量变化、装片制作、分化、衰老、凋亡</td><td>中期着丝粒排列赤道板、后期分裂</td></tr></tbody></table></div>
+<div class="callout" style="margin-top:10px"><b>方法主线：</b>「3W 法」替代背诵：每个概念问 What→How→Why；四个高性价比动作＝图文转换（80% 依托图）、纵横联系（每章画概念图）、流程式记忆（光合/呼吸/分裂顺过程记）、易混对比本（染色质/染色体、光反应/暗反应、净/总光合）。三大观念：结构与功能相适应、物质与能量观、稳态平衡观。</div>
+</div>
+<div class="subj-block"><h4>② 孩子学情诊断</h4>
+<p>12 月月考 32/100。选择题 15/60（正确率 25%，涂卡区大量涂改液与红笔订正，说明反复犹豫）、第21题 5/11、第22题有丝分裂 <b>2/11</b>、第23题 6/11、第24题 4/7。失分不是均匀分布，而是「客观题整体偏低＋有丝分裂单点崩塌」。</p>
+<div class="callout teal"><b>优势区（务必守住）：</b>记忆再现型相对强：色素提取分离、酶实验现象、无磷脂细胞器等有明确结论的点能稳拿。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>优先级</th><th>薄弱知识点 / 模块</th><th>题号 / 表现</th><th>失分本质</th></tr></thead><tbody><tr><td>P0</td><td>细胞呼吸（有氧三阶段 / 无氧产物 / O₂·CO₂ 定量）</td><td>12、17、18</td><td>阶段场所与 ATP 产量对不上；不会用气体比值推算</td></tr><tr><td>P0</td><td>酶的本质、作用机理与影响因素</td><td>11、15、20、24</td><td>「提供/降低活化能」「水解/变性」「最适温度保存」三组高频错</td></tr><tr><td>P0</td><td>光合作用过程（光反应 / 碳反应）</td><td>18、23</td><td>ATP、NADPH 作用说不清；温度曲线判断错</td></tr><tr><td>P0</td><td>有丝分裂过程、数量变化与装片实验</td><td>22 → 2/11</td><td>无「染色体-DNA-染色单体」三条曲线模型；流程步骤错乱</td></tr><tr><td>P1</td><td>ATP⇄ADP、细胞结构功能对应、科研方法</td><td>6、21、19</td><td>同位素标记（示踪）vs 差速离心混为一谈</td></tr></tbody></table></div>
+<div class="callout orange"><b>第一优先补强：</b><b>细胞代谢主线（酶 → ATP → 细胞呼吸 → 光合作用）</b>，贡献选择题约 7 道失分＋23/24 题，是全卷失分总量最大板块、必修一地基；补法必须是「画得出过程图、算得清数量关系」，不是背结论。同时用一张「有丝分裂数量变化表」抢回 22 题的 9 分。</div>
+</div>
+<div class="subj-block"><h4>③ 我辅导孩子的执行方案</h4>
+<div class="flow" style="margin-top:6px">
+<div class="step"><div class="n">STEP 1</div><div class="d">第1天 · 酶：整理「本质—机理—三性—温度/pH」一页纸，三组易错判断各写3遍；重做11、15、20</div></div>
+<div class="step"><div class="n">STEP 2</div><div class="d">第2天 · ATP：默画 A-P~P~P 与 ATP⇄ADP 双向图3遍，标注酶、场所、能量来源；重做第6题</div></div>
+<div class="step"><div class="n">STEP 3</div><div class="d">第3–4天 · 细胞呼吸：画「三阶段对照表」（场所/反应物/产物/ATP量），背熟4条气体定量口诀；重做12、17</div></div>
+<div class="step"><div class="n">STEP 4</div><div class="d">第5天 · 光合作用：画光反应↔碳反应物质与能量交换图（ATP、NADPH、CO₂、C₃、C₅、糖类）；重做18、23</div></div>
+<div class="step"><div class="n">STEP 5</div><div class="d">第6天 · 有丝分裂：画「染色体/DNA/染色单体」三条曲线，标出洋葱 2n=16 对应 16→32；重做22</div></div>
+<div class="step"><div class="n">STEP 6</div><div class="d">第7天 · 闭环检验：限时重做代谢类＋有丝分裂全部错题，正确率≥80% 再进下一板块</div></div>
+</div>
+<div class="callout gold"><b>家长陪跑动作：</b>① 陪孩子把代谢主线默画成一张过程图（口头讲「酶怎么工作→能量怎么转」）；② 建「易混对比本」，每周翻看三组高频错；③ 实验题专练「自变量/因变量/无关变量」与因果术语表达，把口语换成规范结论。</div>
+</div>
+<div class="subj-block"><h4>④ 资料库原文直达 <span class="muted" style="font-weight:400;font-size:12.5px">（需本人账号登录）</span></h4>
+<div class="ref-grid">
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/kP6TgiYbt260xmxA4YwAtn" target="_blank" rel="noopener">高一生物学12月月考-学情诊断与补强报告 ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/yaHBdF1s8h4FSTmMwEuBRa" target="_blank" rel="noopener">高一生物必修1_研究报告（知识体系＋五层法） ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/e8Ykg0joW8TtxIdMxnV3o1" target="_blank" rel="noopener">必修1 · 十分钟讲清「从分子到细胞命运」.pdf ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/6TA17R4UZZbUydslKOxpaC" target="_blank" rel="noopener">必修1_十分钟完整串讲稿 ↗</a></div></div>
+</div></div>
+</div>
+<div class="card subj" id="s-geo" style="border-top:5px solid #B45309">
+<div class="subj-head"><div class="subj-no" style="background:#B45309">03</div><div class="subj-title"><h3 style="color:#B45309">地理</h3><div class="cs">湘教版 2019 · 必修第一册（浙江学考范围：必修一＋必修二）· 五章一条因果链</div></div><div class="subj-score" style="background:#FFFBEB;color:#B45309"><b>37</b><span>/ 100 · 37%</span></div><span class="tag orange">大气整章塌陷</span></div>
+<div class="subj-block"><h4>① 知识点体系与高频陷阱</h4>
+<div class="table-wrap"><table class=""><thead><tr><th>章节 / 模块</th><th>核心知识点</th><th>易错 / 地位</th></tr></thead><tbody><tr><td>第一章 宇宙中的地球</td><td>天体系统层次、太阳辐射≠太阳活动、生命条件「三内两外」、圈层结构、地球演化</td><td>高频简答；不考地球运动计算</td></tr><tr><td>第二章 地球表面形态</td><td>流水/风/喀斯特/海岸/冰川地貌，动力→过程→形态；滑坡泥石流</td><td>V形谷=流水、U形谷=冰川；凹岸侵蚀建港</td></tr><tr><td>第三章 地球上的大气（全书最核心）</td><td>组成与垂直分层、大气受热过程、热力环流</td><td>本次整章塌陷；逻辑性最强</td></tr><tr><td>第四章 地球上的水</td><td>水循环六环节、海水性质与运动、海洋与人类</td><td>人类活动主要改地表径流</td></tr><tr><td>第五章 植被与土壤</td><td>植被与气候对应、土壤形成五因素（生物为主导）、剖面六层</td><td>浙江＝亚热带常绿阔叶林；红壤淋溶链</td></tr></tbody></table></div>
+<div class="callout" style="margin-top:10px"><b>方法主线：</b>整本书讲成「一条因果链」：太阳给能量 → 大气和水传递能量 → 外力雕刻地表 → 长出植被与土壤。学法＝画三张图（大气受热过程图、热力环流图、水循环图），默画出来这本书就通了。<b>边界红线</b>：地球自转公转、地方时、气压带风带、锋面气旋、岩石圈物质循环、自然环境整体性与差异性全在选择性必修1，必修一不考。</div>
+</div>
+<div class="subj-block"><h4>② 孩子学情诊断</h4>
+<p>12 月月考 37/100（教师红笔批注，建议与系统登记分核对）。失分呈清晰「板块塌陷」：大气热力作用 0/4、垂直分层 0/2、热力环流应用 0/2、土壤红壤 0/2；而天体系统、地质年代与化石、月相月食、冻土植被、地质灾害判断全对。</p>
+<div class="callout teal"><b>优势区（务必守住）：</b>记忆再现型与单一因果型强：天体层次、地质年代、化石、月相月食、单一气候—植被对应稳定得分。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>优先级</th><th>薄弱知识点 / 模块</th><th>题号 / 表现</th><th>失分本质</th></tr></thead><tbody><tr><td>P0</td><td>大气对太阳辐射的削弱作用（吸收/反射/散射）</td><td>3、21、22</td><td>散射与吸收混淆；红月亮不会用「蓝光散射、红光穿透」解释</td></tr><tr><td>P0</td><td>大气垂直分层与气温垂直变化曲线</td><td>4、5 → 0/2</td><td>读不出「对流层递减、平流层递增」；臭氧层/电离层记错</td></tr><tr><td>P0</td><td>大气保温作用与地面辐射</td><td>11</td><td>不理解「冰雪反射率高→地面吸收少→地面辐射弱」链条</td></tr><tr><td>P0</td><td>热力环流原理及五大应用（含日变化）</td><td>14、15、16、26(3) 全错</td><td>母模型缺失；白天/夜晚下垫面冷热判断反复出错</td></tr><tr><td>P1</td><td>土壤形成：淋溶、红壤特性、与植被对应</td><td>12、13 → 0/2</td><td>「气候—淋溶—土性—植被」证据链断裂</td></tr><tr><td>P1</td><td>主观题规范：因果链、术语、措施分类</td><td>26(3)、27(4)(5)</td><td>口语化；工程措施与生物措施混淆</td></tr></tbody></table></div>
+<div class="callout orange"><b>第一优先补强：</b><b>大气热力作用＋热力环流</b>，一项贡献约一半客观错题，且是天气、气候、洋流前置基础。补法必须是「搭结构（母模型）」，不是「背结论」。热力环流四步法：判冷热 → 热升冷沉 → 近地面热低压冷高压 → 高压流向低压；五大应用＝海陆风/山谷风/湖陆风/城市风/冰川风与穿堂风。</div>
+</div>
+<div class="subj-block"><h4>③ 我辅导孩子的执行方案</h4>
+<div class="flow" style="margin-top:6px">
+<div class="step"><div class="n">STEP 1</div><div class="d">第1–2天 · 搭骨架：手绘大气三层气温曲线图＋大气热力作用全链条图，各默画3遍</div></div>
+<div class="step"><div class="n">STEP 2</div><div class="d">第3天 · 打通母模型：用四步法把海陆风、山谷风、湖陆风、城市风各推一遍，画近地面与高空箭头</div></div>
+<div class="step"><div class="n">STEP 3</div><div class="d">第4天 · 攻克应用题：重做15、16题，把「白天/夜晚—谁热—风向」写成三列对照表</div></div>
+<div class="step"><div class="n">STEP 4</div><div class="d">第5天 · 辐射与分层：重做3、4、5、21、22题，每题口头讲「为什么选这个、其他为什么错」</div></div>
+<div class="step"><div class="n">STEP 5</div><div class="d">第6天 · 主观题规范：用模板重写26(3)、27(5)，补因果词（因为→所以→导致），口语换术语</div></div>
+<div class="step"><div class="n">STEP 6</div><div class="d">第7天 · 闭环检验：限时重做大气相关全部错题，正确率≥80% 再进下一板块</div></div>
+</div>
+<div class="callout gold"><b>家长陪跑动作：</b>① 陪孩子默画大气受热三步链「太阳暖大地→大地暖大气→大气还大地」与热力环流四步箭头；② 主干记「近地面大气直接热源是地面辐射」；③ 主观题按「先写白天/夜晚，再按受热差异→垂直运动→气压差→水平运动」四步写满因果，工程措施与生物措施分开记。</div>
+</div>
+<div class="subj-block"><h4>④ 资料库原文直达 <span class="muted" style="font-weight:400;font-size:12.5px">（需本人账号登录）</span></h4>
+<div class="ref-grid">
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/9kqKNwkhp9rYc8kAF3vINs" target="_blank" rel="noopener">高一地理12月月考-学情诊断与补强报告 ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/oViRi5g8P7rj9SeZbwzyGb" target="_blank" rel="noopener">浙江省高一地理必修一知识体系研究报告（含超纲边界） ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/X2ZypPSNgzVd1OKn4f6zYi" target="_blank" rel="noopener">必修一核心内容10分钟讲授体系（十大锚点） ↗</a></div></div>
+</div></div>
+</div>
+<div class="card subj" id="s-phy" style="border-top:5px solid #0E7490">
+<div class="subj-head"><div class="subj-no" style="background:#0E7490">04</div><div class="subj-title"><h3 style="color:#0E7490">物理</h3><div class="cs">人教版 2019 · 必修第一册 · 四章一条力学因果链</div></div><div class="subj-score" style="background:#ECFEFF;color:#0E7490"><b>—</b><span>/ 体系预习 · 待建档</span></div><span class="tag gray">暂无月考诊断</span></div>
+<div class="subj-block"><h4>① 知识点体系与高频陷阱</h4>
+<div class="table-wrap"><table class=""><thead><tr><th>章节 / 模块</th><th>核心知识点</th><th>易错 / 地位</th></tr></thead><tbody><tr><td>第一章 运动的描述</td><td>质点、参考系、时刻与时间间隔、位移/路程、速度/速率、加速度</td><td>门槛＝矢量化；x-t 斜率是速度，非轨迹</td></tr><tr><td>第二章 匀变速直线运动的研究</td><td>三个基本公式＋三个推论、v-t 图、自由落体、逐差法实验</td><td>高一上第一个分水岭；刹车先算停止时间</td></tr><tr><td>第三章 相互作用——力</td><td>重力/弹力（胡克定律）/摩擦力、力的合成与分解、共点力平衡、牛顿第三定律</td><td>受力分析是全书灵魂；一重二弹三摩擦四其他</td></tr><tr><td>第四章 运动和力的关系</td><td>牛顿第一/第二定律（F合=ma 四性）、单位制、超重失重、连接体、临界</td><td>打通力与运动；两类基本问题</td></tr></tbody></table></div>
+<div class="callout" style="margin-top:10px"><b>方法主线：</b>必修一不是四个并列单元，而是一条因果链：<b>描述运动 → 找运动规律 → 分析力的来源 → 用牛顿第二定律把力和运动接通</b>。五大通用方法＝理想化模型、矢量方向性、图像系统、受力分析、分段与临界；标准解题七步＝审题圈条件→定对象→画运动/受力图→规定正方向→选公式→分段求解→结合物理事实检验。</div>
+</div>
+<div class="subj-block"><h4>② 孩子学情诊断</h4>
+<p>资料库暂无高一物理独立月考学情诊断报告（地理诊断报告曾注明目录中《答案和解析.docx》实为物理卷答案、未用于地理分析）。本卡片以知识体系与学习方法为主，<b>待补充物理月考卷与学情数据后建档</b>，不虚构分数。</p>
+<div class="callout teal"><b>优势区（务必守住）：</b>初高中断层集中在五处（现象描述→建模推演、定性→定量、零散→闭环、套公式→分析过程、单过程→多过程临界），属学法未转型而非智力问题。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>优先级</th><th>薄弱知识点 / 模块</th><th>题号 / 表现</th><th>失分本质</th></tr></thead><tbody><tr><td>门槛1</td><td>矢量化与加速度概念</td><td>第一章/第二章</td><td>速度大≠加速度大；加速度为负≠减速；a与v同向即加速</td></tr><tr><td>门槛2</td><td>受力分析顺序化</td><td>第三章</td><td>把「向前的运动」当成「受向前的力」；凭感觉添力、漏静摩擦</td></tr><tr><td>门槛3</td><td>多过程与临界</td><td>第四章</td><td>刹车超时、弹簧弹力不突变、连接体整体法/隔离法切换</td></tr><tr><td>易错</td><td>20 条高频易错清单</td><td>全书</td><td>f=μN 的 N 是正压力非重力；作用力反作用力≠平衡力；超重失重看加速度方向</td></tr></tbody></table></div>
+<div class="callout orange"><b>第一优先补强：</b><b>把四章按因果链顺序推进，先立「矢量意识」与「受力分析」两块地基</b>。第三章受力分析是高中物理基本功：顺序化（一重二弹三摩擦四其他）＋「每力必有施力物体」是防漏防添的关键。<b>数学准备最易被低估</b>：一次函数斜率、直角三角形、特殊角三角函数、矢量运算缺位会直接卡在第三章，预习应先补数学工具而非先刷物理难题。</div>
+</div>
+<div class="subj-block"><h4>③ 我辅导孩子的执行方案</h4>
+<div class="flow" style="margin-top:6px">
+<div class="step"><div class="n">STEP 1</div><div class="d">第1步 · 补数学工具：一次函数与图像斜率、勾股定理、特殊角三角函数、矢量运算</div></div>
+<div class="step"><div class="n">STEP 2</div><div class="d">第2步 · 第一章：用「能否忽略大小形状」判质点；练 x-t、v-t 图像斜率与面积</div></div>
+<div class="step"><div class="n">STEP 3</div><div class="d">第3步 · 第二章：三个公式＋v-t 图覆盖主干，练逐差法与「刹车先算停止时间」</div></div>
+<div class="step"><div class="n">STEP 4</div><div class="d">第4步 · 第三章：受力分析顺序化，每力标出施力物体；练正交分解与共点力平衡</div></div>
+<div class="step"><div class="n">STEP 5</div><div class="d">第5步 · 第四章：F合=ma 四性＋两类基本问题；练超重失重、整体法/隔离法、临界</div></div>
+<div class="step"><div class="n">STEP 6</div><div class="d">第6步 · 闭环：标准解题七步成习惯，每次算出结果回头检验物理事实（时间/正压力不能为负）</div></div>
+</div>
+<div class="callout gold"><b>家长陪跑动作：</b>① 先确认数学工具是否到位（物理卡壳常在数学而非物理）；② 陪孩子把每道力学题的受力图规范画出来，逐个追问「这个力的施力物体是谁」；③ 要求每次算出答案后做一次「物理事实检验」；④ 待拿到物理月考卷后，按其他四科口径补建学情档案。</div>
+</div>
+<div class="subj-block"><h4>④ 资料库原文直达 <span class="muted" style="font-weight:400;font-size:12.5px">（需本人账号登录）</span></h4>
+<div class="ref-grid">
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/M9fMu6jMjU9OYoFiGhXp0Z" target="_blank" rel="noopener">高一物理必修1知识体系与学习方法研究报告（含20条高频易错） ↗</a></div></div>
+</div></div>
+</div>
+<div class="card subj" id="s-eng" style="border-top:5px solid #4338CA">
+<div class="subj-head"><div class="subj-no" style="background:#4338CA">05</div><div class="subj-title"><h3 style="color:#4338CA">英语</h3><div class="cs">人教版 必修一/二 · 高一上 · 输入型尚可、输出型集中失分</div></div><div class="subj-score" style="background:#EEF2FF;color:#4338CA"><b>107.5</b><span>/ 150 · 72%</span></div><span class="tag p1">输入能懂·输出崩盘</span></div>
+<div class="subj-block"><h4>① 知识点体系与高频陷阱</h4>
+<div class="table-wrap"><table class=""><thead><tr><th>章节 / 模块</th><th>核心知识点</th><th>易错 / 地位</th></tr></thead><tbody><tr><td>语法形式（P0）</td><td>非谓语动词（to do / doing / done）、定语从句关系词（who/which/that/whose）、非限制性从句</td><td>看「修饰关系＋主动被动＋时间性」；先行词指人/指物</td></tr><tr><td>词汇输出（P0）</td><td>主动词汇与词形变换（名/动/形/副）、首字母填空精确还原</td><td>被动词汇未转主动：认得但写不出</td></tr><tr><td>写作句法（P1）</td><td>一句一谓语、形修名副修动、不可数名词「三不」、情态动词+原形、形容词前加 be、-ed/-ing</td><td>规则学过但输出时全凭直觉</td></tr><tr><td>固定搭配与佳句（P1）</td><td>课文佳句、固定搭配背诵（last but not least / and so on）</td><td>背诵型得分点未落实</td></tr><tr><td>阅读与听力（优势）</td><td>细节题、主旨大意与推理判断</td><td>概括/推断类易错，需专项训练</td></tr></tbody></table></div>
+<div class="callout" style="margin-top:10px"><b>方法主线：</b>先补「语法规律」和「句子输出」两条腿，不在刷题量。写作按五级阶梯推进：L1 单句基本功 → L2 词性转换 → L3 固定搭配 → L4 句子升级 → L5 篇章输出＋自查；每级约 1 周，先消灭「不该错的低级错误」再追高级句式。</div>
+</div>
+<div class="subj-block"><h4>② 孩子学情诊断</h4>
+<p>12 月月考 107.5/150（约 72%）。听力＋阅读单选相对稳，说明词汇量与基本读题能力在线；但语法填空 9/15、首字母填空个位数、小说佳句填空 10/15、应用文写作 <b>8/15</b> 四块主观输出题集中失分。作文约 110 词、16 处错误且审题偏差（题目要求 mental health 却全文写 physical health）。</p>
+<div class="callout teal"><b>优势区（务必守住）：</b>输入型题目（听力、阅读细节题）整体正确率尚可，是补强的「本钱」不是短板。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>优先级</th><th>薄弱知识点 / 模块</th><th>题号 / 表现</th><th>失分本质</th></tr></thead><tbody><tr><td>P0</td><td>非谓语动词（不定式/现在分词/过去分词）</td><td>语法填空 56、59、65</td><td>三种形式功能边界不清，靠语感填</td></tr><tr><td>P0</td><td>定语从句关系词</td><td>语法填空 57 → 0 分</td><td>先行词指人/指物错位，非限制性规则不熟</td></tr><tr><td>P0</td><td>主动词汇与词形变换</td><td>首字母填空 66–75</td><td>被动词汇未转主动，拼写与四形不过关</td></tr><tr><td>P1</td><td>基础句法在写作中的运用</td><td>应用文写作 8/15</td><td>一句多谓语、advice 加 s、can held、缺 be、逗号粘连</td></tr><tr><td>P1</td><td>课文佳句 / 固定搭配背诵</td><td>佳句填空 76–90 → 10/15</td><td>背诵型得分点未落实，多题 0 分</td></tr><tr><td>P2</td><td>主旨大意与推理判断</td><td>阅读 21–24、30</td><td>细节题尚可，概括/推断类易错</td></tr></tbody></table></div>
+<div class="callout orange"><b>第一优先补强：</b>最该补也最容易补＝<b>非谓语＋定语从句＋主动词汇</b>，规则清晰、见效快，直接对应语法填空、首字母、写作三条失分线，建议 7 天集中攻克；次优先应用文「先审题（mental vs physical）＋背 8 个万能句型替换病句」。</div>
+</div>
+<div class="subj-block"><h4>③ 我辅导孩子的执行方案</h4>
+<div class="flow" style="margin-top:6px">
+<div class="step"><div class="n">STEP 1</div><div class="d">第1–2天 · 非谓语基础：不定式 vs 现在分词 vs 过去分词功能；序数词/最高级+to do、介词+doing；练20题</div></div>
+<div class="step"><div class="n">STEP 2</div><div class="d">第3天 · 非谓语应用：分词作定语/状语；完成语法填空56–65并逐题说理由；练10题</div></div>
+<div class="step"><div class="n">STEP 3</div><div class="d">第4天 · 定语从句：关系词两步判断法＋非限制性陷阱；练20题</div></div>
+<div class="step"><div class="n">STEP 4</div><div class="d">第5天 · 词形变换：整理教材核心词四宫格清单（harmony/illustrate/translate/convey/devote）；默写30词</div></div>
+<div class="step"><div class="n">STEP 5</div><div class="d">第6天 · 首字母＋佳句：首字母专项20题；背诵76–90错句（76/77/81/84/88）</div></div>
+<div class="step"><div class="n">STEP 6</div><div class="d">第7天 · 综合检测：限时各做一篇语法填空＋首字母＋应用文，形成个人错题清单</div></div>
+</div>
+<div class="callout gold"><b>家长陪跑动作：</b>① 打印「10条写作语法规则」与「考前2分钟自查清单」，每次写完作文逐条对照；② 用配套 L1 单句改错（30题）＋ L2 100词四形默写分 5 天轮训，完成后交家长核对；③ 每次写作先圈题目关键词，确认 mental / physical 不跑题；④ 坚持「词族」记法，一词一次记全 n./v./adj./adv. 四形。</div>
+</div>
+<div class="subj-block"><h4>④ 资料库原文直达 <span class="muted" style="font-weight:400;font-size:12.5px">（需本人账号登录）</span></h4>
+<div class="ref-grid">
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/cAHJDRmwi8Sime98PuGzss" target="_blank" rel="noopener">高一英语12月月考-学情诊断与补强报告（含五级阶梯＋自查清单） ↗</a></div></div>
+<div class="ref-card"><div class="rc-title"><a href="https://www.workbuddy.cn/space/d/A9Ur4kMmIdl5EIcioGFF9I" target="_blank" rel="noopener">高一英语12月月考-L1L2专项练习（学生版无答案） ↗</a></div></div>
+</div></div>
+</div>
+</section>
+<section class="sec" id="method"><div class="sec-head"><span class="sec-num">03</span><h2>跨学科共性 · 五科同一套提分逻辑</h2><span class="hint">先建模型，再练输出</span></div>
+<div class="grid g3">
+  <div class="card"><div class="ct">① 点状记忆 → 过程模型</div><p class="cs">五科最大失分源高度同源：数学「量词→值域→最值」、生物「酶→ATP→呼吸→光合」、地理「冷热不均→垂直运动→气压差→水平运动」、物理「受力→合力→a→运动学」、英语「一句一谓语→词形→搭配」。都是<b>把零散结论串成一条可推导的链</b>，换情境才会迁移。</p></div>
+  <div class="card"><div class="ct">② 输入型守成，输出型攻坚</div><p class="cs">英语听力阅读、地理记忆题、生物色素实验、数学常规计算都稳；失分集中在<b>填空/压轴、主观题、首字母、作文</b>这类「只认最终结果或规范表达」的题型。对策是强制草稿结构、规范术语与自查清单，把「会想」变成「会写、写全」。</p></div>
+  <div class="card"><div class="ct">③ 限时独立 + 归因复盘</div><p class="cs">孩子依赖逐步提示、缺独立从头算到底并验算的训练。每科 7 天节奏的收尾都是<b>限时重做错题、正确率≥80% 再进下一板块</b>；错题按「点状记忆 / 过程模型缺失 / 输出链路断裂」归类，不按题号堆砌。</p></div>
+</div>
+<div class="callout"><b>一科只抓第一优先：</b>数学函数主线、生物细胞代谢、地理大气热力、物理受力分析、英语非谓语＋定语从句。优势板块维持即可，切忌五科平均用力同时铺开——按 7 天一科滚动推进，先见效再攻坚。</div>
+</section>
+<section class="sec" id="parent"><div class="sec-head"><span class="sec-num">04</span><h2>我的辅导陪跑清单</h2><span class="hint">勾选状态仅存本机浏览器</span></div>
+<div class="card"><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><b>陪跑进度</b><div class="pbar" style="flex:1;min-width:160px;margin:0"><i id="pbar" style="width:0%"></i></div><span id="pstat" class="muted" style="font-size:13px">0 / 10</span></div>
+<div id="plist" style="margin-top:10px">
+<div class="ck-item"><input type="checkbox" id="pt0"><label for="pt0"><b>建立五科学情档案</b> — <span class="sub">把 12 月月考分数、P0 薄弱、首补板块录入本页，作为下月对照基线</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt1"><label for="pt1"><b>数学 · 两步草稿法</b> — <span class="sub">每次填空先写公式变形再写结果、特殊值验算，禁止心算直填</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt2"><label for="pt2"><b>数学 · 函数主线 7 天</b> — <span class="sub">指对运算→同构法→对数函数→量词转化→新定义建模，限时闭环</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt3"><label for="pt3"><b>生物 · 默画代谢主线</b> — <span class="sub">陪画「酶→ATP→呼吸→光合」过程图＋有丝分裂三条数量曲线</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt4"><label for="pt4"><b>地理 · 默画三张图</b> — <span class="sub">大气受热三步链、热力环流四步箭头、水循环六环节</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt5"><label for="pt5"><b>物理 · 补数学工具＋受力图</b> — <span class="sub">先确认斜率/三角函数到位，再逐题规范画受力图与物理事实检验</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt6"><label for="pt6"><b>英语 · 非谓语＋定语从句 7 天</b> — <span class="sub">规则先内化，配合 L1 单句改错与 L2 100 词四形默写</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt7"><label for="pt7"><b>英语 · 写作自查清单</b> — <span class="sub">打印 10 条语法规则＋考前 2 分钟清单，逐条对照并先审题</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt8"><label for="pt8"><b>统一错题归因</b> — <span class="sub">错题按「点状记忆 / 过程模型缺失 / 输出链路断裂」归类，不按题号堆砌</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt9"><label for="pt9"><b>双周小测与复盘</b> — <span class="sub">每两周固定限时小测，只批「结果正确率＋步骤完整度」，连续 6 次记录</span></label></div>
+</div></div></section>
+<section class="sec" id="docs"><div class="sec-head"><span class="sec-num">05</span><h2>资料库原文总索引</h2><span class="hint">共 14 篇 · 需本人账号登录</span></div>
+<div class="table-wrap"><table class=""><thead><tr><th>学科</th><th>资料文档</th><th>直达</th></tr></thead><tbody><tr><td><span class="tag">数学</span></td><td>高一数学12月月考_个体学情诊断研究报告（终版·答题卡确证）</td><td><a href="https://www.workbuddy.cn/space/d/jwGFjHcWel75dvArZr4u0Z" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">数学</span></td><td>高一数学12月月考-学情诊断与补强报告</td><td><a href="https://www.workbuddy.cn/space/d/DZCipgVIs3HQIitLYNe2OZ" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">数学</span></td><td>高一数学12月月考_逐题精讲（第13/14/19/10/11题）</td><td><a href="https://www.workbuddy.cn/space/d/pSHnWbBqnx0mKCvJQ9uZtC" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">数学</span></td><td>胡源高一数学章节知识与方法研究报告</td><td><a href="https://www.workbuddy.cn/space/d/U8IdWO4HOHv3XuGbxqJk3E" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>高一生物学12月月考-学情诊断与补强报告</td><td><a href="https://www.workbuddy.cn/space/d/kP6TgiYbt260xmxA4YwAtn" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>高一生物必修1_研究报告（知识体系＋五层法）</td><td><a href="https://www.workbuddy.cn/space/d/yaHBdF1s8h4FSTmMwEuBRa" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>必修1 · 十分钟讲清「从分子到细胞命运」.pdf</td><td><a href="https://www.workbuddy.cn/space/d/e8Ykg0joW8TtxIdMxnV3o1" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>必修1_十分钟完整串讲稿</td><td><a href="https://www.workbuddy.cn/space/d/6TA17R4UZZbUydslKOxpaC" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">地理</span></td><td>高一地理12月月考-学情诊断与补强报告</td><td><a href="https://www.workbuddy.cn/space/d/9kqKNwkhp9rYc8kAF3vINs" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">地理</span></td><td>浙江省高一地理必修一知识体系研究报告（含超纲边界）</td><td><a href="https://www.workbuddy.cn/space/d/oViRi5g8P7rj9SeZbwzyGb" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">地理</span></td><td>必修一核心内容10分钟讲授体系（十大锚点）</td><td><a href="https://www.workbuddy.cn/space/d/X2ZypPSNgzVd1OKn4f6zYi" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">物理</span></td><td>高一物理必修1知识体系与学习方法研究报告（含20条高频易错）</td><td><a href="https://www.workbuddy.cn/space/d/M9fMu6jMjU9OYoFiGhXp0Z" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">英语</span></td><td>高一英语12月月考-学情诊断与补强报告（含五级阶梯＋自查清单）</td><td><a href="https://www.workbuddy.cn/space/d/cAHJDRmwi8Sime98PuGzss" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">英语</span></td><td>高一英语12月月考-L1L2专项练习（学生版无答案）</td><td><a href="https://www.workbuddy.cn/space/d/A9Ur4kMmIdl5EIcioGFF9I" target="_blank" rel="noopener">打开 ↗</a></td></tr></tbody></table></div>
+<div class="callout gold"><b>数据与口径说明：</b>本页知识点、学情分数、薄弱清单、补强节奏均整理自资料库 14 篇高一研究报告与月考诊断报告；所有分数与分析以原报告为准，物理量、化学量等示例数值不构成实测结论；物理学科待补充月考卷后建档。学生姓名与个人信息均未收录，仅以「孩子」称谓呈现。</div>
+</section>
+<div class="foot"><span><b>木铎</b> · 2027 知行历 ｜ 资料整理与课程方案仅供教学规划参考</span><span>交互数据仅存本机浏览器 localStorage · 丁未年 木铎 署</span></div>
+</div>
+
+<script>
+(function(){
+  var links=Array.prototype.slice.call(document.querySelectorAll(".jumpbar a[href^='#']"));
+  if(!links.length) return;
+  function onScroll(){
+    var pos=window.scrollY+150, cur=null;
+    links.forEach(function(a){
+      var el=document.getElementById(a.getAttribute("href").slice(1));
+      if(el && el.offsetTop<=pos) cur=a;
+    });
+    links.forEach(function(a){ a.classList.toggle("on", a===cur); });
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+
+<script>
+(function(){
+  var KEY="muduo_banxue_parent_v1";
+  var boxes=[].slice.call(document.querySelectorAll("#plist input[type=checkbox]"));
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}");}catch(e){return {};}}
+  var st=load();
+  function paint(){
+    var n=0;
+    boxes.forEach(function(b){ if(st[b.id]){b.checked=true;n++;}else{b.checked=false;} });
+    var bar=document.getElementById("pbar"), stat=document.getElementById("pstat");
+    if(bar) bar.style.width=(boxes.length?Math.round(n/boxes.length*100):0)+"%";
+    if(stat) stat.textContent=n+" / "+boxes.length;
+  }
+  boxes.forEach(function(b){b.addEventListener("change",function(){st[b.id]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}paint();});});
+  paint();
+})();
+</script>
+
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(15,23,42,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,background .18s,color .18s}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.bt-arr{font-size:18px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;font-weight:600}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop"); if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+</body>
+</html>
