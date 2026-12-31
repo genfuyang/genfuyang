@@ -191,7 +191,11 @@ tr:last-child td{border-bottom:none}
 .jumpmap a.jm.on{background:var(--indigo);color:#fff}
 .jumpmap a.jm .n{font-size:11px;opacity:.72;margin-right:4px;font-family:var(--serif)}
 @media(max-width:640px){.research-head h1{font-size:20px}.research-head .rh-sub{margin-left:0}.tabbar .rt{padding:7px 11px;font-size:13px}.tabbar .rt-add{display:none}.jumpmap{top:96px}.jumpmap .jm-label{display:none}}
+.grid > *{min-width:0}
 #pane-patent .card table{min-width:660px}#pane-patent td a{white-space:nowrap}
+#pane-paper .card table{min-width:620px}#pane-paper td a{white-space:nowrap}
+#pane-paper .card{overflow-x:auto}
+#pane-paper #paper-schedule td:first-child{white-space:nowrap}
 </style>
 <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
 <link rel="apple-touch-icon" href="logo-mark.svg">
@@ -1693,70 +1697,218 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
   </div><!-- /pane-nsfc -->
 
   <div class="tabpane" id="pane-paper" data-pane="paper">
-    <header class="hero" style="background:linear-gradient(135deg,#312E81 0%,#4338CA 55%,#4F46E5 100%)">
-      <div class="hero-eyebrow"><i></i>木铎研究 · 论文主线</div>
-      <h1>论文 · 双轨并行，死线 2027/11/30</h1>
-      <div class="sub">CSSCI 轨 + SSCI 轨并行推进 · 年度 2 篇硬死线到位 · 另从专著析出 6 篇 CSSCI + 3 篇 SSCI 的长线管线</div>
+    <header class="hero" style="background:linear-gradient(135deg,#0C4A5E 0%,#155E75 55%,#1D4ED8 100%)">
+      <div class="hero-eyebrow"><i></i>木铎研究 · 论文选题与投稿主线</div>
+      <h1>论文 · 选题矩阵与 2027/11/30 见刊作战图</h1>
+      <div class="sub">基于全时段综述与组合 D 既定资产：最快可发 1 篇 + 主攻双篇抢智能体前沿 / 攻悖论整合 + 专著析出长线管线，多线并行、快刊兜底、中文保底</div>
       <div class="hero-meta">
-        <span>年度硬死线 <b>11/30 · 2 篇 CSSCI / SSCI 全部投稿或见刊</b></span>
+        <span>硬约束 <b>2027/11/30 前见刊并检索</b></span>
+        <span>已就绪 <b>组合 D 投稿包 + 论文一 A + 论文二 B</b></span>
         <span>长线析出 <b>6 篇 CSSCI + 3 篇 SSCI</b></span>
-        <span>审稿机制 <b>论文圆桌（4 角色多立场）</b></span>
       </div>
     </header>
 
     <div class="tldr">
       <span class="k">结论先行</span>
-      <b>两条轨道分工明确：</b>年度硬死线是 2027/11/30 前 <b>2 篇 CSSCI / SSCI 期刊论文</b>全部投稿或见刊；长线则从国家社科专著《人智协同学习的失效机制与修复》析出 <b>6 篇 CSSCI（C1–C6）+ 3 篇 SSCI（S1–S3）</b>。所有拟题与数据条件均承接国社科专题的论文矩阵，<b>不虚构数据与引文</b>；须严防 C3 与 S1 中英自我重复，以及与在投《去痕与求真之间》的构念撞车。
+      <b>按「能不能在 2027-11 前见刊检索」倒排，三层管线并行：</b>① <b>最快可发</b>——组合 D《学位论文AI率检测何以诱发策略替代》已成稿并完成期刊适配，首选《研究生教育研究》（CSSCI 源刊、审稿约 2 个月），2027 年 1 月即可投；② <b>主攻双篇</b>——选题 A「上下文连续性委托 CCD」（投稿包已就绪，主投 <i>Frontiers in Psychology</i>）＋ 选题 B「痛并续用双通道」（初稿已就绪，主投 <i>CHB / Acta Psychologica</i>），共享「信任—依赖—认知评价」底座，2027-04 前首投以锁 11 月检索；③ <b>长线析出</b>——从国家社科专著《人智协同学习的失效机制与修复》析出 6 篇 CSSCI（C1–C6）＋ 3 篇 SSCI（S1–S3）。<b>所有拟题、目标刊与数据条件均承接资料库，不虚构数据与引文；须严防 C3 与 S1 中英自我重复，以及与在投稿件的构念撞车。</b>
     </div>
 
-    <section id="paper-plan">
-      <div class="sec-head"><span class="sec-num">01</span><h2>论文矩阵 · 从专著析出</h2><span class="hint">C1–C6 中文 CSSCI · S1–S3 英文 SSCI</span></div>
-      <div class="grid g2">
+    <section id="paper-overview">
+      <div class="sec-head"><span class="sec-num">01</span><h2>三层管线 · 分层下注，任一线命中即锁死线</h2><span class="hint">按成稿完成度 × 见刊周期 × 撞车风险分层</span></div>
+      <div class="grid g3">
         <div class="card">
-          <div style="font-family:var(--serif);font-weight:800;color:var(--indigo);margin-bottom:10px">CSSCI · 6 篇</div>
-          <table style="font-size:13.5px">
-            <thead><tr><th>编号</th><th>拟题</th><th>目标刊</th><th>成稿条件</th></tr></thead>
-            <tbody>
-              <tr><td>C1</td><td>从增益到失效：人智协同学习的负向机制研究议程</td><td>电化教育研究 / 开放教育研究</td><td>立即可写</td></tr>
-              <tr><td>C2</td><td>代理权让渡：判断权的逐级滑移与阈值</td><td>中国电化教育 / 中国远程教育</td><td>需补编码</td></tr>
-              <tr><td>C3</td><td>失望吸收与缓冲性退出：采纳后行为新类型</td><td>组合 A 既定目标刊</td><td>需补真停用者</td></tr>
-              <tr><td>C4</td><td>认知卸载的隐性累积：去技能化与元认知失效</td><td>电化教育研究 / 现代远距离教育</td><td>需补客观测量</td></tr>
-              <tr><td>C5</td><td>人智协同学习失效的类型学</td><td>开放教育研究 / 现代教育技术</td><td>需补样本</td></tr>
-              <tr><td>C6</td><td>面向「可退出的人智协同」的修复机制与教育回应</td><td>中国远程教育 / 学位与研究生教育</td><td>需补干预</td></tr>
-            </tbody>
-          </table>
+          <div style="font-family:var(--serif);font-weight:800;color:var(--moss);margin-bottom:8px">Tier 1 · 最快可发</div>
+          <div class="stat" style="text-align:left"><div class="v" style="font-size:22px">组合 D</div><div class="l">已完成投稿包 · 不依赖再找受访者</div></div>
+          <p style="font-size:13.5px;color:var(--sub);margin-top:10px">《学位论文AI率检测何以诱发策略替代》（原《花钱向AI证明自己是人类》），实证全部来自公开平台清洗底稿与政策文本，审稿约 2 个月，<b>2027-01 即可投《研究生教育研究》</b>。</p>
         </div>
         <div class="card">
-          <div style="font-family:var(--serif);font-weight:800;color:var(--cinnabar);margin-bottom:10px">SSCI · 3 篇</div>
-          <table style="font-size:13.5px">
-            <thead><tr><th>编号</th><th>拟题（英文）</th><th>差异化定位</th></tr></thead>
-            <tbody>
-              <tr><td>S1</td><td>Buffered exit and asymmetric thresholds: Rethinking post-adoption behavior in human–AI collaborative learning</td><td>对话国际 ECM/EDT 文献，主打理论模型与量化/混合验证；与 C3 须做中英分工</td></tr>
-              <tr><td>S2</td><td>Delegation of agency and cognitive offloading: Unpacking the performance paradox in human–AI collaborative learning</td><td>直接对话 performance paradox、deskilling、bounded complementary agency 英文前沿</td></tr>
-              <tr><td>S3</td><td>When collaboration ruptures: A typology and repair mechanism of human–AI learning failure</td><td>类型学 + 干预验证，填补国际「协同失效修复」实证空白</td></tr>
-            </tbody>
-          </table>
-          <p style="font-size:12.5px;color:var(--muted);margin-top:10px">须严防 C3 与 S1 自我重复，以及与在投《去痕与求真之间》的构念撞车。</p>
+          <div style="font-family:var(--serif);font-weight:800;color:var(--cinnabar);margin-bottom:8px">Tier 2 · 主攻双篇</div>
+          <div class="stat" style="text-align:left"><div class="v" style="font-size:22px">A + B</div><div class="l">投稿包 / 初稿已就绪 · 2027-04 前首投</div></div>
+          <p style="font-size:13.5px;color:var(--sub);margin-top:10px">选题 A 抢智能体前沿（CCD 2×2 实验），选题 B 攻悖论整合（痛并续用双通道 + RI-CLPM）；两篇空白在全时段综述中均未被占，<b>2027-11 前见刊并检索路径最可控</b>。</p>
+        </div>
+        <div class="card">
+          <div style="font-family:var(--serif);font-weight:800;color:var(--indigo);margin-bottom:8px">Tier 3 · 长线析出</div>
+          <div class="stat" style="text-align:left"><div class="v" style="font-size:22px">6 + 3</div><div class="l">CSSCI 6 篇 + SSCI 3 篇 · 随专著补证推进</div></div>
+          <p style="font-size:13.5px;color:var(--sub);margin-top:10px">「一章一明珠、先易后难」：先出无需新数据的理论议程与组合 A 主打，再随 P0 补证（真停用者深访、COMP26 授权、双测）依次推进。</p>
         </div>
       </div>
     </section>
 
-    <section id="paper-ms">
-      <div class="sec-head"><span class="sec-num">02</span><h2>2027 年度推进节点</h2><span class="hint">与知行历论文主线里程碑一致</span></div>
+    <section id="paper-ready">
+      <div class="sec-head"><span class="sec-num">02</span><h2>立即投递 · 组合 D（最快可发）</h2><span class="hint">数据现成 · 零访谈数据 · 已完成期刊适配</span></div>
       <div class="card">
+        <div class="grid g2">
+          <div>
+            <div class="sub-h" style="margin-top:0">题名与定位</div>
+            <p style="font-size:14px;color:var(--sub)"><b>定稿题名：</b>《学位论文AI率检测何以诱发策略替代》（早期版本《花钱向AI证明自己是人类——学位论文检测中的指标游戏与治理转向》，仅作底稿与媒体转化备选，两版不得同时投）。</p>
+            <p style="font-size:14px;color:var(--sub);margin-top:8px"><b>核心发现：</b>AI 率把学术贡献通约为概率文体分数，在跨平台结果悬殊、稳定性不足与硬门槛挂钩下催生「指标购物」与「用 AI 降 AI」的策略替代；商业主体借近零互动账号矩阵与话术把误判焦虑变现；治理须从技术裁决转向「透明披露 + 过程质询」，配套诚实披露安全港、法定复核救济与商业导流阻断。</p>
+            <p style="font-size:14px;color:var(--sub);margin-top:8px"><b>隔离承诺：</b>实证 0 条 314/417/307 问卷数据、0 条访谈引文、0 张主稿图表，全部来自微博 / B站 / 贴吧公开语料、《光明日报》调研与公开政策法规，彻底杜绝与在投稿件的自我重复。</p>
+          </div>
+          <div>
+            <div class="sub-h" style="margin-top:0">投稿口径与核验</div>
+            <table style="font-size:13.5px">
+              <tbody>
+                <tr><th>首选刊</th><td>《研究生教育研究》（CSSCI 源刊，固定专栏「人工智能与研究生教育」，审稿约 2 个月，不收审稿费与版面费）</td></tr>
+                <tr><th>备选梯度</th><td>《学位与研究生教育》→《高校教育管理》/《江苏高教》→《中国远程教育》/《现代远程教育研究》；英投 <i>Journal of Academic Ethics</i></td></tr>
+                <tr><th>成稿规模</th><td>约 9,983 非空白字 · 5 表 2 图（300dpi）· 27 篇 GB/T 7714 文献（本刊 6 篇）· 29 条逐字引文断言通过</td></tr>
+                <tr><th>红线提醒</th><td>不改投正在投主稿的《远程教育杂志》，避免同题短期两篇产生编辑冲突或自我重复质疑</td></tr>
+              </tbody>
+            </table>
+            <div class="intro-note" style="margin-top:10px"><b>投稿前必办 4 件事：</b>① 逐段改写 AI 初稿、把不顺口的句子改成自己的学术语言（满足「独立研究完成」并防范检测误判）；② 人工复核 31 条 P1/P2 商业剔除清单；③ 填妥作者姓名、单位邮编与基金项目，如实填写 AIGC 工具辅助说明；④ 本机 Word/WPS 通读分页与图表落点。可选增强：补双人编码 κ ≥ 0.70。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paper-main">
+      <div class="sec-head"><span class="sec-num">03</span><h2>主攻双篇 · 2027-11 见刊并检索</h2><span class="hint">全时段综述定稿 · 沉没资产最大化</span></div>
+      <div class="grid g2">
+        <div class="card" style="border-top:3px solid var(--cinnabar)">
+          <div style="font-weight:800;color:var(--cinnabar);font-size:15px">论文一 · 选题 A（抢智能体前沿）</div>
+          <div style="font-family:var(--serif);font-weight:750;font-size:16px;margin:8px 0">当 AI 会记忆、会调用工具：上下文连续性委托与智能体持续使用意愿</div>
+          <table style="font-size:13px">
+            <tbody>
+              <tr><th>核心构念</th><td>CCD（上下文连续性委托）形式化 + 记忆 × 工具可控性 2×2 情景实验</td></tr>
+              <tr><th>既有资产</th><td>论文初稿 + 52 条目施测包 + 四版 2×2 脚本 + 可运行 R 分析 + 英文投稿包（19 条参考文献，零虚构统计值）</td></tr>
+              <tr><th>主投 / 兜底</th><td><i>Frontiers in Psychology</i>（3–5 月 online，最稳）→ <i>SAGE Open</i> / <i>JTAER</i>；中文 CSSCI 保底</td></tr>
+              <tr><th>排期</th><td>1–2 月伦理 + OSF 预注册 + CVI 评定 → 2–3 月招募 N≈280 施测 → 3–4 月分析、<b>4 月投稿死线</b> → 7–9 月录用检索</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card" style="border-top:3px solid var(--indigo)">
+          <div style="font-weight:800;color:var(--indigo);font-size:15px">论文二 · 选题 B（攻悖论整合）</div>
+          <div style="font-family:var(--serif);font-weight:750;font-size:16px;margin:8px 0">痛并续用：GenAI 负向体验的双通道模型——评价损害 vs 依赖固化</div>
+          <table style="font-size:13px">
+            <tbody>
+              <tr><th>核心机制</th><td>不一致中介双通道 + 全谱系抽样（含受挫即弃用者）+ 三波错时面板 + RI-CLPM</td></tr>
+              <tr><th>既有资产</th><td>论文初稿（零虚构效应值 / 统计值）；全时段补入重构循环、双疲劳、幻觉修复、监控不透明、怪诞感不显著等文献</td></tr>
+              <tr><th>主投 / 兜底</th><td><i>Computers in Human Behavior</i> / <i>Acta Psychologica</i>（AJG 2）→ <i>IJIM</i> / <i>Journal of Information Science</i></td></tr>
+              <tr><th>排期</th><td>1–2 月伦理 + 预注册 → 2 月 Wave 1 基线 → Wave 3 追踪 + RI-CLPM → <b>6 月投稿</b> → 9–11 月录用检索（偏紧，作第二梯队）</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="intro-tip" style="margin-top:14px"><b>为什么是 A + B：</b>理论层次互补（动机质量 / 能力感 vs 真实性 / 信任校准）、方法互补（2×2 实验 vs 三波面板因果时序），共享「信任—依赖—认知评价」底座，且全时段综述中空白均未被占。若坚持「一英一中、缩短周期」，可用<b>选题 C（风险效应「消失」之谜，改 2×2×2 纯实验）</b>作第三篇或顶替速发位。</div>
+    </section>
+
+    <section id="paper-backup">
+      <div class="sec-head"><span class="sec-num">04</span><h2>备选、差异化增量与周涛范式兜底</h2><span class="hint">多线并行 · 快刊兜底 · 中文保底</span></div>
+      <div class="card" style="overflow-x:auto">
         <table>
-          <thead><tr><th>日期</th><th>节点</th><th>说明</th></tr></thead>
+          <thead><tr><th>轨道 / 选题</th><th>切口与方法</th><th>目标期刊（已核实层级）</th><th>定位与启动条件</th></tr></thead>
           <tbody>
-            <tr><td>2027-01-31</td><td>CSSCI 轨选题与数据锁定</td><td>生成式 AI 议题结构 / 情感回应分化</td></tr>
-            <tr><td>2027-03-31</td><td>CSSCI 第 1 篇初稿完成</td><td>论文圆桌多立场审稿</td></tr>
-            <tr><td>2027-05-31</td><td>CSSCI 第 1 篇投稿</td><td>SSCI 轨（JOLIS / SAGE Open）数据重做启动</td></tr>
-            <tr><td>2027-07-31</td><td>SSCI 第 1 篇初稿完成</td><td>按期刊 AI 政策合规标注</td></tr>
-            <tr><td>2027-09-30</td><td>CSSCI 第 2 篇 / SSCI 第 1 篇投稿</td><td>处理审稿意见</td></tr>
-            <tr><td>2027-11-30</td><td><span class="pill p0">硬死线</span> 2 篇 CSSCI / SSCI 全部到位</td><td>全部投稿 / 见刊到位</td></tr>
+            <tr><td><b>谄媚时变实验</b><br><span class="pill p2">差异化增量</span></td><td>借力 58 篇谄媚文献：迎合的蜜月与反噬（感知真实性 × 结果反馈 × 持续行为），预注册多轮随机实验 + 行为盲选</td><td><i>CHB</i> / <i>IJIM</i> / <i>DSS</i></td><td>88 篇核心中「谄媚」命中 0 篇；可接住 <i>Science</i> 2026 与 ACM 2026 的顶刊冲突，论文 B 先行出稿</td></tr>
+            <tr><td><b>卸载方式 DO/AO 三波面板</b><br><span class="pill p2">差异化增量</span></td><td>把认知卸载从结果翻转为自变量，换「无 AI 自我效能 + SDT 自主动机」机制，N₀≈630 三波追踪 + RI-CLPM</td><td><i>IJIM</i> / <i>CHB</i> / <i>Internet Research</i></td><td>88 篇中「卸载作自变量」0 篇、SDT 自主动机 0 篇；与 TI Kim 依赖→污名逻辑显式区分</td></tr>
+            <tr><td><b>G1 · C-A-C 持续双通道</b><br><span class="pill p1">周涛范式求录用</span></td><td>认知—情感—意动双通道，横断 N≈320，PLS-SEM + fsQCA</td><td>《现代情报》→ <i>Behaviour &amp; IT</i> / <i>The Electronic Library</i></td><td>先发中文占概念，再投英文扩样本；纯周涛范式，8–9 个月可走完，2027-04 前首投即可锁检索</td></tr>
+            <tr><td><b>G2 · 高校教师 TTF 组态</b><br><span class="pill p1">周涛范式求录用</span></td><td>任务—技术匹配 × 职业身份认同 × 角色超载，横断 N≈320，PLS-SEM + fsQCA</td><td><i>Aslib JIM</i> / 《电化教育研究》/《高校教育管理》</td><td>3 月开学施测、5 月投稿；场景真实、取样可控，顶刊只作冲刺</td></tr>
+            <tr><td><b>选题 E · 组织隐蔽持续</b><br><span class="pill p2">稳发 / 带研究生</span></td><td>制度规范与公开 / 隐蔽行为背离，中文 CSSCI 组织情境实证</td><td>《现代情报》/《情报资料工作》/《图书情报工作》</td><td>中文保底独立论文；情境、理论、因变量与论文 A 完全不同，不存在一稿多投风险</td></tr>
+            <tr><td><b>选题 D · 客观留存鸿沟</b><br><span class="pill skel">条件启动</span></td><td>客观留存日志与意愿—行为鸿沟，纵向行为证据</td><td><i>Telematics and Informatics</i> / <i>Interactive Learning Environments</i></td><td><b>仅在拿到平台客观日志时启动</b>；「间歇性中辍」概念已被杭电本院团队占领，须改以客观壁垒立论</td></tr>
+            <tr><td><b>选题 F · AI 素养与边界管理</b><br><span class="pill skel">前沿探索</span></td><td>新手首次任务 → 干预 → 21 天留存生存曲线</td><td><i>Telematics and Informatics</i>（SSCI Q1）</td><td>理论贡献偏「数字不平等与体验设计」，列为第三顺位</td></tr>
           </tbody>
         </table>
       </div>
-      <div class="intro-note" style="margin-top:14px"><b>论文圆桌（4 角色）：</b>主论手 / 反方辩手 / 方法审稿 / 投稿合规，双轨盯 CSSCI 与 SSCI，拦截前后矛盾；投稿前须核对目标刊最新分区、当期选题与 AI 使用披露政策。完整方法与数据底盘见 <a href="nsfc.html#analysis" style="color:var(--cinnabar);text-decoration:underline;font-weight:700">「国家社科基金后期资助」标签 · 选题分析</a>。</div>
+      <div class="intro-note" style="margin-top:14px"><b>防撞车核心证据：</b>核心 88 篇中纯横断面 SEM/PLS/PROCESS 45 篇（51.1%）＋ SEM+fsQCA/ANN 26 篇（29.5%）＝ <b>80.7% 为自陈问卷红海</b>；「卸载作自变量」「SDT 自主动机」「谄媚」均命中 <b>0 篇</b>。<b>一句话范式：</b>不发明没人听过的构念，用审稿人最熟的理论问一个还没被问过的行为问题，用最标准的方法在两个语种的快刊上各占一次位。</div>
+    </section>
+
+    <section id="paper-journals">
+      <div class="sec-head"><span class="sec-num">05</span><h2>选刊梯度与避让清单</h2><span class="hint">投稿前须核对最新分区、当期选题与 AI 使用披露政策</span></div>
+      <div class="grid g3">
+        <div class="card">
+          <div style="font-weight:800;color:var(--cinnabar);margin-bottom:8px">冲刺 · 高质量长线</div>
+          <p style="font-size:13.5px;color:var(--sub)"><i>Computers in Human Behavior</i>、<i>Acta Psychologica</i>、<i>International Journal of Information Management</i>（AJG 2）、<i>Internet Research</i>（AJG 3）、<i>Decision Support Systems</i>。排队长，须前置投稿，难保 2027-11。</p>
+        </div>
+        <div class="card">
+          <div style="font-weight:800;color:var(--moss);margin-bottom:8px">稳妥（首选）· 周期可控</div>
+          <p style="font-size:13.5px;color:var(--sub)"><i>Frontiers in Psychology</i>（3–5 月 online）、<i>Behaviour &amp; Information Technology</i>、<i>The Electronic Library</i>、<i>Telematics and Informatics</i>、<i>Journal of Information Science</i>、<i>SAGE Open</i>（兜底）。<b>2027-04 前首投即锁 11 月检索。</b></p>
+        </div>
+        <div class="card">
+          <div style="font-weight:800;color:var(--gold);margin-bottom:8px">中文保底 · CSSCI 正刊</div>
+          <p style="font-size:13.5px;color:var(--sub)">《现代情报》《情报杂志》《图书情报工作》《情报资料工作》《电化教育研究》《开放教育研究》《研究生教育研究》。审稿约 3–5 个月、录用后 1–3 个月见刊。</p>
+        </div>
+      </div>
+      <div class="intro-note" style="margin-top:14px"><b>投稿避让：</b><i>AJIM / IJHCI / JTAER / Aslib JIM</i> 为杭电周涛团队 2026 密集阵地，投其关联刊须在引言显式区分「平台 / 系统质量侧 vs 认知—情感—意动侧」，贡献句写明「different from Zhou et al.」；同时避开正在投主稿的《远程教育杂志》，防止同刊同期自我重复审查。</div>
+    </section>
+
+    <section id="paper-schedule">
+      <div class="sec-head"><span class="sec-num">06</span><h2>2027-11-30 见刊并检索倒排期</h2><span class="hint">多线并行 · 任一线先录用即锁定见刊</span></div>
+      <div class="card" style="overflow-x:auto">
+        <table>
+          <thead><tr><th>时间锚点</th><th>组合 D（最快）</th><th>论文一 · 选题 A</th><th>论文二 · 选题 B / G1·G2 兜底</th></tr></thead>
+          <tbody>
+            <tr><td><b>2027-01 ~ 02</b></td><td>完成 4 项投稿前必办，<b>1 月投《研究生教育研究》</b></td><td>伦理审批 + OSF 预注册 + 专家 CVI 评定 CCD 条目 + 四版脚本定稿</td><td>B：伦理 + 预注册 + 全谱系抽样与三波排期；G1/G2：设计与预注册</td></tr>
+            <tr><td><b>2027-02 ~ 03</b></td><td>外审（约 2 个月）→ 修回</td><td>正式招募 N≈280，2×2 在线情景实验施测</td><td>B：Wave 1 基线问卷；G1：2–3 月施测；G2：3 月开学施测</td></tr>
+            <tr><td><b>2027-03 ~ 04</b></td><td>录用 → 见刊检索</td><td>数据清洗 + R 全套分析（CFA/AVE/CR/HTMT、2×2 ANOVA、双通道中介），<b>4 月投稿死线</b></td><td>G1：<b>4 月投中文</b>、5–8 月外审、9 月录用；G2：4–5 月分析</td></tr>
+            <tr><td><b>2027-05 ~ 07</b></td><td>—</td><td>投递 → 外审 → 修回（<i>Frontiers</i> 一审约 6–10 周）</td><td>B：Wave 3 追踪 + RI-CLPM → <b>6 月投稿</b>；G2：5 月投 <i>Aslib</i>/中文</td></tr>
+            <tr><td><b>2027-07 ~ 09</b></td><td>—</td><td>录用 → 校样 → online 首发 → WoS/SSCI 检索</td><td>B / G1 / G2：外审与录用（被拒按预写转投路线 2 周内改投，不空转）</td></tr>
+            <tr><td><b>2027-11-30 前</b></td><td><span class="pill done">已检索</span></td><td><span class="pill done">见刊并检索</span></td><td><span class="pill done">多线兜底</span>主投被拒时 <i>SAGE Open</i> / <i>JTAER</i> / <i>Frontiers</i> 兜底，中文 CSSCI 并行保底</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="intro-note" style="margin-top:14px"><b>风控原则：</b>硬约束下必须「多线并行、快刊兜底、中文保底」；切勿所有线都押实验 / 纵向，那会把周期拉到 12 个月以上、踩破死线。以上周期为资料库基于期刊公开口径的评价性估计，<b>不构成录用或见刊保证</b>。</div>
+    </section>
+
+    <section id="paper-matrix">
+      <div class="sec-head"><span class="sec-num">07</span><h2>专著析出长线 · 6 篇 CSSCI + 3 篇 SSCI</h2><span class="hint">「一章一明珠、先易后难」· 与国社科选题分析同步</span></div>
+      <div class="grid g2">
+        <div class="card" style="overflow-x:auto">
+          <div style="font-family:var(--serif);font-weight:800;color:var(--cinnabar);margin-bottom:10px">CSSCI · 6 篇</div>
+          <table style="font-size:13px">
+            <thead><tr><th>编号</th><th>拟题</th><th>目标刊</th><th>成稿条件</th></tr></thead>
+            <tbody>
+              <tr><td>C1</td><td>从增益到失效：人智协同学习的条件性失效与研究议程</td><td>电化教育研究 / 开放教育研究</td><td>导论已可支撑，立即可写</td></tr>
+              <tr><td>C2</td><td>代理权让渡：判断权滑移的对话日志序列证据</td><td>中国电化教育 / 中国远程教育</td><td>需补 P0 对话日志编码</td></tr>
+              <tr><td>C3</td><td>失望吸收与缓冲性退出：采纳后行为新类型</td><td>组合 A 既定目标刊</td><td>需交叉甄别 COMP26 + C 组停用者</td></tr>
+              <tr><td>C4</td><td>绩效—习得背离：认知卸载双测证据与元认知校准偏差</td><td>电化教育研究 / 开放教育研究</td><td>有客观双测与预期—实际分差</td></tr>
+              <tr><td>C5</td><td>人智协同学习失效的四格理想类型与边界条件</td><td>现代教育技术 / 现代远距离教育</td><td>跨个案矩阵即可，不等 n≥300 问卷</td></tr>
+              <tr><td>C6</td><td>断裂之后何以可逆：自然恢复个案与面向可核验的预防设计</td><td>中国远程教育 / 学位与研究生教育</td><td>补 4–6 名自然恢复个案即可成稿</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card" style="overflow-x:auto">
+          <div style="font-family:var(--serif);font-weight:800;color:var(--indigo);margin-bottom:10px">SSCI · 3 篇</div>
+          <table style="font-size:13px">
+            <thead><tr><th>编号</th><th>拟题（英文）</th><th>差异化定位</th></tr></thead>
+            <tbody>
+              <tr><td>S1</td><td>Buffered exit and asymmetric thresholds: Rethinking post-adoption behavior in human–AI collaborative learning</td><td>对话国际 ECM/EDT 文献，主打模型检验与量化 / 混合验证；<b>与 C3 须做中英分工</b></td></tr>
+              <tr><td>S2</td><td>Delegation of agency and cognitive offloading: Unpacking the performance paradox in human–AI collaborative learning</td><td>直接对话 performance paradox、deskilling、bounded complementary agency 英文前沿</td></tr>
+              <tr><td>S3</td><td>When collaboration ruptures: A typology and repair mechanism of human–AI learning failure</td><td>类型学 + 干预验证，填补国际「协同失效修复」实证空白</td></tr>
+            </tbody>
+          </table>
+          <p style="font-size:12.5px;color:var(--muted);margin-top:10px"><b>P0 瓶颈：</b>真停用者深访与 COMP26 授权须在 2027 年一季度立刻启动，不解决则第六章论证与全书合规底座立不住，后续论文连锁延期。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="paper-rules">
+      <div class="sec-head"><span class="sec-num">08</span><h2>发表面三条纪律与合规红线</h2><span class="hint">防止自我重复与学术不端</span></div>
+      <div class="grid g3">
+        <div class="concept"><div class="t">① 中英分工</div><p>C3（中文）聚焦本土构念开发（失望吸收 / 缓冲性退出），S1（英文）聚焦模型检验与 ECM/EDT 对话，数据切分或明示声明，<b>严禁同一数据平行发表</b>。</p></div>
+        <div class="concept"><div class="t">② 构念切分</div><p>C3 / S1 只论「退出 / 减量」，不再论「核查 / 去痕」，与在投《去痕与求真之间》划清边界，避免自引撞车。</p></div>
+        <div class="concept"><div class="t">③ 论文 ≠ 拼章</div><p>论文可先发作前期成果，但书稿须按专著体例重写、注明出处；<b>不可把已发论文直接拼成章</b>。组合 D 单独走，不列为本书析出论文。</p></div>
+      </div>
+      <div class="intro-note" style="margin-top:14px"><b>数据与伦理红线：</b>所有实证章不得代填数据、不得编造效应值与 κ；引用访谈原话前须补签「匿名引文用于学术期刊公开发表」知情同意并去除 PII（C04「23李某」、C18「周星星」、C07 专业身份标识等）；投稿须如实填报 AIGC 工具使用说明，并逐段人工改写 AI 初稿。论文圆桌（主论手 / 反方辩手 / 方法审稿 / 投稿合规，4 角色多立场）负责拦截前后矛盾。</div>
+    </section>
+
+    <section id="paper-src">
+      <div class="sec-head"><span class="sec-num">09</span><h2>资料库选题依据 · 原文直达</h2><span class="hint">以下为资料库文档，需本人账号登录查看</span></div>
+      <div class="card" style="overflow-x:auto">
+        <table>
+          <thead><tr><th>资料文档</th><th>对应本页内容</th><th>直达</th></tr></thead>
+          <tbody>
+            <tr><td>genai_continuance_topics.html</td><td>6 候选选题 · 主攻双篇 A+B · 2027-11 倒排期</td><td><a href="https://www.workbuddy.cn/space/d/KrA64qIQHCmza0XTSea2zP" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>genai_continuance_2papers_topics.html</td><td>5 候选横向总览 · 谄媚 / 卸载差异化增量 · 防撞车证据</td><td><a href="https://www.workbuddy.cn/space/d/1TUhCshPJtlA08I2aCHMTd" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>genai_zhou_paradigm_topics.html</td><td>周涛范式两新两旧四轨（G1/G2）· 选刊避让与中文保底</td><td><a href="https://www.workbuddy.cn/space/d/WoDRwrMfDXvCqlN0aAidJs" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>genai_continuance_review_full.html</td><td>全时段综述五大议程 · 10.3 更新后的推荐组合</td><td><a href="https://www.workbuddy.cn/space/d/kbXlMmYYvFEy5iAiGjYAsC" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>genai_agent_methods_sop.html</td><td>Study 1 单独发表期刊适配 · X/Y/Z 三条发表路线</td><td><a href="https://www.workbuddy.cn/space/d/aGJaQNEldcGDxFxvJSMnGC" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>组合D_投稿说明与核验报告.html</td><td>组合 D 交付清单 · 首选《研究生教育研究》核验依据</td><td><a href="https://www.workbuddy.cn/space/d/bVc7Z4BHWGA7SakTqRbbQG" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>组合D_期刊适配分析与修订说明.html</td><td>本刊内容生态 · 投稿前必办 4 件事 · 备选梯度</td><td><a href="https://www.workbuddy.cn/space/d/yVGgOMkScc7G7kO4Mf1WYb" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>选题一_初稿数据充分性与论文提炼分析.html</td><td>6+3 论文矩阵 · 三条发表面纪律 · P0 瓶颈</td><td><a href="https://www.workbuddy.cn/space/d/HFOY0dzgazR4nxsTcoOBz7" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>国社科后期资助专题站_最终版主页_nsfc.html</td><td>可析出的 CSSCI/SSCI 论文矩阵（按新章分工）</td><td><a href="https://www.workbuddy.cn/space/d/voWDL7fsBQ80gncsNTW5yK" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+            <tr><td>49项新增语料论文组合方案评估报告.html</td><td>四大论文组合横向对比 · 组合 A/C/D 语料配比</td><td><a href="https://www.workbuddy.cn/space/d/Xs7rorw4dJrOvG6UXiDSVi" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="intro-note" style="margin-top:14px"><b>口径说明：</b>目标刊层级、审稿与见刊周期均为资料库截至 2026-12 的检索核验与评价性估计，投稿前请以期刊最新分区、当期栏目与 AI 使用披露政策为准；所有拟题与数据条件承接资料库既有成果，<b>不虚构数据与引文，任何分析均不构成录用保证</b>。完整方法与数据底盘见 <a href="nsfc.html#analysis" style="color:var(--cinnabar);text-decoration:underline;font-weight:700">「国家社科基金后期资助」标签 · 选题分析</a>。</div>
     </section>
   </div>
 
@@ -1972,6 +2124,7 @@ function fcAll(open){document.querySelectorAll('#fullcards .fcard').forEach(func
   function jumpToHash(){
     var h=location.hash.slice(1);
     if(!h) return;
+    if(h==="papert"){ h="paper"; history.replaceState(null,"","#paper"); }
     if(TABS.indexOf(h)>=0){ activate(h,false); return; }
     var el=document.getElementById(h);
     if(!el) return;
@@ -1986,6 +2139,7 @@ function fcAll(open){document.querySelectorAll('#fullcards .fcard').forEach(func
   window.addEventListener("hashchange",jumpToHash);
   if(location.hash){
     var h=location.hash.slice(1);
+    if(h==="papert"){ h="paper"; history.replaceState(null,"","#paper"); }
     if(TABS.indexOf(h)>=0) activate(h,false);
     else jumpToHash();
   } else activate("nsfc",false);
