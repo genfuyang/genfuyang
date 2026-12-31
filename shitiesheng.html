@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 史铁生 · 生平与作品</title>
+<meta name="description" content="史铁生（1951—2010）生平与作品专题：从清华附中、陕北插队、21 岁双腿瘫痪，到《我与地坛》《务虚笔记》《病隙碎笔》《命若琴弦》；含生平年表、作品谱系、代表作品细读、核心主题、短引文与阅读路径。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#1B365D,#23508C);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.4;letter-spacing:3px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(15px,1.9vw,20px);font-weight:400;color:var(--sub);letter-spacing:2px;margin-top:14px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:640px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:780px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 130px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.5px}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 138px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:var(--amber,#D97706)}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:100px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>生平年表</a>
+      <a href="#steps" data-t="steps"><span class="num">02</span>人生四幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>作品谱系</a>
+      <a href="#major" data-t="major"><span class="num">04</span>代表作品细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心主题与关键词</a>
+      <a href="#quotes" data-t="quotes"><span class="num">06</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">07</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">08</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">09</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">10</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">史料</span> 据公开新闻与文学史资料整理；<span class="tag s">引文</span> 短引文均标注出处，仅作导览，不转载全文。
+      <div class="side-links">
+        <a href="maps-of-time.html">时间地图 <span class="ar">↗</span></a>
+        <a href="chinese-politics.html">中国历代政治得失 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 文学与艺术 · 中国当代作家</div>
+        <h1>史铁生<span class="thin">SHI TIESHENG · 1951—2010 · 我与地坛 · 务虚笔记 · 病隙碎笔</span></h1>
+        <div class="hero-meta"><span>出生 <b>1951 年 1 月 4 日 · 北京</b></span><span>逝世 <b>2010 年 12 月 31 日 · 北京</b></span><span>身份 <b>作家 · 散文家</b></span><span>代表作 <b>《我与地坛》《务虚笔记》《病隙碎笔》《命若琴弦》</b></span></div>
+        <div class="hero-quote">
+          「一个人，出生了，这就不再是一个可以辩论的问题，而只是上帝交给他的一个事实；上帝在交给我们这件事实的时候，已经顺便保证了它的结果，所以死是一件不必急于求成的事，死是一个必然会降临的节日。」
+          <em>—— 史铁生《我与地坛》（1991）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">史铁生</div>
+          <div class="bp-r">1951 — 2010</div>
+        </div>
+        <div class="cap">生平与作品专题<br>以字为碑 · 以文为路</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住史铁生：<b>一个在轮椅上度过 38 年、靠透析又撑了 12 年的人，把「为什么活着」写成了中国当代文学里最耐心、最诚实的一路追问。</b></p>
+      <div class="tldr">
+        <h3>从「我要不要活」到「人怎么活」</h3>
+        <p>史铁生（1951.1.4—2010.12.31），北京人，1967 年毕业于清华大学附属中学，1969 年赴陕西延川插队，1972 年因脊髓病变双腿瘫痪，时年 21 岁。此后在街道工厂画过仿古家具，1979 年发表处女作，1983 年以《我的遥远的清平湾》获全国优秀短篇小说奖，1991 年《我与地坛》发于《上海文学》第 1 期，一举震动文坛。1998 年起患尿毒症、每周靠透析维持，在病隙间写成《病隙碎笔》；2010 年 12 月 31 日凌晨因突发脑溢血逝世，享年 59 岁，遵遗愿捐献肝脏与遗体。</p>
+        <p>他的写作起点是<b>个人的残疾与丧失</b>，落点却是<b>普遍的人本困境</b>：死亡、孤独、欲望与实现能力之间的永恒差距。他自嘲「职业是生病，业余在写作」，却把写作当成为生存寻找精神理由的方式。中后期作品从「实」转向「虚」——从《命若琴弦》的寓言，到《务虚笔记》的复调长篇，再到《病隙碎笔》的哲思随笔，核心命题始终是：<b>目的可能是虚设的，但拉紧过程里的那根弦，人就有了活法。</b></p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 命运</div><h4>21 岁瘫痪，47 岁尿毒症</h4><p>1969 年赴陕北插队，1972 年双腿瘫痪；1998 年肾病转尿毒症，此后透析至生命终点。病痛不是他的题材，而是他思考的起点。</p></div>
+          <div class="tldr-card"><div class="n">02 · 写作</div><h4>从「谋生」到「心魂」</h4><p>1979 年初登文坛，先写插队与残疾人故事；中后期走向寓言、长篇与随笔，以「心魂」「务虚」「写作之夜」为关键词。</p></div>
+          <div class="tldr-card"><div class="n">03 · 母题</div><h4>死、过程、爱</h4><p>「死是一个必然会降临的节日」；「命若琴弦」——过程即意义；「爱的弘扬是唯一的拯救之路」。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v">59<small>岁</small></div><div class="l">1951.1.4 — 2010.12.31</div></div>
+        <div class="stat"><div class="v">38<small>年</small></div><div class="l">轮椅上度过的人生</div></div>
+        <div class="stat"><div class="v">2<small>部</small></div><div class="l">长篇小说：《务虚笔记》《我的丁一之旅》</div></div>
+        <div class="stat"><div class="v">2<small>次</small></div><div class="l">鲁迅文学奖：1998 · 2005</div></div>
+        <div class="stat"><div class="v">350<small>万字</small></div><div class="l">《史铁生全集》（2018）</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>生平年表</h2></div>
+      <p class="sec-sub">按年份排一条线：<b>从清华附中的学生，到陕北插队的知青，再到轮椅上的写作者</b>。年份与事件据人民网、中国新闻网、中国作家网、澎湃新闻等公开报道整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1951</div><h4>1 月 4 日生于北京</h4><p>童年在奶奶身边长大；后来在《奶奶的星星》里反复回到这段记忆。</p></div>
+        <div class="tl-i"><div class="yr">1964 · 1967</div><h4>小学毕业，清华附中毕业</h4><p>1964 年毕业于东城区王大人胡同小学，1967 年毕业于清华大学附属中学。中学时喜爱田径与足球，曾是校 80 米栏选手。</p></div>
+        <div class="tl-i"><div class="yr">1969</div><h4>赴陕西延川插队</h4><p>18 岁，到陕西延川县关庄公社关家庄大队插队。带去一箱马列经典与哲学、文学书籍——《我的遥远的清平湾》就取材于这段陕北岁月。</p></div>
+        <div class="tl-i"><div class="yr">1971—1972</div><h4>双腿瘫痪，时年 21 岁</h4><p>插队期间脊髓病症加重，两度回京治疗，最终双腿瘫痪。此后终身与轮椅为伴。他曾连续几年几度萌生轻生念头，后来自述「死是一件不必急于求成的事」。</p></div>
+        <div class="tl-i"><div class="yr">1974</div><h4>街道工厂临时工</h4><p>进北京北新桥街道生产组做临时工，在仿古家具上画仕女，月收入十几元补贴家用。母亲四处奔走为他求职，不久因肝病去世（时年 49 岁）。</p></div>
+        <div class="tl-i"><div class="yr">1978—1979</div><h4>开始写作，发表处女作</h4><p>1978 年开始学习写作；1979 年发表《爱情的命运》（《希望》1979 年第 1 期），同年发表《法学教授及其夫人》。</p></div>
+        <div class="tl-i"><div class="yr">1981—1983</div><h4>病退、获奖、加入中国作协</h4><p>1981 年因急性肾功能障碍辞去街道工厂工作；1983 年《我的遥远的清平湾》获全国优秀短篇小说奖，加入中国作家协会。</p></div>
+        <div class="tl-i"><div class="yr">1984—1985</div><h4>《奶奶的星星》《命若琴弦》</h4><p>1984 年《奶奶的星星》再获全国优秀短篇小说奖；1985 年发表短篇小说《命若琴弦》与散文《合欢树》。</p></div>
+        <div class="tl-i"><div class="yr">1989</div><h4>与陈希米结婚</h4><p>妻子陈希米，1961 年生，西北大学数学系毕业；两人相识于文字，相伴二十余年。</p></div>
+        <div class="tl-i"><div class="yr">1991</div><h4>《我与地坛》发表</h4><p>《上海文学》1991 年第 1 期发表长篇散文《我与地坛》（七节，约 1.3 万字），引起文坛巨大反响；同年还有《我二十一岁那年》。</p></div>
+        <div class="tl-i"><div class="yr">1996</div><h4>首部长篇《务虚笔记》出版</h4><p>上海文艺出版社 1996 年 4 月出版，此前在《收获》连载。以字母命名人物（C、Z、O、L、F、N、WR……），是半自传式的复调长篇。</p></div>
+        <div class="tl-i"><div class="yr">1998</div><h4>罹患尿毒症；获首届鲁迅文学奖</h4><p>《老屋小记》获第一届鲁迅文学奖；同年肾病发展为尿毒症，开始每周两三次的血液透析，直至去世。</p></div>
+        <div class="tl-i"><div class="yr">2002</div><h4>《病隙碎笔》出版，获华语文学传媒大奖</h4><p>陕西师范大学出版社 2002 年 2 月出版《病隙碎笔》（六部分、243 则），1999—2001 年在《花城》《天涯》《北京文学》连载；获华语文学传媒大奖 2002 年度杰出成就奖。</p></div>
+        <div class="tl-i"><div class="yr">2005 · 2006</div><h4>鲁迅文学奖；《我的丁一之旅》</h4><p>2005 年《病隙碎笔》获第三届鲁迅文学奖全国优秀散文杂文奖；2006 年人民文学出版社出版第二部长篇《我的丁一之旅》。</p></div>
+        <div class="tl-i"><div class="yr">2010</div><h4>12 月 31 日逝世</h4><p>出版《扶轮问路》《妄想电影》。12 月 31 日凌晨 3 时 46 分因突发脑溢血在北京逝世，享年 59 岁。遵遗愿捐献器官：肝脏移植给天津一位患者，腰椎用于医学研究。</p></div>
+        <div class="tl-i"><div class="yr">2018</div><h4>《史铁生全集》出版</h4><p>北京出版集团出版，收录其全部作品，约 350 万字。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="steps">
+      <div class="sec-h"><span class="k">02</span><h2>人生四幕</h2></div>
+      <p class="sec-sub">把 59 年压成四幕：<b>每一幕的处境，都直接决定了那一段文字的质地。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">少年 · 庙院与清平湾</div><div class="flow-body">1951—1969：出生于北京，清华附中读书，随后赴陕北插队。<b>记忆里的奶奶、母亲、陕北的贫穷与善良，后来都成了他反复回写的底色</b>（《奶奶的星星》《我的遥远的清平湾》）。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">青年 · 瘫痪与地坛</div><div class="flow-body">1971—1985：21 岁双腿瘫痪，街道工厂做工，开始写作。<b>地坛是他摇着轮椅去「想死的事」的地方</b>，母亲在园中悄悄寻找他的身影；这段经历要等到 1991 年才写成《我与地坛》。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">中年 · 务虚与写作之夜</div><div class="flow-body">1985—1998：从《命若琴弦》的寓言转向《务虚笔记》的复调长篇。<b>写作从「写自己的残疾」变成「写人的普遍困境」</b>，开始追问命运、差别、爱与平等。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">晚期 · 病隙与心魂</div><div class="flow-body">1998—2010：尿毒症、每周透析。《病隙碎笔》《我的丁一之旅》《扶轮问路》在透析间隙写成。<b>身体的限制越紧，文字反而越朝向「心魂」与信仰的开放问题。</b></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>作品谱系</h2></div>
+      <p class="sec-sub">史铁生的创作横跨短篇小说、中篇小说、长篇小说、散文与随笔，也写过电影剧本。<b>下表按首次发表或出版年份排</b>，代表作加粗；短篇与中篇多收于各版本小说集，具体出版信息以各版本为准。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>作品</th><th>体裁</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1979</td><td>爱情的命运</td><td>短篇小说</td><td>处女作，发表于《希望》1979 年第 1 期</td></tr>
+            <tr><td>1979</td><td>法学教授及其夫人</td><td>短篇小说</td><td>与《爱情的命运》同年发表</td></tr>
+            <tr><td>1980</td><td>午餐半小时</td><td>短篇小说</td><td>—</td></tr>
+            <tr><td>1981</td><td><b>秋天的怀念</b></td><td>散文</td><td>写母亲；后入选中学语文教材</td></tr>
+            <tr><td>1983</td><td><b>我的遥远的清平湾</b></td><td>短篇小说</td><td>获 1983 年全国优秀短篇小说奖</td></tr>
+            <tr><td>1984</td><td>奶奶的星星</td><td>短篇小说</td><td>获 1984 年全国优秀短篇小说奖</td></tr>
+            <tr><td>1985</td><td><b>命若琴弦</b></td><td>短篇小说</td><td>寓言体代表作，写老瞎子与小瞎子</td></tr>
+            <tr><td>1985</td><td>合欢树</td><td>散文</td><td>追忆母亲</td></tr>
+            <tr><td>1986</td><td>插队的故事</td><td>中篇小说</td><td>—</td></tr>
+            <tr><td>1987</td><td>礼拜日</td><td>中篇小说</td><td>文体实验色彩明显</td></tr>
+            <tr><td>1988</td><td>原罪·宿命</td><td>中篇小说</td><td>—</td></tr>
+            <tr><td>1990</td><td><b>好运设计</b></td><td>散文</td><td>以「设计完美人生」推演苦难与意义</td></tr>
+            <tr><td>1991</td><td><b>我与地坛</b></td><td>散文</td><td>《上海文学》1991 年第 1 期；七节，约 1.3 万字</td></tr>
+            <tr><td>1991</td><td>我二十一岁那年</td><td>散文</td><td>写 21 岁瘫痪住院的经历</td></tr>
+            <tr><td>1996</td><td><b>务虚笔记</b></td><td>长篇小说</td><td>首部长篇，上海文艺出版社 1996 年 4 月</td></tr>
+            <tr><td>1998</td><td><b>老屋小记</b></td><td>短篇小说</td><td>获第一届鲁迅文学奖</td></tr>
+            <tr><td>2002</td><td><b>病隙碎笔</b></td><td>随笔集</td><td>陕西师范大学出版社；六部分 243 则</td></tr>
+            <tr><td>2006</td><td><b>我的丁一之旅</b></td><td>长篇小说</td><td>人民文学出版社；第二部长篇</td></tr>
+            <tr><td>2010</td><td>扶轮问路 / 妄想电影</td><td>随笔 / 剧本</td><td>晚年出版</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>体裁分布：</b>长篇小说 2 部（《务虚笔记》《我的丁一之旅》）；短篇小说集多种（《命若琴弦》《我的遥远的清平湾》等）；散文与随笔（《我与地坛》《病隙碎笔》《记忆与印象》《扶轮问路》）；另有电影剧本《死神与少女》（1987）、《边走边唱》（1991）等。</div>
+    </section>
+
+    <section class="sec" id="major">
+      <div class="sec-h"><span class="k">04</span><h2>代表作品细读</h2></div>
+      <p class="sec-sub">点开每一张卡片看要点：<b>八部代表作的写法、结构与读法</b>。以<b>本页综述</b>为主，引文只取短句并标注出处，不替代原著阅读。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">散文</span><div class="chap-t">《我与地坛》（1991）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>结构</b>：全文七节、约 1.3 万字：写园子与生死（第 1 节）、写母亲（第 2 节）、写四季（第 3 节）、写园中人物（第 4 节）、写为什么写作（第 5 节）、与「园神」对话（第 6 节）、写时间与过程（第 7 节）。</li>
+            <li><b>核心</b>：在满园沉寂古园里，把「要不要去死、为什么活着、为什么写作」想了很多年，最后得出「死是一件不必急于求成的事，死是一个必然会降临的节日」。</li>
+            <li><b>母亲</b>：「儿子的不幸在母亲那儿总是要加倍的」——写母亲在他摇着轮椅入园时，一次次无声地寻找。</li>
+            <li><b>影响</b>：首发《上海文学》1991 年第 1 期；后入选多版高中语文教材，是当代散文的标志性文本。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">长篇</span><div class="chap-t">《务虚笔记》（1996）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>体例</b>：史铁生第一部长篇小说，由二十二个段落合成；人物以字母代号出现——残疾人 C、画家 Z、女教师 O、诗人 L、医生 F、女导演 N 等。</li>
+            <li><b>主题</b>：爱情、差别、残疾、平等、命运与偶然；以「写作之夜」把小说与思辨交织在一起，接近半自传。</li>
+            <li><b>读法</b>：不要急着追情节，把每一章当作「处境」来读——同一个问题换一个人物反复出现，直到显出普遍性。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">随笔</span><div class="chap-t">《病隙碎笔》（2002）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>成书</b>：1999—2001 年在《花城》《天涯》《北京文学》连载，2002 年由陕西师范大学出版社结集出版；全书六部分、243 则。</li>
+            <li><b>写作背景</b>：透析间隙写下——「职业是生病，业余在写作。」</li>
+            <li><b>核心</b>：约伯的信心、上帝与苦难、天堂是道路而非空间、爱与信仰；把个人病痛放进普遍人类的处境里讨论。</li>
+            <li><b>荣誉</b>：获华语文学传媒大奖 2002 年度杰出成就奖；2005 年获第三届鲁迅文学奖全国优秀散文杂文奖。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">短篇</span><div class="chap-t">《命若琴弦》（1985）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>故事</b>：老瞎子一生弹琴说书，只为弹断一千根琴弦、取出琴槽里的「药方」重见光明；徒弟小瞎子爱上了兰秀儿，却被命运击倒。</li>
+            <li><b>转折</b>：老瞎子弹断一千根，发现「药方」只是一张无字白纸。他悟出师父临终那句：「人的命就像这琴弦，拉紧了才能弹好，弹好了就够了。」</li>
+            <li><b>寓意</b>：「目的虽是虚设的，可非得有不行」——过程本身就是意义。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">短篇</span><div class="chap-t">《我的遥远的清平湾》（1983）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>题材</b>：陕北延川插队岁月；清平湾的贫穷与温暖，白（破）老汉与牛群。</li>
+            <li><b>特点</b>：不控诉、不煽情，以记忆过滤苦难，留下普通人的善良与土地的诗意。</li>
+            <li><b>荣誉</b>：获 1983 年全国优秀短篇小说奖，是史铁生在文坛真正被看见的起点。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">散文</span><div class="chap-t">《秋天的怀念》（1981）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>内容</b>：瘫痪后脾气暴躁，母亲重病（肝癌）仍忍痛照顾，央求他去看菊花；母亲走后，妹妹推着「我」去北海看花。</li>
+            <li><b>核心句</b>：「咱娘儿俩在一块儿，好好儿活，好好儿活……」（引文概述）</li>
+            <li><b>位置</b>：入选初中语文教材，是许多读者认识史铁生的第一篇文章。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">散文</span><div class="chap-t">《好运设计》（1990）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>写法</b>：假想为自己「设计」一个十全十美的来世：好出身、好身体、好运气……一路设计下去，最后发现没有苦难的世界无法产生深刻与幸福。</li>
+            <li><b>结论</b>：苦难不是人生的意外，而是意义的条件；把「过程」设计得精彩，比把「结果」设计得完美更要紧。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">长篇</span><div class="chap-t">《我的丁一之旅》（2006）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>叙事</b>：以「魂」与「器」的双重视角展开——「我」入驻「丁一」这个人形之器，写一场关于爱情、灵魂与自由的思想实验。</li>
+            <li><b>结构</b>：由百余则短章连缀，穿插梦境、标题释义与戏中戏，形式更为自由。</li>
+            <li><b>位置</b>：与《务虚笔记》《病隙碎笔》共同构成史铁生后期的「心魂书写」。</li>
+          </ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心主题与关键词</h2></div>
+      <p class="sec-sub">读懂史铁生，抓住六组词：<b>残疾与限制、过程、生死、爱、信仰、心魂</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">残疾与限制</div><p>「人所不能者，即是限制，即是残疾。」（《病隙碎笔》）——残疾不只是少数人的身体事实，而是<b>人人都有的限制</b>；由此把个人处境提升为普遍问题。</p></div>
+        <div class="concept"><div class="ct">过程即意义</div><p>《命若琴弦》里老瞎子弹断一千根琴弦，得一张无字白纸——<b>目的可以虚设，但拉紧琴弦的过程是真的</b>。人生不是抵达，而是走。</p></div>
+        <div class="concept"><div class="ct">生死之间</div><p>「死是一件不必急于求成的事，死是一个必然会降临的节日。」（《我与地坛》）——<b>不是不怕死，而是不必急着去死</b>，把注意力放回活着。</p></div>
+        <div class="concept"><div class="ct">爱与母亲</div><p>《秋天的怀念》《合欢树》《我与地坛》第 2 节反复写母亲：<b>「儿子的不幸在母亲那儿总是要加倍的」</b>；爱是愧疚，也是继续活下去的理由。</p></div>
+        <div class="concept"><div class="ct">信仰与天堂</div><p>「天堂不是一处空间，不是一种物质性存在，而是道路，是精神的恒途。」（《病隙碎笔》）——<b>信仰在路上，不在终点</b>。</p></div>
+        <div class="concept"><div class="ct">心魂与务虚</div><p>他称自己的写作为「心魂」的聆听与跟随，不满足于表面的真实；<b>「写作之夜」「务虚」</b>是进入他后期作品的钥匙。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">06</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>同一条引文在不同版本中文字或有出入，以原著为准</b>。版权归权利人所有，此处仅作学习导览之用。</p>
+      <div class="quote-box"><q>死是一件不必急于求成的事，死是一个必然会降临的节日。</q><cite>—— 《我与地坛》</cite></div>
+      <div class="quote-box"><q>人所不能者，即是限制，即是残疾。</q><cite>—— 《病隙碎笔》</cite></div>
+      <div class="quote-box"><q>人的命就像这琴弦，拉紧了才能弹好，弹好了就够了。</q><cite>—— 《命若琴弦》（老瞎子的师父语）</cite></div>
+      <div class="quote-box"><q>其实每时每刻我们都是幸运的，因为任何灾难的前面都可能再加一个「更」字。</q><cite>—— 《病隙碎笔》</cite></div>
+      <div class="quote-box"><q>目的虽是虚设的，可非得有不行。</q><cite>—— 《命若琴弦》</cite></div>
+      <div class="quote-box"><q>职业是生病，业余在写作。</q><cite>—— 史铁生自述（多家媒体引述）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">07</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读史铁生，<b>不要从《务虚笔记》开始</b>；先短后长，先散文后长篇，最后再进入随笔与晚期长篇。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门</b>：《秋天的怀念》《合欢树》《我与地坛》——最短、情感入口最直接，其中《我与地坛》是必读。</li>
+            <li><b>进阶</b>：《命若琴弦》《好运设计》《我的遥远的清平湾》——从散文进入小说，体会「过程」与「命运」两个母题。</li>
+            <li><b>深读</b>：《务虚笔记》→《病隙碎笔》→《我的丁一之旅》——先看人物与命运的多重变奏，再看哲思随笔，最后读晚期长篇。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li>《我与地坛》——人民文学出版社等多次再版；篇目常入中学语文教材。</li>
+            <li>《务虚笔记》——上海文艺出版社 1996 年 4 月初版。</li>
+            <li>《病隙碎笔》——陕西师范大学出版社 2002 年初版；后有多版重印。</li>
+            <li>《我的丁一之旅》——人民文学出版社 2006 年版。</li>
+            <li>《史铁生全集》——北京出版集团 2018 年版，约 350 万字。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒：</b>别把史铁生当「励志作家」读。他自己不承认「文学家」的称谓，只认自己是写作者；他的文字不是心灵鸡汤，而是<b>把困境想透之后的沉静</b>。读《我与地坛》时，把第二节「母亲」慢读一遍；读《务虚笔记》时，允许自己读不懂——它是用来反复进入的。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">08</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">从 1980 年代的全国优秀短篇小说奖，到两获鲁迅文学奖，再到作品进入语文教材与文学史——<b>史铁生是大器晚成、越读越重的作家</b>。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>奖项 / 荣誉</th><th>相关作品 / 说明</th></tr></thead>
+          <tbody>
+            <tr><td>1983</td><td>全国优秀短篇小说奖</td><td>《我的遥远的清平湾》</td></tr>
+            <tr><td>1984</td><td>全国优秀短篇小说奖</td><td>《奶奶的星星》</td></tr>
+            <tr><td>1997</td><td>上海市长篇小说奖</td><td>《务虚笔记》</td></tr>
+            <tr><td>1998</td><td>第一届鲁迅文学奖（全国优秀短篇小说奖）</td><td>《老屋小记》</td></tr>
+            <tr><td>2002</td><td>华语文学传媒大奖 · 2002 年度杰出成就奖</td><td>《病隙碎笔》</td></tr>
+            <tr><td>2005</td><td>第三届鲁迅文学奖（全国优秀散文杂文奖）</td><td>《病隙碎笔》</td></tr>
+            <tr><td>2000</td><td>入选多版高中语文教材</td><td>《我与地坛》（节选）</td></tr>
+            <tr><td>2010</td><td>捐献肝脏与遗体</td><td>12 月 31 日逝世，肝脏移植给天津一位患者</td></tr>
+            <tr><td>2018</td><td>《史铁生全集》出版</td><td>北京出版集团，约 350 万字</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">09</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否记住了史铁生的「骨架」。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 史铁生哪一年在《上海文学》第 1 期发表《我与地坛》？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 1983 年</div><div class="q-opt" data-o="B">B. 1991 年</div><div class="q-opt" data-o="C">C. 1996 年</div><div class="q-opt" data-o="D">D. 2002 年</div></div>
+        <div class="q-exp"><b>答案 B。</b>《我与地坛》首发于《上海文学》1991 年第 1 期，是史铁生创作生涯的转折点。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">2. 史铁生双腿瘫痪时多大年纪？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 18 岁</div><div class="q-opt" data-o="B">B. 25 岁</div><div class="q-opt" data-o="C">C. 21 岁</div><div class="q-opt" data-o="D">D. 28 岁</div></div>
+        <div class="q-exp"><b>答案 C。</b>1951 年出生，1972 年瘫痪，刚满 21 岁。他在《我二十一岁那年》里写过这段经历。</div>
+      </div>
+      <div class="q-item" data-a="A">
+        <div class="q-q">3. 《病隙碎笔》获第三届鲁迅文学奖是在哪一年？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 2005 年</div><div class="q-opt" data-o="B">B. 1998 年</div><div class="q-opt" data-o="C">C. 2002 年</div><div class="q-opt" data-o="D">D. 2010 年</div></div>
+        <div class="q-exp"><b>答案 A。</b>《病隙碎笔》2002 年出版并获华语文学传媒大奖年度杰出成就奖，2005 年获第三届鲁迅文学奖。</div>
+      </div>
+      <div class="q-item" data-a="D">
+        <div class="q-q">4. 《命若琴弦》里，老瞎子的师父临终前说「人的命就像这琴弦」——后半句是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 断了就接不上了</div><div class="q-opt" data-o="B">B. 越松越响</div><div class="q-opt" data-o="C">C. 不看结果只看过程</div><div class="q-opt" data-o="D">D. 拉紧了才能弹好，弹好了就够了</div></div>
+        <div class="q-exp"><b>答案 D。</b>「目的虽是虚设的，可非得有不行」——过程就是意义。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 史铁生第一部（也是其代表作的）长篇小说是哪一部？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 《我的丁一之旅》</div><div class="q-opt" data-o="B">B. 《务虚笔记》</div><div class="q-opt" data-o="C">C. 《命若琴弦》</div><div class="q-opt" data-o="D">D. 《病隙碎笔》</div></div>
+        <div class="q-exp"><b>答案 B。</b>《务虚笔记》1996 年由上海文艺出版社出版，是史铁生的第一部长篇小说；《我的丁一之旅》是第二部。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">10</span><h2>资料来源</h2></div>
+      <p class="sec-sub">生平年表、作品年份与获奖信息据以下公开资料整理，<b>不同资料在细节上偶有出入（如瘫痪年份的 1971/1972 记法），页内以主流表述为准</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://people.cctv.com/2021/11/03/ARTI5rstdsmy6AJBW3ycPF6R211103.shtml" target="_blank" rel="noopener">人民网（人民文娱）《史铁生：温厚的人格形象长留人间》2021-11-03 ↗</a></div><div class="s-d">生平与创作分期、思想关键词（心魂、务虚、真诚）、作家论评价。</div><span class="s-tag">生平与思想主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.chinanews.com.cn/cul/2011/01-06/2768773.shtml" target="_blank" rel="noopener">中国新闻网《史铁生：走在2010年的最后一天》2011-01-06 ↗</a></div><div class="s-d">逝世经过、器官捐献、清平湾与地坛经历的细节。</div><span class="s-tag">逝世与细节</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.chinawriter.com.cn/n1/2021/0929/c404030-32242753.html" target="_blank" rel="noopener">中国作家网《史铁生文学经典化历程初探》2021-09-29 ↗</a></div><div class="s-d">《我与地坛》发表反响、经典化过程、教材收录时间线。</div><span class="s-tag">文学史背景</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.thepaper.cn/newsDetail_forward_10600534" target="_blank" rel="noopener">澎湃新闻《史铁生逝世10周年：轮椅上度过38年》↗</a></div><div class="s-d">轮椅 38 年、街道工厂、母亲去世等生平节点。</div><span class="s-tag">生平年表</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.codac.org.cn/contentdon/station/20251031/1920019069.html" target="_blank" rel="noopener">中国人体器官捐献信息平台《为何是他，治好了年轻人的「精神内耗」》↗</a></div><div class="s-d">处女作信息、透析与写作细节、捐献器官。</div><span class="s-tag">作品与病情</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.news.cn/book/20210702/C96E4301D5200001A186125015B0E840/c.html" target="_blank" rel="noopener">新华网《经典回顾 · 史铁生：命若琴弦》↗</a></div><div class="s-d">《命若琴弦》原文片段，用于核对引文。</div><span class="s-tag">引文核对</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，版权归原权利人所有。史铁生作品版本繁多，引用文字以原著及各版本为准。</div>
+    </section>
+
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「文学与艺术」类专题：史铁生（1951—2010）生平与作品结构化梳理，依据公开新闻报道、文学史资料与原著短引整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，史铁生的骨架你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>
