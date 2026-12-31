@@ -62,13 +62,26 @@
   .streak{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
   .streak .s{background:#FFFBEB;border:1px solid #f3d9a8;border-radius:9px;padding:6px 12px;font-size:12px}
   .streak .s b{font-size:18px;color:var(--warn)}
+  .daynav{display:flex;align-items:center;gap:7px;flex-wrap:wrap;background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:8px 11px;margin-bottom:10px}
+  .daynav .dn-btn{border:1px solid var(--line);background:#fff;color:var(--sub);border-radius:7px;padding:5px 10px;font-size:12px;font-weight:650;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .daynav .dn-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .daynav .dn-btn:disabled{opacity:.4;cursor:not-allowed}
+  .daynav .dn-btn.now{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .daynav .dn-btn.now:hover{background:#23508C;color:#fff}
+  .daynav .dn-range{font-size:12.5px;font-weight:700;color:var(--ink);margin:0 3px;white-space:nowrap}
+  .daynav .dn-tip{font-size:11.5px;color:var(--mute);margin-left:auto}
+  .daynav input[type=date]{border:1px solid var(--line);border-radius:7px;padding:4px 7px;font:inherit;font-size:12px;color:var(--ink);background:#fff}
   .weekbar{display:flex;gap:6px;margin-bottom:16px}
-  .wday{flex:1;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:7px 4px;text-align:center;font-size:11px;color:var(--sub)}
+  .wday{flex:1;min-width:0;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:7px 4px;text-align:center;font-size:11px;color:var(--sub);cursor:pointer;transition:border-color .15s,background .15s}
+  .wday:hover{border-color:var(--accent);background:#f0f6ff}
   .wday .wn{font-weight:700;display:block;color:var(--ink)}
+  .wday .cnt{display:block;font-size:10px;color:var(--mute);margin-top:2px}
   .wday .bar{height:5px;background:#e8ecf3;border-radius:3px;margin-top:6px;overflow:hidden}
   .wday .bar i{display:block;height:100%;background:var(--down);border-radius:3px}
   .wday.today{border-color:var(--accent);background:#f0f6ff}
   .wday.none .bar i{width:0}
+  .wday.pre{opacity:.7}
+  .wday.future{opacity:.62}
 
   .dtask{display:flex;gap:10px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed var(--line)}
   .dtask:last-child{border-bottom:none}
@@ -320,21 +333,31 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
   <!-- 0 今日作战 -->
   <section>
-    <div class="sec-head"><span class="sec-num">00</span><h2>今日作战 · 每天做什么</h2><span class="hint">按星期自动生成固定动作 + 可增删自定义任务，按日期保存</span></div>
+    <div class="sec-head"><span class="sec-num">00</span><h2>今日作战 · 每天做什么</h2><span class="hint">可前翻/后翻任意日期，历史清单全部保留 · 勾选与自定义按日期保存</span></div>
     <div class="today-hero">
       <div id="startBanner" class="start-banner" style="display:none"></div>
       <div class="today-top">
         <div class="today-date mono" id="todayDate">--<span class="wk" id="todayWk"></span></div>
         <div class="streak">
           <div class="s">连续打卡 <b class="mono" id="streakN">0</b> 天</div>
-          <div class="s">今日完成 <b class="mono" id="todayPct">0%</b></div>
+          <div class="s">当日完成 <b class="mono" id="todayPct">0%</b></div>
           <div class="s">本周打卡 <b class="mono" id="weekDays">0/7</b></div>
         </div>
+      </div>
+      <div class="daynav" id="dayNav">
+        <button type="button" class="dn-btn" id="dnPrevWeek" title="上一周">« 上周</button>
+        <button type="button" class="dn-btn" id="dnPrevDay" title="前一天">‹ 前一天</button>
+        <button type="button" class="dn-btn now" id="dnToday" title="回到今天">今天</button>
+        <button type="button" class="dn-btn" id="dnNextDay" title="后一天">后一天 ›</button>
+        <button type="button" class="dn-btn" id="dnNextWeek" title="下一周">下周 »</button>
+        <span class="dn-range mono" id="dnRange"></span>
+        <input type="date" id="dnPicker" min="2026-12-30" max="2027-12-31" title="跳转到指定日期">
+        <span class="dn-tip">点下方任一天或翻页查看/补勾历史清单</span>
       </div>
       <div class="weekbar" id="weekbar"></div>
       <div class="grid g2">
         <div>
-          <div class="chart-title" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">今日任务清单 <span id="todayPhaseHint" class="muted" style="font-weight:500;font-size:12px"></span></div>
+          <div class="chart-title" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span id="dailyTitle">当日任务清单</span> <span id="todayPhaseHint" class="muted" style="font-weight:500;font-size:12px"></span></div>
           <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 10px;font-size:12px;color:var(--sub)"><label for="dayPhaseSel"><b>今日排期阶段</b></label><select id="dayPhaseSel" style="border:1px solid var(--line);border-radius:7px;padding:4px 8px;font:inherit;font-size:12px;background:#fff;color:var(--ink)"></select><span id="dayPhaseNote" style="font-size:11.5px;color:var(--mute)"></span></div>
           <div id="dailyList"></div>
           <div class="addrow">
@@ -394,15 +417,95 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
     <div class="ms" id="milestones"></div>
   </section>
 
+  <!-- 3A 论文发表资料库与紧急度倒排 -->
+  <section id="sec-paper">
+    <div class="sec-head"><span class="sec-num">04</span><h2>论文发表 · 资料库与紧急度倒排</h2><span class="hint">2 篇 CSSCI/SSCI · 11/30 见刊并检索硬死线 · 按产出紧急度排定每日任务</span></div>
+    <div class="tldr" style="margin-top:0;margin-bottom:14px"><span class="k">紧急度</span><b>先投已成稿、周期最短的，再按「施测→初稿→投稿→修回→检索」倒排。</b>组合 D《花钱向AI证明自己是人类》全文与核验包已就绪，1 月补署名即可投《研究生教育研究》（审稿约 2 个月）；组合 A 需补签匿名引用授权/双人编码 κ；G1 三波纵向须 1 月完成量表与 OSF 预注册、3 月正式施测、5 月投出。中文先投占概念、英文扩样本错峰双发，任一先录用即锁定见刊。</div>
+    <div class="card" style="overflow-x:auto;margin-bottom:14px">
+      <div class="chart-title">论文产出倒排 · 按紧急程度（对齐 11/30 硬死线）</div>
+      <div class="chart-sub">每日清单中的「论文」行自动按当月最紧急产出生成本地任务，勾选按日期保存</div>
+      <table>
+        <thead><tr><th>时间窗</th><th>紧急产出（优先级从高到低）</th><th>目标刊 / 口径</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">1 月</td><td><b>【最紧急】组合 D 投稿落地</b>：补真实署名/基金、核 P1/P2 剔除清单、补双人编码 κ、查重与 AI 披露自检后投出；同步 G1 量表中文版 + 专家 CVI + OSF 预注册、术语层修订</td><td>《研究生教育研究》CSSCI；G1 预注册先于采集</td></tr>
+          <tr><td class="mono">2 月</td><td>周涛范式<b>中文 CSSCI 先投占概念</b>；G1 预试 N≈60–80 题项净化；组合 A 补签匿名引用授权 + 双人编码 κ</td><td>《现代情报》《情报杂志》《图书情报工作》</td></tr>
+          <tr><td class="mono">3 月</td><td>G1 <b>正式施测 N≈450</b>；组合 A 补 10–12 名真停用者深访；英文同题扩样本问卷定稿</td><td>横断/三波问卷，分层样本</td></tr>
+          <tr><td class="mono">4 月</td><td>英文扩样本投出；G1 数据分析与初稿；组合 A 初稿 + 论文圆桌多立场审稿</td><td>SSCI 快刊 + 中文 CSSCI 并行</td></tr>
+          <tr><td class="mono">5 月</td><td>G1 投出（先 SSCI，48h 可转中文）；CSSCI 第 1 篇投稿（p3）</td><td>Frontiers / BIT / Aslib JIM；中文保底快刊</td></tr>
+          <tr><td class="mono">6–8 月</td><td>SSCI 第 1 篇初稿（暑期整块写作）+ 首轮外审意见；按 AI 政策合规标注</td><td>暑期主攻 SSCI，注意 6–10 周一审周期</td></tr>
+          <tr><td class="mono">9 月</td><td>CSSCI 第 2 篇 / SSCI 第 1 篇投稿，处理审稿意见（p5）</td><td>预留至少一轮大修</td></tr>
+          <tr><td class="mono">10 月</td><td>修回并争取 online first；核对最新 CSSCI/SSCI 目录与分区</td><td>投稿前逐条核验 DOI 与卷期</td></tr>
+          <tr><td class="mono">11 月</td><td><b>【硬死线 11/30】2 篇 CSSCI/SSCI 见刊并被检索到位（p6）</b>；OA 快刊路径兜底</td><td>SAGE Open / JTAER / Frontiers / 中文快刊</td></tr>
+          <tr><td class="mono">12 月</td><td>基于专著双测校准差推进 S1–S3 英文论文；全年投稿档案复盘</td><td>对接国家社科后期资助成果转化</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <div class="chart-title">资料库 · 论文发表与撰写文档（点击直达原文）</div>
+      <div class="chart-sub">下列为资料库检索所得的选题、组合、投稿核验与选刊梯度文档，按紧急度排序</div>
+      <div style="overflow-x:auto"><table>
+        <thead><tr><th>优先级</th><th>文档</th><th>核心用途</th><th>原文</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill contest">即刻投</span></td><td>组合D_投稿说明与核验报告</td><td>全文 9685 字 + 4 表 2 图 + 23 篇文献；首选《研究生教育研究》，投稿前必办 5 步与备选梯队</td><td><a href="https://www.workbuddy.cn/space/d/bVc7Z4BHWGA7SakTqRbbQG" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill contest">即刻投</span></td><td>投稿前必读与操作清单_远程教育杂志</td><td>投稿前五项：消黄标、补 κ≥0.61、补签伦理授权、实质改写查重、核字数；唯一官方渠道</td><td><a href="https://www.workbuddy.cn/space/d/OIonnIj71cUqnwVcDC6VoL" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill teach">1 月</span></td><td>genai_g1_framework_reanalysis</td><td>G1 三波纵向倒排：1 月量表与 OSF 预注册 → 3 月施测 → 5 月投出 → 11 月检索</td><td><a href="https://www.workbuddy.cn/space/d/1tmiF3qlZq8ogGW3PUSU3g" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill teach">1 月</span></td><td>genai_g1_terminology_review</td><td>术语层送审体检：可修且必修的命名与中英对应问题，避开 desk reject</td><td><a href="https://www.workbuddy.cn/space/d/kqSs82R64FB1QrwDNj7EGA" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill teach">2 月</span></td><td>genai_zhou_paradigm_topics</td><td>对标周涛范式 4 个高把握选题；中英双发 2 月中文先投、4 月英文扩样本，选刊梯度与倒排</td><td><a href="https://www.workbuddy.cn/space/d/WoDRwrMfDXvCqlN0aAidJs" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill teach">2 月</span></td><td>49项新增语料论文组合方案评估报告</td><td>A/C/D/B 四套组合横向对比：A 主攻 CSSCI 正刊、C 并行、D 储备，含补证清单</td><td><a href="https://www.workbuddy.cn/space/d/Xs7rorw4dJrOvG6UXiDSVi" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill paper">3–5 月</span></td><td>genai_continuance_2papers_topics</td><td>两篇主攻选题横向总览、防撞车证据、目标期刊与「中文保底独立论文」口径</td><td><a href="https://www.workbuddy.cn/space/d/1TUhCshPJtlA08I2aCHMTd" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill paper">3–5 月</span></td><td>genai_continuance_topics</td><td>2027-11-30 见刊并检索倒排表：5–7 月投递、7–9 月录用修回、11-30 前检索</td><td><a href="https://www.workbuddy.cn/space/d/KrA64qIQHCmza0XTSea2zP" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill paper">选刊</span></td><td>genai_agent_frontiers_cn</td><td>Frontiers 投稿前核对清单、APC 与三条红线（条目池待验证、预注册先于采集、招募延期降刊）</td><td><a href="https://www.workbuddy.cn/space/d/ZoDZyb5LzRvORb7rasDKaX" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill book">矩阵</span></td><td>国社科后期资助专题站_最终版主页</td><td>专著可析出 CSSCI 6 篇 + SSCI 3 篇矩阵（C1–C6），按章节分工与成稿条件</td><td><a href="https://www.workbuddy.cn/space/d/voWDL7fsBQ80gncsNTW5yK" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill book">矩阵</span></td><td>选题一_初稿数据充分性与论文提炼分析</td><td>「一章一明珠、先易后难」6+3 论文矩阵与补证时序</td><td><a href="https://www.workbuddy.cn/space/d/HFOY0dzgazR4nxsTcoOBz7" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill paper">路线</span></td><td>genai_agent_methods_sop</td><td>三条发表路线决策矩阵（拆两篇 / 合一篇 / 先 X 后不 Y）与各自周期</td><td><a href="https://www.workbuddy.cn/space/d/aGJaQNEldcGDxFxvJSMnGC" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- 3B 发明专利资料库与快速预审 -->
+  <section id="sec-patent">
+    <div class="sec-head"><span class="sec-num">05</span><h2>发明专利 · 撰写与快速预审</h2><span class="hint">全年 ≥6 件并推动公开 · 每 2 月 1 件 · CN 提前公开 + 保护中心快速预审</span></div>
+    <div class="tldr" style="margin-top:0;margin-bottom:14px"><span class="k">紧急度</span><b>先确权、后规模：S1/S5 撰写稿已成型，1 月补齐真实实验/仿真数据与新颖性/FTO 检索、完成代理师定稿，2 月即提交第 1 件走「提前公开 + 快速预审」（全链路实证 64–105 天）。</b>背景技术强制引用 ≥5 篇对比文件（授权率 94% vs 74%）；权项 10–15 项金字塔式布局；核心工艺参数留作技术秘密。所有撰写稿数值须由真实实验替换，不构成实测结论。</div>
+    <div class="card" style="overflow-x:auto;margin-bottom:14px">
+      <div class="chart-title">专利产出倒排 · 每 2 月 1 件（对齐 a1–a6）</div>
+      <div class="chart-sub">每日清单中的「发明专利」行自动按当月最紧急产出生成本地任务</div>
+      <table>
+        <thead><tr><th>时间窗</th><th>紧急产出</th><th>通道 / 口径</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">1 月</td><td><b>【最紧急】S1/S5 申请前评估</b>：补真实实验/仿真数据、新颖性 + FTO 检索、背景技术引用 ≥5 篇对比文件；确认浙江/杭州保护中心预审备案与 IPC 目录</td><td>三大范畴六道环节；权项 10–15 项</td></tr>
+          <tr><td class="mono">2 月</td><td><b>第 1 件 S1「低功耗射频前端滤波器芯片」提交（a1）</b>，勾选请求早日公布并提实审</td><td>CN 快速预审 + 提前公开，费减约 ¥510</td></tr>
+          <tr><td class="mono">3–4 月</td><td>S5「高密度互连基板热应力缓冲结构」代理师定稿；<b>第 2 件 S5 提交（a2）</b></td><td>结构清晰、对比文件充分、无需长周期实验</td></tr>
+          <tr><td class="mono">5–6 月</td><td>从课程实验与服务器网关挖掘第 3 件并提交（a3）；<b>前 3 件请求提前公开</b></td><td>核心案优先走预审，快速确权</td></tr>
+          <tr><td class="mono">7–8 月</td><td>暑期竞赛与学生创新成果挖掘第 4 件提交（a4）</td><td>先国内确权，再考虑 PPH/PCT</td></tr>
+          <tr><td class="mono">9–10 月</td><td>第 5 件提交（a5），做申请前评估与分层定级</td><td>核心 + 外围分层，核心投入 ≥60%</td></tr>
+          <tr><td class="mono">11–12 月</td><td><b>第 6 件提交并推动公开（a6 硬约束）</b>，全年 ≥6 件归档</td><td>按 2026 新《专利审查指南》核 AI 伦理与撰写</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card">
+      <div class="chart-title">资料库 · 专利撰写与申请策略文档</div>
+      <div class="chart-sub">含 S1/S5 权利要求书与说明书撰写稿、综合排序、最短周期实证</div>
+      <div style="overflow-x:auto"><table>
+        <thead><tr><th>优先级</th><th>文档</th><th>核心用途</th><th>原文</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill contest">1 月必办</span></td><td>S1与S5市场需求研究空白及发明专利申请材料</td><td>S1 10 项权要 + S5 11 项权要撰写稿、请求书著录表、递交材料清单与待补真实数据/风险边界</td><td><a href="https://www.workbuddy.cn/space/d/A2iwSV93TMoQJiiTcCqv6R" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill teach">总纲</span></td><td>专利申请计划与综合排序研究报告</td><td>「CN 快速预审 → PPH 撬动美日 → PCT 30 月决策」三级火箭；S1/S5 核心案、五维排序与 T-30 流程</td><td><a href="https://www.workbuddy.cn/space/d/ZwTzCYDhzLvHwXtYqznBBb" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+          <tr><td><span class="pill patent">通道</span></td><td>发明专利受理公开到授权最短周期研究报告</td><td>64–105 天实证，「提前公开 + 快速预审」双开关、五类快授权主题与 2026 新规边界</td><td><a href="https://www.workbuddy.cn/space/d/YKDYNCfFZ16uElIpbwSSFm" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
   <!-- 4 AI 助手编制 -->
   <section>
-    <div class="sec-head"><span class="sec-num">04</span><h2>AI 助手编制 · 把具体工作交出去</h2><span class="hint">专属校验 + 多立场检视，贴合你的八条主线</span></div>
+    <div class="sec-head"><span class="sec-num">06</span><h2>AI 助手编制 · 把具体工作交出去</h2><span class="hint">专属校验 + 多立场检视，贴合你的八条主线</span></div>
     <div class="grid g3" id="agents"></div>
   </section>
 
   <!-- 5 竞赛选型 + 阅读 + 运动 -->
   <section>
-    <div class="sec-head"><span class="sec-num">05</span><h2>竞赛选型 · 从学院业绩库筛出的对口赛事</h2><span class="hint">依据 B教学业绩分1229.xls 全表 191 条 + 你的前端/Web 方向筛定</span></div>
+    <div class="sec-head"><span class="sec-num">07</span><h2>竞赛选型 · 从学院业绩库筛出的对口赛事</h2><span class="hint">依据 B教学业绩分1229.xls 全表 191 条 + 你的前端/Web 方向筛定</span></div>
     <div class="card">
       <div style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table>
         <thead><tr><th>推荐赛事</th><th>对口赛道 / 为什么适合你</th><th>时间节点（参考 2026）</th><th>优先级</th></tr></thead>
@@ -469,7 +572,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
   <!-- 6 木铎教学与杭电校历 -->
   <section id="sec-teaching">
-    <div class="sec-head"><span class="sec-num">06</span><h2>木铎教学 · 杭电 2027 校历对齐与五课协同</h2><span class="hint">官方校历精确到周 · 3/1 正式上课 · FDE 全程融入</span></div>
+    <div class="sec-head"><span class="sec-num">08</span><h2>木铎教学 · 杭电 2027 校历对齐与五课协同</h2><span class="hint">官方校历精确到周 · 3/1 正式上课 · FDE 全程融入</span></div>
     <div class="tldr">
       <span class="k">校历口径</span>依据杭州电子科技大学《2026-2027 学年校历》（官方公布）：教职工 <b>2027/2/22</b> 正式上班，学生 <b>2/26</b> 报到、<b>3/1</b> 正式上课（校历标注第 1 周为 3/1–3/7）；教学第 10 周为 <b>5/3–5/9</b>，第 16 周为 <b>6/14–6/20</b>；<b>全校停课考试 6/20–6/30</b>；学生 <b>7/1</b> 起放暑假、教职工 <b>7/5</b> 起轮休。<b>专业课程设计（网站）</b>按要求排在后半学期：<b>5/3（第 10 周）启动</b>，因 5/1–5/5 劳动节法定假，实际首课窗口为 <b>5/6–5/9</b>，第 11–16 周满负荷推进，第 16 周完成答辩，考试周只做成绩归档。2027–2028 学年（秋季）校历截至本页更新日尚未正式发布，9–12 月按国家法定节假日与杭电近年节奏预排，正式公布后可在上方阶段选择器手动校准。
     </div>
@@ -517,7 +620,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
   <!-- 7 FDE 成长计划 -->
   <section id="sec-fde">
-    <div class="sec-head"><span class="sec-num">07</span><h2>FDE 成长计划 · 半年达成主链闭环（1/1–6/30）</h2><span class="hint">M1–M6 六阶段 · 对标 L1→L2→L3 · 下半年规模化深化</span></div>
+    <div class="sec-head"><span class="sec-num">09</span><h2>FDE 成长计划 · 半年达成主链闭环（1/1–6/30）</h2><span class="hint">M1–M6 六阶段 · 对标 L1→L2→L3 · 下半年规模化深化</span></div>
     <div class="tldr">
       <span class="k">结论先行</span><b>目标调整为「半年内把自己培养成具备端到端交付能力的 FDE 工程师」</b>：2027 年 1 月 1 日至 6 月 30 日，以真实场景（主场景：电商退换货智能客服；迁移场景：高校图书馆 / 学院教务 FAQ）走通 <b>L1 把点做对 → L2 对一条链负责 → L3 知识回流与跨场景复用</b> 的核心闭环，6 月 30 日前交出可核查的六域证据包。为与教学备课不抢时间，采用<b>「备课即研发、课堂即试用、课设即复用」</b>同轨打法，每周投入 6–8 小时。下半年（7–12 月）继续完成跨行业多场景规模化与方法论白皮书公开版。所有量化指标为教学示例基线，须以真实业务数据替换；认证资格以官方分级认证试点结果为准。
     </div>
@@ -569,7 +672,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
   <!-- 8 红线 -->
   <section>
-    <div class="sec-head"><span class="sec-num">08</span><h2>科研合规红线 · 提醒自己别踩</h2><span class="hint">论文圆桌「投稿合规岗」每次成稿前强制核对</span></div>
+    <div class="sec-head"><span class="sec-num">10</span><h2>科研合规红线 · 提醒自己别踩</h2><span class="hint">论文圆桌「投稿合规岗」每次成稿前强制核对</span></div>
     <div class="redline">
       <div class="rl"><span class="x">✕</span><span><b>国家社科后期资助硬门槛</b>：成果须完成 <b>80% 以上、原则上独著</b>，与已出版专著重复率 &gt;10% 不得申报；在研国家级项目未结项不得申报。按 2026 年公告，集中受理 7/25–30（2027 以当年公告为准）。</span></div>
       <div class="rl"><span class="x">✕</span><span><b>论文 AI 披露</b>：《电化教育研究》等禁 AI 直接生成正文/核心观点/图表，须作者独立立论执笔 + AI 数据整理核验并按规范披露；SSCI 期刊按 COPE / 期刊 AI 政策标注。</span></div>
@@ -619,12 +722,12 @@ var MS = [
   {id:"t11",line:"teach",date:"2027-10-31",mon:10,t:"秋季学期按正式校历与个人课表开展教学（开课周以 2027–2028 校历为准），FDE 融入课程方案完成第二轮迭代"},
   {id:"t12",line:"teach",date:"2027-12-31",mon:12,t:"全年五门课与 FDE 教学成果归档：课程作品集、四维评价报告、教改论文与专利素材闭环"},
   /* 论文 */
-  {id:"p1",line:"paper",date:"2027-01-31",mon:1,t:"CSSCI 轨选题与数据锁定（生成式AI议题结构/情感回应分化）"},
-  {id:"p2",line:"paper",date:"2027-03-31",mon:3,t:"CSSCI 第 1 篇初稿完成，论文圆桌多立场审稿"},
-  {id:"p3",line:"paper",date:"2027-05-31",mon:5,t:"CSSCI 第 1 篇投稿；SSCI 轨（JOLIS/SAGE Open）数据重做启动"},
-  {id:"p4",line:"paper",date:"2027-07-31",mon:7,t:"SSCI 第 1 篇初稿完成并按期刊 AI 政策合规标注（暑期整块写作）"},
-  {id:"p5",line:"paper",date:"2027-09-30",mon:9,t:"CSSCI 第 2 篇 / SSCI 第 1 篇投稿，处理审稿意见"},
-  {id:"p6",line:"paper",date:"2027-11-30",mon:11,t:"【硬死线】2 篇 CSSCI 和 SSCI 期刊论文全部投稿/见刊到位",hard:true},
+  {id:"p1",line:"paper",date:"2027-01-31",mon:1,t:"【紧急·组合D投稿落地】补署名/核P1P2/补κ/查重后投《研究生教育研究》；同步 G1 量表中文版+专家CVI+OSF预注册、术语层修订"},
+  {id:"p2",line:"paper",date:"2027-03-31",mon:3,t:"周涛范式中文 CSSCI 先投占概念（2月）；G1 正式施测 N≈450、组合A补10–12真停用深访，第 1 篇初稿进论文圆桌审稿"},
+  {id:"p3",line:"paper",date:"2027-05-31",mon:5,t:"G1 投出（先 SSCI，48h 可转中文）；CSSCI 第 1 篇投稿；英文同题扩样本 4 月投出"},
+  {id:"p4",line:"paper",date:"2027-07-31",mon:7,t:"SSCI 第 1 篇初稿完成并按期刊 AI 政策合规标注；处理首轮外审意见（暑期整块写作）"},
+  {id:"p5",line:"paper",date:"2027-09-30",mon:9,t:"CSSCI 第 2 篇 / SSCI 第 1 篇投稿，10 月修回争取 online first"},
+  {id:"p6",line:"paper",date:"2027-11-30",mon:11,t:"【硬死线】2 篇 CSSCI/SSCI 见刊并被检索到位（OA 快刊兜底路径就绪）",hard:true},
   /* 国家社科专著与后期资助 */
   {id:"b1",line:"book",date:"2027-02-28",mon:2,t:"【P0生死验证】完成20–24人双测与 4–6 名自然恢复个案深访（寒假备课间隙完成被试召集，避开 2/5–2/13 春节主休周）；同步推进 C1 理论议程"},
   {id:"b2",line:"book",date:"2027-04-30",mon:4,t:"实证主体成稿：3–4 月利用工作日清晨/无课上午与周末主块推进新章节，累计约 16–18 万纯汉字（教学高峰保日均不断线），编码 Kappa≥0.75"},
@@ -633,9 +736,9 @@ var MS = [
   {id:"b5",line:"book",date:"2027-10-31",mon:10,t:"按鉴定/评审反馈修订：补充纵向追踪（6–12个月）与可选教学微试点（加分项），对接出版社意向"},
   {id:"b6",line:"book",date:"2027-12-31",mon:12,t:"完成全书出版定稿与合同推进；基于双测校准差与日志数据推进 S1–S3 英文论文"},
   /* 发明专利 */
-  {id:"a1",line:"patent",date:"2027-02-28",mon:2,t:"第 1 件发明专利提交（备课与 FDE 原型中挖掘：前端交互/置信度分流/评测归因方向）"},
-  {id:"a2",line:"patent",date:"2027-04-30",mon:4,t:"第 2 件发明专利提交（从课程实验与服务器网关方案挖掘）"},
-  {id:"a3",line:"patent",date:"2027-06-30",mon:6,t:"第 3 件发明专利提交 + 前 3 件请求提前公开（从课设与实习项目中挖掘）"},
+  {id:"a1",line:"patent",date:"2027-02-28",mon:2,t:"第 1 件 S1「低功耗射频前端滤波器芯片」提交（补真实数据+FTO检索+代理师定稿，走提前公开+快速预审）"},
+  {id:"a2",line:"patent",date:"2027-04-30",mon:4,t:"第 2 件 S5「高密度互连基板热应力缓冲结构」提交（结构清晰、对比文件充分）"},
+  {id:"a3",line:"patent",date:"2027-06-30",mon:6,t:"第 3 件发明专利提交（课程实验/服务器网关方案）+ 前 3 件请求提前公开"},
   {id:"a4",line:"patent",date:"2027-08-31",mon:8,t:"第 4 件发明专利提交（暑期竞赛与学生创新成果挖掘）"},
   {id:"a5",line:"patent",date:"2027-10-31",mon:10,t:"第 5 件发明专利提交"},
   {id:"a6",line:"patent",date:"2027-12-31",mon:12,t:"第 6 件发明专利提交，全年 ≥6 件并推动公开",hard:true},
@@ -855,6 +958,14 @@ function rotateSport(wk){
 /* 每日特殊日期定制（优先于阶段周模板中的教学项注入） */
 function specialDayTasks(d){
   var ds=dstr(d), w=weekdayMon0(d);
+  if(ds==="2026-12-31") return [
+    ["teach","正式执行启动日：按杭电 2027 校历确认备课总排期（3/1 开课，1–2 月只备课不上课）","上午"],
+    ["paper","论文产出紧急度排序：组合 D 已成稿（投稿前 5 步）→ 组合 A 补证 → G1 量表与预注册","上午"],
+    ["patent","专利盘点：核对 S1/S5 撰写稿待补真实实验数据与代理师定稿清单","下午"],
+    ["book","专著完成度对账：导论+9章+结语现状与 6/30 80% 倒推配额","下午"],
+    ["fde","确认 1/1–1/4 FDE 研修班行程与真实场景方四项基线","晚间"],
+    ["read","阅读 20 分钟，正式开启每日打卡","晚间"]
+  ];
   if(ds==="2027-02-22") return [
     ["teach","2/22 教职工正式上班：教务系统核对五门课个人课表、教学班、教室/实验室与学时划分","上午"],
     ["book","专著深写 1.5h（上午剩余时间或晚间）","晚间"],
@@ -876,7 +987,7 @@ function specialDayTasks(d){
   if(ds==="2027-02-26") return [
     ["teach","【学生报到日】发布开课通知、课程群、第一节课前预习单与软件预装指引；核对选课名单变动","上午"],
     ["teach","为报到学生答疑环境安装问题；确认迟到/补选学生补做方案","下午"],
-    ["book","专著深写 1.5h","晚间"],["paper","论文推进 1h","下午"],["sport","跑步 4km 放松","傍晚"]];
+    ["book","专著深写 1.5h","晚间"],["paper","论文推进 1h","下午"],["patent","第 1 件 S1 提交前终检（提前公开+快速预审，a1 2/28 节点）","下午"],["sport","跑步 4km 放松","傍晚"]];
   if(ds==="2027-02-27") return [
     ["teach","全流程彩排：从拉取仓库、启动后端到访问 AI 问答跑通一遍，并写好「断网/API 故障」降级预案","上午"],
     ["teach","整理开学材料包（备课本、点名册、实验日志表、教学日历打印版）","下午"],
@@ -901,10 +1012,11 @@ function specialDayTasks(d){
   return null;
 }
 
-function getDayPlan(d, forcePh){
+function getDayPlanCore(d, forcePh){
   var ds=dstr(d), w=weekdayMon0(d);
-  if(ds<"2027-01-01" && !forcePh) return IS_PRESTART?PLAN_DAY_TASKS:DAY_PLAN[w];
   var sp = (forcePh && forcePh!=="prep_final") ? null : specialDayTasks(d);
+  if(sp) return sp;
+  if(ds<"2027-01-01" && !forcePh) return IS_PRESTART?PLAN_DAY_TASKS:DAY_PLAN[w];
   if(sp) return sp;
   var ph=forcePh||activeDayPhase(d);
   var sport=rotateSport(w);
@@ -959,7 +1071,7 @@ function getDayPlan(d, forcePh){
       [["teach","前端备课：打磨 W1–W4 教案与课件（含 HTML/CSS 手写作业与防 AI 搬运课堂测验）","上午"],["book","专著深写 2h（备课期上午整块时间，考研大纲式推进）","下午"],["fde","M1/M2 FDE 实战 2h："+fdeFocus(ds),"晚间"],["sport","跑步 5km","傍晚"]],
       [["teach","Web 服务器备课：编写实验指导书与可运行示例仓库（路由/数据库/鉴权分层示例）","上午"],["paper","论文深写 2h（趁无课整块推进）","下午"],["book","专著推进 1h","晚间"],["sport","力量训练 45 分钟","傍晚"]],
       [["teach","生产实习 + 创新实践备课：联系 2–3 个合作企业/校内场景方，拟定实习任务清单与 FDE 诊断模板","上午"],["book","专著深写 2h","下午"],["fde","FDE 实战 1.5h："+fdeFocus(ds),"晚间"],["sport","网球 1.5h","傍晚"]],
-      [["teach","课设（网站）后半学期备课：设计 12–15 个真实选题（覆盖非遗/图书馆/客服/校园服务），写清难度与接口边界","上午"],["paper","论文推进 1.5h 或专利交底书 1h（每 2 月 1 件节点）","下午"],["book","专著推进 1h","晚间"],["sport","跑步 5km","傍晚"]],
+      [["teach","课设（网站）后半学期备课：设计 12–15 个真实选题（覆盖非遗/图书馆/客服/校园服务），写清难度与接口边界","上午"],["paper","论文推进 1.5h","下午"],["patent","专利交底与代理师对接（每 2 月 1 件节点）","晚间"],["book","专著推进 1h","晚间"],["sport","跑步 5km","傍晚"]],
       [["teach","教学平台与环境准备：统一大模型 API 渠道测试、Git 课堂模板库与一键部署脚本验证","上午"],["book","专著推进 1.5h","下午"],["read","主题阅读 20 分钟","睡前"],["sport","力量训练 45 分钟","傍晚"]],
       [["teach","前 4 周课件与实验答案自查：以「零基础学生视角」跑一遍所有代码示例，修掉跑不通的地方","上午"],["paper","论文整块写作 2.5h","下午"],["sport","长距离跑 10km","清晨"],["read","周读书笔记","晚间"]],
       [["teach","备课周复盘与下周排期：对照 t1/t2 里程碑检查 5 门课完成度（课设只备题目库与规则）","上午"],["book","专著周复盘：统计本周净增字数与下周章配额","上午"],["fde","FDE 周复盘：本周证据链缺哪一项、下周补什么","晚间"],["sport","拉伸恢复 30 分钟","傍晚"]]
@@ -1051,67 +1163,164 @@ function getDayPlan(d, forcePh){
   return DAY_PLAN[w];
 }
 
-function renderWeekbar(){
-  var ws=weekStart(TODAY), box=document.getElementById("weekbar"); box.innerHTML="";
-  var names=["一","二","三","四","五","六","日"];
-  for(var i=0;i<7;i++){
-    var d=new Date(ws); d.setDate(ws.getDate()+i);
-    var dd=ensureDay(d), ds=dstr(d), pre=ds<START_S;
-    var plan=ds<START_S?[]:getDayPlan(d);
-    var tot=pre?0:(plan.length + dd.custom.length);
-    var done=0;
-    if(!pre){
-      plan.forEach(function(_,j){ if(dd.done[taskKeyFor(d,i,j)]) done++; });
-      dd.custom.forEach(function(c,idx){ if(dd.done["c"+idx]) done++; });
-    }
-    var pct=tot? Math.round(done/tot*100):0;
-    var el=document.createElement("div");
-    el.className="wday"+(ds===TODAY_S?" today":"")+(done===0?" none":"")+(pre?" pre":"");
-    el.innerHTML='<span class="wn">周'+names[i]+'</span>'+(d.getMonth()+1)+"/"+d.getDate()+
-      '<div class="bar"><i style="width:'+pct+'%"></i></div>';
-    box.appendChild(el);
-  }
+/* ============ 可翻页浏览日期（可前翻/后翻，历史清单保留） ============ */
+var MIN_VIEW_S = "2026-12-30", MAX_VIEW_S = "2027-12-31";
+function clampViewDs(ds){
+  if(ds < MIN_VIEW_S) return MIN_VIEW_S;
+  if(ds > MAX_VIEW_S) return MAX_VIEW_S;
+  return ds;
 }
-/* 兼容保留原通用周模板（仅用于 2026 旧打卡记录索引） */
+function initView(){
+  var v = state.viewDs || TODAY_S;
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(v)) v = TODAY_S;
+  state.viewDs = clampViewDs(v);
+  save();
+}
+function getView(){ return parseD(state.viewDs || TODAY_S); }
+function setView(ds){
+  state.viewDs = clampViewDs(ds);
+  save();
+  renderDayNav(); renderWeekbar(); renderDaily(); renderTodayHead();
+}
+function shiftView(days){
+  var d = getView(); d.setDate(d.getDate()+days);
+  setView(dstr(d));
+}
+function initDayNav(){
+  document.getElementById("dnPrevWeek").onclick=function(){ shiftView(-7); };
+  document.getElementById("dnPrevDay").onclick=function(){ shiftView(-1); };
+  document.getElementById("dnToday").onclick=function(){ setView(TODAY_S); };
+  document.getElementById("dnNextDay").onclick=function(){ shiftView(1); };
+  document.getElementById("dnNextWeek").onclick=function(){ shiftView(7); };
+  document.getElementById("dnPicker").onchange=function(){ if(this.value) setView(this.value); };
+}
+function renderDayNav(){
+  var v=getView(), vs=dstr(v), ws=weekStart(v), we=new Date(ws); we.setDate(ws.getDate()+6);
+  var rng=document.getElementById("dnRange");
+  if(rng) rng.textContent=(ws.getMonth()+1)+"/"+ws.getDate()+"–"+(we.getMonth()+1)+"/"+we.getDate()
+    +" · "+(vs===TODAY_S?"本周·今天":("查看 "+vs));
+  var pk=document.getElementById("dnPicker"); if(pk) pk.value=vs;
+  var bT=document.getElementById("dnToday"); if(bT) bT.classList.toggle("now", vs===TODAY_S);
+  var prev=document.getElementById("dnPrevWeek"), next=document.getElementById("dnNextWeek");
+  if(prev) prev.disabled = (dstr(ws)<=MIN_VIEW_S);
+  if(next) next.disabled = (dstr(we)>=MAX_VIEW_S);
+  var pd=document.getElementById("dnPrevDay"), nd=document.getElementById("dnNextDay");
+  if(pd) pd.disabled = (vs<=MIN_VIEW_S);
+  if(nd) nd.disabled = (vs>=MAX_VIEW_S);
+}
+
+/* 兼容保留原通用周模板（仅用于 2026 旧日期兜底；不含未开课课程的指导动作） */
 var DAY_PLAN = [
   [["teach","备课：网页前端技术 / Web服务器编程 课件与实验","上午"],["paper","论文深写 2h（CSSCI/SSCI 双轨之一）","上午"],["book","专著推进 1h（章节起草）","晚间"],["sport","跑步 5km 轻松跑","傍晚"]],
   [["book","专著深写 2h（冲 80% 门槛）","上午"],["patent","发明专利交底书 / 撰写（每 2 月 1 件）","下午"],["sport","健身：力量 + 核心","傍晚"],["read","人类发展主题阅读 20 分钟 + 核心笔记","睡前"]],
   [["paper","论文深写 2h + 数据/文献核验","上午"],["contest","竞赛指导：学生组队 / 选题 / 作品打磨","下午"],["sport","网球 1.5h（每周固定）","傍晚"],["fde","FDE 推进 1h：场景诊断 / 知识库 / 评测集","晚间"]],
-  [["teach","生产实习 / 专业课程设计（网站）指导与检查","上午"],["book","专著推进 1.5h","下午"],["sport","跑步 5km 轻松跑","傍晚"],["fde","FDE 推进 1h：RAG / 分流 / 系统联调","晚间"]],
+  [["teach","备课：生产实习指导书 / 创新实践项目库框架（按 3/1 开课倒排）","上午"],["book","专著推进 1.5h","下午"],["sport","跑步 5km 轻松跑","傍晚"],["fde","FDE 推进 1h：RAG / 分流 / 系统联调","晚间"]],
   [["patent","专利检索与权利要求打磨","上午"],["contest","竞赛作品评审与修改清单","下午"],["read","人类发展主题阅读 20 分钟","睡前"],["sport","健身：力量 + 核心","傍晚"]],
-  [["sport","半马长距离 / 节奏跑（本周重点课）","清晨"],["paper","论文整块写作 2.5h（一周主攻）","上午"],["teach","课程设计（网站）优秀作品沉淀为竞赛素材","下午"],["read","人类发展主题阅读 + 周读书笔记","晚间"]],
+  [["sport","半马长距离 / 节奏跑（本周重点课）","清晨"],["paper","论文整块写作 2.5h（一周主攻）","上午"],["teach","备课：整理课程 FDE 案例与教学素材","下午"],["read","人类发展主题阅读 + 周读书笔记","晚间"]],
   [["paper","周复盘：本周论文字数与下周选题","上午"],["book","周复盘：专著完成度 vs 80% 门槛","上午"],["sport","轻松跑 / 拉伸恢复","傍晚"],["contest","下周竞赛与教学任务排期","晚间"],["fde","FDE 周复盘：六域推进与下周补差","晚间"]]
 ];
 
+
+/* ============ 论文 / 专利按产出紧急度动态聚焦 ============ */
+function paperFocus(ds){
+  var m=parseInt(ds.slice(5,7),10), wd=weekdayMon0(parseD(ds)), blk=(wd>=5)?"整块 2–2.5h":"1–1.5h";
+  if(m===1) return "论文（"+blk+"）·【最紧急】组合D投稿落地：补署名/核P1P2/补κ/查重AI披露投《研究生教育研究》；或 G1 量表中文版+CVI+OSF预注册、术语层修订";
+  if(m===2) return "论文（"+blk+"）· 周涛范式中文 CSSCI 先投占概念；G1 预试 N≈60–80 题项净化；组合A补签匿名引用授权+双人编码κ";
+  if(m===3) return "论文（"+blk+"）· G1 正式施测 N≈450；组合A补10–12真停用深访；英文同题扩样本问卷定稿";
+  if(m===4) return "论文（"+blk+"）· 英文扩样本投出；G1 数据分析与初稿；组合A初稿 + 论文圆桌多立场审稿";
+  if(m===5) return "论文（"+blk+"）· G1 投出（先SSCI，48h可转中文）；CSSCI 第1篇投稿，核对选刊梯度与AI披露";
+  if(m===6) return "论文（"+blk+"）· SSCI 第1篇初稿推进；投稿合规自检（作者顺序、伦理批件、OSF、期刊格式）";
+  if(m===7 || m===8) return "论文（"+blk+"）· 暑期主攻 SSCI 第1篇初稿与首轮外审意见，按期刊 AI 政策合规标注";
+  if(m===9) return "论文（"+blk+"）· CSSCI 第2篇 / SSCI 第1篇投稿，处理审稿意见并预留一轮大修";
+  if(m===10) return "论文（"+blk+"）· 修回争取 online first；核对最新 CSSCI/SSCI 目录与分区";
+  if(m===11) return "论文（"+blk+"）·【11/30 硬死线】2篇见刊并检索收口，OA 快刊兜底投稿与检索核验";
+  return "论文（"+blk+"）· 基于专著双测校准差推进 S1–S3 英文论文，全年投稿档案复盘";
+}
+function patentFocus(ds){
+  var m=parseInt(ds.slice(5,7),10), blk=(weekdayMon0(parseD(ds))>=5)?"整块 2h":"1–1.5h";
+  if(m===1) return "发明专利（"+blk+"）·【最紧急】S1/S5 补真实实验/仿真数据、新颖性+FTO检索、背景技术引用≥5篇对比文件，确认保护中心预审备案";
+  if(m===2) return "发明专利（"+blk+"）· 第1件 S1 权利要求书+说明书代理师定稿并提交（提前公开+快速预审，a1 2/28）";
+  if(m===3) return "发明专利（"+blk+"）· S5 撰写稿补数据与附图定稿；从课程/服务器网关挖掘第3件技术点";
+  if(m===4) return "发明专利（"+blk+"）· 第2件 S5 提交（a2 4/30），结构/权项金字塔式自查";
+  if(m===5) return "发明专利（"+blk+"）· 第3件交底书与对比文件检索，准备前3件提前公开请求";
+  if(m===6) return "发明专利（"+blk+"）· 第3件提交 + 前3件请求提前公开（a3 6/30）";
+  if(m===7 || m===8) return "发明专利（"+blk+"）· 暑期从竞赛与学生创新成果挖掘第4件，做申请前评估（a4 8/31）";
+  if(m===9) return "发明专利（"+blk+"）· 第5件交底书定稿与分层定级（核心投入≥60%）";
+  if(m===10) return "发明专利（"+blk+"）· 第5件提交（a5 10/31），核对 2026 新规 AI 伦理与撰写要求";
+  return "发明专利（"+blk+"）· 第6件提交并推动公开（a6 硬约束），全年 ≥6 件归档";
+}
+function applyDeadlinePriority(plan, ds){
+  if(!plan || ds<"2027-01-01") return plan;
+  return plan.map(function(it){
+    if(it[0]==="paper") return ["paper", paperFocus(ds), it[2]];
+    if(it[0]==="patent") return ["patent", patentFocus(ds), it[2]];
+    return it;
+  });
+}
+function getDayPlan(d, forcePh){ return applyDeadlinePriority(getDayPlanCore(d, forcePh), dstr(d)); }
+
+function dayStatOf(d){
+  var ds=dstr(d), wk=weekdayMon0(d), dd=ensureDay(d);
+  var manualPh = (ds===TODAY_S && state.dayPhase && state.dayPhase!=="auto");
+  var plan = manualPh ? getDayPlan(d, state.dayPhase) : getDayPlan(d);
+  var tot=plan.length+dd.custom.length, done=0;
+  plan.forEach(function(_,i){ if(dd.done[taskKeyFor(d,wk,i)]) done++; });
+  dd.custom.forEach(function(_,i){ if(dd.done["c"+i]) done++; });
+  return {tot:tot,done:done,pct:tot?Math.round(done/tot*100):0};
+}
+function renderWeekbar(){
+  var v=getView(), ws=weekStart(v), box=document.getElementById("weekbar");
+  box.innerHTML="";
+  var names=["一","二","三","四","五","六","日"];
+  for(var i=0;i<7;i++){
+    var d=new Date(ws); d.setDate(ws.getDate()+i);
+    var ds=dstr(d), st=dayStatOf(d), pre=ds<START_S;
+    var el=document.createElement("div");
+    el.className="wday"+(ds===dstr(v)?" today":"")+(st.done===0?" none":"")
+      +(ds<TODAY_S?" pre":"")+(ds>TODAY_S?" future":"");
+    el.title=ds+" 完成 "+st.done+"/"+st.tot+"（点击切换）";
+    el.innerHTML='<span class="wn">周'+names[i]+'</span>'+(d.getMonth()+1)+"/"+d.getDate()+
+      '<span class="cnt">'+(pre?"启动前":(st.done+"/"+st.tot))+'</span>'+
+      '<div class="bar"><i style="width:'+st.pct+'%"></i></div>';
+    el.onclick=function(){ setView(ds); };
+    box.appendChild(el);
+  }
+}
+
 function renderDaily(){
-  var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
-  var manualPh=!!(state.dayPhase && state.dayPhase!=="auto");
-  var plan=manualPh ? getDayPlan(TODAY, state.dayPhase) : getDayPlan(TODAY);
+  var v=getView(), ds=dstr(v), d=weekdayMon0(v), dd=ensureDay(v);
+  var manualPh=!!(ds===TODAY_S && state.dayPhase && state.dayPhase!=="auto");
+  var plan=manualPh ? getDayPlan(v, state.dayPhase) : getDayPlan(v);
   var box=document.getElementById("dailyList"); box.innerHTML="";
-  var phKey=activeDayPhase(TODAY), meta=PHASE_META[phKey];
+  var phKey=activeDayPhase(v), meta=PHASE_META[phKey];
   var hintEl=document.getElementById("todayPhaseHint");
   var noteEl=document.getElementById("dayPhaseNote");
-  var ds=TODAY_S, hname=holidayName(ds);
+  var titleEl=document.getElementById("dailyTitle");
+  var hname=holidayName(ds);
+  if(titleEl) titleEl.textContent = (ds===TODAY_S?"今日任务清单":(ds+" 任务清单"));
   if(ds<"2027-01-01" && !manualPh){
-    if(hintEl) hintEl.textContent = IS_PRESTART? "（计划制定日清单）":"（启动期清单）";
+    if(hintEl) hintEl.textContent = (ds<START_S?"（计划制定日清单）":"（正式执行启动期清单）");
   }else{
-    var wnum=springWeekNum(TODAY);
-    var wtxt=(TODAY_S>="2027-03-01" && TODAY_S<="2027-07-04") ? (" · 校历第 "+wnum+" 周") : "";
-    if(hintEl) hintEl.textContent = (meta?("（"+meta.name+wtxt+"）"):"") + (hname?(" · 今日"+hname):"");
+    var wnum=springWeekNum(v);
+    var wtxt=(ds>="2027-03-01" && ds<="2027-07-04") ? (" · 校历第 "+wnum+" 周") : "";
+    if(hintEl) hintEl.textContent = (meta?("（"+meta.name+wtxt+"）"):"") + (hname?(" · 当日"+hname):"");
   }
   var sel=document.getElementById("dayPhaseSel");
   if(sel){
-    var curSel=state.dayPhase||"auto";
+    var curSel=(ds===TODAY_S && state.dayPhase) ? state.dayPhase : "auto";
     if(sel.options.length!==PHASE_KEYS.length){
       sel.innerHTML="";
       PHASE_KEYS.forEach(function(k){ var o=document.createElement("option"); o.value=k; o.textContent=PHASE_META[k].name; sel.appendChild(o); });
       sel.onchange=function(){ state.dayPhase=this.value; save(); renderDaily(); renderWeekbar(); renderStreak(); };
     }
     sel.value=curSel;
-    if(noteEl) noteEl.textContent = (curSel==="auto") ? ("自动识别自「"+(meta?meta.range:"")+"」；若与教务个人课表不符可手动覆盖") : ("已手动覆盖："+(meta?meta.desc:""));
+    sel.disabled=(ds!==TODAY_S);
+    if(noteEl) noteEl.textContent = (ds!==TODAY_S)
+      ? ("历史/未来日期按当日校历阶段自动生成；切回「今天」可手动覆盖")
+      : ((curSel==="auto") ? ("自动识别自「"+(meta?meta.range:"")+"」；若与教务个人课表不符可手动覆盖") : ("已手动覆盖："+(meta?meta.desc:"")));
   }
   plan.forEach(function(item,i){
-    var key=taskKeyFor(TODAY,d,i);
+    var key=taskKeyFor(v,d,i);
     var done=!!dd.done[key];
     var row=document.createElement("div");
     row.className="dtask"+(done?" done":"");
@@ -1149,61 +1358,52 @@ function renderDaily(){
   renderStreak();
 }
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
-function todayStat(){
-  var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
-  var manualPh=!!(state.dayPhase && state.dayPhase!=="auto");
-  var plan=manualPh ? getDayPlan(TODAY, state.dayPhase) : getDayPlan(TODAY);
-  var tot=plan.length+dd.custom.length, done=0;
-  plan.forEach(function(_,i){ if(dd.done[taskKeyFor(TODAY,d,i)]) done++; });
-  dd.custom.forEach(function(_,i){ if(dd.done["c"+i]) done++; });
-  return {tot:tot,done:done,pct:tot?Math.round(done/tot*100):0};
-}
+function todayStat(){ return dayStatOf(getView()); }
 function renderStreak(){
   var st=todayStat();
   document.getElementById("todayPct").textContent=st.pct+"%";
-  var streak=0, cur=new Date(TODAY);
   function checked(d){
     var ds=dstr(d); if(ds<START_S) return false;
-    var dd=ensureDay(d), wk=weekdayMon0(d), plan=getDayPlan(d);
-    var tot=plan.length+dd.custom.length, done=0;
-    plan.forEach(function(_,i){ if(dd.done[taskKeyFor(d,wk,i)]) done++; });
-    dd.custom.forEach(function(_,i){ if(dd.done["c"+i]) done++; });
-    return tot>0 && done/tot>=0.6;
+    var s=dayStatOf(d);
+    return s.tot>0 && s.done/s.tot>=0.6;
   }
+  var streak=0, cur=new Date(getView());
   if(!checked(cur)) cur.setDate(cur.getDate()-1);
   while(checked(cur)){ streak++; cur.setDate(cur.getDate()-1); }
   document.getElementById("streakN").textContent=streak;
-  var ws=weekStart(TODAY), wd=0;
+  var ws=weekStart(getView()), wd=0;
   for(var i=0;i<7;i++){ var d=new Date(ws); d.setDate(ws.getDate()+i); if(checked(d)) wd++; }
   document.getElementById("weekDays").textContent=wd+"/7";
 }
 function renderTodayHead(){
   var wkNames=["周一","周二","周三","周四","周五","周六","周日"];
+  var v=getView(), vs=dstr(v), isPre=(vs<START_S);
   var banner=document.getElementById("startBanner");
-  if(IS_PRESTART){
-    document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
-      '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+' · 计划制定日（正式执行 12/31 启动）</span>';
+  if(isPre){
+    document.getElementById("todayDate").innerHTML=(v.getMonth()+1)+"月"+v.getDate()+"日"+
+      '<span class="wk">'+wkNames[weekdayMon0(v)]+' · 计划制定日（正式执行 12/31 启动）</span>';
     banner.style.display="block";
-    banner.innerHTML="<b>📅 计划制定日</b>：今天只做全年规划与确认，不排执行任务；全部工作计划自明日 12/31 启动。";
+    banner.innerHTML="<b>📅 计划制定日</b>：今天只做全年规划与确认，不排执行任务；全部工作计划自 12/31 启动。";
   }else{
     var extra="";
-    if(TODAY_S>="2027-03-01" && TODAY_S<="2027-07-04"){
-      var wn=springWeekNum(TODAY);
+    if(vs>="2027-03-01" && vs<="2027-07-04"){
+      var wn=springWeekNum(v);
       extra=" · 春季校历第 "+wn+" 周"+((wn===10)?"（课设启动周）":(wn>=16?"（课堂收尾/考试衔接）":""));
-    }else if(TODAY_S<"2027-03-01" && TODAY_S>="2027-01-01"){
+    }else if(vs<"2027-03-01" && vs>="2027-01-01"){
       extra=" · 3/1 开课前备课期";
     }
-    document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
-      '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+extra+'（'+TODAY.getFullYear()+' 年）</span>';
+    var rel=vs===TODAY_S?"":(vs<TODAY_S?" · 回看历史":" · 预览未来");
+    document.getElementById("todayDate").innerHTML=(v.getMonth()+1)+"月"+v.getDate()+"日"+
+      '<span class="wk">'+wkNames[weekdayMon0(v)]+extra+'（'+v.getFullYear()+' 年）'+rel+'</span>';
     banner.style.display="none";
   }
   var sel=document.getElementById("addLine"); sel.innerHTML="";
   LINE_ORDER.forEach(function(k){ var o=document.createElement("option"); o.value=k; o.textContent=LINES[k].name; sel.appendChild(o); });
-  document.getElementById("todayNote").value=ensureDay(TODAY).note||"";
-  document.getElementById("todayNote").oninput=function(){ var dd=ensureDay(TODAY); dd.note=this.value; save(); };
+  document.getElementById("todayNote").value=ensureDay(v).note||"";
+  document.getElementById("todayNote").oninput=function(){ var dd=ensureDay(v); dd.note=this.value; save(); };
   document.getElementById("btnAdd").onclick=function(){
     var tx=document.getElementById("addText").value.trim(); if(!tx) return;
-    var dd=ensureDay(TODAY); dd.custom.push({line:sel.value,text:tx});
+    var dd=ensureDay(v); dd.custom.push({line:sel.value,text:tx});
     document.getElementById("addText").value=""; save(); renderDaily(); renderWeekbar();
   };
   document.getElementById("addText").addEventListener("keydown",function(e){ if(e.key==="Enter") document.getElementById("btnAdd").click(); });
@@ -1215,7 +1415,7 @@ function renderWkgrid(){
   var selKey=state.wkPhase||"auto";
   var metaKey = selKey==="auto" ? detectPhase(TODAY_S) : selKey;
   if(metaKey==="makeup_day") metaKey = TODAY_S<"2027-02-22" ? "prep_winter" : "teach_h1";
-  if(metaKey==="legacy") metaKey="teach_h1";
+  if(metaKey==="legacy") metaKey="prep_winter";
   /* 对假期/春节显示假期/春节模板 */
   var meta=PHASE_META[metaKey]||PHASE_META.teach_h1;
   var sel=document.getElementById("wkPhaseSel");
@@ -1362,6 +1562,9 @@ function initTools(){
 }
 
 initCountdown();
+initView();
+initDayNav();
+renderDayNav();
 renderTodayHead();
 renderWeekbar();
 renderDaily();
