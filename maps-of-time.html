@@ -295,6 +295,40 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 .brand-mark{color:#FFFFFF!important}
 </style>
 <!-- /木铎配色体系 -->
+<style id="muduo-src-extra">
+.th-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.th-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 16px;position:relative}
+.th-card .th-no{font-family:var(--serif);font-size:20px;font-weight:800;color:var(--azure);line-height:1}
+.th-card .th-yr{font-size:12.5px;font-weight:700;color:var(--gold);margin:6px 0 2px}
+.th-card h4{font-size:14.5px;margin:2px 0 6px}
+.th-card p{font-size:13.4px;color:var(--sub);line-height:1.62;margin:0}
+.th-card .th-d{font-size:10.8px;color:var(--mute);margin-top:8px;padding-top:6px;border-top:1px dashed var(--line)}
+.mec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.mec{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.mec .m-ic{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;color:#fff;font-weight:800;font-size:15px;font-family:var(--serif);margin-bottom:10px}
+.mec h4{font-size:15px;margin:0 0 8px}
+.mec p{font-size:13.8px;color:var(--sub);line-height:1.7;margin:0}
+.mec p b{color:var(--ink)}
+.cal-bar{display:flex;height:44px;border-radius:10px;overflow:hidden;margin-top:16px;border:1px solid var(--line)}
+.cal-bar div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;text-align:center;padding:0 4px;line-height:1.25}
+.cal-legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px;color:var(--sub)}
+.cal-legend span{display:inline-flex;align-items:center;gap:6px}
+.cal-legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.data-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+.data-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+.data-card h4{font-size:14.5px;margin:0 0 6px;color:var(--brand)}
+.data-card p{font-size:13.6px;color:var(--sub);line-height:1.68;margin:0}
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+@media(max-width:900px){.th-grid{grid-template-columns:repeat(2,1fr)}.mec-grid{grid-template-columns:1fr}}
+@media(max-width:640px){.th-grid,.data-grid,.src-list{grid-template-columns:1fr}}
+</style>
+
 </head>
 <body>
 
@@ -332,9 +366,12 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
       <a href="#concepts" data-t="concepts"><span class="num">念</span>核心概念词典</a>
       <a href="#charts" data-t="charts"><span class="num">图</span>数据可视化</a>
       <a href="#timeline" data-t="timeline"><span class="num">史</span>时间锚点</a>
+      <a href="#thresholds" data-t="thresholds"><span class="num">槛</span>八临界点 · 证据链</a>
+      <a href="#mechanisms" data-t="mechanisms"><span class="num">机</span>三条机制与数据</a>
       <a href="#debate" data-t="debate"><span class="num">辩</span>争议与澄清</a>
       <a href="#related" data-t="related"><span class="num">联</span>与其余各书的关系</a>
       <a href="#quiz" data-t="quiz"><span class="num">测</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">源</span>资料库原文直达</a>
     </nav>
     <div class="side-foot">
       <b>出处标注约定</b><br>
@@ -546,6 +583,57 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
       </div>
     </section>
 
+    <section class="sec" id="thresholds">
+      <div class="sec-h"><span class="k">槛</span><h2>八临界点 · 大历史的公共时间骨架</h2></div>
+      <p class="sec-sub">划分来自克里斯蒂安的大历史框架，是六本书共享的时间坐标。<b>时间数字均为近似量级，用于理解先后与跨度，不用于精确纪年</b>。<span class="tag u">书内框架</span> 依据资料库《01-时间地图.md》与《人类发展知识库·互动网站》。</p>
+      <div class="th-grid">
+<div class="th-card"><div class="th-no">①</div><div class="th-yr">138 亿年前 · 宇宙学</div><h4>宇宙诞生</h4><p>基本粒子与物理常数确立，此后一切演化都在这套参数下进行。</p><div class="th-d">对应第 1 章「第一个 30 万年」</div></div>
+<div class="th-card"><div class="th-no">②</div><div class="th-yr">约 130 亿年起 · 天体物理</div><h4>恒星与重元素</h4><p>恒星核聚变生成碳、氧、铁等重元素，为行星与生命备料。</p><div class="th-d">对应第 2 章「星系和恒星的起源」</div></div>
+<div class="th-card"><div class="th-no">③</div><div class="th-yr">约 46 亿年前 · 地质学</div><h4>行星形成</h4><p>地球在稳定轨道上形成，放射性测年给出时间锚点。</p><div class="th-d">对应第 3 章「地球的起源和历史」</div></div>
+<div class="th-card"><div class="th-no">④</div><div class="th-yr">约 38 亿年前 · 分子生物学</div><h4>生命起源</h4><p>自我复制与代谢出现，能量流开始被生物系统组织。</p><div class="th-d">对应第 4 章「生命的起源及进化论」</div></div>
+<div class="th-card"><div class="th-no">⑤</div><div class="th-yr">约 6 亿—5.4 亿年前 · 古生物学</div><h4>复杂多细胞</h4><p>寒武纪大爆发，身体蓝图与生态关系基本成型。</p><div class="th-d">对应第 5 章「生命和生物圈的进化」</div></div>
+<div class="th-card"><div class="th-no">⑥</div><div class="th-yr">约 700 万—30 万年前 · 人类学 / 遗传学</div><h4>人类出现</h4><p>人科分化、智人出现，<b>集体学习能力成形</b>——全新的演化机制。</p><div class="th-d">对应第 6–7 章「人类的进化／人类历史的起源」</div></div>
+<div class="th-card"><div class="th-no">⑦</div><div class="th-yr">约 1.2 万—1 万年前 · 考古学 / 农学</div><h4>农业革命</h4><p>驯化动植物，定居与剩余产品出现，人口密度跃升。</p><div class="th-d">对应第 8–10 章「集约化／城市国家」</div></div>
+<div class="th-card"><div class="th-no">⑧</div><div class="th-yr">近 500 年 · 经济史 / 科技史</div><h4>现代世界</h4><p>科学革命＋工业革命，增长首次脱离马尔萨斯陷阱。</p><div class="th-d">对应第 11–14 章「近代：一个世界」</div></div>
+      </div>
+      <div class="callout" style="margin-top:18px"><b>关键观察 · 临界点的间隔越来越短：</b>宇宙到生命约 <b>100 亿年</b>，生命到人类约 <b>38 亿年</b>，人类到农业约 <b>700 万年</b>，农业到现代约 <b>1 万年</b>，现代到今天仅 <b>500 年</b>——从约 100 亿年缩短到 500 年，跨越六个数量级。<b>「加速」不是感觉，是可测量的曲线。</b></div>
+      <div class="grid2">
+        <div class="card"><h3>关键论证链 · 每一步都是下一步的必要条件</h3><p>宇宙膨胀 → 恒星核聚变 → 重元素 → 行星形成 → 生命起源 → 多细胞复杂化 → 语言与工具 → 集体学习 → 农业剩余 → 科学与工业化。</p><p style="margin-bottom:0">这是它区别于普通通史的关键：不是并列的因素清单，而是一条<b>不可逆的因果链</b>。<span class="tag u">书内逻辑</span></p></div>
+        <div class="card"><h3>全书骨架 · 三部分对应三层「入场券」</h3><ul><li><b>第一部分 · 宇宙与行星背景</b>（临界点 1–4）：大爆炸到地球形成，确立物理常数、重元素、行星与生命的前提。</li><li><b>第二部分 · 人类演化与农业</b>（临界点 5–7）：多细胞生命、人科分化、智人出现、驯化与定居。</li><li><b>第三部分 · 现代世界的兴起</b>（临界点 8）：科学方法、化石能源、市场与工业化，以及未来走向。</li></ul><p style="margin-bottom:0">读法提示：三部分正好对应<b>物理条件 → 生物条件 → 人类条件</b>，每一层都是下一层的入场券。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="mechanisms">
+      <div class="sec-h"><span class="k">机</span><h2>三条贯穿机制 · 解释「为什么越变越快」</h2></div>
+      <p class="sec-sub">八临界点背后是同一套机制反复作用。<span class="tag u">书内机制</span> 整理自资料库《01-时间地图.md》与《人类发展知识库·互动网站》。</p>
+      <div class="mec-grid">
+<div class="mec"><div class="m-ic" style="background:var(--azure)">能</div><h4>① 能量流与耗散结构</h4><p>所有复杂系统的形成都以<b>能量吞吐</b>为前提。借用普里高津的耗散结构理论：生命与文明都是<b>远离平衡态的有序结构</b>，靠持续输入能量维持。农业革命本质是提高了单位面积可捕获的太阳能；化石能源则把地质储存的太阳能一次性释放。</p></div>
+<div class="mec"><div class="m-ic" style="background:var(--teal)">熵</div><h4>② 复杂性递增 vs 熵增</h4><p>局部系统在能量驱动下走向更高组织度，但<b>整体熵仍在增加</b>，并不违背热力学第二定律——地球接收太阳的低熵辐射，向太空排出高熵热量。这一点最容易被误读成「历史注定进步」的目的论。</p></div>
+<div class="mec"><div class="m-ic" style="background:var(--gold)">学</div><h4>③ 集体学习 · 全书枢纽</h4><p>人类能把个体经验<b>编码</b>（语言、文字、图像）并<b>跨代累积</b>，传播成本持续下降。四个特征：<b>积累性、编码性、传播性、加速性</b>——从语言、文字、印刷到互联网，这是「越变越快」的真正来源，也是已知生物史上全新的演化机制。</p></div>
+      </div>
+      <div class="card" style="margin-top:18px">
+        <h3>宇宙日历 · 把 138 亿年压缩成一年，人类有多「晚」？</h3>
+        <p class="cs">宇宙日历是理解尺度感最有效的工具——若宇宙诞生为 1 月 1 日零点，那么：</p>
+        <div class="cal-bar">
+          <div style="flex:8.4;background:#1B365D">前 8 个月 · 只有物理与化学</div>
+          <div style="flex:3.4;background:#0E7490">9 月起 · 地球与生命演化</div>
+          <div style="flex:0.2;background:#B45309" title="12月31日 · 人类">人类</div>
+          <div style="flex:0.12;background:#4338CA" title="最后一秒 · 农业与现代">现代</div>
+        </div>
+        <div class="cal-legend">
+          <span><i style="background:#1B365D"></i>1/1 宇宙：前 8 个月只有物理与化学</span>
+          <span><i style="background:#0E7490"></i>9 月 地球、生命已出现</span>
+          <span><i style="background:#B45309"></i>12/31 人类全部历史挤在最后一天</span>
+          <span><i style="background:#4338CA"></i>最后一秒 农业与现代</span>
+        </div>
+        <p style="font-size:13px;color:var(--mute);margin:10px 0 0"><span class="tag s">书外口径</span> 另有把 130 亿年压缩为「13 年」的比喻（见页首 Hero），二者同为尺度比喻，非精确读数；书成于 2004 年，宇宙年龄现测定约 138 亿年。</p>
+      </div>
+      <div class="data-grid">
+<div class="data-card"><h4>能量密度跃升</h4><p>采集狩猎每平方公里只能养活数人；农业提高一到两个数量级；化石能源再提高一个数量级，直接支撑城市与工业。<span class="tag u">书内</span></p></div>
+<div class="data-card"><h4>信息成本下降</h4><p>泥板 → 纸张 → 印刷术 → 互联网，存储与传播成本下降多个数量级，是集体学习加速的物质基础。<span class="tag u">书内</span></p></div>
+      </div>
+    </section>
+
     <section class="sec" id="debate">
       <div class="sec-h"><span class="k">辩</span><h2>争议与澄清</h2></div>
       <p class="sec-sub">一本「什么都讲」的书，挨的批评也很集中。分清哪些是书里回应过的、哪些是书外的学界争议，就不容易被带偏。</p>
@@ -554,6 +642,10 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
         <tr><th>易混概念</th><th>正确区分</th><th>出处</th></tr>
 <tr><td>大历史 vs 世界史</td><td>世界史仍以人为中心；大历史把人类史<b>嵌入式地</b>放进宇宙、地质与生命史，时间跨度是前者的万倍。</td><td><span class="tag u">导论</span></td></tr><tr><td>集体知识 vs 一般「文化」</td><td>不是泛指风俗、艺术、信仰，而是特指<b>可跨代累积、共享的信息量与学习能力</b>——它让积累速度超过基因演化。</td><td><span class="tag u">第 7 章</span></td></tr><tr><td>农业起源：天才发明 vs 漫长过程</td><td>不是某地某天的发明再传遍世界，而是<b>数千年间采集与农耕反复切换、多地独立发生</b>的长期集约化。</td><td><span class="tag u">第 8 章</span></td></tr><tr><td>未来：预言 vs 多种可能</td><td>大历史不给单点预言，给的是尺度意识与一组可能路径；结局取决于人类今天的选择。</td><td><span class="tag u">第 15 章</span></td></tr>
       </table></div>
+      <div class="grid2" style="margin-top:16px">
+        <div class="card"><h3>可靠性与三条边界 <span class="tag u">资料库原文</span></h3><ul><li><b>可靠性高</b>：大框架基于物理学、地质学、生物学的共识数据，属于跨学科综合中较稳的一种。</li><li><b>目的论嫌疑</b>：「复杂性递增」容易被读成「历史必然走向进步」，学界有批评——演化没有预设方向。</li><li><b>进步叙事</b>：把人类史整体化为一条上升线，可能低估倒退、停滞、灭绝与多样性。</li><li><b>流派地位</b>：「大历史」作为教学法影响很大，但作为严格史学流派仍有争论。</li></ul></div>
+        <div class="card"><h3>使用建议 · 拿它当地基，别当细节 <span class="tag u">资料库原文</span></h3><p>拿《时间地图》当<b>地基和尺度感工具</b>，不要用它替代具体历史细节。</p><p>一句话带走：<b>人类史是宇宙史的一段；人类的特别不在体量，而在「集体学习」——经验可以跨代累积，所以变化会越来越快。</b></p><p style="margin-bottom:0">与其他书的接口：给《人类简史》提供「虚构能力」之前的更长尺度背景（三次革命 ≈ 临界点 6–8）；给《枪炮、病菌与钢铁》提供时间框架（戴蒙德解释临界点 7 之后「谁先走」）；给《文明 3.0》提供「加速」的物理学／信息学解释。</p></div>
+      </div>
     </section>
 
     <section class="sec" id="related">
@@ -578,9 +670,20 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 <div class="q-item" data-a="b"><div class="q-q">1. 克里斯蒂安用来解释「人类凭什么走到今天」的核心引擎是？</div><div class="q-opts"><div class="q-opt" data-o="a">基因突变的持续积累</div><div class="q-opt" data-o="b">集体知识：靠符号语言跨代累积的文化信息</div></div><div class="q-exp"><b>解析：</b>第 7 章：集体知识让知识第一次可以跨代累加，是全书枢纽。</div></div><div class="q-item" data-a="a"><div class="q-q">2. 「集约化」在书中指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">在单位土地上投入更多劳动、以养活更多人口</div><div class="q-opt" data-o="b">把土地集中到少数大庄园手中</div></div><div class="q-exp"><b>解析：</b>第 8 章：集约化是农业起源与农耕文明扩张的共同机制。</div></div><div class="q-item" data-a="b"><div class="q-q">3. 关于农业的起源，本书的观点是？</div><div class="q-opts"><div class="q-opt" data-o="a">某地某天的天才发明，随后传遍世界</div><div class="q-opt" data-o="b">在多个地区经历数千年的采集—农耕混合过程</div></div><div class="q-exp"><b>解析：</b>第 8 章：农业在多地独立出现，是漫长而曲折的集约化，而非一次发明。</div></div><div class="q-item" data-a="a"><div class="q-q">4. 「马尔萨斯循环」指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">人口增长—资源紧张—危机回落—人口再增长的反复</div><div class="q-opt" data-o="b">资本积累—生产过剩—经济危机的周期</div></div><div class="q-exp"><b>解析：</b>第 10 章：农耕文明几千年走不出这个圈，直到现代革命打破它。</div></div><div class="q-item" data-a="b"><div class="q-q">5. 第 15 章对未来的态度是？</div><div class="q-opts"><div class="q-opt" data-o="a">给出一部精确的未来年表</div><div class="q-opt" data-o="b">给出「多种未来」：技术既能放大能力，也能放大毁灭，结局取决于选择</div></div><div class="q-exp"><b>解析：</b>第 15 章题为「未来」，讲的是多种可能，而非单一预言。</div></div>
       <div class="qScore" id="qScore"></div>
     </section>
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">源</span><h2>资料库原文 · 出处与直达</h2></div>
+      <p class="sec-sub">本页新增的「八临界点证据链」「三条贯穿机制」「宇宙日历与标志性数据」「争议边界」均整理自以下资料库原文文档。<b>链接需以本人账号登录后查看</b>；资料库收录的是结构化精读笔记与书摘引文，非原著逐字全文，本站不替代原著阅读。</p>
+      <div class="src-list">
+<div class="src-card"><div class="s-t"><a href="https://www.workbuddy.cn/space/d/Q1f0aqZ3AVdre7LBNIhx61" target="_blank" rel="noopener">01-时间地图.md ·《时间地图》：大历史框架 ↗</a></div><div class="s-d">核心主张、8 个临界点证据链、三条贯穿机制（能量流／复杂性递增／集体学习）、与其他书的接口、争议与边界、使用建议。</div><span class="s-tag">本页新增内容主源</span></div>
+<div class="src-card"><div class="s-t"><a href="https://www.workbuddy.cn/space/d/7Ki3TUwl1LpMMZ6XN1zrHS" target="_blank" rel="noopener">人类发展知识库·互动网站.html ↗</a></div><div class="s-d">八临界点完整表、四个核心概念（集体学习四特征／耗散结构／熵增／临界点间隔）、宇宙日历一年版、能量密度与信息成本数据、全书骨架三部分。</div><span class="s-tag">数据与机制来源</span></div>
+<div class="src-card"><div class="s-t"><a href="https://www.workbuddy.cn/space/d/eCqRbAtMLDJRwz8NLUoVYn" target="_blank" rel="noopener">09 时间地图.html · 逐章精读原稿 ↗</a></div><div class="s-d">本页主体（导论 + 6 部 15 章逐章要点、核心结论、推理主线、核心概念词典、时间锚点、争议与澄清、自测）所依据的精读原稿。</div><span class="s-tag">本页主体底稿</span></div>
+<div class="src-card"><div class="s-t"><a href="https://www.workbuddy.cn/space/d/LHA1GZnVFun2PQE7uuP4c5" target="_blank" rel="noopener">人类大历史 · 十三书精读合集 ↗</a></div><div class="s-d">作者小传、阅读提醒（2004 年书内年代与书外校正说明）、十三书时间线与《时间地图》在合集里的定位。</div><span class="s-tag">口径与背景</span></div>
+      </div>
+      <div class="callout gold" style="margin-top:16px"><b>口径说明：</b>以上为编者据资料库原文整理的结构化学习导览，凡「书内」标注为克里斯蒂安原著明确论述，「书外」为年代校正、出版背景与跨书连接，均单独标出、不冒充作者原话。资料库文档链接需本人账号登录，版权归原权利人所有。</div>
+    </section>
     <footer class="foot">
       <div class="ff">
-        <div>本页为大卫·克里斯蒂安《时间地图：大历史，130亿年前至今》（Maps of Time: An Introduction to Big History；中信出版集团 2017 年版，晏可佳、段炼、房芸芳、姚蓓琴译；英文原版 2004 年）的内容结构化梳理与学习导览，依据导论 + 6 部 15 章与附录，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团「见识丛书」版（经豆瓣读书 book.douban.com 获取）。文中年代校正、出版背景与跨书连接为书外编者补充，已在页内标注。版权归原权利人所有，仅用于学习导览。</div>
+        <div>本页为大卫·克里斯蒂安《时间地图：大历史，130亿年前至今》（Maps of Time: An Introduction to Big History；中信出版集团 2017 年版，晏可佳、段炼、房芸芳、姚蓓琴译；英文原版 2004 年）的内容结构化梳理与学习导览，依据导论 + 6 部 15 章与附录，并补入资料库《01-时间地图.md》《人类发展知识库》中的八临界点证据链、三条贯穿机制与标志性数据，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团「见识丛书」版（经豆瓣读书 book.douban.com 获取）。文中年代校正、出版背景与跨书连接为书外编者补充，已在页内标注。版权归原权利人所有，仅用于学习导览。</div>
         <div><a href="index.html">返回书目总览 ↗</a></div>
       </div>
     <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
