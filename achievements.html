@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木铎研究成果 · 学术论文 / 专著 / 教材总录</title>
+<meta name="description" content="木铎研究成果总录：按 GB/T 7714 著录学术论文、专著与教材，逐条归纳主要内容，涵盖数字化学习、用户信息行为、文本挖掘、三维点云与印刷出版。">
+<meta name="theme-color" content="#1B365D">
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --amber:#D97706; --amber-soft:#FFFBEB;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --orange:#C2410C; --orange-soft:#FFF7ED;
+  --shadow:0 6px 22px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;font-size:15.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:9px 26px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 1px 6px rgba(15,23,42,.03)}
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:14px;padding:2px 0;color:var(--brand)!important;font-weight:780;font-size:15px;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{text-decoration:none}
+.brand-logo{width:30px;height:30px;border-radius:7px;display:block;flex:0 0 30px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:12px;font-weight:600;opacity:.8;padding-left:8px;border-left:1px solid var(--line2)}
+.site-nav a.nav-link{color:#475569;font-size:13.5px;font-weight:650;padding:6px 12px;border-radius:8px;white-space:nowrap}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important;text-decoration:none}
+.site-nav a.nav-link.active{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11.5px;color:var(--mute);background:#F1F5F9;border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 70px}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:32px 36px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden;margin-bottom:18px}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.11),transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;font-size:12.5px;letter-spacing:.08em;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:600}
+.hero h1{font-size:33px;line-height:1.25;margin:0 0 10px;font-weight:780;letter-spacing:-.02em}
+.hero .lead{font-size:16px;color:rgba(255,255,255,.9);max-width:980px;line-height:1.8;margin:0}
+.hero .creed{margin-top:14px;color:#FCD34D;font-weight:650;font-size:15px}
+.hero-actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-actions a{display:inline-block;padding:7px 15px;border-radius:9px;font-size:13.5px;font-weight:650;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero-actions a.primary{background:#FCD34D;color:#1B365D;border-color:#FCD34D}
+.hero-actions a:hover{text-decoration:none;background:rgba(255,255,255,.24);color:#fff}
+.hero-actions a.primary:hover{background:#FDE68A;color:#14294B}
+.jumpbar{position:sticky;top:49px;z-index:45;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 3px 12px rgba(15,23,42,.05)}
+.jumpbar .jb-label{font-size:12.5px;font-weight:750;color:var(--brand);margin:0 6px 0 4px}
+.jumpbar a{font-size:12.5px;font-weight:650;color:var(--sub);padding:4px 10px;border-radius:7px}
+.jumpbar a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.jumpbar a.on{background:var(--accent);color:#fff}
+.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;margin:14px 0 18px;line-height:1.85;font-size:15.5px;color:var(--ink);box-shadow:var(--shadow)}
+.tldr .k{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:750;padding:1px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.tldr.gold{border-left-color:var(--amber);background:#FFFCF5}
+.tldr.gold .k{background:var(--amber);color:#1B365D}
+section.sec{margin:26px 0}
+.sec-head{display:flex;align-items:baseline;gap:11px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.sec-num{font-size:15px;font-weight:780;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:7px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.sec-head h2{margin:0;font-size:22px;font-weight:760;color:var(--brand);letter-spacing:-.01em}
+.sec-head .hint{margin-left:auto;font-size:13px;color:var(--mute)}
+h3.sub-h{font-size:18px;font-weight:740;color:var(--brand);margin:22px 0 10px}
+h4{font-size:16px;font-weight:720;margin:14px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);margin-bottom:14px}
+.grid{display:grid;gap:14px}
+.grid > *{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:25px;font-weight:800;color:var(--accent);line-height:1.2;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.kpi.g .v{color:var(--gold)} .kpi.t .v{color:var(--teal)} .kpi.m .v{color:var(--moss)}
+.kpi .l{font-size:13.5px;font-weight:700;margin-top:6px;color:var(--ink)}
+.kpi .s{font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.55}
+.ct{font-size:16.5px;font-weight:740;color:var(--brand);margin:0 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs{font-size:13px;color:var(--mute);margin-bottom:10px;line-height:1.65}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.tag.gold{background:#FEF3C7;color:#B45309} .tag.teal{background:#ECFEFF;color:#0E7490} .tag.moss{background:#ECFDF5;color:#047857}
+.tag.indigo{background:#EEF2FF;color:#4338CA} .tag.orange{background:#FFF7ED;color:#C2410C} .tag.gray{background:#F1F5F9;color:#475569}
+.badge-soft{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#F1F5F9;color:var(--sub);font-weight:650}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;line-height:1.65}
+th{background:#F1F5F9;color:#1B365D;font-weight:750;text-align:left;padding:10px 11px;border-bottom:1px solid var(--line2);white-space:nowrap;font-size:13.5px}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#F8FAFC}
+tr.hl td{background:#EFF6FF!important}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{color:var(--mute)} .sub{color:var(--sub)}
+.btn{display:inline-block;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:8px;padding:6px 14px;font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.gold{background:#FFFBEB;border-color:#FCD34D;color:#92400E}
+.btn.gold:hover{background:#FEF3C7;border-color:#D97706;color:#92400E}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.tab-btn{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:10px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:all .15s}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(27,54,93,.18)}
+.panel{display:none}
+.panel.on{display:block}
+.filter-pills{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.fp{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:20px;padding:4px 12px;font:inherit;font-size:12.5px;font-weight:650;cursor:pointer}
+.fp.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.callout{background:var(--accent-soft);border:1px solid #BFDBFE;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.callout.gold{background:#FFFBEB;border-color:#FDE68A;border-left-color:#D97706}
+.callout.orange{background:#FFF7ED;border-color:#FED7AA;border-left-color:#C2410C}
+.callout.teal{background:#ECFEFF;border-color:#A5F3FC;border-left-color:#0891B2}
+blockquote{margin:12px 0;padding:11px 16px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:0 10px 10px 0;color:var(--ink);font-weight:550}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flow .step{flex:1;min-width:140px;background:#fff;border:1px solid var(--line2);border-top:4px solid var(--accent);border-radius:10px;padding:10px 12px}
+.flow .step.gold{border-top-color:var(--amber)}
+.flow .step .n{font-size:12px;font-weight:800;color:var(--accent);font-family:ui-monospace,monospace}
+.flow .step.gold .n{color:var(--gold)}
+.flow .step .t{font-size:15px;font-weight:750;margin:2px 0 4px}
+.flow .step .d{font-size:12.5px;color:var(--sub);line-height:1.55}
+.ck-item{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.65}
+.ck-item:last-child{border-bottom:none}
+.ck-item:hover{background:#F8FAFC}
+.ck-item input{margin-top:5px;width:16px;height:16px;accent-color:#1D4ED8;flex:0 0 16px;cursor:pointer}
+.ck-item.done label{text-decoration:line-through;color:var(--mute)}
+.ck-item label{cursor:pointer;flex:1}
+.pbar{height:8px;background:#E2E8F0;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar > i{display:block;height:100%;background:linear-gradient(90deg,#1D4ED8,#0E7490);border-radius:99px;transition:width .25s}
+.mat-lv{display:inline-block;min-width:42px;text-align:center;font-size:12.5px;font-weight:750;border-radius:6px;padding:2px 6px;cursor:pointer;border:none;font-family:inherit}
+.mat-3{background:#1D4ED8;color:#fff}.mat-2{background:#DBEAFE;color:#1E40AF}.mat-1{background:#FEF3C7;color:#92400E}
+.wk-row{cursor:pointer}
+.wk-row.selected td{background:#DBEAFE!important;border-top:1px solid #93C5FD;border-bottom:1px solid #93C5FD}
+.rng-row{display:grid;grid-template-columns:170px 1fr 48px;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.rng-row input[type=range]{width:100%;accent-color:#1D4ED8}
+.chart{width:100%;height:360px}
+.chart-lg{width:100%;height:420px}
+.fb{display:none;padding:14px;background:#F8FAFC;border:1px dashed var(--line2);border-radius:10px;color:var(--sub);font-size:13.5px}
+details.fold{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:10px;overflow:hidden}
+details.fold summary{cursor:pointer;padding:12px 16px;font-weight:720;color:var(--brand);background:#F8FAFC;list-style:none;display:flex;align-items:center;gap:8px}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::before{content:"▸";color:var(--accent);font-size:15px}
+details.fold[open] summary::before{content:"▾"}
+details.fold .fold-body{padding:14px 18px;border-top:1px solid var(--line)}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ref-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.ref-card .rc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ref-card .rc-title{font-size:15px;font-weight:730;color:var(--ink);line-height:1.45}
+.ref-card .rc-meta{font-size:12px;color:var(--mute);margin:4px 0 8px}
+.ref-card .rc-pts{font-size:13.5px;color:var(--sub);line-height:1.7}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+code.inline{background:#F1F5F9;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0F172A}
+@media(max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ref-grid{grid-template-columns:1fr}
+  .jumpbar{position:static}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:16px 14px 60px}
+  .hero{padding:24px 20px}
+  .hero h1{font-size:26px}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rng-row{grid-template-columns:1fr;gap:4px}
+  .site-nav{padding:8px 12px}
+  .nav-brand-sub{display:none}
+}
+@media print{
+  .site-nav,.jumpbar,.bt-btn,.tabs,.filter-pills,.btn{display:none!important}
+  .panel{display:block!important}
+  .hero{background:#fff!important;color:#000!important;border:1px solid #ccc}
+  .hero .lead,.hero .creed{color:#111!important}
+  body{background:#fff;font-size:12px}
+}
+</style>
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{--brand:#1B365D;--accent:#1D4ED8;--bg:#F4F7FB;--ink:#1E293B;--sub:#475569;--mute:#5B6B7F;--gold:#B45309;--amber:#D97706}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+<style>
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#FCD34D;font-size:12px;font-weight:800;letter-spacing:.08em;padding:4px 12px;border-radius:20px;margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 14px;box-shadow:var(--shadow)}
+.kpi b{display:block;font-size:30px;color:var(--brand);font-weight:800;line-height:1.15;font-family:var(--serif)}
+.kpi b.yr{font-size:22px;white-space:nowrap}
+.kpi span{display:block;font-size:12.5px;color:var(--sub);margin-top:6px}
+.note{font-size:14px;color:var(--sub);line-height:1.8}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{border:1px solid var(--line2);background:var(--paper);color:var(--sub);font-size:13.5px;font-weight:650;padding:8px 16px;border-radius:9px;cursor:pointer;transition:.15s}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+.pill.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 16px}
+.sh h2{font-size:20px;color:var(--brand);margin:0;font-weight:800}
+.sh .cnt{font-size:12.5px;color:var(--mute)}
+.sec{margin-bottom:30px}
+.ach-list{display:flex;flex-direction:column;gap:12px}
+.ach{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow)}
+.ach-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:9px}
+.ach-no{font-family:ui-monospace,monospace;font-size:13px;font-weight:700;color:var(--mute)}
+.tag{font-size:11.5px;font-weight:750;padding:3px 9px;border-radius:6px}
+.t-M{background:#FEF3C7;color:#92400E}
+.t-J{background:#DBEAFE;color:#1E40AF}
+.t-C{background:#E0E7FF;color:#3730A3}
+.t-year{background:#F1F5F9;color:#475569;font-family:ui-monospace,monospace}
+.cp{margin-left:auto;border:1px solid var(--line2);background:#F8FAFC;color:var(--sub);font-size:11.5px;font-weight:650;padding:4px 10px;border-radius:7px;cursor:pointer}
+.cp:hover{border-color:var(--accent);color:var(--accent)}
+.ach .ref{font-size:14.5px;color:var(--ink);line-height:1.75;margin:0 0 9px;font-weight:600}
+.ach .sum{font-size:13.5px;color:var(--sub);line-height:1.8;background:#F8FAFC;border-left:3px solid var(--accent);padding:9px 12px;border-radius:0 8px 8px 0}
+.ach .sum b{color:var(--brand)}
+.ach .src{font-size:11.5px;color:var(--mute);margin-top:8px}
+.tbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+.tbl th{background:#F1F5F9;color:var(--brand);font-weight:750}
+.tbl a{color:var(--accent);text-decoration:none;white-space:nowrap}
+.tbl a:hover{text-decoration:underline}
+.note-list{font-size:13.5px;color:var(--sub);line-height:1.85;margin:14px 0 0;padding-left:22px}
+.note-list li{margin-bottom:8px}
+.back-card{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(120deg,#1B365D,#244B7A);color:#fff;border:none}
+.back-card b{font-size:18px}
+.back-card p{font-size:13.5px;opacity:.86;margin:6px 0 0}
+.back-card .btn{background:#FCD34D;color:#1B365D;border:none;font-weight:800;text-decoration:none;padding:10px 18px;border-radius:9px;white-space:nowrap}
+@media(max-width:960px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ach{padding:14px}.ach .ref{font-size:13.5px}.tbl{min-width:560px}.card{overflow-x:auto}}
+</style>
+</head>
+<body>
+<nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link active" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+<div class="wrap">
+<div class="jumpbar"><span class="jb-label">本页跳转</span><a href="#overview">成果速览</a><a href="#filter">分类浏览</a><a href="#g-book">专著教材</a><a href="#g-learn">数字化学习</a><a href="#g-ai">文本·三维·智能</a><a href="#g-pub">印刷出版</a><a href="#notes">核验说明</a><a href="#back">返回研究</a></div>
+<header class="hero">
+<span class="kicker">木铎研究 · 成果总录</span>
+<h1>木铎研究成果 · 学术论文 / 专著 / 教材</h1>
+<p class="lead">按 GB/T 7714 规范著录，逐条归纳主要内容。检索自杭州电子科技大学教师主页、IEEE Xplore、DBLP、ACM 数字图书馆、百度学术与本机资料库，去重后共 <b>39 项</b>可公开核验成果，横跨 <b>2008–2026</b> 年。</p>
+<div class="creed">研究脉络：早期扎根<b>印刷出版与色彩管理</b> → 转向<b>数字化学习 / 用户信息行为</b>（MOOC 持续使用代表作） → 延伸至<b>文本挖掘、NLP 与三维点云智能计算</b>；专著 1 部、教材 2 部，CSSCI 与 SCI/EI 兼有。</div>
+</header><section class="sec" id="overview">
+<div class="sh"><h2>01 成果速览</h2><span class="cnt">公开渠道可核验条目</span></div>
+<div class="kpis">
+<div class="kpi"><b>39</b><span>可核验成果总数</span></div>
+<div class="kpi"><b>3</b><span>专著与教材（M）</span></div>
+<div class="kpi"><b>6</b><span>数字化学习 / 用户行为</span></div>
+<div class="kpi"><b>10</b><span>文本挖掘 · 三维视觉 · 智能计算</span></div>
+<div class="kpi"><b>20</b><span>印刷出版 · 跨媒体 · 色彩管理</span></div>
+<div class="kpi"><b class="yr">2008–2026</b><span>发表年份跨度</span></div>
+</div>
+<div class="card note"><b>著录口径说明：</b>正文统一以笔名「木铎」指代研究者；参考文献条目依 GB/T 7714 学术规范保留原始作者署名，以便检索与核验。主页称「发表论文近 50 篇」，本页仅收录公开数据库可核验的 39 项（含极少量重复收录的题名已去重），非成果全集。引用次数随数据库与统计时间变动，仅作参考。</div>
+</section><section class="sec" id="filter">
+<div class="sh"><h2>02 分类浏览</h2><span class="cnt">点击筛选 · 共 39 项</span></div>
+<div class="pills" id="pills">
+<button class="pill on" type="button" data-f="all">全部 39</button>
+<button class="pill" type="button" data-f="book">专著与教材 3</button>
+<button class="pill" type="button" data-f="learn">数字化学习 6</button>
+<button class="pill" type="button" data-f="ai">文本·三维·智能 10</button>
+<button class="pill" type="button" data-f="pub">印刷出版 20</button>
+</div>
+</section><div id="all-groups"><section class="sec" id="g-book"><div class="sh"><h2>专著与教材</h2><span class="cnt">3 项</span></div><div class="ach-list"><article class="ach" data-track="book" data-type="book"><div class="ach-h"><span class="ach-no">[01]</span><span class="tag t-book">M 专著/教材</span><span class="tag t-year">2015</span><button class="cp" type="button" data-ref="杨根福. 数字化学习(E-learning)用户持续使用行为研究[M]. 杭州: 浙江大学出版社, 2015. (ISBN 9787308148382)" title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 数字化学习(E-learning)用户持续使用行为研究[M]. 杭州: 浙江大学出版社, 2015. (ISBN 9787308148382)</p><div class="sum"><b>主要内容：</b>专著。以用户接受理论与信息系统持续使用理论（TAM、TPB、UTAUT、任务技术匹配、期望确认模型）为基础，引入自我决定理论、沉浸理论、自我效能感、主观任务价值、信息系统成功模型等变量扩展模型，针对 E-learning 不同使用对象，以实证方法分析用户持续使用行为的影响因素。</div><div class="src">核验来源：杭电教师主页；孔夫子旧书网书目</div></article><article class="ach" data-track="book" data-type="book"><div class="ach-h"><span class="ach-no">[02]</span><span class="tag t-book">M 专著/教材</span><span class="tag t-year">2017</span><button class="cp" type="button" data-ref="杨根福. Adobe Animate CC中文版基础教程[M]. 上海: 上海交通大学出版社, 2017." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. Adobe Animate CC中文版基础教程[M]. 上海: 上海交通大学出版社, 2017.</p><div class="sum"><b>主要内容：</b>教材。面向数字媒体与动画制作教学，系统讲解 Adobe Animate CC 的界面操作、矢量绘图、逐帧与补间动画、交互组件与发布输出，配套基础案例。原主页题名作「Ainmate CC」，此处按软件正式名称校正为「Animate CC」。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="book" data-type="book"><div class="ach-h"><span class="ach-no">[03]</span><span class="tag t-book">M 专著/教材</span><span class="tag t-year">2022</span><button class="cp" type="button" data-ref="杨根福. 文本可视化与前端实现技术[M]. 西安: 西安电子科技大学出版社, 2022." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 文本可视化与前端实现技术[M]. 西安: 西安电子科技大学出版社, 2022.</p><div class="sum"><b>主要内容：</b>教材。系统阐述文本可视化与 Web 前端实现技术，分 6 章：概念与流程、文本分析、可视化前端、词云内容可视化、主题内容可视化、文本情感可视化，多数章节配实例源代码；融入电商评论、社交媒体舆情等真实场景案例，贯通「数据采集—文本分析—交互设计」链路。注：资料库另存「电子工业出版社」版本描述，本条按杭电官方主页著录，版本信息差异待核。</div><div class="src">核验来源：杭电教师主页；资料库 ima《文本可视化与前端实现技术》</div></article></div></section><section class="sec" id="g-learn"><div class="sh"><h2>数字化学习 · 用户信息行为</h2><span class="cnt">6 项</span></div><div class="ach-list"><article class="ach" data-track="learn" data-type="J"><div class="ach-h"><span class="ach-no">[04]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2016</span><button class="cp" type="button" data-ref="杨根福. MOOC用户持续使用行为影响因素研究[J]. 开放教育研究, 2016, 22(1): 100-111." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. MOOC用户持续使用行为影响因素研究[J]. 开放教育研究, 2016, 22(1): 100-111.</p><div class="sum"><b>主要内容：</b>代表作（CSSCI，主页标注被引 367 次，各库口径 122–175 不等）。针对 MOOC 完成率低、退出率高的问题，基于信息系统持续使用理论（ECM）与自我决定理论（SDT），引入内在动机、基本心理需求（感知自主性/能力/关系性）与 MOOC 设计因素（内容质量、自主性、社交化互动）构建模型。实证表明：外在动机（感知有用性）与内在动机直接影响持续使用意愿；满意度直接显著影响；期望确认通过感知有用性、满意度、内在动机间接作用；内容质量、社交化互动与感知能力是关键前置变量。</div><div class="src">核验来源：杭电教师主页；期刊原文 PDF；维普</div></article><article class="ach" data-track="learn" data-type="J"><div class="ach-h"><span class="ach-no">[05]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2015</span><button class="cp" type="button" data-ref="杨根福. 混合式学习模式下网络教学平台持续使用与绩效影响因素研究[J]. 电化教育研究, 2015(7): 42-48." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 混合式学习模式下网络教学平台持续使用与绩效影响因素研究[J]. 电化教育研究, 2015(7): 42-48.</p><div class="sum"><b>主要内容：</b>CSSCI（主页标注被引 134 次）。以混合式学习为场景，考察网络教学平台用户持续使用意愿与学习绩效的影响机制，将平台使用行为与学习成效关联，为高校混合式教学平台的设计与评价提供实证依据。</div><div class="src">核验来源：杭电教师主页；百度学术</div></article><article class="ach" data-track="learn" data-type="J"><div class="ach-h"><span class="ach-no">[06]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2015</span><button class="cp" type="button" data-ref="杨根福. 移动阅读用户满意度与持续使用意愿影响因素研究——以内容聚合类APP为例[J]. 现代情报, 2015, 35(3): 57-63." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 移动阅读用户满意度与持续使用意愿影响因素研究——以内容聚合类APP为例[J]. 现代情报, 2015, 35(3): 57-63.</p><div class="sum"><b>主要内容：</b>CSSCI（主页标注被引 186 次）。以内容聚合类移动阅读 APP 为对象，检验期望确认模型在非工作场所信息系统中的适用性，分析满意度、感知有用性等因素对移动阅读用户持续使用意愿的作用路径。</div><div class="src">核验来源：杭电教师主页；百度学术</div></article><article class="ach" data-track="learn" data-type="J"><div class="ach-h"><span class="ach-no">[07]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2014</span><button class="cp" type="button" data-ref="杨根福. 报业数字化现状及趋势研究——基于全国主要报纸的调查[J]. 中国出版, 2014(24): 35-40." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 报业数字化现状及趋势研究——基于全国主要报纸的调查[J]. 中国出版, 2014(24): 35-40.</p><div class="sum"><b>主要内容：</b>基于全国主要报纸的实证调查，梳理报业数字化转型的现状、路径与趋势。该文被《2014—2015 中国数字出版产业年度报告》引用，并入选《2014—2015 中国互联网与数字出版研究指南》优秀论文集。</div><div class="src">核验来源：杭电教师主页；X-MOL；百度学术</div></article><article class="ach" data-track="learn" data-type="J"><div class="ach-h"><span class="ach-no">[08]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2021</span><button class="cp" type="button" data-ref="刘娟娟, 杨根福. 移动端儿童数字阅读行为采集与可视化研究[J]. 内江科技, 2021." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">刘娟娟, 杨根福. 移动端儿童数字阅读行为采集与可视化研究[J]. 内江科技, 2021.</p><div class="sum"><b>主要内容：</b>面向移动端儿童数字阅读场景，研究阅读行为数据的采集方法及其可视化呈现，将用户行为分析与数据可视化技术结合。</div><div class="src">核验来源：百度学术</div></article><article class="ach" data-track="learn" data-type="J"><div class="ach-h"><span class="ach-no">[09]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2018</span><button class="cp" type="button" data-ref="王松, 杨根福. 网络与集群互补视角下企业技术创新影响机制研究[J]. 科技进步与对策, 2018, 35(9): 74-83." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">王松, 杨根福. 网络与集群互补视角下企业技术创新影响机制研究[J]. 科技进步与对策, 2018, 35(9): 74-83.</p><div class="sum"><b>主要内容：</b>CSSCI。从网络与集群互补的视角出发，分析企业技术创新的影响机制，属技术创新与合作网络实证研究，体现跨学科研究触角。</div><div class="src">核验来源：杭电教师主页</div></article></div></section><section class="sec" id="g-ai"><div class="sh"><h2>文本挖掘 · 三维视觉 · 智能计算</h2><span class="cnt">10 项</span></div><div class="ach-list"><article class="ach" data-track="ai" data-type="C"><div class="ach-h"><span class="ach-no">[10]</span><span class="tag t-C">C 会议</span><span class="tag t-year">2018</span><button class="cp" type="button" data-ref="Yang G. Exploring the Factors Affecting MOOCs Continuance Intention: The Role of Design Quality[C]//2018 2nd International Conference on Education, Economics and Management Research (ICEEMR 2018). 2018." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Yang G. Exploring the Factors Affecting MOOCs Continuance Intention: The Role of Design Quality[C]//2018 2nd International Conference on Education, Economics and Management Research (ICEEMR 2018). 2018.</p><div class="sum"><b>主要内容：</b>国际会议论文。从 MOOC 设计质量（Design Quality）切入，探讨影响学习者持续使用意愿的关键因素，是「MOOC 持续使用」主线的设计因素拓展。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="ai" data-type="C"><div class="ach-h"><span class="ach-no">[11]</span><span class="tag t-C">C 会议</span><span class="tag t-year">2018</span><button class="cp" type="button" data-ref="Yang G. Understanding Continuous Use Intention of MOOCs — A Perspective from Subjective Task Value[C]//2018 4th International Conference on Social Science and Higher Education (ICSSHE 2018). 2018." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Yang G. Understanding Continuous Use Intention of MOOCs — A Perspective from Subjective Task Value[C]//2018 4th International Conference on Social Science and Higher Education (ICSSHE 2018). 2018.</p><div class="sum"><b>主要内容：</b>国际会议论文。引入主观任务价值（Subjective Task Value）视角解释 MOOC 持续使用意愿，补充期望确认模型对内在动机与价值判断的解释力。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="ai" data-type="C"><div class="ach-h"><span class="ach-no">[12]</span><span class="tag t-C">C 会议</span><span class="tag t-year">2020</span><button class="cp" type="button" data-ref="Liu S, Yang G. Negative Sentiment Analysis of MOOC Comments Based on Machine Learning[C]//Zhao P, Ye Z, Xu M, Yang L, eds. Advanced Graphic Communication, Printing and Packaging Technology. 2020." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Liu S, Yang G. Negative Sentiment Analysis of MOOC Comments Based on Machine Learning[C]//Zhao P, Ye Z, Xu M, Yang L, eds. Advanced Graphic Communication, Printing and Packaging Technology. 2020.</p><div class="sum"><b>主要内容：</b>会议论文章。以中国大学 MOOC 网 5 门计算机课程为实验对象，挖掘 20,176 条评论，结合机器学习模型与高频词分析，开展 MOOC 评论的负面情感分析，为在线课程改进提供文本证据。</div><div class="src">核验来源：杭电教师主页；ResearchGate</div></article><article class="ach" data-track="ai" data-type="C"><div class="ach-h"><span class="ach-no">[13]</span><span class="tag t-C">C 会议</span><span class="tag t-year">2020</span><button class="cp" type="button" data-ref="Qian J, Yang G. Game Comment Data Mining Based on Text Sentiment Analysis[C]//Zhao P, Ye Z, Xu M, Yang L, eds. Advanced Graphic Communication, Printing and Packaging Technology. 2020." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Qian J, Yang G. Game Comment Data Mining Based on Text Sentiment Analysis[C]//Zhao P, Ye Z, Xu M, Yang L, eds. Advanced Graphic Communication, Printing and Packaging Technology. 2020.</p><div class="sum"><b>主要内容：</b>会议论文章。提出基于玩家评论内容的游戏评价方法：从网站挖掘评论、用神经网络计算各属性重要度与得分、再以重要性—绩效分析定位优劣，服务于玩家需求理解与产品改进。</div><div class="src">核验来源：杭电教师主页；ResearchGate</div></article><article class="ach" data-track="ai" data-type="J"><div class="ach-h"><span class="ach-no">[14]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2023</span><button class="cp" type="button" data-ref="Zhang G, Ye H, Gao X, Liu R, Tao X, Yang G, et al. BICANet: LiDAR Point Cloud Classification Network Based on Coordinate Attention and Blueprint Separation Involution Neural Network[J]. IEEE Sensors Journal, 2023, 23(22): 27720-27732." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Zhang G, Ye H, Gao X, Liu R, Tao X, Yang G, et al. BICANet: LiDAR Point Cloud Classification Network Based on Coordinate Attention and Blueprint Separation Involution Neural Network[J]. IEEE Sensors Journal, 2023, 23(22): 27720-27732.</p><div class="sum"><b>主要内容：</b>SCI 收录。面向工业 4.0 智能物流无人配送，提出 BICANet：融合坐标注意力（Coordinate Attention）与蓝图分离卷积（Blueprint Separation Involution）的 LiDAR 点云分类网络，提升无人运输场景下的点云分类精度。</div><div class="src">核验来源：杭电教师主页；IEEE Xplore</div></article><article class="ach" data-track="ai" data-type="C"><div class="ach-h"><span class="ach-no">[15]</span><span class="tag t-C">C 会议</span><span class="tag t-year">2024</span><button class="cp" type="button" data-ref="Shi J, Yang G, Wu Z. Upsampling Autoencoder for Self-Supervised Point Cloud Learning[C]//2024 7th International Conference on Advanced Algorithms and Control Engineering (ICAACE). IEEE, 2024. DOI: 10.1109/ICAACE61206.2024.10548311" title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Shi J, Yang G, Wu Z. Upsampling Autoencoder for Self-Supervised Point Cloud Learning[C]//2024 7th International Conference on Advanced Algorithms and Control Engineering (ICAACE). IEEE, 2024. DOI: 10.1109/ICAACE61206.2024.10548311</p><div class="sum"><b>主要内容：</b>EI 会议论文。针对监督式点云学习依赖大规模标注的瓶颈，提出仅靠上采样操作进行特征学习的自监督预训练模型，可同时捕获高层语义与低层几何信息，在形状分类、部件分割等下游任务上优于既有方法。</div><div class="src">核验来源：IEEE Xplore；DOI 基金会</div></article><article class="ach" data-track="ai" data-type="J"><div class="ach-h"><span class="ach-no">[16]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2025</span><button class="cp" type="button" data-ref="Wu Z, Shi J, Deng X, Zhang C, Yang G, Zeng M, Wang Y. SPAC-Net: Rethinking Point Cloud Completion With Structural Prior[J]. IEEE Transactions on Visualization and Computer Graphics, 2025, 31(9): 6268-6279." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Wu Z, Shi J, Deng X, Zhang C, Yang G, Zeng M, Wang Y. SPAC-Net: Rethinking Point Cloud Completion With Structural Prior[J]. IEEE Transactions on Visualization and Computer Graphics, 2025, 31(9): 6268-6279.</p><div class="sum"><b>主要内容：</b>SCI / CCF A 类期刊。针对纯编码器—解码器点云补全因特征抽象导致细节丢失的问题，提出引入结构先验（Structural Prior）的 SPAC-Net 框架，从局部观测推断完整三维形状并保留几何细节（IEEE 被引 8–10 次）。</div><div class="src">核验来源：IEEE Xplore；DBLP</div></article><article class="ach" data-track="ai" data-type="C"><div class="ach-h"><span class="ach-no">[17]</span><span class="tag t-C">C 会议</span><span class="tag t-year">2025</span><button class="cp" type="button" data-ref="Wang Y, Xiang L, Huang S, Chen H, Yang G, Zhang G, Huang Y. Low-Complexity Adaptive Denoising Algorithm with Accurate Direction-of-Arrival Tracking for Cochlear Implants[C]//2025 IEEE Biomedical Circuits and Systems Conference (BioCAS). 2025." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Wang Y, Xiang L, Huang S, Chen H, Yang G, Zhang G, Huang Y. Low-Complexity Adaptive Denoising Algorithm with Accurate Direction-of-Arrival Tracking for Cochlear Implants[C]//2025 IEEE Biomedical Circuits and Systems Conference (BioCAS). 2025.</p><div class="sum"><b>主要内容：</b>面向人工耳蜗在复杂声环境下噪声抑制与算力受限的问题，提出基于一阶差分传声器阵列（FODMA）的低复杂度多级降噪与到达方向跟踪算法，改善植入者的听觉感知与语音识别。</div><div class="src">核验来源：IEEE Xplore</div></article><article class="ach" data-track="ai" data-type="J"><div class="ach-h"><span class="ach-no">[18]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2026</span><button class="cp" type="button" data-ref="Chen G, Zhang Y, Yang G, Yang P, Zhang X, Gu X, Xu B, Wu Z. Multi-modal retrieval augmented text-to-3D generation with accelerated sampling[J]. Pattern Recognition Letters, 2026, 207: 22-28." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Chen G, Zhang Y, Yang G, Yang P, Zhang X, Gu X, Xu B, Wu Z. Multi-modal retrieval augmented text-to-3D generation with accelerated sampling[J]. Pattern Recognition Letters, 2026, 207: 22-28.</p><div class="sum"><b>主要内容：</b>多模态检索增强的文本生成三维（Text-to-3D）方法，结合加速采样策略提升生成效率与质量，属三维内容生成前沿方向。</div><div class="src">核验来源：DBLP</div></article><article class="ach" data-track="ai" data-type="J"><div class="ach-h"><span class="ach-no">[19]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2026</span><button class="cp" type="button" data-ref="Zhang G, Li Y, Lu Y, Yang G, Pan X, Wang J. FPGA-Based Real-Time Implementation of Closed-Loop Brain-Controlled Eye Movement System[J]. CAAI Transactions on Intelligence Technology, 2026, 11(5). DOI: 10.1049/cit2.70172" title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Zhang G, Li Y, Lu Y, Yang G, Pan X, Wang J. FPGA-Based Real-Time Implementation of Closed-Loop Brain-Controlled Eye Movement System[J]. CAAI Transactions on Intelligence Technology, 2026, 11(5). DOI: 10.1049/cit2.70172</p><div class="sum"><b>主要内容：</b>基于 FPGA 的闭环脑控眼动系统实时实现，将脑机接口与实时硬件部署结合，属智能系统工程技术成果。</div><div class="src">核验来源：ACM 数字图书馆</div></article></div></section><section class="sec" id="g-pub"><div class="sh"><h2>印刷出版 · 跨媒体 · 色彩管理</h2><span class="cnt">20 项</span></div><div class="ach-list"><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[20]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2014</span><button class="cp" type="button" data-ref="Zhang X, Wang Q, Yang G, et al. Acquiring multi-spectral images by digital still cameras based on XYZLMS interim connection space[J]. Chinese Optics Letters, 2014, 12(11): 134-137." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">Zhang X, Wang Q, Yang G, et al. Acquiring multi-spectral images by digital still cameras based on XYZLMS interim connection space[J]. Chinese Optics Letters, 2014, 12(11): 134-137.</p><div class="sum"><b>主要内容：</b>SCI / 光学期刊。提出基于 XYZLMS 中间连接空间、用数码相机获取多光谱图像的方法：先由 RGB 值经多项式模型预测 XYZLMS 值，再用伪逆法重建光谱反射率，服务于高精度色彩获取。</div><div class="src">核验来源：杭电教师主页；ResearchGate；百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[21]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2015</span><button class="cp" type="button" data-ref="郎娟娟, 杨根福. PDF跨媒体出版中的版权保护技术[J]. 广东印刷, 2015(4): 30-31." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">郎娟娟, 杨根福. PDF跨媒体出版中的版权保护技术[J]. 广东印刷, 2015(4): 30-31.</p><div class="sum"><b>主要内容：</b>讨论 PDF 跨媒体出版流程中的版权保护需求与关键技术，属跨媒体出版与数字版权方向。</div><div class="src">核验来源：杭电教师主页；百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[22]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2016</span><button class="cp" type="button" data-ref="王飞, 杨根福. PDF中的数字水印版权保护技术概述[J]. 广东印刷, 2016." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">王飞, 杨根福. PDF中的数字水印版权保护技术概述[J]. 广东印刷, 2016.</p><div class="sum"><b>主要内容：</b>综述 PDF 文档中数字水印的嵌入与检测方案，用于版权标识与盗版追溯。</div><div class="src">核验来源：百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[23]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2013</span><button class="cp" type="button" data-ref="顾静筠, 杨根福. 基于InDesign的自适应跨媒体排版技术[J]. 今日印刷, 2013(5): 58-61." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">顾静筠, 杨根福. 基于InDesign的自适应跨媒体排版技术[J]. 今日印刷, 2013(5): 58-61.</p><div class="sum"><b>主要内容：</b>研究基于 InDesign 的自适应跨媒体排版方法，使同一内容可按不同终端与版式自动重排输出。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[24]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2013</span><button class="cp" type="button" data-ref="张显斗, 王强, 杨根福, 等. 光谱颜色管理系统关键技术综述[J]. 中国印刷与包装研究, 2013, 5(1): 10-17." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">张显斗, 王强, 杨根福, 等. 光谱颜色管理系统关键技术综述[J]. 中国印刷与包装研究, 2013, 5(1): 10-17.</p><div class="sum"><b>主要内容：</b>CSSCI 扩展来源期刊（被引 23 次）。系统梳理光谱颜色管理的关键技术、建模方法与研究进展，为印刷色彩的高保真复制提供综述性参考。</div><div class="src">核验来源：杭电教师主页；百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[25]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2010</span><button class="cp" type="button" data-ref="杨根福, 邓文俊, 张燕燕. 基于位图的印刷纸张变形补偿[J]. 印刷技术, 2010(21): 40." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福, 邓文俊, 张燕燕. 基于位图的印刷纸张变形补偿[J]. 印刷技术, 2010(21): 40.</p><div class="sum"><b>主要内容：</b>针对印刷过程中纸张变形导致的套印误差，提出基于位图分析的变形补偿方法，提升套准精度。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[26]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2010</span><button class="cp" type="button" data-ref="杨根福. PDF页面结构对数字拼大版作业效率的影响[J]. 广东印刷, 2010(1): 22-24." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. PDF页面结构对数字拼大版作业效率的影响[J]. 广东印刷, 2010(1): 22-24.</p><div class="sum"><b>主要内容：</b>分析 PDF 页面结构特征对数字拼大版（ imposition ）作业效率的影响，为印前流程优化提供依据。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[27]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2010</span><button class="cp" type="button" data-ref="杨根福. 基于数字化工作流程的数字打样模块化应用[J]. 印刷杂志, 2010(1): 50-52." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 基于数字化工作流程的数字打样模块化应用[J]. 印刷杂志, 2010(1): 50-52.</p><div class="sum"><b>主要内容：</b>探讨在数字化工作流程中将数字打样模块化组织与应用的方法，提高打样一致性与流程效率。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[28]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2009</span><button class="cp" type="button" data-ref="杨根福, 王强. 数字拼大版页面定位探析[J]. 印刷技术, 2009(23): 48-49." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福, 王强. 数字拼大版页面定位探析[J]. 印刷技术, 2009(23): 48-49.</p><div class="sum"><b>主要内容：</b>分析数字拼大版中页面定位的关键参数与误差控制，属印前工艺技术研究。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[29]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2009</span><button class="cp" type="button" data-ref="杨根福. 出版产业链的功能效应分析[J]. 中国出版, 2009(Z2): 31-33." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 出版产业链的功能效应分析[J]. 中国出版, 2009(Z2): 31-33.</p><div class="sum"><b>主要内容：</b>从产业链视角分析出版各环节的功能定位与协同效应，属出版产业经济与管理研究。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[30]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2009</span><button class="cp" type="button" data-ref="杨根福, 戴俊萍, 李金城, 等. 基于Prinect工作流程的数字化印刷作业[J]. 印刷工业, 2009(7): 66-69." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福, 戴俊萍, 李金城, 等. 基于Prinect工作流程的数字化印刷作业[J]. 印刷工业, 2009(7): 66-69.</p><div class="sum"><b>主要内容：</b>以 Prinect 数字化工作流程为案例，剖析数字化印刷作业的流程组织与质量控制。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[31]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2009</span><button class="cp" type="button" data-ref="杨根福. 效果与效率双赢的数字化工作流程应用[J]. 印刷工业, 2009, 4(5): 76-78." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 效果与效率双赢的数字化工作流程应用[J]. 印刷工业, 2009, 4(5): 76-78.</p><div class="sum"><b>主要内容：</b>论述数字化工作流程在兼顾印刷质量效果与生产效率方面的实践路径。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[32]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2009</span><button class="cp" type="button" data-ref="王强, 彭辉, 杨根福. 印刷媒体色彩变换方法的研究[J]. 中国印刷与包装研究, 2009(1): 60-64." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">王强, 彭辉, 杨根福. 印刷媒体色彩变换方法的研究[J]. 中国印刷与包装研究, 2009(1): 60-64.</p><div class="sum"><b>主要内容：</b>研究印刷媒体在不同色彩空间之间的变换方法，服务于色彩准确再现。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[33]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2009</span><button class="cp" type="button" data-ref="杨根福. 色彩管理技术助推数字化工作流程的实现[J]. 今日印刷, 2009(1): 14-15." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 色彩管理技术助推数字化工作流程的实现[J]. 今日印刷, 2009(1): 14-15.</p><div class="sum"><b>主要内容：</b>阐明色彩管理技术在数字化工作流程落地中的支撑作用与实施要点。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[34]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2008</span><button class="cp" type="button" data-ref="杨根福. 基于PDF印前生产工作流程的颜色分析[J]. 包装工程, 2008(4): 34-36+74." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">杨根福. 基于PDF印前生产工作流程的颜色分析[J]. 包装工程, 2008(4): 34-36+74.</p><div class="sum"><b>主要内容：</b>围绕 PDF 印前生产流程中的颜色信息流转开展分析，为色彩一致性控制提供依据。</div><div class="src">核验来源：杭电教师主页</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[35]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2016</span><button class="cp" type="button" data-ref="谢小鸽, 莫雪雁, 杨根福. 基于用户体验的纸质纪念册与电子纪念册的对比研究[J]. 设计, 2016." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">谢小鸽, 莫雪雁, 杨根福. 基于用户体验的纸质纪念册与电子纪念册的对比研究[J]. 设计, 2016.</p><div class="sum"><b>主要内容：</b>从用户体验角度对比纸质纪念册与电子纪念册的差异，涉及交互与感知评价。</div><div class="src">核验来源：百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[36]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2017</span><button class="cp" type="button" data-ref="赵蒙婷, 杨根福, 雷文杰. 基于jQuery Mobile的移动电子毕业纪念册的设计与实现[J]. 科技创新与应用, 2017." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">赵蒙婷, 杨根福, 雷文杰. 基于jQuery Mobile的移动电子毕业纪念册的设计与实现[J]. 科技创新与应用, 2017.</p><div class="sum"><b>主要内容：</b>基于 jQuery Mobile 设计并实现移动电子毕业纪念册，属 Web 前端与移动应用开发实践。</div><div class="src">核验来源：百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[37]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2013</span><button class="cp" type="button" data-ref="林静, 杨根福. 基于InDesign的移动出版技术及实现[J]. 印刷杂志, 2013." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">林静, 杨根福. 基于InDesign的移动出版技术及实现[J]. 印刷杂志, 2013.</p><div class="sum"><b>主要内容：</b>探讨基于 InDesign 的移动出版技术实现路径，面向移动端内容编排与发布。</div><div class="src">核验来源：百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[38]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2013</span><button class="cp" type="button" data-ref="王蕊, 杨根福, 董雷. 数字化拼大版技术[J]. 印刷技术, 2013." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">王蕊, 杨根福, 董雷. 数字化拼大版技术[J]. 印刷技术, 2013.</p><div class="sum"><b>主要内容：</b>介绍数字化拼大版的关键技术与作业实现。</div><div class="src">核验来源：百度学术</div></article><article class="ach" data-track="pub" data-type="J"><div class="ach-h"><span class="ach-no">[39]</span><span class="tag t-J">J 期刊</span><span class="tag t-year">2014</span><button class="cp" type="button" data-ref="陈梅, 翁振雷, 杨根福, 等. 「印刷材料与适性」的教学研究与实践探讨[J]. 中国印刷与包装研究, 2014." title="复制 GB/T 7714 参考文献">复制著录</button></div><p class="ref">陈梅, 翁振雷, 杨根福, 等. 「印刷材料与适性」的教学研究与实践探讨[J]. 中国印刷与包装研究, 2014.</p><div class="sum"><b>主要内容：</b>教学改革论文，探讨「印刷材料与适性」课程的教学设计与实践。</div><div class="src">核验来源：百度学术</div></article></div></section></div><section class="sec" id="notes">
+<div class="sh"><h2>04 数据来源与核验说明</h2><span class="cnt">严谨口径</span></div>
+<div class="card">
+<table class="tbl"><thead><tr><th>来源</th><th>用途</th><th>链接</th></tr></thead><tbody>
+<tr><td>杭州电子科技大学教师主页</td><td>27 条权威成果、个人简介、项目与获奖，主干清单</td><td><a href="https://faculty.hdu.edu.cn/rwys/ygf/main.htm" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+<tr><td>IEEE Xplore 作者页</td><td>2023–2025 点云与生物医学工程 SCI/EI 成果核验</td><td><a href="https://ieeexplore.ieee.org/author/37090080570" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+<tr><td>DBLP</td><td>SPAC-Net、2026 Pattern Recognition Letters 著录</td><td><a href="https://dblp.org/pid/393/4286.html" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+<tr><td>ACM 数字图书馆</td><td>2026 CAAI Transactions on Intelligence Technology 著录</td><td><a href="https://dl.acm.org/profile/99662124188" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+<tr><td>ResearchGate / 百度学术</td><td>2020 会议章节、早期印刷类论文补录与被引口径</td><td><a href="https://www.researchgate.net/profile/Genfu-Yang-2" target="_blank" rel="noopener">打开 ↗</a></td></tr>
+<tr><td>本机资料库</td><td>《文本可视化与前端实现技术》教材内容提要与版本差异核对</td><td><a href="nsfc.html">木铎研究 ↗</a></td></tr>
+</tbody></table>
+<h3>三处审慎处理</h3>
+<ol class="note-list">
+<li><b>引用量口径不一：</b>《MOOC 用户持续使用行为影响因素研究》主页标注 367 次，维普 175 次，百度学术 122 次，系不同数据库与统计时点差异，页面不强行统一。</li>
+<li><b>版本与题名校勘：</b>《文本可视化与前端实现技术》主页著录「西安电子科技大学出版社, 2022」，资料库另存「电子工业出版社」版本描述，以官方主页著录为准并标注待核；《Adobe Animate CC 中文版基础教程》主页「Ainmate」按软件正名校正为「Animate」。</li>
+<li><b>合作成果归属：</b>近年点云、三维生成、脑控眼动等方向为与数字媒体技术团队合著，按原始作者顺序著录，不独占署名；「主要内容」依据题名、摘要与公开描述归纳，未获取全文者不作数据臆测。</li>
+</ol>
+</div>
+</section><section class="sec" id="back">
+<div class="card back-card">
+<div><b>返回木铎研究</b><p>后期资助选题、导论与章节、论文选题矩阵、专利布局与成果总录，一页统筹。</p></div>
+<a class="btn btn-primary" href="nsfc.html">← 回到木铎研究</a>
+</div>
+</section>
+<div class="foot"><span><b>木铎</b> · 2027 知行历 ｜ 资料整理与课程方案仅供教学规划参考</span><span>交互数据仅存本机浏览器 localStorage · 丁未年 木铎 署</span></div>
+</div>
+
+<script>
+(function(){
+  var links=Array.prototype.slice.call(document.querySelectorAll(".jumpbar a[href^='#']"));
+  if(!links.length) return;
+  function onScroll(){
+    var pos=window.scrollY+150, cur=null;
+    links.forEach(function(a){
+      var el=document.getElementById(a.getAttribute("href").slice(1));
+      if(el && el.offsetTop<=pos) cur=a;
+    });
+    links.forEach(function(a){ a.classList.toggle("on", a===cur); });
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+<script>
+(function(){
+  var pills=document.querySelectorAll('#pills .pill');
+  var cards=document.querySelectorAll('.ach');
+  var secs=document.querySelectorAll('#all-groups .sec');
+  function apply(f){
+    cards.forEach(function(c){c.style.display=(f==='all'||c.dataset.track===f)?'':'none';});
+    secs.forEach(function(s){
+      var vis=s.querySelectorAll('.ach:not([style*="display: none"])').length;
+      s.style.display=vis?'':'none';
+    });
+    pills.forEach(function(p){p.classList.toggle('on',p.dataset.f===f);});
+  }
+  pills.forEach(function(p){p.addEventListener('click',function(){apply(p.dataset.f);});});
+  document.querySelectorAll('.cp').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=b.dataset.ref;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(t).then(function(){b.textContent='已复制';setTimeout(function(){b.textContent='复制著录';},1400);});
+      }else{
+        var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');b.textContent='已复制';setTimeout(function(){b.textContent='复制著录';},1400);}catch(e){}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+})();
+</script>
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(15,23,42,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,background .18s,color .18s}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.bt-arr{font-size:18px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;font-weight:600}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop"); if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+</body>
+</html>
