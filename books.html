@@ -673,7 +673,7 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
 
 .rel.five{grid-template-columns:repeat(5,1fr);margin-top:14px}
 
-.rel-card.i{border-top:3px solid var(--cosmos)}.rel-card.j{border-top:3px solid var(--wine)}.rel-card.k{border-top:3px solid var(--olive)}.rel-card.l{border-top:3px solid var(--berry)}.rel-card.m{border-top:3px solid var(--orange)}
+.rel-card.i{border-top:3px solid var(--cosmos)}.rel-card.j{border-top:3px solid var(--wine)}.rel-card.k{border-top:3px solid var(--olive)}.rel-card.l{border-top:3px solid var(--berry)}.rel-card.m{border-top:3px solid var(--orange)}.rel-card.n{border-top:3px solid #B45309}
 
 .sub-h2{font-family:var(--serif);font-size:17px;font-weight:800;margin:30px 0 6px;display:flex;align-items:center;gap:10px}
 
@@ -777,6 +777,24 @@ th.c9{color:var(--cosmos)}th.c10{color:var(--wine)}th.c11{color:var(--olive)}th.
   .book.b16 .book-in{flex-direction:column;align-items:stretch}
   .book.b16 .book-top{flex:none}
   .book.b16 .book-main{grid-template-columns:1fr;gap:0}
+}
+
+/* Book b17: Energy and Civilization (big history & evolution · energy) */
+.book.b17 .book-band{background:linear-gradient(90deg,#1B365D,#B45309)}
+.book.b17{grid-column:1/-1}
+.book.b17 .book-in{display:flex;flex-direction:row;align-items:center;gap:24px;padding:20px 22px}
+.book.b17 .book-top{flex:0 0 270px;margin-bottom:0;gap:14px}
+.book.b17 .book-cover{width:64px;height:92px;flex:0 0 64px}
+.book.b17 .book-cover .bp-mini{background:linear-gradient(160deg,#B45309,#7C2D12);color:#FFFBEB}
+.book.b17 .book-main{flex:1;display:grid;grid-template-columns:1.15fr 1fr;gap:0 26px;align-items:center}
+.book.b17 .book-tag{background:var(--gold-soft);color:var(--gold)}
+.book.b17 .bs .v{color:#B45309}
+.book.b17 .book-points li:before{background:#B45309}
+.book.b17 .book-cta{background:#B45309;color:#fff}
+@media(max-width:1000px){
+  .book.b17 .book-in{flex-direction:column;align-items:stretch}
+  .book.b17 .book-top{flex:none}
+  .book.b17 .book-main{grid-template-columns:1fr;gap:0}
 }
 
 
@@ -949,7 +967,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
     <div class="cats" id="cats">
       <div class="cat-card">
         <div class="cat-h"><span class="cat-k">类一</span><h3>人类大历史与演化</h3><span class="cat-status">已收录</span></div>
-        <p>从宇宙深时、基因与古 DNA，到大陆轴线、文明比较、暴力下降与文明的重写——以跨学科实证回答「我们是谁、世界为何如此、又将走向何处」。</p>
+        <p>从宇宙深时、基因与古 DNA，到大陆轴线、文明比较、暴力下降、文明的重写，再到「能量」这条贯穿万年的底座——以跨学科实证回答「我们是谁、世界为何如此、又将走向何处」。</p>
         <div class="cat-links">
           <a href="third-chimpanzee.html">第三种黑猩猩</a>
           <a href="guns-germs-steel.html">枪炮、病菌与钢铁</a>
@@ -964,6 +982,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
           <a href="secret-of-our-success.html">人类成功统治地球的秘密</a>
           <a href="better-angels.html">人性中的善良天使</a>
           <a href="dawn-of-everything.html">人类新史</a>
+          <a href="energy-civilization.html">能量与文明</a>
         </div>
       </div>
       <div class="cat-card cn">
@@ -1116,7 +1135,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
     </div>
 
-    <div class="tl-note"><b>关于这条时间线的四条纪律：</b>① <b>起点不因果倒置</b>——约 600–800 万年前是「共同祖先分离」，此后才有「人支」与「黑猩猩支」，并非当时已是人族；② <b>机制与年代分开</b>——《自私的基因》给出的是贯穿全程的基因机制视角，不新增具体年代，故单列为「机制层」节点；③ <b>跨书订正如实标出</b>——《尼安德特人》用古 DNA 订正了《第三种黑猩猩》1991 年「尼安德特人未混血」的旧说，节点已注明；④ <b>已发生与推演分开</b>——赫拉利的「大分离」与莫里斯的「2103 年」都是趋势判断而非确定日程。⑤ <b>新增五书的分歧照录</b>——《人类新史》对「农业—城市—国家」的必然叙事提出直接质疑，与戴蒙德、赫拉利、莫里斯构成对话；《人性中的善良天使》则用长时段统计为「现代进步」补上一条暴力下降的暗线。全部年代与论断均可点击对应书卡进入精读页核验。</div>
+    <div class="tl-note"><b>关于这条时间线的四条纪律：</b>① <b>起点不因果倒置</b>——约 600–800 万年前是「共同祖先分离」，此后才有「人支」与「黑猩猩支」，并非当时已是人族；② <b>机制与年代分开</b>——《自私的基因》给出的是贯穿全程的基因机制视角，不新增具体年代，故单列为「机制层」节点；③ <b>跨书订正如实标出</b>——《尼安德特人》用古 DNA 订正了《第三种黑猩猩》1991 年「尼安德特人未混血」的旧说，节点已注明；④ <b>已发生与推演分开</b>——赫拉利的「大分离」与莫里斯的「2103 年」都是趋势判断而非确定日程。⑤ <b>新增六书的对话照录</b>——《人类新史》对「农业—城市—国家」的必然叙事提出直接质疑，与戴蒙德、赫拉利、莫里斯构成对话；《人性中的善良天使》则用长时段统计为「现代进步」补上一条暴力下降的暗线；斯米尔《能量与文明》再把问题压回地面：以上所有叙事，都得先有能量烧出来。全部年代与论断均可点击对应书卡进入精读页核验。</div>
 
   </section>
 
@@ -1126,7 +1145,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
     <div class="sec-h"><span class="k">02</span><h2>各部著作 · 分册精读</h2></div>
 
-    <p class="sec-sub">点击任一本书的卡片，进入对应的完整精读网页（含逐章要点、数据可视化、核心概念、争议与自测）。以下为当前已收录的精读分册——前六部为「经典六书」：戴蒙德两部、赫拉利「简史三部曲」、帕博的古基因组学回忆录；第七、八部是道金斯的「基因视角」与赖克用古 DNA 重写人群史的《我们是谁，我们从哪里来》；后五部是互补的五个新维度——克里斯蒂安《时间地图》（深时）、莫里斯《西方将主宰多久》（量化比较）、亨里奇《人类成功统治地球的秘密》（文化学习机制）、平克《人性中的善良天使》（暴力统计）、格雷伯与温格罗《人类新史》（重审文明叙事）；「中国历史与治理」类为钱穆《中国历代政治得失》与新收的<b>钱穆 · 生平与作品</b>专题；「文学与艺术」类为<b>史铁生 · 生平与作品</b>专题。各书所属分类见上方<b>馆藏分类</b>导览。</p>
+    <p class="sec-sub">点击任一本书的卡片，进入对应的完整精读网页（含逐章要点、数据可视化、核心概念、争议与自测）。以下为当前已收录的精读分册——前六部为「经典六书」：戴蒙德两部、赫拉利「简史三部曲」、帕博的古基因组学回忆录；第七、八部是道金斯的「基因视角」与赖克用古 DNA 重写人群史的《我们是谁，我们从哪里来》；后五部是互补的五个新维度——克里斯蒂安《时间地图》（深时）、莫里斯《西方将主宰多久》（量化比较）、亨里奇《人类成功统治地球的秘密》（文化学习机制）、平克《人性中的善良天使》（暴力统计）、格雷伯与温格罗《人类新史》（重审文明叙事）；第十四部是斯米尔<b>《能量与文明》</b>（能量底座：用焦耳重算文明史，补上「人类为何能突破生物上限」这条主线）；「中国历史与治理」类为钱穆《中国历代政治得失》与新收的<b>钱穆 · 生平与作品</b>专题；「文学与艺术」类为<b>史铁生 · 生平与作品</b>专题。各书所属分类见上方<b>馆藏分类</b>导览。</p>
 
     <div class="books">
 
@@ -1907,6 +1926,58 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
                 <li><b>生平</b>：无锡七房桥 → 乡村小学 → 燕京北大 → 西南联大 → 新亚书院 → 素书楼</li>
 
                 <li><b>精读</b>：生平年表 · 著作谱系 · 八部代表作细读 · 核心命题 · 短引文 · 自测</li>
+
+              </ul>
+
+              <div class="book-cta"><span>进入专题</span><span class="ar">→</span></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </a>
+
+      <a class="book b17" href="energy-civilization.html">
+
+        <div class="book-band"></div>
+
+        <div class="book-in">
+
+          <div class="book-top">
+
+            <div class="book-cover"><div class="bp-mini">能</div></div>
+
+            <div><span class="book-tag">斯米尔 · 2017</span><h3>能量与文明</h3><div class="sub">人类大历史与演化 · Energy and Civilization: A History</div></div>
+
+          </div>
+
+          <div class="book-main">
+
+            <div>
+
+              <p class="one">「能量是唯一的通用货币。」采 5,000、农 30,000、今 230,000 千卡/人·天——<b>用焦耳重述一万年文明史，把「我们为何在此刻起飞」算成一笔能量账。</b></p>
+
+              <div class="book-stats">
+
+                <div class="bs"><div class="v">46 倍</div><div class="l">人均日能量获取 · 采集者→现代</div></div>
+
+                <div class="bs"><div class="v">7 章</div><div class="l">正文 + 4 附录</div></div>
+
+                <div class="bs"><div class="v">51 部</div><div class="l">作者著作（2026.1）</div></div>
+
+              </div>
+
+            </div>
+
+            <div>
+
+              <ul class="book-points">
+
+                <li><b>作者</b>：捷克比尔森 → 查尔斯大学 → 宾州州立博士 → 曼尼托巴大学杰出荣休教授</li>
+
+                <li><b>精读</b>：作者年表 · 思想五幕 · 七章细读 · 五把尺子 · 能量标尺关键数字 · 自测</li>
 
               </ul>
 
@@ -2863,7 +2934,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
     <div class="sec-h"><span class="k">10</span><h2>书目的思想脉络</h2></div>
 
-    <p class="sec-sub">道金斯先立起「基因视角」的底层算法，帕博从骨头里读出基因，赖克把这份实证扩展到各大陆人群，戴蒙德走完「从身体到文明」的两步，赫拉利接棒把问题依次推向「虚构与意义」「技术与终点」「此刻的抉择」——八本连看，是从复制因子一路铺到当代焦虑的完整光谱。新增五本则从五个方向把这张光谱<b>撑宽</b>：向上到 130 亿年的深时，横向到东西方的量化比较，向下到文化学习的机制，旁边到暴力统计的长曲线，最后低头重审这条光谱本身是怎么画出来的。</p>
+    <p class="sec-sub">道金斯先立起「基因视角」的底层算法，帕博从骨头里读出基因，赖克把这份实证扩展到各大陆人群，戴蒙德走完「从身体到文明」的两步，赫拉利接棒把问题依次推向「虚构与意义」「技术与终点」「此刻的抉择」——八本连看，是从复制因子一路铺到当代焦虑的完整光谱。新增五本则从五个方向把这张光谱<b>撑宽</b>：向上到 130 亿年的深时，横向到东西方的量化比较，向下到文化学习的机制，旁边到暴力统计的长曲线，最后低头重审这条光谱本身是怎么画出来的。<b>第十四本《能量与文明》不在光谱上另占一格，而是给整张光谱接上电源</b>：没有能量账，所有叙事都悬在半空。</p>
 
     <div class="rel">
 
@@ -2901,7 +2972,15 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
     </div>
 
-    <p style="font-size:14.3px;color:var(--sub);margin-top:18px;line-height:1.8"><b>一条贯穿的张力：</b>道金斯把「自私」当作不含道德的技术描述，并留给人「反抗自私复制因子」的出口；赫拉利的「虚构故事」与道金斯的「觅母」隔三十余年遥相呼应，都指向文化如何复制与聚合。帕博以古基因组给出最硬的「实证地基」，甚至直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说；赖克则把这一地基铺成各大陆的人群史，以「没有纯种、没有生物学种族」击穿身份神话。戴蒙德偏「为什么是欧亚赢」的因果科学，语气克制；赫拉利则翻过胜利的一面，追问<b>「谁在为进步付代价、技术会不会反噬人类、我们到底想变成什么」</b>。<br><b>新添的著作把这股张力拉成了对谈：</b>克里斯蒂安往上补一层「深时」——在 130 亿年里，人类只是最后一章；莫里斯把地理与文明变成可量的曲线，却承认「地理会变、先手会换」；亨里奇给「文化何以累积」装上了实验与机制；平克用数据说「进步是真的，但不是自动的」；格雷伯与温格罗则把质问推到底：<b>我们为什么认定那是「进步」？</b>这些书彼此并不一致，却一起说明了一件事——<b>看清因果、承认分歧、知道选择仍在人手里</b>，才是这些书共同的底色。</p>
+    <div class="sub-h2" style="margin-top:34px">再添一部：给光谱补上「能量底座」</div>
+
+    <div class="rel" style="grid-template-columns:1fr;margin-top:14px">
+
+      <div class="rel-card n"><div class="rn">STEP 13 · 斯米尔 2017 · 人类大历史与演化 · 能量</div><h4>能量与文明</h4><p class="q">「这一切，靠什么能量烧出来？」</p><p>把人类史换算成一本能量账：采集者约 5,000、传统农业峰值约 30,000、现代高收入社会约 230,000 千卡/人·天；用能量密度、功率密度、效率与 EROI 四把尺子，量出「农业天花板」、化石燃料「伟大转变」与转型的慢节律。它不替代任何一本，而是给前面十三本递上一块<b>物质地基</b>：虚构故事、文化学习、暴力下降、东西方轮回，先要有能量烧出来。</p></div>
+
+    </div>
+
+    <p style="font-size:14.3px;color:var(--sub);margin-top:18px;line-height:1.8"><b>一条贯穿的张力：</b>道金斯把「自私」当作不含道德的技术描述，并留给人「反抗自私复制因子」的出口；赫拉利的「虚构故事」与道金斯的「觅母」隔三十余年遥相呼应，都指向文化如何复制与聚合。帕博以古基因组给出最硬的「实证地基」，甚至直接订正了戴蒙德 1991 年「尼安德特人未混血」的旧说；赖克则把这一地基铺成各大陆的人群史，以「没有纯种、没有生物学种族」击穿身份神话。戴蒙德偏「为什么是欧亚赢」的因果科学，语气克制；赫拉利则翻过胜利的一面，追问<b>「谁在为进步付代价、技术会不会反噬人类、我们到底想变成什么」</b>。<br><b>新添的著作把这股张力拉成了对谈：</b>克里斯蒂安往上补一层「深时」——在 130 亿年里，人类只是最后一章；莫里斯把地理与文明变成可量的曲线，却承认「地理会变、先手会换」；亨里奇给「文化何以累积」装上了实验与机制；平克用数据说「进步是真的，但不是自动的」；格雷伯与温格罗则把质问推到底：<b>我们为什么认定那是「进步」？</b>而斯米尔把话头压回地面——<b>不管哪一条叙事，都得先回答「能量从哪里来」</b>：传统农业的天花板决定了城市与国家能长多大，化石燃料才撑起工业、化肥与现代生活，转型又慢到不能靠一届任期来赌。<b>连莫里斯社会发展指数里的第一项，就是人均能量获取</b>——他不是另起一枝，而是给整张光谱接上了电源。这些书彼此并不一致，却一起说明了一件事——<b>看清因果、承认分歧、知道选择仍在人手里</b>，才是这些书共同的底色。</p>
 
   </section>
 
@@ -2941,9 +3020,11 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
         <li><b>想被狠狠地反驳一次</b> → 《人类新史》，读完戴蒙德与赫拉利再看第 1、6、8、10 章。</li>
 
+        <li><b>想看清「文明靠什么能量烧出来」</b> → 《能量与文明》，先读第 1 章「能量与社会」＋第 7 章「世界历史中的能量」，再回看「能量标尺」表与第 4 章「薪炭林的功率密度」。</li>
+
         <li><b>想在中国当代文学里读「生死与苦难」</b> → 史铁生专题，先读《我与地坛》《秋天的怀念》，再进入《务虚笔记》《病隙碎笔》。</li>
 
-        <li><b>顺读顺序</b> → 深时背景（时间地图）→ 基因视角 → 基因组身世 → 人群基因组史 → 物种身世 → 大陆命运 → 虚构与意义 → 技术终点 → 当下抉择 → 量化东西方 → 文化学习机制 → 暴力统计 → 重审叙事（人类新史）；文学线单独按「史铁生专题」的阅读路径走。</li>
+        <li><b>顺读顺序</b> → 深时背景（时间地图）→ 基因视角 → 基因组身世 → 人群基因组史 → 物种身世 → 大陆命运 → 虚构与意义 → 技术终点 → 当下抉择 → 量化东西方 → 文化学习机制 → 暴力统计 → 重审叙事（人类新史）→ 能量底座（能量与文明）；文学线单独按「史铁生专题」的阅读路径走。</li>
 
       </ol></div>
 
@@ -2973,6 +3054,8 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
         <li style="position:relative;padding-left:15px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--orange)"></span>《人类新史》是对「单线文明史」最有力的批评之一，但它对考古证据的解读也受到质疑（「无王之城」的证据链、国家概念的拆解）；宜与戴蒙德、赫拉利、莫里斯对读，而不是当作替代答案。</li>
 
+        <li style="position:relative;padding-left:15px;margin-bottom:8px"><span style="position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:#B45309"></span>《能量与文明》的 5,000 / 30,000 / 230,000 千卡是作者为比较而定的<b>统一能量口径</b>（含食物、燃料、材料、运输），不是「吃的热量」；书中 EROI 与效率数据多取 2008—2010 年前后的研究，光伏与储能此后成本大降，引用时务必带上计算边界与年份。斯米尔对可再生能源进度的判断偏保守，学界批评不少，宜与最新资料对读。</li>
+
       </ul></div>
 
     </div>
@@ -2983,7 +3066,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
   <footer class="foot">
 
-    <div>本合集为理查德·道金斯、大卫·赖克、贾雷德·戴蒙德、尤瓦尔·赫拉利、斯万特·帕博、大卫·克里斯蒂安、伊恩·莫里斯、约瑟夫·亨里奇、斯蒂芬·平克、大卫·格雷伯与大卫·温格罗各部著作的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：道金斯《自私的基因》封面为中信出版集团 40 周年增订版（经豆瓣读书获取）、肖像为 David Shankbone 摄于 2010 年库珀联盟的 CC BY 3.0 照片；赖克《我们是谁，我们从哪里来》封面为浙江人民出版社／湛庐文化《人类起源的故事》中文版、肖像取自 Harvard Gazette（Stephanie Mitchell 摄）；戴蒙德两书封面为上海译文版、肖像由用户提供；赫拉利三部曲封面经豆瓣读书（中信出版集团版）获取，肖像取自其官网 ynharari.com；帕博《尼安德特人》封面经豆瓣读书获取，肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）；新增五书封面均经豆瓣读书获取（中信出版集团／九州出版社版）；莫里斯肖像取自斯坦福大学官网、亨里奇肖像取自 Harvard Gazette（Stephanie Mitchell 摄）、平克肖像取自其官网 stevenpinker.com（Rose Lincoln／Harvard University 摄）；克里斯蒂安、格雷伯与温格罗未取得可用授权肖像，以书名字样色块代示。钱穆《中国历代政治得失》为 1952 年演讲稿整理本，本页以书名色块代示、未使用受版权保护封面。版权归原权利人所有，仅用于学习导览。</div>
+    <div>本合集为理查德·道金斯、大卫·赖克、贾雷德·戴蒙德、尤瓦尔·赫拉利、斯万特·帕博、大卫·克里斯蒂安、伊恩·莫里斯、约瑟夫·亨里奇、斯蒂芬·平克、大卫·格雷伯与大卫·温格罗、瓦茨拉夫·斯米尔各部著作的内容结构化梳理与学习导览，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：道金斯《自私的基因》封面为中信出版集团 40 周年增订版（经豆瓣读书获取）、肖像为 David Shankbone 摄于 2010 年库珀联盟的 CC BY 3.0 照片；赖克《我们是谁，我们从哪里来》封面为浙江人民出版社／湛庐文化《人类起源的故事》中文版、肖像取自 Harvard Gazette（Stephanie Mitchell 摄）；戴蒙德两书封面为上海译文版、肖像由用户提供；赫拉利三部曲封面经豆瓣读书（中信出版集团版）获取，肖像取自其官网 ynharari.com；帕博《尼安德特人》封面经豆瓣读书获取，肖像取自诺贝尔奖官网 nobelprize.org（Photo: Stefan Bladh）；新增五书封面均经豆瓣读书获取（中信出版集团／九州出版社版）；莫里斯肖像取自斯坦福大学官网、亨里奇肖像取自 Harvard Gazette（Stephanie Mitchell 摄）、平克肖像取自其官网 stevenpinker.com（Rose Lincoln／Harvard University 摄）；克里斯蒂安、格雷伯与温格罗未取得可用授权肖像，以书名字样色块代示。钱穆《中国历代政治得失》为 1952 年演讲稿整理本，本页以书名色块代示、未使用受版权保护封面；斯米尔《能量与文明》同为书名色块代示、未使用受版权保护封面。版权归原权利人所有，仅用于学习导览。</div>
 
     <div><a href="maps-of-time.html">时间地图 ↗</a><a href="why-west-rules.html">西方将主宰多久 ↗</a><a href="secret-of-our-success.html">人类成功统治地球的秘密 ↗</a><a href="better-angels.html">人性中的善良天使 ↗</a><a href="dawn-of-everything.html">人类新史 ↗</a><a href="selfish-gene.html">自私的基因 ↗</a><a href="who-we-are.html">我们是谁，我们从哪里来 ↗</a><a href="third-chimpanzee.html">第三种黑猩猩 ↗</a><a href="guns-germs-steel.html">枪炮、病菌与钢铁 ↗</a><a href="sapiens.html">人类简史 ↗</a><a href="future.html">未来简史 ↗</a><a href="today.html">今日简史 ↗</a><a href="neanderthal.html">尼安德特人 ↗</a><a href="chinese-politics.html">中国历代政治得失 ↗</a><a href="qianmu.html">钱穆 · 生平与作品 ↗</a><a href="shitiesheng.html">史铁生 · 生平与作品 ↗</a></div>
 

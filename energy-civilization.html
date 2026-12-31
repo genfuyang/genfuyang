@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 能量与文明</title>
+<meta name="description" content="瓦茨拉夫·斯米尔《能量与文明》精读专题：从采集社会的人均 5,000 千卡到现代社会的 230,000 千卡，以能量为标尺重述一万年文明史；含作者年表、思想五幕、著作谱系、全书七章细读、核心命题、能量标尺关键数字、短引文、阅读路径与自测。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>生平年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书七章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>能量标尺 · 关键数字</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 书中数字按 MIT Press 英文版与九州出版社中译本的通行口径；<span class="tag g">引文</span> 短引文均标出处，仅作导览。
+      <div class="side-links">
+        <a href="maps-of-time.html">时间地图 <span class="ar">↗</span></a>
+        <a href="why-west-rules.html">西方将主宰多久 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 能量底座</div>
+        <h1>能量与文明<span class="thin">VACLAV SMIL · ENERGY AND CIVILIZATION: A HISTORY · 2017</span></h1>
+        <div class="hero-meta"><span>作者 <b>瓦茨拉夫·斯米尔（Vaclav Smil）</b></span><span>原版 <b>MIT Press · 2017</b></span><span>中译 <b>九州出版社·后浪「智慧宫」· 2021</b></span><span>结构 <b>7 章 + 附录</b></span></div>
+        <div class="hero-quote">
+          「能量是唯一的通用货币。」
+          <em>—— 瓦茨拉夫·斯米尔《能量与文明》开篇（2017）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">能量<br>与文明</div>
+          <div class="bp-r">VACLAV SMIL · 2017</div>
+        </div>
+        <div class="cap">大历史精读专题<br>以能量为标尺，重述一万年文明史</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>把人类一万年的历史，换算成一本「能量账」——采集者每天支配约 5,000 千卡，传统农民约 30,000 千卡，现代人约 230,000 千卡；谁掌握更多能量、谁把它转换得更高效，谁就拥有更大的社会规模、军队、城市与话语权。</b></p>
+      <div class="tldr">
+        <h3>能量是唯一的通用货币：一部用焦耳重写的人类史</h3>
+        <p>瓦茨拉夫·斯米尔（Vaclav Smil，1943 年 12 月 9 日生于捷克比尔森），捷克裔加拿大科学家、历史学家与政策研究者，曼尼托巴大学环境学院杰出荣休教授。《能量与文明》（英文原版 <i>Energy and Civilization: A History</i>，MIT Press，2017）是其 1994 年《世界历史中的能量》的大幅增订版，全书 7 章加 4 个附录，从采集社会一路写到化石燃料文明。它的核心论断只有一句：<strong>能量是唯一的通用货币，做成任何一件事都需要能量</strong>；而人类是唯一能系统利用「体外能量」的物种——从火、畜力、水轮风帆，到蒸汽机、内燃机、电网与核反应堆。</p>
+        <p>全书的方法不是讲道理，而是<b>算账</b>：用能量密度（每千克带多少能量）、功率密度（每平方米能出多少瓦）、能量强度（每造一公斤东西要耗多少能）、转换效率，以及 EROI（能源投资回报率）这五把尺子，把「文明为何在此时此地起飞」变成一个可量化、可比较的问题。斯米尔的结论并不乐观也不悲观：<b>化石燃料把亿万年积累的「存量太阳能」一次性解封，才有近两百年的指数级跃升；而能源转型本质上以「代」计、以「十年」计，不能用几年或一届任期来衡量。</b>所以他把终点落在第 7 章的标题上——「在宿命论与抉择之间」：物理边界是硬的，但在边界之内怎么选，仍是人的事。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 三阶梯</div><h4>约 46 倍的能量阶梯</h4><p>人均日能量获取：采集者约 5,000 千卡 → 传统农业峰值约 30,000 千卡 → 现代高收入社会约 230,000 千卡，跨度约一万年。</p></div>
+          <div class="tldr-card"><div class="n">02 · 五把尺子</div><h4>密度、功率、效率、强度、EROI</h4><p>不讲「感觉进步」而讲「能算出来」：既看能量转换损失多少，也看为得到一度电要投入多少能量——文明的上限与下限都在这些数字里。</p></div>
+          <div class="tldr-card"><div class="n">03 · 转型节律</div><h4>慢，但并非宿命</h4><p>薪柴、煤、油气、电力每一次替代都以数十年计，且旧能源常与新来源叠加而非退出；政策能改变速度与代价，但改不了物理约束。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v">46<small>倍</small></div><div class="l">人均日能量获取 · 采集者→现代（约 5,000→230,000 千卡）</div></div>
+        <div class="stat"><div class="v">11<small>kW</small></div><div class="l">现代人均持续功率量级（约 230,000 千卡/天）</div></div>
+        <div class="stat"><div class="v">90<small>倍</small></div><div class="l">煤到光的效率提升（1900 年约 0.1% → 今天约 9%）</div></div>
+        <div class="stat"><div class="v">51<small>部</small></div><div class="l">斯米尔已出版著作（官网截至 2026 年 1 月，另有论文 500 余篇）</div></div>
+        <div class="stat"><div class="v">2010</div><div class="l">入选《外交政策》「全球百位思想者」</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从波希米亚森林里每四小时劈一次柴的少年，到被《科学》称为「悄悄塑造了整个世界对能量看法」的学者。<b>生平据其官网、维基百科、Science 2018 特写《现实主义者》与百度百科等公开资料整理。</b></p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1943</div><h4>12 月 9 日生于捷克比尔森（Plzeň）</h4><p>父亲是警察，母亲是簿记员。童年随家人在波希米亚森林的偏远山镇生活。</p></div>
+        <div class="tl-i"><div class="yr">1950s</div><h4>劈柴取暖：最早的「能量课」</h4><p>家中三只火炉，他每天要把木柴劈好、每隔约四小时添一次炉。<b>「效率如此之低，简直不是在过日子」</b>——少年斯米尔第一次直觉到能量密度与效率意味着什么（Science 2018 特写）。</p></div>
+        <div class="tl-i"><div class="yr">1960—1965</div><h4>布拉格查尔斯大学理学院</h4><p>五年本科与研究生训练，每周多达 35 小时课程；1965 年获 RNDr（相当于硕士）。他说：「他们教我认识自然，从地质到云。」</p></div>
+        <div class="tl-i"><div class="yr">1965—1969</div><h4>拒绝入党，在地区规划部门工作</h4><p>毕业后因不愿加入共产党，就业前景受限，到地方规划部门任职；与学医的埃娃（Eva）结婚。</p></div>
+        <div class="tl-i"><div class="yr">1969</div><h4>苏军入侵后移居美国</h4><p>苏军入侵捷克斯洛伐克、埃娃毕业后，夫妇二人抢在边境关闭前数月离境赴美。</p></div>
+        <div class="tl-i"><div class="yr">1971</div><h4>宾夕法尼亚州立大学地理学博士</h4><p>就读于地球与矿物科学学院，获地理学博士学位。</p></div>
+        <div class="tl-i"><div class="yr">1972</div><h4>入职曼尼托巴大学，任教数十年</h4><p>在温尼伯（Winnipeg）的曼尼托巴大学任教，主讲环境科学入门等课程，后任环境学院杰出荣休教授。</p></div>
+        <div class="tl-i"><div class="yr">1970s</div><h4>石油危机之后，转向能源研究</h4><p>因 1970 年代两次石油危机对能源模型产生兴趣，研究跨越能源、环境、食品、人口、经济与技术史。<b>他坚持跨学科与长时段</b>，不写畅销式预言，只算历史账。</p></div>
+        <div class="tl-i"><div class="yr">1980s—1990s</div><h4>为世界银行、CIA 等机构提供咨询</h4><p>长期为世界银行、美国中央情报局等机构做能源与环境顾问；1994 年出版《世界历史中的能量》（<i>Energy in World History</i>），即《能量与文明》的前身。</p></div>
+        <div class="tl-i"><div class="yr">2000</div><h4>当选加拿大皇家学会（科学分院）院士</h4><p>同年起进入高产期，陆续出版 20 世纪技术史系列、能源专论与生物圈测算等著作。</p></div>
+        <div class="tl-i"><div class="yr">2010</div><h4>入选《外交政策》「全球百位思想者」</h4><p>《科学》杂志称他「悄悄塑造了整个世界对能量的看法」；加拿大勋章（Order of Canada）获得者。</p></div>
+        <div class="tl-i"><div class="yr">2013</div><h4>比尔·盖茨的公开推崇</h4><p>盖茨在「盖茨笔记」写道：「<b>我期待斯米尔的新书，就像有些人期待下一部《星球大战》电影。</b>」</p></div>
+        <div class="tl-i"><div class="yr">2017</div><h4>《能量与文明》出版</h4><p>5 月由 MIT Press 出版（552 页），是 1994 年旧著的全面增订；入选盖茨 2017 年度书单。《科学》同年刊出特写《现实主义者》（The Realist）。</p></div>
+        <div class="tl-i"><div class="yr">2019</div><h4>《增长：从微生物到大城市》</h4><p>把「增长」作为贯穿生物、技术、城市与经济的统一问题来写；中译本名为《增长：从细菌到帝国》（2024）。</p></div>
+        <div class="tl-i"><div class="yr">2021</div><h4>中译本《能量与文明》出版</h4><p>吴玲玲、李竹译，九州出版社·后浪「智慧宫」，精装 528 页，5 月出版。</p></div>
+        <div class="tl-i"><div class="yr">2022—2024</div><h4>《世界是如何运转的》；《京都与 2050 年之间的中途》</h4><p>《How the World Really Works》成为《纽约时报》畅销书；2024 年 6 月发表报告，认为到 2050 年实现净零「极不可能」。他仍居温尼伯，生活极简，每年读 60—110 本非技术书。</p></div>
+        <div class="tl-i"><div class="yr">2026</div><h4>51 部著作、500 余篇论文</h4><p>据其官网（2026 年 1 月）统计；2026 年 10 月出版新书《Numbers Tell Stories》。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">把八十余年的经历压成五幕：<b>每一次转向，都对应他后来「用能量看历史」的一个侧面。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">柴火年代（1943—1969）</div><div class="flow-body">波希米亚森林山镇的柴炉与劈柴日常；查尔斯大学五年的自然科学训练（「从地质到云」）；拒绝入党、做规划工作、1969 年出走。<b>能量的稀缺与低效，是他最早的切身经验。</b></div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">危机与转向（1969—1993）</div><div class="flow-body">1971 年宾州地理学博士，1972 年入职曼尼托巴大学；1970 年代石油危机让他意识到：<b>能源不是技术常数，而是历史变量。</b>研究从中国与日本的能源、粮食、人口问题切入，再逐步扩展为全球能量史。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">能量通史（1994—2003）</div><div class="flow-body">《世界历史中的能量》（1994）第一次把能量作为一根主线贯穿猎物、农夫、工匠与蒸汽机；《能源十字路口》（2003）则把历史尺度带回现实政策：<b>用史实检验预言</b>。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">二十世纪技术论（2005—2010）</div><div class="flow-body">《创造二十世纪》《改造二十世纪》（2005、2006）系统拆解电、内燃机、钢铁、化肥如何塑造现代世界；《能源神话与现实》（2010）则专拆「新能源会很快取代旧能源」的乐观叙事。<b>此后「转型很慢」成为他最广为人知的判断。</b></div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">集大成（2013—2026）</div><div class="flow-body">《收获生物圈》（2013）、《制造现代世界》（2014）、《能量与文明》（2017）、《增长》（2019）、《世界是如何运转的》（2022）、《发明与创新》（2023）：<b>把能量、物质、增长与风险拧成一套量化世界观</b>，成为盖茨口中「没有哪个作者的书让我更期待」的学者。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">斯米尔已出版 51 部著作（截至 2026 年 1 月）。<b>下表择要列 16 种，按初版年份排</b>；中译本列于备注栏，出版信息以通行版为准。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（英文原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1994</td><td><b>Energy in World History</b></td><td>能量通史</td><td>《世界历史中的能量》；《能量与文明》的前身</td></tr>
+            <tr><td>1999</td><td>Energies: An Illustrated Guide</td><td>能量百科</td><td>生物圈与文明的能量图景</td></tr>
+            <tr><td>2001</td><td><b>Enriching the Earth</b></td><td>农业 · 技术史</td><td>哈伯—博施合成氨如何养活半个世界</td></tr>
+            <tr><td>2003</td><td>Energy at the Crossroads</td><td>能源政策</td><td>用历史数据检验能源预测</td></tr>
+            <tr><td>2005</td><td><b>Creating the Twentieth Century</b></td><td>技术史</td><td>1870—1930 年代的技术跃升</td></tr>
+            <tr><td>2006</td><td><b>Transforming the Twentieth Century</b></td><td>技术史</td><td>1900—2000 年代的技术扩散与影响</td></tr>
+            <tr><td>2008</td><td>Oil: A Beginner's Guide</td><td>专题</td><td>中译本《石油简史》</td></tr>
+            <tr><td>2010</td><td><b>Energy Myths and Realities</b></td><td>能源专论</td><td>中译本《能源神话与现实》</td></tr>
+            <tr><td>2010</td><td>Energy Transitions</td><td>能源史</td><td>历史、要求与前景；「转型以十年计」的展开</td></tr>
+            <tr><td>2013</td><td><b>Harvesting the Biosphere</b></td><td>生态 · 能量</td><td>人类从生物圈拿走了什么</td></tr>
+            <tr><td>2014</td><td>Making the Modern World</td><td>物质史</td><td>材料与「非物质化」的悖论</td></tr>
+            <tr><td>2015</td><td>Power Density</td><td>能源 · 空间</td><td>一切能源都有「每平方米出多少瓦」的硬账</td></tr>
+            <tr><td>2017</td><td><b>Energy and Civilization: A History</b></td><td>能量通史</td><td>本页主角；中译本 2021 年九州出版社</td></tr>
+            <tr><td>2019</td><td><b>Growth: From Microorganisms to Megacities</b></td><td>增长论</td><td>入选盖茨 2019 年度书单；中译本《增长：从细菌到帝国》</td></tr>
+            <tr><td>2022</td><td><b>How the World Really Works</b></td><td>通论</td><td>《纽约时报》畅销书；中译本《世界是如何运转的》</td></tr>
+            <tr><td>2023</td><td>Invention and Innovation</td><td>技术批评</td><td>一部关于炒作、失败与「发明并不等于创新」的简史</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>谱系读法：</b>若把 51 部书按时间排开，会看到三条交织的线——<b>能量</b>（1994→2003→2010→2017）、<b>二十世纪技术</b>（2005→2006→2014→2023）、<b>增长与尺度</b>（2013→2019→2022）。《能量与文明》恰是第一条线的集大成：它把前两类研究（能量史 + 技术史）合并为一根标尺，再去量整个文明。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书七章细读</h2></div>
+      <p class="sec-sub">《能量与文明》正文 7 章 + 4 个附录。<b>点开每一张卡片看要点</b>，含中译本目录与关键数字；引文只取短句并标注出处，不替代原著阅读。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">能量与社会</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>三节</b>：能量的流动、存储和控制；概念与测量；难点与注意事项。</li>
+            <li><b>开篇论断</b>：「能量是唯一的通用货币」——任何目标，从板块构造到一滴雨的侵蚀，都靠能量完成。</li>
+            <li><b>单位系</b>：能量以焦耳计，功率是能量流的速率（1 瓦 = 1 焦耳/秒）；人体每天约 8 兆焦的食物 ≈ 90 瓦的连续功率，「还比不上一只 100 瓦灯泡」。</li>
+            <li><b>两条定律</b>：能量守恒（第一定律）与每一次转换都伴随可用功损失（第二定律）；熵把「效率」变成绕不开的问题。</li>
+            <li><b>方法</b>：跨学科、长时段，借鉴年鉴学派的量化取向，先摆数据、再下判断。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">史前时代的能量</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>两节</b>：采集社会；农业的起源。</li>
+            <li><b>采集者的天花板</b>：人均每天约 <b>5,000 千卡</b>（约 240 瓦），全部来自肌肉与火；火把「体外能量」第一次带入日常——取暖、熟食、驱兽。</li>
+            <li><b>身体即工具</b>：直立行走、长途奔跑与散热能力，让人类成为「会奔跑的猎手」；书中强调第一次革命性进化并非更大脑容量，而是直立行走。</li>
+            <li><b>农业起源</b>：从被动采集太阳能流，到主动种植、驯化、定向捕获；<b>单位土地产能上升，但人均能量并未立刻增加</b>，这是「能量的延迟回报」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">传统农业</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>四节</b>：共性与特性；农业集约化的途径；坚持与创新；传统农业的限制。</li>
+            <li><b>有机经济闭环</b>：太阳能 → 作物 → 人与役畜 → 粪肥还田；一切动力都是「活体动力」。</li>
+            <li><b>集约化四法</b>：畜力（牛挽力约为人力三倍）、灌溉、施肥、轮作与多熟制；本质都是提高单位土地捕获太阳能的效率。</li>
+            <li><b>能量天花板</b>：人均能量获取最高约 <b>30,000 千卡/天</b>（约 1.45 千瓦）便触顶；<b>绝大多数人口必须留在土地上生产食物</b>，城市规模、分工与创新都被这一条卡死。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">前工业社会的原动力和燃料</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>六节</b>：原动力；生物质燃料；家庭需求；运输和建筑；冶金学；战争。</li>
+            <li><b>原动力的升级链</b>：人力（持续做功约 70—150 瓦）→ 畜力 → 水力（水轮）/ 风力（风车）/ 帆船；杠杆、滑轮、齿轮把自然力放大。</li>
+            <li><b>生物质燃料的硬约束</b>：好的薪炭林每公顷年产约 10 吨，折合功率密度 <b>≤ 0.6 瓦/平方米</b>；烧成木炭损失约七成能量，降到约 <b>0.2 瓦/平方米</b>。18 世纪大城市建成区自身能耗达 20—30 瓦/平方米，<b>需要 30—50 倍面积（烧炭则约 100 倍）的森林来供养</b>。</li>
+            <li><b>冶金与战争</b>：木炭炼铁 → 18 世纪英国焦炭炼铁；马匹与粮秣、城墙与攻城——后勤本质上是能量调度；都江堰、亚历山大石柱的竖立、金字塔都在「能量集中度」上做文章。</li>
+            <li><b>城市即能量缺口</b>：伦敦与华北的薪柴危机，正是煤炭登场的直接推手。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--red)">第 5 章</span><div class="chap-t">化石燃料、初级电力与可再生能源</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>两节</b>：伟大转变；技术创新。</li>
+            <li><b>「伟大转变」</b>：从依赖「当期流动的太阳能」（作物、林木）转向开采「亿万年储存的太阳能」（煤、石油、天然气）；能量密度、可储存、可规模化三性同时满足。</li>
+            <li><b>蒸汽机效率链</b>：1712 年纽科门蒸汽机（效率不足 1%）→ 1769/1776 年瓦特的分离冷凝器与双作用机 → 高压汽轮机；再到内燃机、发电机与电动机、电网、核电、光伏。</li>
+            <li><b>转型节律</b>：每一项新技术从发明到占供给一半，往往要 <b>数十年</b>；能源基础设施寿命长、资本沉没大，<b>供给结构变动慢于技术发明</b>。</li>
+            <li><b>电力是「二次能量」</b>：20 世纪最重要的能量跃迁不是煤变油，而是把一切能量都能变成电——再变回机械、光、热、信息。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 6 章</span><div class="chap-t">化石燃料文明</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>两节</b>：前所未有的力量及其用途；后果与隐患。</li>
+            <li><b>能量如何改造一切</b>：农业（化肥、农机）→ 工业（钢铁、水泥、铝、塑料）→ 交通（铁路、汽车、航空）→ 信息与照明 → 医疗与城市生活。</li>
+            <li><b>哈伯—博施法</b>：用天然气制氢合成氨，全球约一半人口的食物来自这条「化石燃料养出来的氮」；铝的能量强度约 <b>175—200 兆焦/千克</b>。</li>
+            <li><b>效率提升的实证</b>：1900 年煤电厂约 10%、白炽灯约 1%，煤到光的总效率约 <b>0.1%</b>；如今燃气联合循环约 60%、LED 约 15%，总效率约 <b>9%</b>——约提高 90 倍。</li>
+            <li><b>后果与隐患</b>：温室气体与气候、污染、资源与地缘分布不均；能效提升往往伴随<b>回弹效应</b>（杰文斯 1865 年已指出）——效率越高，未必用得更少。</li>
+            <li><b>转型的现实约束</b>：间歇性可再生能源需要储能、电网与「功率密度」支撑；斯米尔对「十年内完成转型」的说法一贯怀疑。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 7 章</span><div class="chap-t">世界历史中的能量</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>两节</b>：能量使用的宏观特征；在宿命论与抉择之间。</li>
+            <li><b>宏观特征</b>：能量获取呈阶梯式上升，但<b>旧能源从不「退出」，而是叠加</b>——薪柴、煤、油、气、电至今同台；转型的节奏以「代」计。</li>
+            <li><b>决定论的边界</b>：能量水平塑造社会规模的<b>上限</b>（城市、军队、分工、识字率），但不能解释全部差异——同样的能量约束下，不同制度与文化走出不同路径。</li>
+            <li><b>最后的落点</b>：「在宿命论与抉择之间」——物理约束不可绕过，但如何在约束之内选择，决定了我们是把代价推迟，还是提前付出。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--amber)">附录</span><div class="chap-t">四份工具附录</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li><b>基本度量单位</b>：焦耳、瓦特、卡、英热单位、吨油当量之间如何换算（中译文另列「科学单位和转换倍率」）。</li>
+            <li><b>能量大事年表</b>：从火的使用、农业起源、牛耕、水轮、风车、焦炭炼铁，到蒸汽机、发电机、内燃机、核电与光伏的编年提示。</li>
+            <li><b>功率的历史</b>：把「人 100 瓦 → 役畜几百瓦 → 水车几千瓦 → 大型电厂 20 亿瓦」的尺度差摆在一张表里。</li>
+            <li><b>文献综述</b>：作者为每一章列出的研究史与数据来源，是全书最「硬」的注释区，适合做延伸阅读地图。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>全书是「数据密度极高」的写法——表格、换算与反例很多，章节之间并不靠煽情连接。<b>不习惯读数字的人，可先读第 1 章与第 7 章建立框架，再回头补 2—6 章的细节。</b>同时注意：斯米尔是「能源转型慢变量」论者，他对可再生能源进度、电动车与储能前景的判断偏保守，学界批评不少，读时把「书中数据口径」与「作者立场」分开。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">读懂这本书，抓住六组词：<b>唯一通用货币、五把尺子、体外能量、农业天花板、存量太阳能、宿命论与抉择</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">能量是唯一的通用货币</div><p>全书第一句。货币可以换、政策可以调，但<b>做成任何事都要消耗能量</b>，而且没有替补；一切经济的、军事的、文化的成就，背后都有一本能量账。</p></div>
+        <div class="concept"><div class="ct">五把尺子</div><p><b>能量密度</b>（焦耳/千克或升）、<b>功率密度</b>（瓦/平方米）、<b>转换效率</b>（输出/输入）、<b>能量强度</b>（兆焦/千克产品）、<b>EROI</b>（获得的能量 / 投入的能量）。斯米尔的核心方法就是：换一把尺子，换一个结论。</p></div>
+        <div class="concept"><div class="ct">体外能量</div><p>人是唯一能<b>系统利用体外能量</b>的物种——从火、畜力、水风，到蒸汽机与核反应堆。生物上限是约 100 瓦的肌肉输出，工具的意义就是把「体外能量」接在自己身上，现代人因此相当于拥有上百名「能量奴隶」。</p></div>
+        <div class="concept"><div class="ct">传统农业的天花板</div><p>有机经济能到达的顶就是约 30,000 千卡/人·天。不是农夫不努力，而是<b>光合作用、役畜与生物质燃料决定了上限</b>；要越过去，只能动用亿万年前存下的太阳能。</p></div>
+        <div class="concept"><div class="ct">存量太阳能与「伟大转变」</div><p>煤、油、气是「地质尺度储存的太阳能」：能量密度高、可储存、可搬运。把它们一次性解封，才同时撑起了工业、化肥、交通与城市——这就是「伟大转变」。</p></div>
+        <div class="concept"><div class="ct">宿命论与抉择之间</div><p>能量决定<b>可能性边界</b>，却不替你选路；转型慢，不等于不能转。斯米尔的立场是：<b>承认物理约束，拒绝廉价乐观，也拒绝宿命论</b>——这在全书最后一章被压成一句话。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>能量标尺 · 关键数字</h2></div>
+      <p class="sec-sub">这是全书最值得背下来的一页：<b>同样是「一天」，采集者、农民、现代人各支配多少能量？</b>以及衡量能源的五把尺子各是什么量级？<b>数据以 MIT Press 英文版与中译本口径为准，单位已注明。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>指标</th><th>数值（书中口径）</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>人均日能量获取 · 采集社会</td><td><b>约 5,000 kcal</b>（≈ 240 W）</td><td>肌肉 + 火；全靠当期太阳能流</td></tr>
+            <tr><td>人均日能量获取 · 传统农业峰值</td><td><b>约 30,000 kcal</b>（≈ 1.45 kW）</td><td>畜力 + 灌溉 + 轮作 + 生物质燃料；有机经济的上限</td></tr>
+            <tr><td>人均日能量获取 · 现代高收入社会</td><td><b>约 230,000 kcal</b>（≈ 11 kW）</td><td>化石燃料为主的整体能量口径；约为采集者的 46 倍</td></tr>
+            <tr><td>成年人体持续机械功</td><td><b>70—150 W</b></td><td>与一只 100 瓦白炽灯相当；人体是一台「约 100 瓦的机器」</td></tr>
+            <tr><td>薪炭林的功率密度</td><td><b>≤ 0.6 W/m²</b></td><td>按每公顷年产 10 吨木材、每吨 18 吉焦估算；烧成木炭约 0.2 W/m²</td></tr>
+            <tr><td>18 世纪大城市能耗密度</td><td><b>20—30 W/m²</b></td><td>按城市建成区计；需 30—50 倍面积林地供养（烧炭约 100 倍）</td></tr>
+            <tr><td>煤 → 光的总效率</td><td><b>1900 年约 0.1% → 现代约 9%</b></td><td>电厂 10% × 灯泡 1%；今天联合循环约 60% × LED 约 15%，约提升 90 倍</td></tr>
+            <tr><td>铝的能量强度</td><td><b>175—200 MJ/kg</b></td><td>从铝土矿到电解铝；「轻」的代价是「重」的能耗</td></tr>
+            <tr><td>EROI（能源投资回报率）</td><td>煤 10—80；油气 10 至 &gt;100；大型风电多 &lt;10；光伏 ≤2</td><td>书中引用 2008—2010 年研究的粗范围；<b>不同计算边界不可直接比较，且此后成本已大变</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径警示：</b>① 人均能量「5,000 → 30,000 → 230,000 千卡」是斯米尔为比较而定的<b>统一能量口径</b>（含食物、燃料、材料、运输等全部能量），不是「吃的热量」；② 230,000 千卡/天对应约 11 千瓦的持续功率，是 1970 年代美国量级，今日中国城市居民低于此值、美欧仍近似；③ EROI 数值高度依赖「投入边界」的算法，现代光伏、风电与电池的实际 EROI 已高于 2010 年前的研究值，引用时必须带口径。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>中译文字以九州出版社 2021 年版为参照，个别措辞以英文原版为准</b>。版权归权利人所有，此处仅作学习导览之用。</p>
+      <div class="quote-box"><q>能量是唯一的通用货币。</q><cite>—— 《能量与文明》开篇（第 1 章「能量与社会」）</cite></div>
+      <div class="quote-box"><q>人是唯一能够系统利用体外能量的物种。</q><cite>—— 全书核心论点，见 MIT Press 英文版内容简介</cite></div>
+      <div class="quote-box"><q>认为节约用燃料就等于减少消费，纯属概念的混乱。</q><cite>—— 杰文斯《煤炭问题》（1865），转引自《能量与文明》第 6 章「效率与回弹」</cite></div>
+      <div class="quote-box"><q>在宿命论与抉择之间。</q><cite>—— 《能量与文明》第 7 章标题</cite></div>
+      <div class="quote-box"><q>我期待斯米尔的新书，就像有些人期待下一部《星球大战》电影。</q><cite>—— 比尔·盖茨「盖茨笔记」（2013）；并称《能量与文明》入选其 2017 年度书单</cite></div>
+      <div class="quote-box"><q>我从未在这些重大能源与环境问题上出错，因为我无所可售。</q><cite>—— 《科学》杂志特写《现实主义者》（Science，2018）作者引斯米尔自述</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《能量与文明》，<b>不要从第 4 章去背各种机器</b>；先读第 1 章立概念、第 7 章立结论，再按「前工业 → 工业」的顺序读细节。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（框架）</b>：第 1 章「能量与社会」→ 第 7 章「世界历史中的能量」→ 本页「能量标尺」表。先握住 5,000 / 30,000 / 230,000 三个数字。</li>
+            <li><b>进阶（前工业）</b>：第 2、3、4 章——采集 → 农业 → 前工业原动力；重点看「农业天花板」与「薪炭林的功率密度」两笔账。可与本馆<b>《时间地图》</b>「能量流」一节对读。</li>
+            <li><b>深读（现代）</b>：第 5、6 章——化石燃料、电力、化肥、效率与回弹；再拿它去与<b>《西方将主宰多久》</b>的社会发展指数（其中一项正是「人均能量获取」）互相印证。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本</b>：《能量与文明》，吴玲玲、李竹译，九州出版社·后浪「智慧宫」，2021 年 5 月，精装 528 页，ISBN 978-7-5108-9540-1，定价 110 元。</li>
+            <li><b>英文原版</b>：<i>Energy and Civilization: A History</i>, MIT Press, 2017, 552 页，ISBN 978-0-262-03577-4（精装）／978-0-262-53616-5（平装）。</li>
+            <li><b>前身</b>：<i>Energy in World History</i>, 1994（旧版结构，不建议初读）。</li>
+            <li><b>延伸</b>：《能源神话与现实》《增长：从细菌到帝国》《世界是如何运转的》《创新与发明》（均为中译/待译书目，书名以出版方为准）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒：</b>斯米尔不是「环保宣传者」，也不是「延迟转型派」。他承认气候变化是真实风险（自己也住节能房、几乎吃素），同时坚决反对「十年就能完成能源转型」的叙事。学界对他的一大批评是<b>低估了可再生能源与电池的学习曲线</b>（过去十余年光伏成本降幅远超 2010 年前任何预测）。读此书的最佳态度是：<b>把「历史数据」当成校准器，把「对未来的判断」当成可检验的主张——它已经被现实部分推翻过一次，也仍可能继续被推翻。</b></div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">他的读者里，有比尔·盖茨，也有世界银行与政策部门；《科学》的评价是：<b>「他悄悄塑造了整个世界对能量的看法。」</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>2000</td><td>加拿大皇家学会科学分院院士</td><td>Fellow of the Royal Society of Canada</td></tr>
+            <tr><td>—</td><td>加拿大勋章（Order of Canada）</td><td>国家对长期学术与公共贡献的表彰</td></tr>
+            <tr><td>2010</td><td>《外交政策》「全球百位思想者」</td><td>Top 100 Global Thinkers</td></tr>
+            <tr><td>2013</td><td>盖茨笔记公开推崇</td><td>「我期待斯米尔的新书，就像有些人期待下一部《星球大战》电影。」</td></tr>
+            <tr><td>2017</td><td>《能量与文明》入选盖茨年度书单</td><td>盖茨称其「深入而广泛地解释了人类将能量转化为热、光和运动的能力创新，如何推动了文化与经济进步」</td></tr>
+            <tr><td>2017</td><td>《科学》特写《现实主义者》</td><td>Science 长文报道；同期评价「悄悄塑造了整个世界对能量的看法」</td></tr>
+            <tr><td>2019</td><td>《增长》入选盖茨年度书单</td><td>From Microorganisms to Megacities</td></tr>
+            <tr><td>2022</td><td>《世界是如何运转的》畅销</td><td>《纽约时报》畅销书</td></tr>
+            <tr><td>2024</td><td>报告《京都与 2050 年之间的中途》</td><td>认为 2050 年净零「极不可能」；引发新一轮争议</td></tr>
+            <tr><td>2026</td><td>51 部著作、500 余篇论文</td><td>据官网 2026 年 1 月统计</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否记住了这本书的「能量账」。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="C">
+        <div class="q-q">1. 斯米尔用哪三个数字概括「人均日能量获取」的文明阶梯（采集者 → 传统农业峰值 → 现代高收入社会）？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 2,000 → 12,000 → 100,000 千卡</div><div class="q-opt" data-o="B">B. 3,000 → 20,000 → 150,000 千卡</div><div class="q-opt" data-o="C">C. 约 5,000 → 约 30,000 → 约 230,000 千卡</div><div class="q-opt" data-o="D">D. 约 8,000 → 约 50,000 → 约 500,000 千卡</div></div>
+        <div class="q-exp"><b>答案 C。</b>采集社会约 5,000 千卡/人·天（≈240 W），传统农业峰值约 30,000 千卡（≈1.45 kW），现代高收入社会约 230,000 千卡（≈11 kW），跨度约 46 倍。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 「为什么传统农业社会出现不了大工业与巨型城市？」斯米尔给出的核心答案是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 人口太少，劳动力不足</div><div class="q-opt" data-o="B">B. 有机经济的能量上限：人均约 30,000 千卡触顶，多数人必须留在土地上产粮</div><div class="q-opt" data-o="C">C. 缺乏科学知识，不会用机器</div><div class="q-opt" data-o="D">D. 没有海外市场，商品卖不出去</div></div>
+        <div class="q-exp"><b>答案 B。</b>传统农业依赖生物质能与活体动力，能量转换效率低；约有 30,000 千卡/人·天的天花板，社会分工、城市规模与人口总量都被「必须留在土地上的大多数」锁死（第 3 章）。</div>
+      </div>
+      <div class="q-item" data-a="D">
+        <div class="q-q">3. 为什么 18 世纪的大城市需要「30—50 倍于自身建成区面积」的森林？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 城市要修很多木制建筑</div><div class="q-opt" data-o="B">B. 城市人均吃肉多，需要牧场</div><div class="q-opt" data-o="C">C. 木材价钱便宜，囤积起来卖</div><div class="q-opt" data-o="D">D. 薪炭林的功率密度极低（≤0.6 W/m²），而城市能耗密度高达 20—30 W/m²</div></div>
+        <div class="q-exp"><b>答案 D。</b>每公顷薪炭林年产约 10 吨、折合 0.6 瓦/平方米，而城市建成区能耗 20—30 瓦/平方米；烧木炭损失约七成能量（约 0.2 瓦/平方米），则需要约百倍面积的森林——这正是煤炭登场的推手（第 4 章）。</div>
+      </div>
+      <div class="q-item" data-a="A">
+        <div class="q-q">4. 关于 EROI（能源投资回报率），下列哪一项最符合斯米尔书中列出的粗范围与他的提醒？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 煤 10—80、油气 10 至 &gt;100，且「只有用相同算法比较时才有意义」</div><div class="q-opt" data-o="B">B. 一切化石能源的 EROI 都在 2 以下</div><div class="q-opt" data-o="C">C. 光伏的 EROI 高于煤与油气</div><div class="q-opt" data-o="D">D. EROI 只用于核能，不能用于其他能源</div></div>
+        <div class="q-exp"><b>答案 A。</b>书中引用 2008—2010 年研究的粗范围（煤 10—80、油气 10 至数十上百、大型风电多 &lt;10、光伏 ≤2），并强调 EROI 只有在<b>采用同一计算边界</b>时才有可比性；这些数值距今已久，须带口径引用。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">5. 第 7 章标题「在宿命论与抉择之间」想表达的是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 能量决定一切，人类别无选择</div><div class="q-opt" data-o="B">B. 技术万能，只要肯投入就能突破物理极限</div><div class="q-opt" data-o="C">C. 物理约束是硬的，但在边界之内如何选择，仍取决于人的制度与文化</div><div class="q-opt" data-o="D">D. 能源转型很快，十年内就能完成</div></div>
+        <div class="q-exp"><b>答案 C。</b>能量水平塑造社会规模的上限，却解释不了全部差异：同样的约束下，不同制度与文化走出不同路径。斯米尔既不承认「一切被物理决定」，也拒绝「转型随时可成」的乐观——转型以十年计，选择却随时可做。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键数字据以下公开资料整理，<b>个别细节（如早年入学、获奖年份）在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://direct.mit.edu/books/book/3576/Energy-and-CivilizationA-History" target="_blank" rel="noopener">MIT Press《Energy and Civilization: A History》↗</a></div><div class="s-d">书籍信息、目录结构、盖茨评价、英文版页数与出版年（2017）。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://vaclavsmil.com/" target="_blank" rel="noopener">Vaclav Smil 官方网站 ↗</a></div><div class="s-d">作者简介、荣衔（皇家学会院士、加拿大勋章）与截至 2026 年 1 月的著作统计（51 部书、500 余篇论文）。</div><span class="s-tag">生平与著作统计</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://vaclavsmil.com/wp-content/uploads/2018/04/VaclavSmil_EnergyGuru.pdf" target="_blank" rel="noopener">Science 特写《The Realist》（2018）↗</a></div><div class="s-d">少年劈柴的经历、1969 年出走、1960s 求学、1970s 石油危机转向、性格与生活细节。</div><span class="s-tag">生平主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://book.cppinfo.cn/Encyclopedias/home/index?id=3823631" target="_blank" rel="noopener">国家出版发行信息公共服务平台《能量与文明》↗</a></div><div class="s-d">中译本出版社、译者、出版时间、ISBN 与七章目录。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://paper.cnstock.com/html/2021-06/28/content_1487621.htm" target="_blank" rel="noopener">上海证券报《在能量演变的长河中反思文明的发展》↗</a></div><div class="s-d">「能量是唯一通用的货币」、热力学与熵、盖茨评价、作者身份。</div><span class="s-tag">书评 · 论点核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://feeds.nature.com/articles/nphys4329" target="_blank" rel="noopener">Nature Physics《Energy transitions》（2017）↗</a></div><div class="s-d">5,000 / 30,000 / 230,000 kcal 阶梯、石器时代到化石燃料时代的能量阶段。</div><span class="s-tag">关键数字核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.deadrisk.com/library/energy-and-civilization" target="_blank" rel="noopener">Energy and Civilization 读书笔记（DeadRisk）↗</a></div><div class="s-d">单位换算（8 MJ≈90 W）、薪炭林功率密度、照明效率 0.1%→9%、铝 175—200 MJ/kg、EROI 区间。</div><span class="s-tag">数字细节核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://weread.qq.com/book-detail?v=31632490813ab84a0g018aab" target="_blank" rel="noopener">《能量与文明》微信读书内容简介与目录 ↗</a></div><div class="s-d">各章主题、传统农业天花板、化石燃料文明影响范围。</div><span class="s-tag">章节内容核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Energy_return_on_investment" target="_blank" rel="noopener">Wikipedia · Energy return on investment ↗</a></div><div class="s-d">EROI 的概念定义、净能量收益与「同一算法比较」提醒。</div><span class="s-tag">概念术语</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E8%83%BD%E9%87%8F%E4%B8%8E%E6%96%87%E6%98%8E/56768282" target="_blank" rel="noopener">百度百科《能量与文明》↗</a></div><div class="s-d">中译本出版年、译者、内容简介、作者主要中译著作。</div><span class="s-tag">通行信息核对</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，版权归原权利人所有。《能量与文明》中译文字以九州出版社 2021 年版为准，英文原版为 MIT Press 2017 年版。</div>
+    </section>
+
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：瓦茨拉夫·斯米尔《能量与文明》（2017）结构化梳理，依据出版社与作者官网、Science 特写、Nature Physics 及公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这本能量账你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>
