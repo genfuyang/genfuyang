@@ -325,6 +325,41 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 .src-card .s-t a:hover{text-decoration:underline}
 .src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
 .src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+/* 原著版本与正版阅读 */
+.ed-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.ed-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:16px 18px}
+.ed-card .ed-k{display:inline-block;font-size:10.8px;font-weight:800;letter-spacing:.6px;padding:2px 8px;border-radius:5px;background:var(--accent-soft);color:var(--accent);margin-bottom:8px}
+.ed-card .ed-k.g{background:var(--gold-soft);color:var(--gold)}
+.ed-card h4{font-size:15px;margin:0 0 8px;color:var(--brand)}
+.ed-card p{font-size:13.4px;color:var(--sub);line-height:1.68;margin:0 0 6px}
+.ed-card p:last-child{margin-bottom:0}
+.ed-card b{color:var(--ink)}
+.ed-meta{font-size:12.4px;color:var(--mute);line-height:1.75;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.ed-meta code{font-family:ui-monospace,Consolas,monospace;font-size:11.8px;background:#F1F5F9;padding:1px 5px;border-radius:4px;color:var(--brand)}
+.ed-toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:18px}
+.ed-toc h3{font-size:15.5px;margin:0 0 4px;color:var(--brand)}
+.ed-toc .cs{font-size:12.6px;color:var(--mute);margin-bottom:14px}
+.ed-part{font-size:12.5px;font-weight:800;color:#fff;background:var(--brand);display:inline-block;padding:3px 10px;border-radius:6px;margin:14px 0 8px}
+.ed-part.t{background:var(--teal)}.ed-part.g{background:var(--gold)}.ed-part.o{background:var(--ochre)}.ed-part.i{background:var(--indigo)}.ed-part.s{background:var(--slate)}
+.ed-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px solid #EDF1F6}
+.ed-row:last-child{border-bottom:0}
+.ed-row .l{min-width:0}
+.ed-row .no{font-family:var(--serif);font-weight:800;color:var(--accent);font-size:13px;margin-right:8px}
+.ed-row .zh{font-size:13.8px;font-weight:700;color:var(--ink)}
+.ed-row .en{font-size:12px;color:var(--mute);display:block;margin-top:2px;line-height:1.45}
+.ed-row a{font-size:12px;color:var(--teal);text-decoration:none;white-space:nowrap;font-weight:700}
+.ed-row a:hover{text-decoration:underline}
+.ed-quote{background:var(--gold-soft)!important;border-left:4px solid var(--amber)!important;margin-top:18px;padding:16px 20px;border-radius:0 10px 10px 0}
+.ed-quote p{font-size:14.5px;line-height:1.85;color:var(--ink);margin:0 0 8px}
+.ed-quote cite{font-size:12.2px;color:var(--mute);font-style:normal}
+.ed-links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.ed-link{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 15px;text-decoration:none}
+.ed-link:hover{border-color:var(--accent);background:var(--accent-soft)}
+.ed-link .t{font-size:13.6px;font-weight:700;color:var(--brand)}
+.ed-link .d{font-size:11.8px;color:var(--mute);margin-top:2px}
+.ed-link .arr{color:var(--accent);font-size:15px;font-weight:700}
+@media(max-width:640px){.ed-grid,.ed-links{grid-template-columns:1fr}.ed-row .en{font-size:11.4px}}
 @media(max-width:900px){.th-grid{grid-template-columns:repeat(2,1fr)}.mec-grid{grid-template-columns:1fr}}
 @media(max-width:640px){.th-grid,.data-grid,.src-list{grid-template-columns:1fr}}
 </style>
@@ -371,6 +406,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
       <a href="#debate" data-t="debate"><span class="num">辩</span>争议与澄清</a>
       <a href="#related" data-t="related"><span class="num">联</span>与其余各书的关系</a>
       <a href="#quiz" data-t="quiz"><span class="num">测</span>自测</a>
+      <a href="#edition" data-t="edition"><span class="num">本</span>原著版本 · 目录 · 正版阅读</a>
       <a href="#sources" data-t="sources"><span class="num">源</span>资料库原文直达</a>
     </nav>
     <div class="side-foot">
@@ -670,9 +706,79 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 <div class="q-item" data-a="b"><div class="q-q">1. 克里斯蒂安用来解释「人类凭什么走到今天」的核心引擎是？</div><div class="q-opts"><div class="q-opt" data-o="a">基因突变的持续积累</div><div class="q-opt" data-o="b">集体知识：靠符号语言跨代累积的文化信息</div></div><div class="q-exp"><b>解析：</b>第 7 章：集体知识让知识第一次可以跨代累加，是全书枢纽。</div></div><div class="q-item" data-a="a"><div class="q-q">2. 「集约化」在书中指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">在单位土地上投入更多劳动、以养活更多人口</div><div class="q-opt" data-o="b">把土地集中到少数大庄园手中</div></div><div class="q-exp"><b>解析：</b>第 8 章：集约化是农业起源与农耕文明扩张的共同机制。</div></div><div class="q-item" data-a="b"><div class="q-q">3. 关于农业的起源，本书的观点是？</div><div class="q-opts"><div class="q-opt" data-o="a">某地某天的天才发明，随后传遍世界</div><div class="q-opt" data-o="b">在多个地区经历数千年的采集—农耕混合过程</div></div><div class="q-exp"><b>解析：</b>第 8 章：农业在多地独立出现，是漫长而曲折的集约化，而非一次发明。</div></div><div class="q-item" data-a="a"><div class="q-q">4. 「马尔萨斯循环」指的是？</div><div class="q-opts"><div class="q-opt" data-o="a">人口增长—资源紧张—危机回落—人口再增长的反复</div><div class="q-opt" data-o="b">资本积累—生产过剩—经济危机的周期</div></div><div class="q-exp"><b>解析：</b>第 10 章：农耕文明几千年走不出这个圈，直到现代革命打破它。</div></div><div class="q-item" data-a="b"><div class="q-q">5. 第 15 章对未来的态度是？</div><div class="q-opts"><div class="q-opt" data-o="a">给出一部精确的未来年表</div><div class="q-opt" data-o="b">给出「多种未来」：技术既能放大能力，也能放大毁灭，结局取决于选择</div></div><div class="q-exp"><b>解析：</b>第 15 章题为「未来」，讲的是多种可能，而非单一预言。</div></div>
       <div class="qScore" id="qScore"></div>
     </section>
+    <section class="sec" id="edition">
+      <div class="sec-h"><span class="k">本</span><h2>原著版本 · 全书目录 · 正版阅读</h2></div>
+      <p class="sec-sub">把「原著」的信息坐实：权威书目、完整目录、正版获取渠道与一段经典引文，方便对照原书阅读。<b>本页不转载原著逐字全文</b>——《时间地图》是受版权保护的在版图书，全文应以正版渠道阅读；本页定位始终是结构化学习导览。</p>
+
+      <div class="callout gold"><b>关于「原著全文」的边界：</b>资料库收录的是《时间地图》的精读笔记、书摘引文与证据链梳理，并无原著逐字全文；本机亦无该书电子书。大卫·克里斯蒂安《时间地图》由中信出版集团（2017）与 University of California Press（2004／2011）在版发行，版权归作者与出版社所有，故本站<b>不复制、不分发原著全文</b>。下方提供可核验的版本书目、完整目录与正版阅读入口，助你直接读原著。</div>
+
+      <div class="ed-grid">
+        <div class="ed-card"><span class="ed-k">中文版 · 现行</span><h4>《时间地图：大历史，130 亿年前至今》</h4>
+          <p>[美] 大卫·克里斯蒂安 著；<b>晏可佳、段炼、房芸芳、姚蓓琴</b> 译；中信出版集团「见识丛书」，2017 年 6 月精装。</p>
+          <div class="ed-meta">ISBN <code>9787508673042</code> ｜ 约 696–720 页 ｜ 621 千字 ｜ 定价 ¥128 ｜ 原书名 <i>Maps of Time: An Introduction to Big History</i> ｜ 获美国世界史协会 2004 年度最佳图书奖，比尔·盖茨「大历史项目」核心读物，威廉·麦克尼尔作推荐序。</div>
+        </div>
+        <div class="ed-card"><span class="ed-k g">中文版 · 早期</span><h4>《时间地图：大历史导论》</h4>
+          <p>大卫·克里斯蒂安 著；上海社会科学院出版社，2007 年。为英文初版较早的中译本，本页「书内」年代（如 130 亿年、约 6500 万年前）多沿用该书口径，阅读时请留意与现代测年（约 138 亿年）的校正。</p>
+          <div class="ed-meta">与 2017 年中信版为同一原著的不同中译／版次，章节结构一致（导论＋6 部 15 章＋附录）。</div>
+        </div>
+        <div class="ed-card"><span class="ed-k">英文原版 · 初版</span><h4>Maps of Time: An Introduction to Big History</h4>
+          <p>David Christian; foreword by William H. McNeill. Berkeley: <b>University of California Press</b>, 2004 (California World History Library, vol. 2).</p>
+          <div class="ed-meta">ISBN <code>9780520235007</code> / <code>0520235002</code> ｜ xxii + 642 页 ｜ 含参考文献 pp. 563–594 与索引；附录为 Dating Techniques / Chaos and Order 两篇。</div>
+        </div>
+        <div class="ed-card"><span class="ed-k g">英文原版 · 第二版</span><h4>Maps of Time, 2nd Edition</h4>
+          <p>David Christian. University of California Press, <b>October 2011</b>。修订版，新增序言并更新部分年代数据与参考文献，是「13 年宇宙日历」等比喻的常见出处版本。</p>
+          <div class="ed-meta">ISBN <code>9780520271449</code> ｜ 672 页 ｜ 8 幅黑白图、39 幅线图、9 幅地图、32 张表格；出版社提供教师资源与大历史参考书目下载。</div>
+        </div>
+      </div>
+
+<div class="ed-toc"><h3>原著完整目录 · 导论 ＋ 6 部 15 章 ＋ 附录（中英对照）</h3>
+<div class="cs">英文原名据 University of California Press 官方书目（2004 初版 / 2011 第二版）；中文章名据中信出版集团 2017 见识丛书版。点击「看要点 ↗」跳转本页对应的逐章精读梳理。</div>
+<div class="ed-row"><div class="l"><span class="no">导论</span><span class="zh">一部现代创世神话吗？</span><span class="en">Introduction: A Modern Creation Myth?</span></div><a href="#tldr">看要点 &#8599;</a></div>
+<div class="ed-part ">PART Ⅰ · 无生命的宇宙</div>
+<div class="ed-row"><div class="l"><span class="no">第 1 章</span><span class="zh">第一个 30 万年：宇宙、时间、空间的起源</span><span class="en">The First 300,000 Years: Origins of the Universe, Time, and Space</span></div><a href="#part1">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 2 章</span><span class="zh">星系和恒星的起源</span><span class="en">Origins of the Galaxies and Stars: The Beginnings of Complexity</span></div><a href="#part1">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 3 章</span><span class="zh">地球的起源和历史</span><span class="en">Origins and History of the Earth</span></div><a href="#part1">看要点 &#8599;</a></div>
+<div class="ed-part t">PART Ⅱ · 地球上的生命</div>
+<div class="ed-row"><div class="l"><span class="no">第 4 章</span><span class="zh">生命的起源及进化论</span><span class="en">The Origins of Life and the Theory of Evolution</span></div><a href="#part2">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 5 章</span><span class="zh">生命和生物圈的进化</span><span class="en">The Evolution of Life and the Biosphere</span></div><a href="#part2">看要点 &#8599;</a></div>
+<div class="ed-part g">PART Ⅲ · 早期人类的历史：许多世界</div>
+<div class="ed-row"><div class="l"><span class="no">第 6 章</span><span class="zh">人类的进化</span><span class="en">The Evolution of Humans</span></div><a href="#part3">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 7 章</span><span class="zh">人类历史的起源</span><span class="en">The Beginnings of Human History</span></div><a href="#part3">看要点 &#8599;</a></div>
+<div class="ed-part o">PART Ⅳ · 全新世：几个世界</div>
+<div class="ed-row"><div class="l"><span class="no">第 8 章</span><span class="zh">集约化和农业的起源</span><span class="en">Intensification and the Origins of Agriculture</span></div><a href="#part4">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 9 章</span><span class="zh">从对自然的权力到对人类的权力：城市、国家和「文明」</span><span class="en">From Power over Nature to Power over People: Cities, States, and &quot;Civilizations&quot;</span></div><a href="#part4">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 10 章</span><span class="zh">农耕「文明」的长期趋势</span><span class="en">Long Trends in the Era of Agrarian &quot;Civilizations&quot;</span></div><a href="#part4">看要点 &#8599;</a></div>
+<div class="ed-part i">PART Ⅴ · 近代：一个世界</div>
+<div class="ed-row"><div class="l"><span class="no">第 11 章</span><span class="zh">渐行渐近的现代化</span><span class="en">Approaching Modernity</span></div><a href="#part5">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 12 章</span><span class="zh">全球化、商业化和创新</span><span class="en">Globalization, Commercialization, and Innovation</span></div><a href="#part5">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 13 章</span><span class="zh">现代世界的诞生</span><span class="en">Birth of the Modern World</span></div><a href="#part5">看要点 &#8599;</a></div>
+<div class="ed-row"><div class="l"><span class="no">第 14 章</span><span class="zh">20 世纪的巨大加速度</span><span class="en">The Great Acceleration of the Twentieth Century</span></div><a href="#part5">看要点 &#8599;</a></div>
+<div class="ed-part s">PART Ⅵ · 未来面面观</div>
+<div class="ed-row"><div class="l"><span class="no">第 15 章</span><span class="zh">未来（多种未来）</span><span class="en">Futures</span></div><a href="#part6">看要点 &#8599;</a></div>
+<div class="ed-part s">附录</div>
+<div class="ed-row"><div class="l"><span class="no">附录一</span><span class="zh">断代技术、年代学与时间线</span><span class="en">Appendix 1: Dating Techniques, Chronologies, and Timelines</span></div></div>
+<div class="ed-row"><div class="l"><span class="no">附录二</span><span class="zh">混沌与秩序</span><span class="en">Appendix 2: Chaos and Order</span></div></div>
+<div class="ed-row"><div class="l"><span class="no">附录三</span><span class="zh">大历史是什么？</span><span class="en">中信 2017 中译本增补（英文原版为附录一、二两篇）</span></div></div>
+</div>
+
+      <blockquote class="ed-quote">
+        <p>「如果把 130 亿年比喻成 13 年的话，那么宇宙大爆炸就发生在 13 年前，太阳系出现在 4.5 年前，最早的生命有机体出现在 4 年前，恐龙大约在 3 个星期前灭绝，最早的智人在非洲进化大约在 50 分钟以前，农业繁荣大约在 5 分钟以前，工业革命发生在大约 6 秒钟以前，第一次世界大战发生在大约 2 秒钟以前……此后的第二次世界大战、首次使用原子武器、人类登月与电子革命，都只不过是最后 1 秒钟的事。」</p>
+        <cite>—— 资料库收录的尺度比喻引文，据原著导论与 2011 年新版序言所述（《09 时间地图.html》）；仅作短引，说明原著重塑时间尺度的笔法，不替代正文阅读。</cite>
+      </blockquote>
+
+      <h3 style="font-size:15.5px;margin:22px 0 2px;color:var(--brand)">正版阅读与获取渠道</h3>
+      <p class="cs" style="font-size:12.6px;color:var(--mute);margin-bottom:8px">以下为公开可核验的官方／正规渠道，点击前往；电子书与纸书请以正版为准，勿使用来源不明的全文转载。</p>
+      <div class="ed-links">
+        <a class="ed-link" href="https://www.ucpress.edu/books/maps-of-time/paper" target="_blank" rel="noopener"><div><div class="t">University of California Press · 原版官方页</div><div class="d">第二版目录、作者、书评与教师资源</div></div><span class="arr">&#8599;</span></a>
+        <a class="ed-link" href="https://product.dangdang.com/25077978.html" target="_blank" rel="noopener"><div><div class="t">当当网 · 中信 2017 版纸书（正版）</div><div class="d">ISBN 9787508673042、试读章节与购书</div></div><span class="arr">&#8599;</span></a>
+        <a class="ed-link" href="https://search.worldcat.org/title/Maps-of-time--an-introduction-to-big-history/oclc/52458844" target="_blank" rel="noopener"><div><div class="t">WorldCat · 全世界图书馆馆藏检索</div><div class="d">按 ISBN／OCLC 查附近高校与公共图书馆借阅</div></div><span class="arr">&#8599;</span></a>
+        <a class="ed-link" href="https://www.bighistoryproject.com/" target="_blank" rel="noopener"><div><div class="t">Big History Project · 大历史项目</div><div class="d">克里斯蒂安参与、比尔·盖茨资助的免费课程与读本</div></div><span class="arr">&#8599;</span></a>
+      </div>
+      <div class="callout" style="margin-top:14px"><b>阅读建议：</b>中信 2017 版译文流畅、附录与索引齐备，适合通读；对照本页「导论＋6 部 15 章」目录可先建骨架再逐章深入。想快速建立尺度感，可先看本页 <a href="#thresholds" style="color:#0E7490;font-weight:700">八临界点</a> 与 <a href="#mechanisms" style="color:#0E7490;font-weight:700">三条机制</a>，再回到原著读论证细节；书内年代与书外校正的区别见 <a href="#timeline" style="color:#0E7490;font-weight:700">时间锚点</a>。</div>
+    </section>
     <section class="sec" id="sources">
       <div class="sec-h"><span class="k">源</span><h2>资料库原文 · 出处与直达</h2></div>
-      <p class="sec-sub">本页新增的「八临界点证据链」「三条贯穿机制」「宇宙日历与标志性数据」「争议边界」均整理自以下资料库原文文档。<b>链接需以本人账号登录后查看</b>；资料库收录的是结构化精读笔记与书摘引文，非原著逐字全文，本站不替代原著阅读。</p>
+      <p class="sec-sub">本页新增的「八临界点证据链」「三条贯穿机制」「宇宙日历与标志性数据」「争议边界」均整理自以下资料库原文文档。<b>链接需以本人账号登录后查看</b>；资料库收录的是结构化精读笔记与书摘引文，非原著逐字全文，本站不替代原著阅读；原著版本、完整目录与正版渠道见上节「原著版本 · 目录 · 正版阅读」。</p>
       <div class="src-list">
 <div class="src-card"><div class="s-t"><a href="https://www.workbuddy.cn/space/d/Q1f0aqZ3AVdre7LBNIhx61" target="_blank" rel="noopener">01-时间地图.md ·《时间地图》：大历史框架 ↗</a></div><div class="s-d">核心主张、8 个临界点证据链、三条贯穿机制（能量流／复杂性递增／集体学习）、与其他书的接口、争议与边界、使用建议。</div><span class="s-tag">本页新增内容主源</span></div>
 <div class="src-card"><div class="s-t"><a href="https://www.workbuddy.cn/space/d/7Ki3TUwl1LpMMZ6XN1zrHS" target="_blank" rel="noopener">人类发展知识库·互动网站.html ↗</a></div><div class="s-d">八临界点完整表、四个核心概念（集体学习四特征／耗散结构／熵增／临界点间隔）、宇宙日历一年版、能量密度与信息成本数据、全书骨架三部分。</div><span class="s-tag">数据与机制来源</span></div>
@@ -683,7 +789,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
     </section>
     <footer class="foot">
       <div class="ff">
-        <div>本页为大卫·克里斯蒂安《时间地图：大历史，130亿年前至今》（Maps of Time: An Introduction to Big History；中信出版集团 2017 年版，晏可佳、段炼、房芸芳、姚蓓琴译；英文原版 2004 年）的内容结构化梳理与学习导览，依据导论 + 6 部 15 章与附录，并补入资料库《01-时间地图.md》《人类发展知识库》中的八临界点证据链、三条贯穿机制与标志性数据，用于扼要呈现核心论点与章节脉络，不替代原著阅读。<br>图片来源：封面为中信出版集团「见识丛书」版（经豆瓣读书 book.douban.com 获取）。文中年代校正、出版背景与跨书连接为书外编者补充，已在页内标注。版权归原权利人所有，仅用于学习导览。</div>
+        <div>本页为大卫·克里斯蒂安《时间地图：大历史，130亿年前至今》（Maps of Time: An Introduction to Big History；中信出版集团 2017 年版，晏可佳、段炼、房芸芳、姚蓓琴译；英文原版 2004 年）的内容结构化梳理与学习导览，依据导论 + 6 部 15 章与附录，并补入资料库《01-时间地图.md》《人类发展知识库》中的八临界点证据链、三条贯穿机制与标志性数据，另附原著版本书目、中英对照完整目录与正版阅读渠道，用于扼要呈现核心论点与章节脉络，不转载原著全文、不替代原著阅读。<br>图片来源：封面为中信出版集团「见识丛书」版（经豆瓣读书 book.douban.com 获取）。文中年代校正、出版背景与跨书连接为书外编者补充，已在页内标注。版权归原权利人所有，仅用于学习导览。</div>
         <div><a href="index.html">返回书目总览 ↗</a></div>
       </div>
     <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="books.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回木铎读书馆</a></div>
