@@ -138,7 +138,7 @@
   .rl{font-size:14px;display:flex;gap:8px;align-items:flex-start;margin-bottom:7px}
   .rl .x{color:var(--up);font-weight:800;flex:none}
 
-  .site-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:-26px -20px 20px;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:0 0 18px;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .site-nav .brand{font-weight:760;color:var(--brand);font-size:14px;margin-right:14px;letter-spacing:.01em}
   .site-nav a.nav-link{text-decoration:none;color:var(--sub);font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px;border:1px solid transparent}
   .site-nav a.nav-link:hover{background:#f0f6ff;color:var(--accent)}
@@ -241,6 +241,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 .cd.urgent{background:rgba(217,119,6,.26)!important;border-color:rgba(252,211,77,.55)!important}
 .chapter-head{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
 </style>
+<style>@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}.g2>*,.g3>*,.g4>*{min-width:0}@media(max-width:640px){.wkgrid{grid-template-columns:minmax(0,1fr)}}</style>
 <!-- /木铎配色体系 -->
 </head>
 <body>
@@ -248,12 +249,14 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
   <nav class="site-nav">
     <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
     <a class="nav-link active" href="index.html">2027 知行历</a>
-    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
     <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
     <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
     <span class="spacer"></span>
     <span class="badge">数据仅存本地浏览器</span>
-  </nav>
+</nav>
 
 <div class="wrap">
 
@@ -261,7 +264,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
     <div class="hero-tag">2027 · 个人年度作战与督促系统</div>
     <h1>木铎的 2027 知行历</h1>
     <div style="font-size:12px;color:var(--mute);letter-spacing:.08em;margin:-4px 0 10px">丁未年 · 木铎 署</div>
-    <div class="lead">八条主线全面落地：教学 · 论文（2篇CSSCI/SSCI）· 国家社科专著与后期资助 · ≥6件发明专利 · 带学生竞赛 · 人类发展主题阅读 · 跑步/网球/健身 · <b>FDE 前线部署工程师成长</b>（12 个月五阶段，对标三级能力标准）。重心从「年度计划」下沉到「每天做什么、做完没有」，所有勾选与打卡本地保存。</div>
+    <div class="lead">八条主线全面落地：教学 · 论文（2篇CSSCI/SSCI）· 国家社科专著与后期资助 · ≥6件发明专利 · 带学生竞赛 · 人类发展主题阅读 · 跑步/网球/健身 · <b>FDE 前线部署工程师成长</b>（半年完成 L1→L3 主链闭环，下半年规模化深化）。重心从「年度计划」下沉到「每天做什么、做完没有」，所有勾选与打卡本地保存。</div>
     <div class="creed">底层契约：把具体、可计算、可重复的工作交给 AI，把判断与决策留给自己。</div>
     <div class="countdown">
       <div class="cd"><div class="n mono" id="cdNow">--</div><div class="l">今日日期</div></div>
@@ -269,17 +272,18 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
       <div class="cd urgent"><div class="n mono" id="cdFund">--</div><div class="l">距国社科后期资助(约7/25)</div></div>
       <div class="cd"><div class="n mono" id="cdPatent">--</div><div class="l">距专利公开目标</div></div>
       <div class="cd"><div class="n mono" id="cdMs">--</div><div class="l">年度里程碑完成度</div></div>
+      <div class="cd urgent" style="background:rgba(217,119,6,.22)!important"><div class="n mono" id="cdTeach">--</div><div class="l" id="cdTeachLabel">距春季 3/1 开课</div></div>
     </div>
   </div>
 
   <div class="tldr">
-    <span class="k">结论先行</span><b>2027 有两个硬死线决定全年节奏：</b>① 国家社科后期资助要求<b>专著完成 80% 以上</b>，2026 年集中受理 7/25–30，2027 按同期倒推——<b>上半年必须把专著写到 80%</b>；② <b>11 月底前 2 篇 CSSCI/SSCI 见刊或投稿到位</b>。其余教学、专利（每 2 月 1 件）、竞赛（3 月组队、7–12 月出成果）、阅读与运动，全部拆进下方「今日清单」，每天勾完即打卡。<b>专著选题已定：《人智协同学习的失效机制与修复：代理权让渡、认知卸载与协同断裂》</b>（30 万字 · 导论+9章+结语，申报线 ≥24 万字 ≈80%），导论修订版（2.54万纯汉字）与修订后新30万字目录已就位，寒假启动20–24人双测生死验证。<b>12/30 为计划制定日，全部执行任务自 12/31 正式启动。</b>③ <b>FDE 成长计划</b>：以「电商退换货智能客服」为真实场景，按 12 个月五阶段对标高级（L3）与跨场景复用，每周投入 6–10 小时不断线；<b>1/1–1/4 第 34 期企业级智能体开发与 FDE 交付实战研修班</b>为开局节点，守三条铁律（人定目标机做执行、人在回路、证据留痕），所有示例指标须用真实数据替换。
+    <span class="k">结论先行</span><b>教学节奏已按杭电官方校历与 3/1 开课重排：</b>① 3/1 前为备课期（2/22 教职工正式上班、2/26 学生报到、<b>3/1 周一第 1 教学周正式上课</b>）；《专业课程设计（网站）》后半学期开课，锚定<b>第 10 周 5/3 启动</b>（5/1–5/5 劳动节法定假缓冲，首课窗口 5/6–5/9，调课以学校通知为准）；6/20–6/30 全校停课考试，7/1 学生放暑假、7/5 教职工轮休。② 科研两个硬死线不变：<b>专著 6/30 达 80%（≥24 万字）冲 7/25–30 国社科后期资助</b>，<b>11/30 前 2 篇 CSSCI/SSCI</b>；教学高峰周采用「平日每天 1 小时不断线 + 周末主块深写」，期末与暑假集中统稿。③ <b>个人 FDE 半年成长（2027.1.1–6.30）</b>：1/1–1/4 研修班开局，6/30 前拿出 L1→L2→L3 复用核心证据包；7–12 月做跨行业规模化与认证试点深化。配套专页：<a href="teaching.html" style="font-weight:700">木铎教学</a> ｜ <a href="fde.html" style="font-weight:700">FDE 成长中心</a>。下半年秋季周次待杭电发布 2027–2028 校历后在日历上方手动校准。
   </div>
 
 
   <!-- 专题直达 -->
   <section>
-    <div class="sec-head"><span class="sec-num">·</span><h2>专题直达 · 阅读、研究与 AI 影响评估</h2><span class="hint">三个独立专题站，统一从本页进入</span></div>
+    <div class="sec-head"><span class="sec-num">·</span><h2>专题直达 · 教学、研究、阅读与 FDE 成长</h2><span class="hint">五个专题页面，统一从本页进入</span></div>
     <div class="grid g3">
       <div class="card">
         <div style="font-size:12px;color:var(--mute);font-weight:650">阅读内容主站</div>
@@ -298,6 +302,18 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
         <div style="font-size:18px;font-weight:750;margin:4px 0 6px">人工智能对人类的影响 · 综合评估</div>
         <div style="font-size:13px;color:var(--sub);line-height:1.7">学术论文、研究报告、政府与国际组织、企业公告、新闻与公众调查，九大维度正反对照评估。</div>
         <a href="ai-impact.html" style="display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:#1D4ED8">打开 AI 影响评估 →</a>
+      </div>
+      <div class="card" style="border-color:#1D4ED8;background:linear-gradient(135deg,#FFFFFF 0%,#EFF6FF 100%)">
+        <div style="font-size:12px;color:#1D4ED8;font-weight:750">五课协同 · 杭电校历对齐 · FDE 融入</div>
+        <div style="font-size:18px;font-weight:750;margin:4px 0 6px">木铎教学</div>
+        <div style="font-size:13px;color:var(--sub);line-height:1.7">网页前端、Web 服务器、专业课程设计（后半学期）、生产实习、创新实践五门课 FDE 化方案与教师半年成长。</div>
+        <a href="teaching.html" style="display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:#1D4ED8">进入木铎教学 →</a>
+      </div>
+      <div class="card" style="border-color:#D97706;background:linear-gradient(135deg,#FFFFFF 0%,#FFFBEB 100%)">
+        <div style="font-size:12px;color:#B45309;font-weight:750">双轨 · 三级 · 六域 · 四维</div>
+        <div style="font-size:18px;font-weight:750;margin:4px 0 6px">FDE 前线部署工程师</div>
+        <div style="font-size:13px;color:var(--sub);line-height:1.7">岗位本质、标准解读、技术栈与选型、半年实战路线、可勾选证据清单与公开资料库。</div>
+        <a href="fde.html" style="display:inline-block;margin-top:10px;font-size:12.5px;font-weight:700;color:#B45309">进入 FDE 专页 →</a>
       </div>
     </div>
   </section>
@@ -318,7 +334,8 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
       <div class="weekbar" id="weekbar"></div>
       <div class="grid g2">
         <div>
-          <div class="chart-title">今日任务清单 <span class="muted" style="font-weight:400">（计划制定日清单；12/31 起按周模板自动排定）</span></div>
+          <div class="chart-title" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">今日任务清单 <span id="todayPhaseHint" class="muted" style="font-weight:500;font-size:12px"></span></div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 10px;font-size:12px;color:var(--sub)"><label for="dayPhaseSel"><b>今日排期阶段</b></label><select id="dayPhaseSel" style="border:1px solid var(--line);border-radius:7px;padding:4px 8px;font:inherit;font-size:12px;background:#fff;color:var(--ink)"></select><span id="dayPhaseNote" style="font-size:11.5px;color:var(--mute)"></span></div>
           <div id="dailyList"></div>
           <div class="addrow">
             <select id="addLine"></select>
@@ -334,7 +351,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
             <div class="chart-title" style="font-size:12px">本周主线时间分配建议</div>
             <div style="font-size:13px;color:var(--sub);margin-top:6px;line-height:1.9">
               <b>论文 + 专著</b>：每工作日固定 2–3 小时深写（上午脑力峰值）<br>
-              <b>教学 + 竞赛 + 专利</b>：下午与课程/带赛时段合并<br>
+              <b>教学 + 竞赛 + 专利</b>：按 3/1 开课与校历周次排定；1–2 月专注备课，W10 起五课协同<br>
               <b>阅读</b>：早 20 分钟或睡前 20 分钟，日拱一卒<br>
               <b>运动</b>：跑 3 次 + 网球 1 次 + 健身 2 次 / 周
             </div>
@@ -346,7 +363,8 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
 
   <!-- 1 周节奏模板 -->
   <section>
-    <div class="sec-head"><span class="sec-num">01</span><h2>每周固定节奏模板</h2><span class="hint">周一到周日排定，自动生成每日清单，避免每天重新决策</span></div>
+    <div class="sec-head"><span class="sec-num">01</span><h2>分阶段每周节奏模板</h2><span class="hint">自动匹配杭电校历当前阶段，也可手动切换预览其他学期阶段</span></div>
+    <div class="card" style="margin-bottom:12px;padding:12px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap"><b style="font-size:13px">预览阶段</b><select id="wkPhaseSel" style="border:1px solid var(--line);border-radius:7px;padding:5px 9px;font:inherit;font-size:12.5px;background:#fff"></select><button type="button" class="btn" id="wkPhaseAuto" style="font-size:12px;padding:4px 10px">恢复校历自动</button><span id="wkPhaseInfo" style="font-size:12.5px;color:var(--sub);flex:1;min-width:240px"></span></div>
     <div class="wkgrid" id="wkgrid"></div>
   </section>
 
@@ -354,14 +372,14 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
   <section>
     <div class="sec-head"><span class="sec-num">02</span><h2>八条主线 · 年度总览</h2><span class="hint">北极星指标 + 月度节奏 + 完成度联动</span></div>
     <div class="grid g4">
-      <div class="card"><div class="sub" style="font-size:12px">教学 · 5门课程</div><div class="val" style="font-size:20px;font-weight:750;margin:5px 0">网页前端/生产实习<br>课设/Web服务器/创新实践</div><div class="muted" style="font-size:11px">以赛促教，课程作品直接转化竞赛</div></div>
+      <div class="card"><div class="sub" style="font-size:12px">教学 · 5门课程</div><div class="val" style="font-size:20px;font-weight:750;margin:5px 0">网页前端/生产实习<br>课设/Web服务器/创新实践</div><div class="muted" style="font-size:11px">3/1 开课 · 课设 5/3（第10周）启动 · FDE 融入</div><a href="teaching.html" style="display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;color:var(--accent)">打开木铎教学 →</a></div>
       <div class="card"><div class="sub" style="font-size:12px">论文 · 11/30 死线</div><div class="val up mono" style="font-size:24px;font-weight:750;margin:5px 0">2 篇 CSSCI/SSCI</div><div class="muted" style="font-size:11px">CSSCI 轨 + SSCI 轨并行推进</div></div>
       <div class="card"><div class="sub" style="font-size:12px">国家社科 · 后期资助</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">专著 ≥80%</div><div class="muted" style="font-size:11px">《人智协同学习的失效机制与修复》· 30万字 / ≥24万字申报线</div><a href="nsfc.html" style="display:inline-block;margin-top:7px;font-size:11.5px;font-weight:700;color:var(--accent)">打开专题页（选题分析·目录·导论·参考文献） →</a></div>
       <div class="card"><div class="sub" style="font-size:12px">专利 · 并公开</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">≥ 6 件</div><div class="muted" style="font-size:11px">每 2 月 1 件，从课程/竞赛/课题挖掘</div></div>
       <div class="card"><div class="sub" style="font-size:12px">带学生竞赛 · 主攻 3 项</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">4C / 文旅 / 多媒体</div><div class="muted" style="font-size:11px">3 月组队，7–12 月出成果</div></div>
       <div class="card"><div class="sub" style="font-size:12px">课外阅读 · 每日 20 分钟</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">人类发展书单</div><div class="muted" style="font-size:11px">每月 1 本，对接木铎读书馆</div></div>
       <div class="card"><div class="sub" style="font-size:12px">运动 · 每周不断档</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">半马 1 场</div><div class="muted" style="font-size:11px">跑 3 + 网球 1 + 健身 2 / 周</div></div>
-      <div class="card"><div class="sub" style="font-size:12px">FDE 成长 · 12 个月五阶段</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">L3 高级</div><div class="muted" style="font-size:11px">电商退换货智能客服 · 六域×四维×三级，1/1–1/4 研修班开局</div></div>
+      <div class="card"><div class="sub" style="font-size:12px">FDE 成长 · 半年主链闭环</div><div class="val mono" style="font-size:24px;font-weight:750;margin:5px 0">6/30 L3 证据包</div><div class="muted" style="font-size:11px">1/1–1/4 研修班开局 · 六域×四维×三级 · 下半年跨场景深化</div><a href="fde.html" style="display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;color:var(--accent)">打开 FDE 专页 →</a></div>
     </div>
     <div class="grid g2" style="margin-top:14px">
       <div class="card"><div class="chart-title">八条主线 · 2027 月度推进节奏</div><div class="chart-sub">按关键里程碑密度排布</div><div id="chartRhythm" class="chart"></div><div id="fbRhythm" class="fallback">图表库离线，详见下方里程碑。</div></div>
@@ -386,7 +404,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
   <section>
     <div class="sec-head"><span class="sec-num">05</span><h2>竞赛选型 · 从学院业绩库筛出的对口赛事</h2><span class="hint">依据 B教学业绩分1229.xls 全表 191 条 + 你的前端/Web 方向筛定</span></div>
     <div class="card">
-      <table>
+      <div style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table>
         <thead><tr><th>推荐赛事</th><th>对口赛道 / 为什么适合你</th><th>时间节点（参考 2026）</th><th>优先级</th></tr></thead>
         <tbody>
           <tr><td><b>中国大学生计算机设计大赛（4C）</b></td><td>软件应用与开发 / 信息可视化设计 / 人工智能应用 / 微课与AI辅助教学——直击网页前端、Web服务器、文本可视化；<b>浙江省赛由杭电承办</b>，主场优势</td><td>3月省赛通知 · 4–5月校省赛 · 7–8月国赛</td><td><span class="pill teach">主攻 A</span></td></tr>
@@ -395,14 +413,14 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
           <tr><td><b>未来设计师·全国高校数字艺术设计大赛</b></td><td>交互设计 / 网页与数字作品，学院 2026 年 20 项获奖，评审体系成熟，适合课程设计优秀作品二次打磨</td><td>上年11月启动 · 次年8月截止</td><td><span class="pill contest">备选</span></td></tr>
           <tr><td><b>浙江省大学生人工智能竞赛</b></td><td>AI 应用类，与你的生成式AI研究、MLLM 教学案例天然结合</td><td>5月</td><td><span class="pill contest">备选</span></td></tr>
         </tbody>
-      </table>
+      </table></div>
     </div>
     <div class="grid g2" style="margin-top:14px">
       <div class="card">
         <div class="chart-title">课外阅读 · 从「人类发展」开始的书单</div>
         <div class="chart-sub">每月 1 本 + 每日 20 分钟核心内容阅读</div>
           <div class="read-portal"><div class="rp-tag">阅读内容主站 · 按类精读</div><div class="rp-title">木铎读书馆</div><div class="rp-desc">按主题分门别类、持续增补的精读园地：现设「人类大历史与演化」「中国历史与治理」两类，并开放思想社科、文学艺术、科学与技术、成长与教育等方向——每日 20 分钟深读的正式入口。</div><a class="rp-btn" href="books.html">进入木铎读书馆 →</a></div>
-        <table>
+        <div style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table>
           <thead><tr><th>阶段</th><th>书目</th><th>核心内容落点</th></tr></thead>
           <tbody>
             <tr><td>1月</td><td>《人类简史》赫拉利</td><td>认知/农业/科学三次革命，人类协作与秩序的起源</td></tr>
@@ -414,7 +432,7 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
             <tr><td>9–10月</td><td>《社会性动物》阿伦森</td><td>个体在社会情境中的态度、从众与归因</td></tr>
             <tr><td>11–12月</td><td>《未来简史》赫拉利 / 复盘</td><td>AI 与人类发展的下一个议题，回扣论文与课程思政</td></tr>
           </tbody>
-        </table>
+        </table></div>
           <div style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px">
             <div class="chart-title">核心内容速览（点开即读）</div>
             <div class="chart-sub">8 本书逐本核心 5 点，配合每日 20 分钟阅读</div>
@@ -433,14 +451,14 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
       <div class="card">
         <div class="chart-title">运动 · 每周配速与训练结构</div>
         <div class="chart-sub">跑步以平时训练 + 半马为主，网球每周 1 次，健身 2 次</div>
-        <table>
+        <div style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table>
           <thead><tr><th>项目</th><th>频次</th><th>2027 目标</th></tr></thead>
           <tbody>
             <tr><td><b>跑步</b></td><td>每周 3 次（2 次 5km 轻松跑 + 1 次节奏/长距离）</td><td>半马备赛周期 16 周，完成 1 场半程马拉松（21.0975km）</td></tr>
             <tr><td><b>网球</b></td><td>每周 1 次（固定 1.5h）</td><td>稳定对拉、发球与网前，全年不断档</td></tr>
             <tr><td><b>健身</b></td><td>每周 2 次（力量 + 核心）</td><td>与跑步互补，防伤、提升耐力与体态</td></tr>
           </tbody>
-        </table>
+        </table></div>
         <div class="redline" style="margin-top:12px;background:#EEF2FF;border-color:#C7D2FE">
           <div style="font-size:13.5px;color:#4338CA;line-height:1.7"><b>督促逻辑：</b>运动不占决策带宽——写进周模板按天打卡即可。半马报名日期确定后，把「长距离训练」倒排进周六，其余自动顺延。</div>
         </div>
@@ -448,11 +466,60 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
     </div>
   </section>
 
-  <!-- 6 FDE 成长计划 -->
-  <section>
-    <div class="sec-head"><span class="sec-num">06</span><h2>FDE 成长计划 · 成为前线部署工程师</h2><span class="hint">12 个月 · 五阶段 · 对标三级能力标准（双轨 / 三级 / 六域 / 四维）</span></div>
+
+  <!-- 6 木铎教学与杭电校历 -->
+  <section id="sec-teaching">
+    <div class="sec-head"><span class="sec-num">06</span><h2>木铎教学 · 杭电 2027 校历对齐与五课协同</h2><span class="hint">官方校历精确到周 · 3/1 正式上课 · FDE 全程融入</span></div>
     <div class="tldr">
-      <span class="k">结论先行</span><b>目标终点对标高级（L3）+ 跨场景规模化 + 方法论可对外输出</b>：以「电商退换货智能客服」为真实场景，按 <b>12 个月 / 五阶段</b> 端到端交付，每周稳定投入 <b>6–10 小时</b>（教学冲突期下限 4 小时）。比「突击考证」更重要的是<b>每周不断线的证据链</b>。开局节点为 <b>1/1–1/4 第 34 期企业级智能体开发与 FDE 交付实战研修班</b>。下表所有准确率 / 时长 / 转人工率均为<b>教学示例基线，实操须用真实客服数据替换</b>。
+      <span class="k">校历口径</span>依据杭州电子科技大学《2026-2027 学年校历》（官方公布）：教职工 <b>2027/2/22</b> 正式上班，学生 <b>2/26</b> 报到、<b>3/1</b> 正式上课（校历标注第 1 周为 3/1–3/7）；教学第 10 周为 <b>5/3–5/9</b>，第 16 周为 <b>6/14–6/20</b>；<b>全校停课考试 6/20–6/30</b>；学生 <b>7/1</b> 起放暑假、教职工 <b>7/5</b> 起轮休。<b>专业课程设计（网站）</b>按要求排在后半学期：<b>5/3（第 10 周）启动</b>，因 5/1–5/5 劳动节法定假，实际首课窗口为 <b>5/6–5/9</b>，第 11–16 周满负荷推进，第 16 周完成答辩，考试周只做成绩归档。2027–2028 学年（秋季）校历截至本页更新日尚未正式发布，9–12 月按国家法定节假日与杭电近年节奏预排，正式公布后可在上方阶段选择器手动校准。
+    </div>
+    <div class="grid g3" style="margin-top:14px">
+      <div class="card"><div class="chart-title">官方节点核验 · 2027 上半年</div>
+        <div style="font-size:13px;color:var(--sub);line-height:1.85;margin-top:6px">
+          <b>1/1–1/3</b> 元旦法定假（1/1–1/4 FDE 研修班）<br>
+          <b>1/10–1/20</b> 全校停课考试（秋季学期）<br>
+          <b>1/21</b> 全体学生开始放寒假；<b>1/25</b> 教职工开始轮休<br>
+          <b>2/5–2/13</b> 春节法定放假调休（叠加寒假，日历已自动切换轻量任务）<br>
+          <b>2/22</b> 教职工正式上班；<b>2/26</b> 学生报到<br>
+          <b>3/1</b> 正式上课（第 1 周）
+        </div>
+      </div>
+      <div class="card"><div class="chart-title">春季节假日与考试节点</div>
+        <div style="font-size:13px;color:var(--sub);line-height:1.85;margin-top:6px">
+          <b>清明</b>：4/3–4/5 放假（校历标 4/5 清明节）<br>
+          <b>劳动节</b>：5/1–5/5 放假调休（国务院通知；5/8 国家安排补班，学校具体调课另行通知）<br>
+          <b>端午</b>：6/9（周三）放假 1 天<br>
+          <b>毕业教育及离校</b>：6/10–6/20<br>
+          <b>全校停课考试</b>：6/20–6/30（校历标第 17–18 周）
+        </div>
+      </div>
+      <div class="card"><div class="chart-title">下半年与官方来源（点击核验）</div>
+        <div style="font-size:13px;color:var(--sub);line-height:1.85;margin-top:6px">
+          中秋：9/15 放假 1 天；国庆：10/1–10/7 放假调休（9/26、10/9 国家安排补班）。秋季开课日待 2027–2028 校历确认。<br>
+          <a href="https://intedu.hdu.edu.cn/2026/0511/c12713a295185/page.htm" target="_blank" rel="noopener" style="color:var(--accent);font-weight:650">杭电官方校历公告页 ↗</a> ｜ <a href="https://intedu.hdu.edu.cn/_upload/article/files/6d/50/1d633b124618ac6d2ba5a192931f/38adf1e5-6256-45ad-ac7d-d3c73c34e6a6.pdf" target="_blank" rel="noopener" style="color:var(--accent);font-weight:650">校历 PDF ↗</a><br>
+          <a href="https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html" target="_blank" rel="noopener" style="color:var(--accent);font-weight:650">国务院办公厅 2027 放假通知 ↗</a> ｜ <a href="https://jwc.hdu.edu.cn/2026/1224/c13476a304057/page.htm" target="_blank" rel="noopener" style="color:var(--accent);font-weight:650">教务处课表公示通知 ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <div class="chart-title">2027 春季学期 18 个校历周 · 教学与五课排布总表</div>
+      <div class="chart-sub">第 1–16 周为常规教学与项目周期（含节假日冲抵），第 17–18 周对应全校停课考试与暑期切换；淡蓝底为关键转折周</div>
+      <div style="overflow-x:auto;margin-top:8px"><table>
+        <thead><tr><th style="width:60px">周次</th><th style="width:105px">校历日期</th><th style="width:210px">阶段定位</th><th>本周教学与 FDE 任务重心</th></tr></thead>
+        <tbody><tr style="background:#EFF6FF"><td class="mono" style="font-weight:700">W1</td><td class="mono">3/1–3/7</td><td><b>正式开课周</b></td><td>前端 / Web 服务器开课第一课、环境自检；生产实习与创新实践立项说明；课设暂不正式授课</td></tr><tr><td class="mono" style="font-weight:700">W2</td><td class="mono">3/8–3/14</td><td><b>前半程</b></td><td>HTML5 语义与开发环境 / 服务端路由分层；企业现场预对接</td></tr><tr><td class="mono" style="font-weight:700">W3</td><td class="mono">3/15–3/21</td><td><b>前半程</b></td><td>前端场景诊断周（访谈≥3人、流程图、基线）/ 接口校验与异常处理</td></tr><tr><td class="mono" style="font-weight:700">W4</td><td class="mono">3/22–3/28</td><td><b>前半程</b></td><td>语义化表单与可访问性 / 数据库 CRUD；实习岗位任务书确认</td></tr><tr><td class="mono" style="font-weight:700">W5</td><td class="mono">3/29–4/4</td><td><b>前半程</b></td><td>CSS 布局与响应式 / 事务与数据访问层（4/3–4/5 清明假期，调课以通知为准）</td></tr><tr><td class="mono" style="font-weight:700">W6</td><td class="mono">4/5–4/11</td><td><b>前半程</b></td><td>JS/DOM 与异步交互（清明周）/ 鉴权 JWT 与 RBAC；课设场景方开始接洽</td></tr><tr><td class="mono" style="font-weight:700">W7</td><td class="mono">4/12–4/18</td><td><b>前半程</b></td><td>组件化框架 / CORS 与前后端联调；创新实践种子项目初审</td></tr><tr><td class="mono" style="font-weight:700">W8</td><td class="mono">4/19–4/25</td><td><b>前半程</b></td><td>构建部署与阶段评审 I（已上线界面 + 后端 Docker）</td></tr><tr><td class="mono" style="font-weight:700">W9</td><td class="mono">4/26–5/2</td><td><b>课设预热窗口（非正式开课）</b></td><td>前端 LLM API 提示词 / 服务器知识库解析；课设发布题目库、组队意向与预习包（不计正式上课）；5/1 起劳动节假</td></tr><tr style="background:#EFF6FF"><td class="mono" style="font-weight:700">W10</td><td class="mono">5/3–5/9</td><td><b>专业课程设计（网站）启动</b></td><td>5/1–5/5 劳动节法定假；5/6–5/9 首课窗口完成命题发布、客户访谈、开题与组队（按学校调课通知执行）</td></tr><tr><td class="mono" style="font-weight:700">W11</td><td class="mono">5/10–5/16</td><td><b>后半程满负荷</b></td><td>课设架构与接口契约评审 / 前端 RAG 知识库 / 服务器向量检索 API</td></tr><tr><td class="mono" style="font-weight:700">W12</td><td class="mono">5/17–5/23</td><td><b>后半程满负荷</b></td><td>课设核心链路 Sprint 1 / 前端与服务器 Evals 评测集与基线</td></tr><tr><td class="mono" style="font-weight:700">W13</td><td class="mono">5/24–5/30</td><td><b>后半程满负荷</b></td><td>课设 AI 与评测 Sprint 2 / 前端与服务器置信度分流（W12）后生产联调与灰度</td></tr><tr><td class="mono" style="font-weight:700">W14</td><td class="mono">5/31–6/6</td><td><b>后半程满负荷</b></td><td>课设部署上线、监控与压测（RC 版）/ 四维指标看板</td></tr><tr><td class="mono" style="font-weight:700">W15</td><td class="mono">6/7–6/13</td><td><b>收尾冲刺（6/9 端午）</b></td><td>课设真实用户试用与四维数据采集 / 课程 Runbook 与用户测试；端午 6/9 放假1天</td></tr><tr style="background:#EFF6FF"><td class="mono" style="font-weight:700">W16</td><td class="mono">6/14–6/20</td><td><b>课堂教学与课设答辩周</b></td><td>课设正式答辩（6/14–6/19 为主）、课程作品集市与结课材料；6/20 起进入全校停课考试</td></tr><tr><td class="mono" style="font-weight:700">W17</td><td class="mono">6/21–6/27</td><td><b>全校停课考试（校历）</b></td><td>停课考试、监考、随堂/结课考核材料评阅；不安排常规课堂授课</td></tr><tr style="background:#EFF6FF"><td class="mono" style="font-weight:700">W18</td><td class="mono">6/28–7/4</td><td><b>停课考试收尾 + 暑假切换</b></td><td>6/28–6/30 停课考试与成绩归档、6/30 个人 FDE 半年验收；7/1 学生暑假开始，7/5 教职工轮休</td></tr></tbody>
+      </table></div>
+      <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn primary" href="teaching.html" style="text-decoration:none;display:inline-block;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:650">打开「木铎教学」完整方案（5 门课逐周计划与考核 Rubric）→</a>
+        <a class="btn" href="fde.html" style="text-decoration:none;display:inline-block;padding:7px 14px;border-radius:8px;font-size:13px;font-weight:650;color:var(--accent)">查看 FDE 半年成长与标准详解 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 FDE 成长计划 -->
+  <section id="sec-fde">
+    <div class="sec-head"><span class="sec-num">07</span><h2>FDE 成长计划 · 半年达成主链闭环（1/1–6/30）</h2><span class="hint">M1–M6 六阶段 · 对标 L1→L2→L3 · 下半年规模化深化</span></div>
+    <div class="tldr">
+      <span class="k">结论先行</span><b>目标调整为「半年内把自己培养成具备端到端交付能力的 FDE 工程师」</b>：2027 年 1 月 1 日至 6 月 30 日，以真实场景（主场景：电商退换货智能客服；迁移场景：高校图书馆 / 学院教务 FAQ）走通 <b>L1 把点做对 → L2 对一条链负责 → L3 知识回流与跨场景复用</b> 的核心闭环，6 月 30 日前交出可核查的六域证据包。为与教学备课不抢时间，采用<b>「备课即研发、课堂即试用、课设即复用」</b>同轨打法，每周投入 6–8 小时。下半年（7–12 月）继续完成跨行业多场景规模化与方法论白皮书公开版。所有量化指标为教学示例基线，须以真实业务数据替换；认证资格以官方分级认证试点结果为准。
     </div>
     <div class="grid g3" style="margin-top:14px">
       <div class="card">
@@ -466,67 +533,43 @@ blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;
       <div class="card">
         <div class="chart-title">标准框架 · 双轨 · 三级 · 六域 · 四维</div>
         <div style="font-size:13px;color:var(--sub);margin-top:8px;line-height:1.85">
-          <b>双轨</b>：工程技术轨 / 业务专家轨，共用标准、同级互认（你走技术轨，补场景诊断）<br>
+          <b>双轨</b>：工程技术轨 / 业务专家轨，同级互认（你走技术轨，重点补场景诊断）<br>
           <b>三级</b>：L1 把点做对 → L2 对链负责 → L3 让方法复制<br>
           <b>六域</b>：诊断 / 设计 / 数据评测 / 集成保障 / 运营验证 / 组织复用<br>
           <b>四维验收</b>：效果 · 效率 · 使用 · 合规
         </div>
       </div>
       <div class="card">
-        <div class="chart-title">能力三角 · 雇主真正要的三种能力</div>
+        <div class="chart-title">与木铎教学共用同一训练场</div>
         <div style="font-size:13px;color:var(--sub);margin-top:8px;line-height:1.85">
-          <b>工程力</b>：生产级代码、对接客户 API/数据库/身份系统、部署监控、Evals<br>
-          <b>客户力</b>：进场观察真实流程、访谈一线、对齐优先级（55% 岗位列为首要职责）<br>
-          <b>判断力</b>：选最小有用的东西先做、事先约定成功标准
+          <b>网页前端</b>：老师做的分流与问答界面就是学生看得见的范本<br>
+          <b>Web 服务器</b>：分流 API、鉴权、日志与容器部署直接进实验<br>
+          <b>专业课程设计</b>：第 10 周起学生把老师验证过的资产包迁移到新场景<br>
+          <a href="fde.html" style="font-weight:700;color:var(--accent)">打开 FDE 专页（可勾选清单与提示词） →</a>
         </div>
       </div>
     </div>
     <div class="card" style="margin-top:14px">
-      <div class="chart-title">五阶段成长路线总览 · 对齐年度里程碑 f0–f5</div>
-      <div class="chart-sub">每周 6–10 小时；每阶段以「关键产出（证据链）+ 出阶段门槛」验收</div>
-      <table>
-        <thead><tr><th>阶段 / 周期</th><th>对标</th><th>核心目标</th><th>关键产出（证据链）</th><th>出阶段门槛（示例，以真实数据为准）</th></tr></thead>
+      <div class="chart-title">半年成长 M1–M6 · 对齐年度里程碑 f0–f5（硬目标 6/30）</div>
+      <div class="chart-sub">春节 2/5–2/13 已自动切换为低负荷任务；开学后周投入控制在 6–8 小时，避免与备课撞车</div>
+      <div style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch"><table>
+        <thead><tr><th>月份 / 时间</th><th>对标阶段</th><th>核心任务</th><th>关键产出（六域证据链）</th><th>出阶段门槛（示例基线，以真实数据为准）</th></tr></thead>
         <tbody>
-          <tr><td><b>阶段 0</b> W1–W2</td><td>准备</td><td>搭目录、定基线、锁定真实场景方</td><td>六域目录结构、资料库、场景基线数据、需求方确认单</td><td>基线数据可核查 + 需求方签字/确认</td></tr>
-          <tr><td><b>阶段 1</b> W3–W6</td><td>L1 初级</td><td>知识库 + RAG 答疑 + 错答归因</td><td>知识库 v1、评测集、问答原型、错答归因报告</td><td>准确率 ≥70%、错答可归因率 100%</td></tr>
-          <tr><td><b>阶段 2</b> W7–W14</td><td>L2 中级</td><td>置信度三档分流全流程 + 四维验收</td><td>分流方案、改造系统、四维看板、成效报告</td><td>准确率 ≥85%、转人工率 ≤25%、时长降 ≥40%</td></tr>
-          <tr><td><b>阶段 3</b> W15–W26</td><td>L3 高级</td><td>知识回流 + 回归评测 + 跨班组复用</td><td>回流 SOP、回归评测集、复用资产包、跨班组对比</td><td>≥3 班组稳定使用、新场景上线周期缩短 ≥50%</td></tr>
-          <tr><td><b>阶段 4</b> W27–W52</td><td>成熟 FDE</td><td>规模化 + 方法论沉淀 + 认证试点 + 对外输出</td><td>方法论白皮书、认证证据包、课程/分享、第二行业场景</td><td>方法论被他人采用 + 认证试点通过（如开放）</td></tr>
+          <tr><td><b>M1</b> 1/1–1/31</td><td>准备 + L1 初级</td><td>1/1–1/4 研修班开局；锁定场景方与四项基线；知识库 v1 + RAG 答疑</td><td>场景诊断书、知识库 v1、50–100 条评测集、错答归因报告</td><td>基线可核查；示例准确率 ≥70%、错答可归因率 100%</td></tr>
+          <tr><td><b>M2</b> 2/1–2/28</td><td>L2 架构与核心链路</td><td>三档分流规则拍板；完成前后端核心链路开发与本地联调（2/22–28 让位于开学试讲）</td><td>分流方案决策记录、分流/归档接口、前端原型、联调记录</td><td>高/中/低置信度三条路径本地跑通，低置信度不硬答</td></tr>
+          <tr><td><b>M3</b> 3/1–3/31</td><td>L2 上线试运行</td><td>部署试运行、日志监控与权限接入；开课首月向学生现场拆解真实案例</td><td>试运行系统、部署脚本、Runbook 初稿、课堂示范案例包</td><td>系统连续在线可访问，他人可按 Runbook 复现部署</td></tr>
+          <tr><td><b>M4</b> 4/1–4/30</td><td>L2 中级验收</td><td>四维成效采集、阈值调优与指标此消彼长归因；月底完成 L2 阶段验收</td><td>四维看板、《L2 成效验证报告》、第二轮评测集回归报告</td><td>示例：准确率 ≥85%、转人工率 ≤25%、时长降 ≥40%、低置信硬答率 0</td></tr>
+          <tr><td><b>M5</b> 5/1–5/31</td><td>L3 回流与迁移</td><td>人工修订审核回流 SOP + 回归评测门禁；迁移到图书馆/教务 FAQ 第二场景</td><td>回流 SOP、回归测试脚本、知识版本表、第二场景 POC</td><td>改一条知识可触发自动回归评测；第二场景跑通核心问答</td></tr>
+          <tr><td><b>M6</b> 6/1–6/30</td><td><b>L3 半年总验收</b></td><td>两个以上场景/班组复用对比、方法白皮书初稿、认证证据包整理</td><td><b>半年 FDE 作品集 + 复用对比报告 + 白皮书初稿 + 认证试点材料</b></td><td>至少 2 个场景/班组可核查使用数据（冲刺 ≥3）；新场景上线周期显著缩短；复用方法被他人采用</td></tr>
+          <tr><td><b>H2</b> 7/1–12/31</td><td>成熟深化（非半年硬项）</td><td>跨行业第三场景规模化、认证试点申报与年度教学案例公开</td><td>方法论白皮书定稿、认证申报包、公开课/分享材料</td><td>对齐 f6（12/31）：跨行业规模化与公开方法论沉淀</td></tr>
         </tbody>
-      </table>
-    </div>
-    <div class="grid g2" style="margin-top:14px">
-      <div class="card">
-        <div class="chart-title">六域 · 人机协同分工矩阵</div>
-        <div class="chart-sub">凡涉及「值不值 / 该不该 / 算不算」由人做；「查 / 写 / 算 / 整 / 画」交 AI 助手</div>
-        <table>
-          <thead><tr><th>能力域</th><th>人（不可替代）</th><th>AI 助手（加速度）</th></tr></thead>
-          <tbody>
-            <tr><td><b>① 需求诊断与价值定义</b></td><td>进现场、访谈一线、判断价值假设</td><td>访谈提纲、转写、as-is 流程图、痛点归集</td></tr>
-            <tr><td><b>② 方案设计与技术适配</b></td><td>定分流阈值、拍板选型、判合规边界</td><td>2 套方案对比、选型记录、ROI、原型草稿</td></tr>
-            <tr><td><b>③ 数据治理与模型评测</b></td><td>定评测口径、审核权威性、裁定归因</td><td>清洗结构化条目、50–100 条评测集、跑基线</td></tr>
-            <tr><td><b>④ 系统集成与运行保障</b></td><td>定架构与鉴权、审批上线、定监控阈值</td><td>代码草稿、部署脚本、日志监控、Runbook</td></tr>
-            <tr><td><b>⑤ 应用运营与成效验证</b></td><td>定四维目标值、解释此消彼长、汇报</td><td>采集 before/after、四维看板、归因分析</td></tr>
-            <tr><td><b>⑥ 组织协同与经验复用</b></td><td>定沉淀范围、主持复盘、推动采纳</td><td>复盘成 SOP、复用资产包、第二场景周期对比</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="card">
-        <div class="chart-title">三个高频失败模式 · 自检清单</div>
-        <div class="chart-sub">FDE 对上线后真正改变工作方式的结果负责，不是一份演示</div>
-        <div class="redline" style="margin-top:0">
-          <div class="rl"><span class="x">✕</span><span><b>只做 demo 不做交接</b>：人一走系统就死，四维里的「使用」必然不及格——须留 Runbook / FAQ 并完成用户培训。</span></div>
-          <div class="rl"><span class="x">✕</span><span><b>没有基线就谈改进</b>：没有「之前多少」，就证明不了「之后更好」——开工前书面约定四维指标与目标值。</span></div>
-          <div class="rl"><span class="x">✕</span><span><b>把「模型调参」当成 FDE 工作</b>：客户买的是业务结果，不是模型分数；只用真实数据，不造指标。</span></div>
-          <div class="rl"><span class="x">✕</span><span><b>只做单场景不复用</b>：⑥ 组织复用一直为空就永远停在中级——至少把一套方法在第二场景验证过。</span></div>
-        </div>
-      </div>
+      </table></div>
     </div>
   </section>
 
-  <!-- 7 红线 -->
+  <!-- 8 红线 -->
   <section>
-    <div class="sec-head"><span class="sec-num">07</span><h2>科研合规红线 · 提醒自己别踩</h2><span class="hint">论文圆桌「投稿合规岗」每次成稿前强制核对</span></div>
+    <div class="sec-head"><span class="sec-num">08</span><h2>科研合规红线 · 提醒自己别踩</h2><span class="hint">论文圆桌「投稿合规岗」每次成稿前强制核对</span></div>
     <div class="redline">
       <div class="rl"><span class="x">✕</span><span><b>国家社科后期资助硬门槛</b>：成果须完成 <b>80% 以上、原则上独著</b>，与已出版专著重复率 &gt;10% 不得申报；在研国家级项目未结项不得申报。按 2026 年公告，集中受理 7/25–30（2027 以当年公告为准）。</span></div>
       <div class="rl"><span class="x">✕</span><span><b>论文 AI 披露</b>：《电化教育研究》等禁 AI 直接生成正文/核心观点/图表，须作者独立立论执笔 + AI 数据整理核验并按规范披露；SSCI 期刊按 COPE / 期刊 AI 政策标注。</span></div>
@@ -562,62 +605,69 @@ var LINE_ORDER = ["teach","paper","book","patent","contest","read","sport","fde"
 
 /* 年度里程碑（id, line, date 用于逾期判断, mon 用于月度节奏, t 文本, hard 硬约束标记） */
 var MS = [
-  /* 教学 */
-  {id:"t1",line:"teach",date:"2027-02-28",mon:2,t:"春季《网页前端技术》《Web服务器编程》开课，大纲与课程思政定稿"},
-  {id:"t2",line:"teach",date:"2027-04-30",mon:4,t:"专业课程设计（网站）选题、中期检查，优秀作品入库"},
-  {id:"t3",line:"teach",date:"2027-06-30",mon:6,t:"生产实习带队与总结、课程设计答辩、期末教学材料归档"},
-  {id:"t4",line:"teach",date:"2027-07-31",mon:7,t:"创新实践项目立项，对接 4C / 文旅会展竞赛选题"},
-  {id:"t5",line:"teach",date:"2027-09-30",mon:9,t:"秋季学期开课，未来课堂/AI 辅助教学案例试运行"},
-  {id:"t6",line:"teach",date:"2027-12-31",mon:12,t:"五门课程教学业绩、竞赛指导与成果材料归档"},
+  /* 教学（按杭电 2027 校历与 3/1 开课重排，课设后半学期 W10 启动） */
+  {id:"t1",line:"teach",date:"2027-01-24",mon:1,t:"首轮备课完成：网页前端 / Web服务器 大纲对齐与第1–4周教案课件；课设（网站）题目库初稿；生产实习指导书与创新实践项目库框架"},
+  {id:"t2",line:"teach",date:"2027-02-21",mon:2,t:"二轮深度备课就绪：前端 FDE 课改周教案、服务器 API 实验包、统一 LLM API 代理与配额方案、Git/部署平台、Evals 模板与评分 Rubric"},
+  {id:"t3",line:"teach",date:"2027-02-28",mon:2,t:"【开课硬节点】2/22 教职工上班、2/26 学生报到；完成个人课表与实验教室核验、开学第一课试讲与 3/1 开课包发布，3/1 正式上课",hard:true},
+  {id:"t4",line:"teach",date:"2027-03-31",mon:3,t:"春季 W1–W5：前端场景诊断（W3）与语义化/响应式推进，Web服务器接口与数据库对接；生产实习/创新实践完成 FDE 场景立项与组队"},
+  {id:"t5",line:"teach",date:"2027-04-30",mon:4,t:"春季 W9 前：前端/Web 完成构建部署与阶段评审 I（W8）并进入 LLM API；课设完成场景方确认、题目库与 Rubric 定稿（W9 仅发布预习）"},
+  {id:"t6",line:"teach",date:"2027-05-09",mon:5,t:"【课设后半学期开课】第 10 周 5/3 启动，避开 5/1–5/5 劳动节假后于 5/6–5/9 完成首课（开题、访谈、组队），五门课进入协同高峰",hard:true},
+  {id:"t7",line:"teach",date:"2027-05-31",mon:5,t:"后半程中期检查：课设接口契约与核心链路 Alpha 验收；前端/Web 完成知识库、RAG 与 Evals 阶段任务，创新实践对接省赛冲刺"},
+  {id:"t8",line:"teach",date:"2027-06-19",mon:6,t:"第 16 周常规课堂教学结束：专业课程设计（网站）于 6/14–6/19 完成结课答辩，前端/服务器完成结课验收，课程优秀作品入库对接竞赛"},
+  {id:"t9",line:"teach",date:"2027-06-30",mon:6,t:"全校停课考试（6/20–6/30）完成：监考、评卷、成绩录入与五门课教学材料归档（6/20 起不排常规新课）"},
+  {id:"t10",line:"teach",date:"2027-08-31",mon:8,t:"暑期短学期实践与竞赛集训完成（含 7–8 月 4C 国赛等实战），形成 FDE 导向教改案例数据与学生实习成果集"},
+  {id:"t11",line:"teach",date:"2027-10-31",mon:10,t:"秋季学期按正式校历与个人课表开展教学（开课周以 2027–2028 校历为准），FDE 融入课程方案完成第二轮迭代"},
+  {id:"t12",line:"teach",date:"2027-12-31",mon:12,t:"全年五门课与 FDE 教学成果归档：课程作品集、四维评价报告、教改论文与专利素材闭环"},
   /* 论文 */
   {id:"p1",line:"paper",date:"2027-01-31",mon:1,t:"CSSCI 轨选题与数据锁定（生成式AI议题结构/情感回应分化）"},
   {id:"p2",line:"paper",date:"2027-03-31",mon:3,t:"CSSCI 第 1 篇初稿完成，论文圆桌多立场审稿"},
   {id:"p3",line:"paper",date:"2027-05-31",mon:5,t:"CSSCI 第 1 篇投稿；SSCI 轨（JOLIS/SAGE Open）数据重做启动"},
-  {id:"p4",line:"paper",date:"2027-07-31",mon:7,t:"SSCI 第 1 篇初稿完成并按期刊 AI 政策合规标注"},
+  {id:"p4",line:"paper",date:"2027-07-31",mon:7,t:"SSCI 第 1 篇初稿完成并按期刊 AI 政策合规标注（暑期整块写作）"},
   {id:"p5",line:"paper",date:"2027-09-30",mon:9,t:"CSSCI 第 2 篇 / SSCI 第 1 篇投稿，处理审稿意见"},
   {id:"p6",line:"paper",date:"2027-11-30",mon:11,t:"【硬死线】2 篇 CSSCI 和 SSCI 期刊论文全部投稿/见刊到位",hard:true},
   /* 国家社科专著与后期资助 */
-  {id:"b1",line:"book",date:"2027-02-28",mon:2,t:"【P0生死验证】完成20–24人双测（含B组4–6名高频但从不想弃用者）+ 4–6名自然恢复个案深访（工具包与COMP26授权须1月上旬就绪）；同步投 C1 理论议程"},
-  {id:"b2",line:"book",date:"2027-04-30",mon:4,t:"实证主体成稿：3月先写新第1/2/4/6章（约11万纯汉字），4月补齐第5/7/3章，累计约18–19万纯汉字；编码Kappa≥0.75"},
-  {id:"b3",line:"book",date:"2027-06-30",mon:6,t:"【硬门槛】5月全书初稿已齐（约25.04万纯汉字≈30.27万版面字），6月统稿去重、查重<10%与同行预审完成，独著、授权与脱敏齐备",hard:true},
+  {id:"b1",line:"book",date:"2027-02-28",mon:2,t:"【P0生死验证】完成20–24人双测与 4–6 名自然恢复个案深访（寒假备课间隙完成被试召集，避开 2/5–2/13 春节主休周）；同步推进 C1 理论议程"},
+  {id:"b2",line:"book",date:"2027-04-30",mon:4,t:"实证主体成稿：3–4 月利用工作日清晨/无课上午与周末主块推进新章节，累计约 16–18 万纯汉字（教学高峰保日均不断线），编码 Kappa≥0.75"},
+  {id:"b3",line:"book",date:"2027-06-30",mon:6,t:"【硬门槛】5 月全书初稿齐（约 25.04 万纯汉字），6 月考试周评卷间隙与月末完成统稿去重、查重<10%、同行预审与独著/授权/脱敏核验",hard:true},
   {id:"b4",line:"book",date:"2027-07-30",mon:7,t:"【硬死线】提交 2027 国家社科基金后期资助申请《人智协同学习的失效机制与修复》（以当年公告为准）",hard:true},
   {id:"b5",line:"book",date:"2027-10-31",mon:10,t:"按鉴定/评审反馈修订：补充纵向追踪（6–12个月）与可选教学微试点（加分项），对接出版社意向"},
   {id:"b6",line:"book",date:"2027-12-31",mon:12,t:"完成全书出版定稿与合同推进；基于双测校准差与日志数据推进 S1–S3 英文论文"},
   /* 发明专利 */
-  {id:"a1",line:"patent",date:"2027-02-28",mon:2,t:"第 1 件发明专利提交（前端/可视化/AI 教学方向）"},
-  {id:"a2",line:"patent",date:"2027-04-30",mon:4,t:"第 2 件发明专利提交"},
-  {id:"a3",line:"patent",date:"2027-06-30",mon:6,t:"第 3 件发明专利提交 + 前 3 件请求提前公开"},
-  {id:"a4",line:"patent",date:"2027-08-31",mon:8,t:"第 4 件发明专利提交"},
+  {id:"a1",line:"patent",date:"2027-02-28",mon:2,t:"第 1 件发明专利提交（备课与 FDE 原型中挖掘：前端交互/置信度分流/评测归因方向）"},
+  {id:"a2",line:"patent",date:"2027-04-30",mon:4,t:"第 2 件发明专利提交（从课程实验与服务器网关方案挖掘）"},
+  {id:"a3",line:"patent",date:"2027-06-30",mon:6,t:"第 3 件发明专利提交 + 前 3 件请求提前公开（从课设与实习项目中挖掘）"},
+  {id:"a4",line:"patent",date:"2027-08-31",mon:8,t:"第 4 件发明专利提交（暑期竞赛与学生创新成果挖掘）"},
   {id:"a5",line:"patent",date:"2027-10-31",mon:10,t:"第 5 件发明专利提交"},
   {id:"a6",line:"patent",date:"2027-12-31",mon:12,t:"第 6 件发明专利提交，全年 ≥6 件并推动公开",hard:true},
   /* 带学生竞赛 */
-  {id:"c1",line:"contest",date:"2027-03-31",mon:3,t:"4C 计算机设计大赛 + 文旅会展竞赛组队、选题、立项"},
+  {id:"c1",line:"contest",date:"2027-03-31",mon:3,t:"4C 计算机设计大赛 + 文旅会展竞赛组队、选题、立项（从春季课程 FDE 项目中选苗）"},
   {id:"c2",line:"contest",date:"2027-05-31",mon:5,t:"4C 浙江省赛（杭电承办）+ 省人工智能竞赛提交"},
-  {id:"c3",line:"contest",date:"2027-06-30",mon:6,t:"文旅与会展竞赛报名截止前完成作品定稿"},
-  {id:"c4",line:"contest",date:"2027-08-31",mon:8,t:"4C 国赛答辩 + 未来设计师大赛提交"},
+  {id:"c3",line:"contest",date:"2027-06-30",mon:6,t:"文旅与会展竞赛报名截止前完成作品定稿（与课设优秀作品联动）"},
+  {id:"c4",line:"contest",date:"2027-08-31",mon:8,t:"4C 国赛答辩 + 未来设计师大赛提交（暑期集训核心目标）"},
   {id:"c5",line:"contest",date:"2027-10-31",mon:10,t:"文旅与会展竞赛国赛 / 省多媒体作品设计竞赛打磨"},
   {id:"c6",line:"contest",date:"2027-12-31",mon:12,t:"省多媒体作品设计竞赛提交，年度获奖与业绩归档"},
-  /* 阅读 */
+  /* 阅读（mon 已与 date 月份对齐） */
   {id:"r1",line:"read",date:"2027-01-31",mon:1,t:"《人类简史》+ 核心内容笔记"},
   {id:"r2",line:"read",date:"2027-02-28",mon:2,t:"《自私的基因》+ 核心内容笔记"},
   {id:"r3",line:"read",date:"2027-03-31",mon:3,t:"《枪炮、病菌与钢铁》+ 核心内容笔记"},
   {id:"r4",line:"read",date:"2027-04-30",mon:4,t:"《规模》+ 核心内容笔记"},
-  {id:"r5",line:"read",date:"2027-06-30",mon:5,t:"《人类发展》(毕生发展) 上下两月读完"},
-  {id:"r6",line:"read",date:"2027-08-31",mon:7,t:"《思考，快与慢》+ 核心内容笔记"},
-  {id:"r7",line:"read",date:"2027-10-31",mon:9,t:"《社会性动物》+ 核心内容笔记"},
-  {id:"r8",line:"read",date:"2027-12-31",mon:11,t:"《未来简史》+ 全年阅读复盘，回扣论文与课程思政"},
+  {id:"r5",line:"read",date:"2027-06-30",mon:6,t:"《人类发展》(毕生发展) 5–6 月两月读完（教学高峰只读核心章节 + 听读结合）"},
+  {id:"r6",line:"read",date:"2027-08-31",mon:8,t:"《思考，快与慢》+ 核心内容笔记（7–8 月深读）"},
+  {id:"r7",line:"read",date:"2027-10-31",mon:10,t:"《社会性动物》+ 核心内容笔记（9–10 月）"},
+  {id:"r8",line:"read",date:"2027-12-31",mon:12,t:"《未来简史》+ 全年阅读复盘（11–12 月），回扣论文与课程思政"},
   /* 运动 */
   {id:"s1",line:"sport",date:"2027-03-31",mon:3,t:"建立周训练节奏：跑3 + 网球1 + 健身2，完成 10km 测试"},
-  {id:"s2",line:"sport",date:"2027-06-30",mon:6,t:"半马备赛 16 周启动，长距离拉至 15km"},
+  {id:"s2",line:"sport",date:"2027-06-30",mon:6,t:"半马备赛 16 周启动，长距离拉至 15km（避开高温时段晨跑）"},
   {id:"s3",line:"sport",date:"2027-10-31",mon:10,t:"完成 1 场半程马拉松（21.0975km）"},
   {id:"s4",line:"sport",date:"2027-12-31",mon:12,t:"全年运动打卡复盘，保持不断档"},
-  /* FDE 成长 · 对标《前线部署工程师三级人才能力标准》12个月/五阶段（阶段0–4，W1–W52） */
-  {id:"f0",line:"fde",date:"2027-01-04",mon:1,t:"阶段0启动：参加第34期企业级智能体开发与 FDE 交付实战研修班（1/1–1/4）；建「FDE-退货客服」六域目录，锁定真实场景方与四项基线（重复咨询/单均时长/转人工率/口径不一致率）"},
-  {id:"f1",line:"fde",date:"2027-01-31",mon:1,t:"【L1 初级】知识库 v1 + RAG 答疑原型 + 50–100 条评测集 + 错答归因报告（示例门槛：准确率≥70%、错答可归因率100%，以真实数据为准）"},
-  {id:"f2",line:"fde",date:"2027-03-31",mon:3,t:"【L2 中级】置信度三档分流全流程 + 四维验收看板 + 成效报告（示例门槛：准确率≥85%、转人工率≤25%、单均时长降≥40%）"},
-  {id:"f3",line:"fde",date:"2027-06-30",mon:6,t:"【L3 高级】知识回流 SOP + 回归评测集 + 跨班组复用资产包（示例门槛：≥3 班组稳定使用、新场景上线周期缩短≥50%）"},
-  {id:"f4",line:"fde",date:"2027-09-30",mon:9,t:"阶段4 成熟 FDE：跨行业第二场景复用（高校图书馆/医疗科普导览）+ 方法论白皮书初稿 + 跟进分级认证试点"},
-  {id:"f5",line:"fde",date:"2027-12-31",mon:12,t:"【年度目标】方法论白皮书定稿 + 认证证据包 + 课程/公开分享，第二行业场景落地，六域证据链归档",hard:true}
+  /* FDE 半年主链成长（1–6月 f0–f5）+ 下半年深化（f6） */
+  {id:"f0",line:"fde",date:"2027-01-04",mon:1,t:"【半年 FDE · M1 开局】参加 1/1–1/4 第 34 期企业级智能体开发与 FDE 交付实战研修班；锁定真实场景方与四项基线（重复咨询占比/单均处理时长/转人工率/口径不一致率），建好六域目录"},
+  {id:"f1",line:"fde",date:"2027-01-31",mon:1,t:"【M1 · L1 初级】完成知识库 v1 + RAG 答疑原型 + 50–100 条评测集 +《错答归因报告》（示例：准确率≥70%、错答可归因率100%，以真实数据为准）"},
+  {id:"f2",line:"fde",date:"2027-02-28",mon:2,t:"【M2 · L2 链路就绪】完成三档置信度分流方案与核心前后端链路联调（避开春节 2/5–13 重体力活，月底接入分流/归档接口与本地测试）"},
+  {id:"f3",line:"fde",date:"2027-04-30",mon:4,t:"【M3–M4 · L2 中级验收】3 月部署试运行与日志监控、4 月完成四维成效验证与归因（示例：准确率≥85%、转人工率≤25%、单均时长降≥40%、低置信硬答率=0）"},
+  {id:"f4",line:"fde",date:"2027-05-31",mon:5,t:"【M5 · L3 回流与迁移】上线人工修订审核回流 SOP 与回归评测门禁，将模板迁移到图书馆/学院教务 FAQ 第二场景并跑通 POC（同步作为学生课设样板）"},
+  {id:"f5",line:"fde",date:"2027-06-30",mon:6,t:"【半年硬目标达成】交出个人 FDE 半年证据包：L1→L2→L3 完整链路 + ≥2 个场景/班组复用对比数据（冲刺≥3）+ 回流 SOP 资产包 + 方法论白皮书初稿 + 认证试点对接清单",hard:true},
+  {id:"f6",line:"fde",date:"2027-12-31",mon:12,t:"【下半年深化】跨行业新场景规模化复用 + 分级认证试点申报（如开放）+《FDE 交付方法论白皮书》定稿与公开课分享，课程转化案例归档"}
 ];
 
 var AGENTS = [
@@ -627,7 +677,9 @@ var AGENTS = [
   {icon:"利",name:"专利挖掘官",role:"每 2 月 1 件",desc:"从网页前端、可视化、AI 教学与竞赛作品中挖可申报技术方案，起草交底书与权利要求。",cmd:"挖掘：本周课程/竞赛素材 → 3 个可申报发明专利点"},
   {icon:"赛",name:"竞赛教练助理",role:"含答辩计时",desc:"赛道匹配、作品打磨、答辩计时与模拟质询。",cmd:"模拟答辩：给 8 分钟 → 计时 + 评委可能追问"},
   {icon:"读",name:"阅读伴读官",role:"人类发展书单",desc:"生成每本书核心内容提要与思维导图，晨读 20 分钟打卡，串联论文与课程思政。",cmd:"伴读：本月书目 → 核心 5 点 + 1 个可写进论文/课堂的论点"},
-  {icon:"F",name:"FDE 交付教练",role:"六域 × 四维 × 三级",desc:"陪跑「FDE-退货客服」真实场景端到端交付：按六域（诊断/设计/数据评测/集成保障/运营验证/组织复用）排任务、盯四维验收与证据链，守三条铁律——人定目标机做执行、人在回路、指标可回溯。",cmd:"体检：当前在六域哪一步 → 缺哪份交付物 + 四维基线怎么定"}
+  {icon:"教",name:"木铎教学设计教练",role:"五课 FDE 融入与周教案",desc:"把六域/四维拆进网页前端、Web服务器、课设（后半学期）、生产实习与创新实践；核对前后端周次接口契约与评分 Rubric。",cmd:"设计：本周校历周次 + 课程 → 2学时精讲+2学时工位教案 + 本周FDE交付物"},
+  {icon:"历",name:"校历与开课核验官",role:"盯校历节点与调休补课",desc:"核对 3/1 开课、2/26 报到、第10周课设启动（避开5/1–5/5劳动假）、6/20–30停课考试及学校最新调课通知。",cmd:"核对：教务系统个人课表 + 本周校历周次 → 冲突与调休风险清单"},
+  {icon:"F",name:"FDE 交付教练",role:"六域 × 四维 × 三级",desc:"陪跑半年（1/1–6/30）「FDE-退货客服 + 第二场景迁移」真实交付：按六域排周任务、盯四维验收与 L1→L2→L3 证据链，6/30 交出半年证据包，守三条铁律——人定目标机做执行、人在回路、指标可回溯。",cmd:"体检：当前在六域哪一步 → 缺哪份交付物 + 四维基线怎么定"}
 ];
 
 /* ============ 本地存储 ============ */
@@ -643,7 +695,7 @@ var TODAY_S = dstr(TODAY);
 var START_S = "2026-12-31";              /* 正式执行启动日：12/30 制定计划，12/31 起实施 */
 var IS_PRESTART = TODAY_S < START_S;     /* 计划制定期开关，到启动日后自动切换为执行模式 */
 var PLAN_DAY_TASKS = [
-  ["teach","定稿 2027 全年计划：八条主线 + 48 个里程碑","上午"],
+  ["teach","定稿 2027 全年计划：八条主线 + 55 个里程碑","上午"],
   ["paper","核对两个硬死线与季度排期，确认无冲突","上午"],
   ["book","确认专著 80% 倒推节点与国社科后期资助窗口","下午"],
   ["contest","敲定主攻竞赛与带赛学生分组","下午"],
@@ -655,6 +707,12 @@ function ensureDay(d){ var k=dayKey(d); if(!state.days[k]) state.days[k]={done:{
 
 /* ============ 倒计时 ============ */
 function daysTo(s){ return Math.ceil((parseD(s)-TODAY)/86400000); }
+function weekdayMon0(d){ return (d.getDay()+6)%7; }
+function weekStart(d){ var r=new Date(d.getFullYear(),d.getMonth(),d.getDate()); r.setDate(r.getDate()-weekdayMon0(r)); return r; }
+function springWeekNum(d){
+  var s=parseD("2027-03-01");
+  return Math.floor((d.getTime()-s.getTime())/(7*86400000))+1;
+}
 function initCountdown(){
   document.getElementById("cdNow").textContent = (TODAY.getMonth()+1)+"/"+TODAY.getDate();
   document.getElementById("cdPaper").textContent = daysTo("2027-11-30")+"天";
@@ -662,21 +720,348 @@ function initCountdown(){
   document.getElementById("cdPatent").textContent = daysTo("2027-12-31")+"天";
   var dn=0; for(var i=0;i<MS.length;i++) if(state.ms[MS[i].id]) dn++;
   document.getElementById("cdMs").textContent = dn+"/"+MS.length;
+  var ct=document.getElementById("cdTeach"), cl=document.getElementById("cdTeachLabel");
+  if(ct && cl){
+    var d3=daysTo("2027-03-01");
+    if(d3>0){ ct.textContent=d3+"天"; cl.textContent="距春季 3/1 正式开课"; }
+    else if(TODAY_S<"2027-06-20"){ var w=springWeekNum(TODAY); ct.textContent="W"+(w>0?w:1); cl.textContent="春季学期进行中（3/1 已开课）"; }
+    else if(TODAY_S<="2027-06-30"){ ct.textContent="考试周"; cl.textContent="全校停课考试 6/20–6/30"; }
+    else { ct.textContent="已开课"; cl.textContent="春季学期已开课"; }
+  }
 }
 
-/* ============ 每日作战 ============ */
-function weekdayMon0(d){ return (d.getDay()+6)%7; }
-function weekStart(d){ var w=weekdayMon0(d); var s=new Date(d); s.setDate(d.getDate()-w); return s; }
+/* ============ 杭电校历驱动的分阶段排期引擎 ============ */
+var PHASE_META = {
+  auto:{name:"自动按杭电校历识别（推荐）",range:"全年",desc:"按日期自动匹配备课、开课周次、节假日、考试周与寒暑假"},
+  newyear:{name:"元旦与 FDE 研修班开局",range:"1/1–1/4",desc:"元旦法定假叠加 1/1–1/4 FDE 交付实战研修班"},
+  fall_wrap:{name:"期末随堂考核与收尾",range:"1/5–1/9",desc:"秋季课程收尾、随堂考核准备；完成首轮备课框架"},
+  fall_exam:{name:"秋季停课考试周",range:"1/10–1/20（官方校历）",desc:"监考、评卷与秋季课程归档；备课与论文减量不断线"},
+  prep_winter:{name:"寒假首轮与二轮备课",range:"1/21–2/4、2/14–2/21",desc:"学生 1/21 放寒假、教职工 1/25 起轮休；3/1 开课前完成两轮备课"},
+  spring_fest:{name:"春节轻量休整周",range:"2/5–2/13（春节法定假）",desc:"低负荷弹性任务，陪伴家人为主，备课只保留可不做强制的小步预热"},
+  prep_final:{name:"开学前备课冲刺周",range:"2/22–2/28",desc:"2/22 教职工上班、2/26 学生报到，3/1 正式开课前最后冲刺"},
+  holiday:{name:"法定节假日弹性模式",range:"清明/劳动/端午/中秋/国庆",desc:"节假日自动降低任务负荷，保留阅读与轻量主线推进"},
+  teach_h1:{name:"春季学期前半程 W1–W9",range:"3/1–5/2（校历第 1–9 周）",desc:"3/1 正式上课：前端、Web 服务器、生产实习、创新实践；课设做 W10 前置准备"},
+  teach_h2:{name:"春季学期后半程 W10–W16",range:"5/3–6/19（校历第 10–16 周）",desc:"专业课程设计（网站）5/3 启动（首课窗口 5/6–5/9），五门课协同交付与答辩"},
+  exam_spring:{name:"春季停课考试与 FDE 半年验收",range:"6/20–6/30（官方停课考试）",desc:"停课考试与成绩归档；6/30 前交出个人 FDE 半年证据包"},
+  summer:{name:"暑期短学期实践与竞赛集训",range:"7/1–8/31",desc:"学生 7/1 放暑假、教职工 7/5 起轮休；校历暑期实践教学与竞赛集训 + 科研整块推进"},
+  autumn:{name:"秋季学期教学与年度冲刺（预排）",range:"9/1–12/31（待官方秋校历微调）",desc:"9 月上旬开学准备与短学期实践窗口，随后秋季教学；11/30 论文硬死线"}
+};
+var PHASE_KEYS = ["auto","newyear","fall_wrap","fall_exam","prep_winter","spring_fest","prep_final","holiday","teach_h1","teach_h2","exam_spring","summer","autumn"];
+
+function holidayName(ds){
+  if(ds>="2027-01-01" && ds<="2027-01-03") return "元旦假期";
+  if(ds>="2027-02-05" && ds<="2027-02-13") return "春节假期";
+  if(ds>="2027-04-03" && ds<="2027-04-05") return "清明假期";
+  if(ds>="2027-05-01" && ds<="2027-05-05") return "劳动节假期";
+  if(ds==="2027-06-09") return "端午节假期";
+  if(ds==="2027-09-15") return "中秋节假期";
+  if(ds>="2027-10-01" && ds<="2027-10-07") return "国庆假期";
+  return null;
+}
+function detectPhase(ds){
+  if(ds<"2027-01-01") return "legacy";
+  if(ds>="2027-01-01" && ds<="2027-01-04") return "newyear";
+  if(ds>="2027-01-05" && ds<="2027-01-09") return "fall_wrap";
+  if(ds>="2027-01-10" && ds<="2027-01-20") return "fall_exam";
+  if(ds>="2027-02-05" && ds<="2027-02-13") return "spring_fest";
+  if(ds==="2027-01-31" || ds==="2027-02-14") return "prep_winter"; /* 国务院调休日处于寒假内，按备课 */
+  if(holidayName(ds)) return "holiday";
+  if(ds==="2027-05-08" || ds==="2027-09-26" || ds==="2027-10-09") return "makeup_day";
+  if(ds<"2027-02-22") return "prep_winter";
+  if(ds<="2027-02-28") return "prep_final";
+  if(ds<"2027-05-03") return "teach_h1";
+  if(ds<"2027-06-20") return "teach_h2";
+  if(ds<="2027-06-30") return "exam_spring";
+  if(ds<="2027-08-31") return "summer";
+  return "autumn";
+}
+function activeDayPhase(d){
+  var ds=dstr(d);
+  if(ds===TODAY_S && state.dayPhase && state.dayPhase!=="auto") return state.dayPhase;
+  if(ds<"2027-01-01") return "legacy";
+  return detectPhase(ds);
+}
+function taskKeyFor(d, wk, idx){
+  var ds=dstr(d);
+  if(ds<"2027-01-01") return (IS_PRESTART?("p_"+idx):("t"+wk+"_"+idx));
+  return "y27_"+ds+"_"+idx;
+}
+
+/* 前端与 Web 服务器 16 周教学重点（对齐校历 W1–W16） */
+var FE_WEEKS = [
+  "W1 FDE 标准与课程地图：分组选题、六域自评与 AI 使用红线发布",
+  "W2 HTML5 语义与开发环境：Git/Vite 建仓、页面骨架首次提交",
+  "W3 场景诊断与价值定义：访谈≥3人、as-is 流程图、《场景诊断报告》",
+  "W4 语义化表单、ARIA 与可访问性：业务表单页 + a11y 自检",
+  "W5 CSS Flex/Grid 与响应式设计令牌：多端业务看板布局",
+  "W6 JavaScript ES6、DOM 与异步 fetch：交互组件开发",
+  "W7 组件化与前端框架：组件拆分与小组复用清单",
+  "W8 构建部署与阶段评审 I：前端界面部署上线 + Lighthouse",
+  "W9 LLM API 与提示词工程：流式输出、提示注入与 AI 安全边界",
+  "W10 RAG 与知识库构建：文档切分、向量检索与引用溯源",
+  "W11 Evals 评测集与基线：50–100 条评测（含边界/对抗）与错误归因",
+  "W12 置信度三档分流与阶段评审 II：AI 直答/草稿/转人工界面",
+  "W13 系统集成与运行保障：鉴权、日志、监控与灰度上线",
+  "W14 四维指标看板与成效验证：效果/效率/使用/合规 before-after 归因",
+  "W15 用户测试、Runbook 交接与微场景复用验证",
+  "W16 结课答辩与 FDE 初级能力对标、个人贡献陈述"
+];
+var SRV_WEEKS = [
+  "W1 HTTP/REST 契约、OpenAPI 与服务端项目环境搭建",
+  "W2 路由与控制器/服务分层，统一项目目录结构",
+  "W3 请求参数校验、统一响应格式与全局异常处理",
+  "W4 数据库建模、SQL 与核心业务 CRUD 接口",
+  "W5 事务、索引优化与数据访问层封装",
+  "W6 密码安全、会话管理与 JWT/RBAC 权限鉴权",
+  "W7 CORS 跨域治理与前后端联调、接口单元测试",
+  "W8 Docker 容器化、反向代理/HTTPS 与部署上线联调 I",
+  "W9 知识库文档解析、清洗切分与元数据入库",
+  "W10 向量数据库与 RAG 检索接口、引用来源返回",
+  "W11 LLM 网关、SSE 流式输出与批量评测接口",
+  "W12 置信度三档分流 API、人工接管与兜底保护",
+  "W13 会话归档、操作审计、日志监控与灰度发布",
+  "W14 缓存、限流、接口压测与运行指标采集",
+  "W15 安全自查（SQL注入/XSS/越权/密钥泄漏）与 Runbook",
+  "W16 服务验收、备份回滚演练与结课联调答辩"
+];
+/* 专业课程设计（网站）后半学期周任务：W9 预热，W10–W16 正式 */
+var KS_WEEKS = {
+  9:"课设前置预热（非正式上课）：发布题目库与场景征集、组队意向摸底、发放预习包与评分 Rubric",
+  10:"课设 W10 启动：5/1–5/5 劳动节假缓冲，5/6–5/9 首课窗口完成企业命题发布、客户访谈与开题组队",
+  11:"课设 W11 架构契约周：前后端技术选型评审、OpenAPI 接口契约与数据库 ER 图签字确认",
+  12:"课设 W12 核心链路 Sprint 1：业务 CRUD、鉴权与数据库联调，交付 Alpha 版本与站会纪要",
+  13:"课设 W13 AI 与评测 Sprint 2：知识库接入、Evals 评测集与置信度分流/人工兜底，交付 Beta 版",
+  14:"课设 W14 生产化冲刺：部署上线、日志监控、安全合规自查与压力测试，产出 RC 版与部署脚本",
+  15:"课设 W15 真实用户试用：≥10 名目标用户或业务方试用，采集四维指标（注意 6/9 端午调课）",
+  16:"课设 W16 结课答辩周（6/14–6/19 为主）：四维验收答辩、个人贡献陈述、作品集市与证据包归档"
+};
+var FDE_M_FOCUS = [
+  "M1 L1 攻坚：知识库/RAG 原型与 50–100 条评测集跑基线",
+  "M2 L2 链路开发：三档分流阈值设计与核心前后端联调",
+  "M3 L2 试运行：部署上线、日志监控与首轮真实用户试用",
+  "M4 L2 验收：四维看板数据采集、阈值调优与成效归因报告",
+  "M5 L3 回流：人工修订审核回流 SOP、回归评测门禁与第二场景 POC",
+  "M6 半年总验收：跨场景复用对比报告、白皮书初稿与半年证据包归档"
+];
+function fdeFocus(ds){
+  var m=parseInt(ds.slice(5,7),10);
+  if(m>=1 && m<=6) return FDE_M_FOCUS[m-1];
+  return "下半年深化：跨行业第二/第三场景复用 + 认证证据与方法论沉淀";
+}
+function rotateSport(wk){
+  return [["跑步 5km 轻松跑","傍晚"],["健身：力量 + 核心","傍晚"],["网球 1.5h（每周固定）","傍晚"],["跑步 5km 轻松跑","傍晚"],["健身：力量 + 核心","傍晚"],["半马长距离 / 节奏跑","清晨"],["轻松跑 / 拉伸恢复","傍晚"]][wk];
+}
+
+/* 每日特殊日期定制（优先于阶段周模板中的教学项注入） */
+function specialDayTasks(d){
+  var ds=dstr(d), w=weekdayMon0(d);
+  if(ds==="2027-02-22") return [
+    ["teach","2/22 教职工正式上班：教务系统核对五门课个人课表、教学班、教室/实验室与学时划分","上午"],
+    ["book","专著深写 1.5h（上午剩余时间或晚间）","晚间"],
+    ["fde",fdeFocus(ds)+"，把备课中整理好的知识库材料归档","下午"],
+    ["paper","论文推进 1h（选题提纲或文献核验）","下午"],
+    ["sport","跑步 4km 调整开学作息","傍晚"]];
+  if(ds==="2027-02-23") return [
+    ["teach","实验室/机房与多媒体教室实测：浏览器版本、Git、Node/Python 环境与大模型 API 连通性测试","上午"],
+    ["teach","统一 API 代理 Key、调用配额与预算上限方案落地（防学生私注册境外 API）","下午"],
+    ["book","专著推进 1.5h","晚间"],["fde",fdeFocus(ds),"晚间"],["sport","力量训练 40 分钟","傍晚"]];
+  if(ds==="2027-02-24") return [
+    ["teach","开学第一课完整试讲（前端 + Web 服务器各 1 遍）：讲清 FDE 项目主线、六域交付物与考核权重","上午"],
+    ["teach","第 1 周教案、课件、课堂签到与分组名单定稿；设计 1 页「课程地图」发给学生","下午"],
+    ["book","专著深写 1h","晚间"],["sport","轻松跑 5km","傍晚"]];
+  if(ds==="2027-02-25") return [
+    ["teach","课程平台与资料包上传：大纲、进度表、Rubric 评分表、《AI 使用说明》模板与 Git 仓库模板","上午"],
+    ["teach","场景方对接确认：图书馆/学院部门/合作企业《需求确认单》与访谈时间窗口落定","下午"],
+    ["book","专著推进 1.5h","晚间"],["fde",fdeFocus(ds),"晚间"],["sport","网球或快走 1h","傍晚"]];
+  if(ds==="2027-02-26") return [
+    ["teach","【学生报到日】发布开课通知、课程群、第一节课前预习单与软件预装指引；核对选课名单变动","上午"],
+    ["teach","为报到学生答疑环境安装问题；确认迟到/补选学生补做方案","下午"],
+    ["book","专著深写 1.5h","晚间"],["paper","论文推进 1h","下午"],["sport","跑步 4km 放松","傍晚"]];
+  if(ds==="2027-02-27") return [
+    ["teach","全流程彩排：从拉取仓库、启动后端到访问 AI 问答跑通一遍，并写好「断网/API 故障」降级预案","上午"],
+    ["teach","整理开学材料包（备课本、点名册、实验日志表、教学日历打印版）","下午"],
+    ["read","阅读 30 分钟，给寒假备课期收尾","晚间"],["sport","长距离轻松跑 8km","清晨"]];
+  if(ds==="2027-02-28") return [
+    ["teach","明日 3/1 正式开课最终检查：课件备份（U盘+云盘双份）、PPT 字体兼容、实验账号与示例数据核对","上午"],
+    ["teach","21:30 前收起电脑早睡，把闹钟提前 20 分钟；心态归零准备开学第一课","晚间"],
+    ["read","轻阅读 20 分钟，不做高强度工作","晚间"],["sport","拉伸放松 30 分钟","傍晚"]];
+  if(ds==="2027-03-01") return [
+    ["teach","【3/1 正式上课 · 第1周】上好开学第一课：发布课程地图、FDE 项目分组与 W1–W5 AI 禁用规则","课表时段"],
+    ["teach","课后 30 分钟复盘首日学情（学生先修基础、环境装机卡点），微调 W2 教案","下午"],
+    ["paper","论文深写 1.5h（无课时段优先）","上午"],
+    ["book","专著推进 1h（开学第一天保持不断线）","晚间"],
+    ["sport","跑步 5km 轻松跑，缓解开课疲劳","傍晚"]];
+  if(ds==="2027-05-06" || ds==="2027-05-07"){
+    return [
+      ["teach","【课设（网站）首课窗口】劳动节假后开课：发布企业命题清单、演示「需求→契约→上线」全流程，布置访谈任务","课表时段"],
+      ["teach","前端 / Web 服务器按第 10 周进度推进（RAG 知识库与检索接口）","课表时段"],
+      ["book","专著初稿收尾 1h（守住 5 月全书初稿齐目标）","晚间"],
+      ["fde",fdeFocus(ds),"晚间"],["sport","跑步或健身 45 分钟","傍晚"]];
+  }
+  return null;
+}
+
+function getDayPlan(d, forcePh){
+  var ds=dstr(d), w=weekdayMon0(d);
+  if(ds<"2027-01-01" && !forcePh) return IS_PRESTART?PLAN_DAY_TASKS:DAY_PLAN[w];
+  var sp = (forcePh && forcePh!=="prep_final") ? null : specialDayTasks(d);
+  if(sp) return sp;
+  var ph=forcePh||activeDayPhase(d);
+  var sport=rotateSport(w);
+
+  if(ph==="newyear"){
+    return [
+      ["fde","1/1–1/4 第 34 期企业级智能体开发与 FDE 交付实战研修班：全程参训、每日整理 3 条可落地清单","全天"],
+      ["read","元旦假期轻松阅读 30 分钟（《人类简史》开篇）","晚间"],
+      ["sport","饭后快走 / 拉伸 40 分钟","傍晚"],
+      ["teach",ds==="2027-01-04"?"研修班结业复盘：把学到的方法转成《春季备课升级清单》":"假期只做轻笔记：把研修班工具记入备课灵感本","晚间"]
+    ];
+  }
+  if(ph==="holiday"){
+    var hname=holidayName(ds)||"节假日";
+    return [
+      ["read",hname+"轻松阅读 30–40 分钟（不赶进度）","上午"],
+      ["sport","户外步行 / 慢跑 / 陪伴家人活动 45 分钟","傍晚"],
+      ["teach","轻量弹性（可选）：翻看下周教案或学生作品 20–30 分钟，有灵感记两笔即可","弹性"],
+      ["book","轻量弹性（可选）：记录 1 条书稿修改想法，不安排硬性字数","弹性"]
+    ];
+  }
+  if(ph==="spring_fest"){
+    return [
+      ["read","春节轻阅读 20–30 分钟（读自己真正想读的段落）","弹性"],
+      ["sport","除夕至初三拜年步行 6000 步，初四起恢复 30 分钟慢跑","傍晚"],
+      ["fde","仅做兴趣型探索（可选，30 分钟以内）：试玩研修班学到的工具，不碰硬指标","弹性"]
+    ];
+  }
+  if(ph==="fall_wrap"){
+    var fw=[
+      [["teach","秋季随堂考查收尾与成绩材料核对","上午"],["teach","备课第一轮：五门课教学大纲与现行学分学时逐项对齐，标出差异","下午"],["paper","论文选题框架 1h","晚间"],["book","专著推进 1h","晚间"],["sport","跑步 5km","傍晚"]],
+      [["teach","网页前端备课：确定 16 周 FDE 项目主线与场景清单（图书馆/非遗/健康科普）","上午"],["paper","论文数据与文献整理 1.5h","下午"],["read","主题阅读 20 分钟","睡前"],["sport","力量训练","傍晚"]],
+      [["teach","Web 服务器编程备课：梳理课程实验链路（路由→数据库→鉴权→部署）","上午"],["book","专著推进 1.5h","下午"],["fde","研修班方法内化：写出个人 FDE 半年项目场景候选 3 个","晚间"],["sport","网球 1.5h","傍晚"]],
+      [["teach","生产实习与创新实践备课：起草实习指导书框架、企业导师沟通模板与安全规范清单","上午"],["paper","论文章节初写 1.5h","下午"],["book","专著推进 1h","晚间"],["sport","跑步 5km","傍晚"]],
+      [["teach","专业课程设计（网站）提前备课：按后半学期开课倒排 W10–W16 题目库与企业命题方向","上午"],["patent","专利方向梳理：从课程项目提炼 3 个候选点","下午"],["read","阅读 20 分钟","睡前"],["sport","力量训练","傍晚"]],
+      [["teach","备课周复盘：补齐本周未完成的大纲/教案，整理寒假备课资料夹","上午"],["paper","整块写作 2h","下午"],["sport","长距离慢跑 8km","清晨"],["read","周读书笔记","晚间"]],
+      [["book","专著周复盘与下周 2 章小目标","上午"],["teach","下周备课三件事排期（前 4 周课件、实验账号、题目库）","下午"],["fde","FDE 半年场景方候选名单筛选（校企合作/朋友公司/校内部门）","晚间"],["sport","拉伸恢复 30 分钟","傍晚"]]
+    ];
+    return fw[w];
+  }
+  if(ph==="fall_exam"){
+    return [
+      ["teach","全校停课考试周（1/10–1/20）：按教务安排执行监考、考务值班与试卷袋核验","考试时段"],
+      ["teach","考后试卷评阅、成绩录入与秋季学期教学材料归档（考试期内按批次完成）","下午"],
+      ["teach","备课间隙推进：完成对应课程教学日历第 1 版（标注 3/1 开课与 6/20 停课考试边界）","晚间"],
+      ["paper","论文推进 45–60 分钟（备课/考试疲劳期保底）","晚间"],
+      ["sport","快走或慢跑 30 分钟（避免久坐）","傍晚"]
+    ];
+  }
+  if(ph==="prep_winter"){
+    var pw=[
+      [["teach","前端备课：打磨 W1–W4 教案与课件（含 HTML/CSS 手写作业与防 AI 搬运课堂测验）","上午"],["book","专著深写 2h（备课期上午整块时间，考研大纲式推进）","下午"],["fde","M1/M2 FDE 实战 2h："+fdeFocus(ds),"晚间"],["sport","跑步 5km","傍晚"]],
+      [["teach","Web 服务器备课：编写实验指导书与可运行示例仓库（路由/数据库/鉴权分层示例）","上午"],["paper","论文深写 2h（趁无课整块推进）","下午"],["book","专著推进 1h","晚间"],["sport","力量训练 45 分钟","傍晚"]],
+      [["teach","生产实习 + 创新实践备课：联系 2–3 个合作企业/校内场景方，拟定实习任务清单与 FDE 诊断模板","上午"],["book","专著深写 2h","下午"],["fde","FDE 实战 1.5h："+fdeFocus(ds),"晚间"],["sport","网球 1.5h","傍晚"]],
+      [["teach","课设（网站）后半学期备课：设计 12–15 个真实选题（覆盖非遗/图书馆/客服/校园服务），写清难度与接口边界","上午"],["paper","论文推进 1.5h 或专利交底书 1h（每 2 月 1 件节点）","下午"],["book","专著推进 1h","晚间"],["sport","跑步 5km","傍晚"]],
+      [["teach","教学平台与环境准备：统一大模型 API 渠道测试、Git 课堂模板库与一键部署脚本验证","上午"],["book","专著推进 1.5h","下午"],["read","主题阅读 20 分钟","睡前"],["sport","力量训练 45 分钟","傍晚"]],
+      [["teach","前 4 周课件与实验答案自查：以「零基础学生视角」跑一遍所有代码示例，修掉跑不通的地方","上午"],["paper","论文整块写作 2.5h","下午"],["sport","长距离跑 10km","清晨"],["read","周读书笔记","晚间"]],
+      [["teach","备课周复盘与下周排期：对照 t1/t2 里程碑检查 5 门课完成度（课设只备题目库与规则）","上午"],["book","专著周复盘：统计本周净增字数与下周章配额","上午"],["fde","FDE 周复盘：本周证据链缺哪一项、下周补什么","晚间"],["sport","拉伸恢复 30 分钟","傍晚"]]
+    ];
+    return pw[w];
+  }
+  if(ph==="prep_final"){
+    var pf=[
+      [["teach","开学冲刺：按教务课表微调 W1–W2 授课节次，确认调停课规则","上午"],["book","专著推进 1h","晚间"],["fde",fdeFocus(ds),"下午"],["sport","跑步 4km","傍晚"]],
+      [["teach","开学第一课试讲与教案修订","上午"],["book","专著推进 1h","晚间"],["paper","论文提纲核对 1h","下午"],["sport","快走 40 分钟","傍晚"]],
+      [["teach","环境、账号、资料包与实验室检查收尾","全天分段"],["book","专著推进 1h","晚间"],["sport","拉伸 30 分钟","傍晚"]],
+      [["teach","报到日通知与学生答疑","上午"],["book","专著推进 1h","下午"],["read","阅读 20 分钟","晚间"],["sport","散步 30 分钟","傍晚"]]
+    ];
+    if(w<4) return pf[w];
+    return pf[2];
+  }
+  if(ph==="teach_h1" || ph==="teach_h2"){
+    var wno=springWeekNum(d); if(wno<1) wno=1; if(wno>16) wno=16;
+    var fe=FE_WEEKS[wno-1], sv=SRV_WEEKS[wno-1];
+    var fdeTask=fdeFocus(ds);
+    var h1=(ph==="teach_h1");
+    var prepNotice = (wno<8) ? "课设长期备课：收集 1 个潜在真实场景或企业命题线索（记入题目库，暂不让学生开题）"
+                            : (wno<10 ? "课设 W10 前置备课：确认题目库、评分 Rubric、机房/排课与场景方导师邀请（W9 仅发预习）"
+                                      : "课设备课与命题更新：根据当前进度维护案例提示卡与常见问题清单");
+    if(!h1){
+      var kt=KS_WEEKS[wno]||"课设按周推进";
+      var h2plans=[
+        [["teach",kt,"课表/上午"],["teach","前端授课与实验："+fe,"课表时段"],["paper","论文推进 1h（无课碎片或晚间）","晚间"],["book","专著深写 1h（保初稿节奏）","晚间"],["sport",sport[0],sport[1]]],
+        [["teach","Web 服务器授课与实验："+sv,"课表时段"],["teach",kt,"下午/课表"],["book","专著推进 1h","晚间"],["fde",fdeTask,"晚间"],["sport",sport[0],sport[1]]],
+        [["teach",kt+"（项目工位巡场与小组站会）","上午"],["teach","生产实习 / 创新实践指导与周检查","下午"],["paper","论文修改或投稿材料核对 1h","晚间"],["book","专著推进 1h","晚间"],["sport",sport[0],sport[1]]],
+        [["teach","课设代码走查与 Git 提交核验（抽查个人贡献，防搭便车）","课表时段"],["teach","前端 / Web 服务器作业反馈与联调答疑","下午"],["book","专著推进 1h","晚间"],["patent","从课设 Sprint 中记录 1 个可申报技术点","晚间"],["sport",sport[0],sport[1]]],
+        [["teach","五门课周小结：批改反馈、评分明细录入与学生困难清单更新","上午"],["teach",kt+"（验收本周里程碑完成度）","下午"],["book","专著推进 1h","晚间"],["read","主题阅读 20 分钟","睡前"],["sport",sport[0],sport[1]]],
+        [["teach","课设/竞赛作品集中打磨（2–3h，带学生冲刺优秀作品）","上午"],["book","专著周末主块深写 2.5h","下午"],["paper","论文整块写作 2h","下午"],["read","阅读 + 周读书笔记","晚间"],["sport",sport[0],sport[1]]],
+        [["book","专著周复盘：距离 6/30 初稿/统稿门槛还差多少","上午"],["teach","下周五门课教案与实验环境准备（含课设下周冲刺任务发布文案）","上午"],["paper","下周论文任务排期 30 分钟","下午"],["fde","FDE 周复盘：证据链与课程素材双向归档","晚间"],["sport",sport[0],sport[1]]]
+      ];
+      return h2plans[w];
+    }
+    var h1plans=[
+      [["teach","前端授课与工位实践："+fe,"课表时段"],["paper","论文深写 1.5h（无课上午优先）","上午"],["book","专著推进 1h（晚间不断线）","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","Web 服务器授课与实验："+sv,"课表时段"],["book","专著深写 1.5h（利用上午空档）","上午"],["fde",fdeTask,"晚间"],["sport",sport[0],sport[1]]],
+      [["teach","生产实习 / 创新实践指导：学生场景立项、访谈推进与进展打卡检查","下午"],["paper","论文写作与文献/数据核验 1.5h","上午"],["contest","竞赛苗子选拔与组队辅导（3 月起对接 4C 通知）","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","前端与 Web 服务器代码走查、实验报告反馈；课堂知识点补漏微课","课表时段"],["teach",prepNotice,"下午"],["book","专著推进 1.5h","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","周作业批改、Git 提交检查与学情台账更新（记录谁跟得上/谁掉队）","上午"],["paper","论文章节修改 1.5h","下午"],["read","主题阅读 20 分钟","睡前"],["sport",sport[0],sport[1]]],
+      [["contest","学生竞赛作品答疑与作品打磨（弹性 2 小时）","上午"],["paper","论文整块写作 2.5h（一周主攻）","下午"],["book","专著周末主块深写 2h","下午"],["read","阅读 + 周读书笔记","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","下周备课 1.5h：写好下周教案、实验任务单与课堂小测题（遵守 AI 分层规则）","上午"],["book","专著周复盘：完成度 vs 本周配额，补差 1h","上午"],["paper","论文周复盘与下周选题/小节计划 30 分钟","下午"],["fde","FDE 周复盘：六域证据链进度与下周实验安排","晚间"],["sport",sport[0],sport[1]]]
+    ];
+    return h1plans[w];
+  }
+  if(ph==="exam_spring"){
+    var nearEnd=(ds>="2027-06-27");
+    var arr=[
+      ["teach","全校停课考试（6/20–6/30）：按教务通知完成监考、考务与考场记录（无监考时段做评卷）","考试时段"],
+      ["teach","五门课成绩评定、考卷/大作业归档与教学总结撰写（课设答辩成绩核签）","下午"],
+      ["book","专著统稿、去重与查重前自检 1.5h（守住 6/30 完成 80% 硬门槛）","晚间"],
+      ["sport","傍晚慢跑 30–40 分钟，舒缓连续阅卷疲劳","傍晚"]
+    ];
+    if(nearEnd){
+      arr.splice(2,0,["fde","【6/30 半年硬节点冲刺】"+fdeTask+"——逐项核对半年证据包完整性","上午"]);
+    }
+    return arr;
+  }
+  if(ph==="summer"){
+    var sm=[
+      [["contest","暑期竞赛集训：4C 国赛 / 未来设计师等作品集中打磨（7–8 月核心）","上午"],["book","专著/书稿整块写作 2h（暑期深度推进）","下午"],["paper","SSCI 数据重做与论文初写 1.5h","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","暑期短学期实践 / 生产实习集中环节：企业现场对接与学生驻场指导（按学院安排）","上午"],["book","书稿修订 1.5h","下午"],["fde","下半年 FDE 深化："+fdeFocus(ds),"晚间"],["sport",sport[0],sport[1]]],
+      [["teach","暑期实习学生中期走访与安全教育（线下或线上会议）","上午"],["paper","论文初稿写作 2h（暑期主攻 SSCI 第 1 篇）","下午"],["read","暑期深读 30 分钟","睡前"],["sport",sport[0],sport[1]]],
+      [["contest","竞赛答辩模拟与评委追问演练（8 分钟限时）","上午"],["book","专著/申报材料校对与引用核验 1.5h","下午"],["patent","暑期学生项目专利点挖掘与交底书修改","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","暑期短学期/实习周成果验收、学生周报点评与成绩记录","上午"],["paper","论文投稿合规检查（AI 披露、作者顺序、期刊格式）","下午"],["fde",fdeFocus(ds),"晚间"],["sport",sport[0],sport[1]]],
+      [["contest","国赛作品最终封装、演示视频录制与材料备份","上午"],["book","周末整块阅读与书稿复盘 2h","下午"],["sport","清晨长距离拉练（避开高温）","清晨"],["read","周读书笔记","晚间"]],
+      [["teach","下周实习/集训安排与家校/企业安全沟通清单","上午"],["paper","论文与专著周进度对账","上午"],["fde","FDE 周复盘与下半年场景库维护","晚间"],["sport","游泳/散步等低冲击恢复运动","傍晚"]]
+    ];
+    return sm[w];
+  }
+  /* autumn 预排：9/1–9/12 为开学准备与短学期窗口 */
+  if(ph==="autumn"){
+    var dsMonth=parseInt(ds.slice(5,7),10), dsDay=parseInt(ds.slice(8,10),10);
+    var earlyAut = (dsMonth===9 && dsDay<=12);
+    var aw=[
+      [["teach",earlyAut?"秋季开学准备：待官方 2027–2028 校历发布后校准开课周，核对秋季个人课表":"秋季课程授课与课堂反馈（按个人课表与正式校历执行）","课表时段"],["paper","论文深写 1.5h（11/30 硬死线倒推）","上午"],["book","专著后续修订/反馈跟踪 1h","晚间"],["sport",sport[0],sport[1]]],
+      [["teach",earlyAut?"9 月短学期实践/新生始业教育协助（校历注：本科生 9 月短学期实践由学院制定）":"FDE 课改课程实验与代码走查","课表时段"],["book","专著修订或论文修改 1.5h","下午"],["fde",fdeFocus(ds),"晚间"],["sport",sport[0],sport[1]]],
+      [["teach","课程教研与学生项目进度检查（优秀作品二次打磨）","下午"],["paper","论文写作与审稿意见回复准备 2h","上午"],["contest","下半年竞赛（文旅国赛/多媒体）指导","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","课程作业评价与过程性数据采集（支撑 FDE 教改实证论文）","上午"],["book","专著或教改论文推进 1.5h","下午"],["patent","发明专利技术交底与撰写（10/31 a5 节点）","晚间"],["sport",sport[0],sport[1]]],
+      [["teach","周教学复盘与学生答疑","上午"],["paper","论文投稿冲刺与格式合规检查（紧盯 11/30 硬死线）","下午"],["read","主题阅读 20 分钟","睡前"],["sport",sport[0],sport[1]]],
+      [["contest","学生竞赛作品评审与答辩模拟","上午"],["paper","论文整块写作 2.5h","下午"],["book","专著/教材案例整理 2h","下午"],["read","周读书笔记","晚间"],["sport",sport[0],sport[1]]],
+      [["paper","论文与科研周复盘（对照 p6 11/30 死线）","上午"],["teach","下周教案、课件与课堂测验准备 1.5h","上午"],["book","周阅读与专著复盘","下午"],["fde","FDE 周复盘：年度白皮书与认证证据包进度","晚间"],["sport",sport[0],sport[1]]]
+    ];
+    return aw[w];
+  }
+  return DAY_PLAN[w];
+}
+
 function renderWeekbar(){
   var ws=weekStart(TODAY), box=document.getElementById("weekbar"); box.innerHTML="";
   var names=["一","二","三","四","五","六","日"];
   for(var i=0;i<7;i++){
     var d=new Date(ws); d.setDate(ws.getDate()+i);
     var dd=ensureDay(d), ds=dstr(d), pre=ds<START_S;
-    var tot=pre?0:(DAY_PLAN[i].length + dd.custom.length);
+    var plan=ds<START_S?[]:getDayPlan(d);
+    var tot=pre?0:(plan.length + dd.custom.length);
     var done=0;
     if(!pre){
-      DAY_PLAN[i].forEach(function(_,j){ if(dd.done["t"+i+"_"+j]) done++; });
+      plan.forEach(function(_,j){ if(dd.done[taskKeyFor(d,i,j)]) done++; });
       dd.custom.forEach(function(c,idx){ if(dd.done["c"+idx]) done++; });
     }
     var pct=tot? Math.round(done/tot*100):0;
@@ -687,30 +1072,46 @@ function renderWeekbar(){
     box.appendChild(el);
   }
 }
-/* 显式每日模板（周一到周日，每条：[主线, 动作, 时段]） */
+/* 兼容保留原通用周模板（仅用于 2026 旧打卡记录索引） */
 var DAY_PLAN = [
-  /* 周一 */
   [["teach","备课：网页前端技术 / Web服务器编程 课件与实验","上午"],["paper","论文深写 2h（CSSCI/SSCI 双轨之一）","上午"],["book","专著推进 1h（章节起草）","晚间"],["sport","跑步 5km 轻松跑","傍晚"]],
-  /* 周二 */
   [["book","专著深写 2h（冲 80% 门槛）","上午"],["patent","发明专利交底书 / 撰写（每 2 月 1 件）","下午"],["sport","健身：力量 + 核心","傍晚"],["read","人类发展主题阅读 20 分钟 + 核心笔记","睡前"]],
-  /* 周三 */
-  [["paper","论文深写 2h + 数据/文献核验","上午"],["contest","竞赛指导：学生组队 / 选题 / 作品打磨","下午"],["sport","网球 1.5h（每周固定）","傍晚"],["fde","FDE 推进 1h：场景诊断 / 知识库 / 评测集（六域证据链）","晚间"]],
-  /* 周四 */
-  [["teach","生产实习 / 专业课程设计（网站）指导与检查","上午"],["book","专著推进 1.5h","下午"],["sport","跑步 5km 轻松跑","傍晚"],["fde","FDE 推进 1h：RAG / 分流 / 系统联调 + 交付物留痕","晚间"]],
-  /* 周五 */
+  [["paper","论文深写 2h + 数据/文献核验","上午"],["contest","竞赛指导：学生组队 / 选题 / 作品打磨","下午"],["sport","网球 1.5h（每周固定）","傍晚"],["fde","FDE 推进 1h：场景诊断 / 知识库 / 评测集","晚间"]],
+  [["teach","生产实习 / 专业课程设计（网站）指导与检查","上午"],["book","专著推进 1.5h","下午"],["sport","跑步 5km 轻松跑","傍晚"],["fde","FDE 推进 1h：RAG / 分流 / 系统联调","晚间"]],
   [["patent","专利检索与权利要求打磨","上午"],["contest","竞赛作品评审与修改清单","下午"],["read","人类发展主题阅读 20 分钟","睡前"],["sport","健身：力量 + 核心","傍晚"]],
-  /* 周六 */
   [["sport","半马长距离 / 节奏跑（本周重点课）","清晨"],["paper","论文整块写作 2.5h（一周主攻）","上午"],["teach","课程设计（网站）优秀作品沉淀为竞赛素材","下午"],["read","人类发展主题阅读 + 周读书笔记","晚间"]],
-  /* 周日 */
-  [["paper","周复盘：本周论文字数与下周选题","上午"],["book","周复盘：专著完成度 vs 80% 门槛","上午"],["sport","轻松跑 / 拉伸恢复","傍晚"],["contest","下周竞赛与教学任务排期","晚间"],["fde","FDE 周复盘：六域推进到哪、证据链缺什么、下周补什么","晚间"]]
+  [["paper","周复盘：本周论文字数与下周选题","上午"],["book","周复盘：专著完成度 vs 80% 门槛","上午"],["sport","轻松跑 / 拉伸恢复","傍晚"],["contest","下周竞赛与教学任务排期","晚间"],["fde","FDE 周复盘：六域推进与下周补差","晚间"]]
 ];
 
 function renderDaily(){
   var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
-  var plan=IS_PRESTART?PLAN_DAY_TASKS:DAY_PLAN[d];
+  var manualPh=!!(state.dayPhase && state.dayPhase!=="auto");
+  var plan=manualPh ? getDayPlan(TODAY, state.dayPhase) : getDayPlan(TODAY);
   var box=document.getElementById("dailyList"); box.innerHTML="";
+  var phKey=activeDayPhase(TODAY), meta=PHASE_META[phKey];
+  var hintEl=document.getElementById("todayPhaseHint");
+  var noteEl=document.getElementById("dayPhaseNote");
+  var ds=TODAY_S, hname=holidayName(ds);
+  if(ds<"2027-01-01" && !manualPh){
+    if(hintEl) hintEl.textContent = IS_PRESTART? "（计划制定日清单）":"（启动期清单）";
+  }else{
+    var wnum=springWeekNum(TODAY);
+    var wtxt=(TODAY_S>="2027-03-01" && TODAY_S<="2027-07-04") ? (" · 校历第 "+wnum+" 周") : "";
+    if(hintEl) hintEl.textContent = (meta?("（"+meta.name+wtxt+"）"):"") + (hname?(" · 今日"+hname):"");
+  }
+  var sel=document.getElementById("dayPhaseSel");
+  if(sel){
+    var curSel=state.dayPhase||"auto";
+    if(sel.options.length!==PHASE_KEYS.length){
+      sel.innerHTML="";
+      PHASE_KEYS.forEach(function(k){ var o=document.createElement("option"); o.value=k; o.textContent=PHASE_META[k].name; sel.appendChild(o); });
+      sel.onchange=function(){ state.dayPhase=this.value; save(); renderDaily(); renderWeekbar(); renderStreak(); };
+    }
+    sel.value=curSel;
+    if(noteEl) noteEl.textContent = (curSel==="auto") ? ("自动识别自「"+(meta?meta.range:"")+"」；若与教务个人课表不符可手动覆盖") : ("已手动覆盖："+(meta?meta.desc:""));
+  }
   plan.forEach(function(item,i){
-    var key=IS_PRESTART?("p_"+i):("t"+d+"_"+i);
+    var key=taskKeyFor(TODAY,d,i);
     var done=!!dd.done[key];
     var row=document.createElement("div");
     row.className="dtask"+(done?" done":"");
@@ -735,11 +1136,13 @@ function renderDaily(){
       save(); renderDaily(); renderWeekbar(); renderStreak();
     };
     row.querySelector(".del").onclick=function(){
-      dd.custom.splice(i,1);
-      var nd={}; for(var k in dd.done){ if(k.indexOf("c")===0){ /* 重建自定义勾选 */ } }
-      // 重建自定义勾选索引
-      var kept={}; for(var k in dd.done){ if(k.charAt(0)==="t"||k.indexOf("p_")===0) kept[k]=dd.done[k]; }
-      dd.done=kept; save(); renderDaily(); renderWeekbar(); renderStreak();
+      var removedIdx=i;
+      var customDone={};
+      dd.custom.forEach(function(_,ci){ if(ci!==removedIdx && dd.done["c"+ci]) customDone[ci<removedIdx?ci:ci-1]=true; });
+      dd.custom.splice(removedIdx,1);
+      for(var k in dd.done){ if(/^c\d+$/.test(k)) delete dd.done[k]; }
+      Object.keys(customDone).forEach(function(ni){ dd.done["c"+ni]=true; });
+      save(); renderDaily(); renderWeekbar(); renderStreak();
     };
     box.appendChild(row);
   });
@@ -748,21 +1151,25 @@ function renderDaily(){
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
 function todayStat(){
   var d=weekdayMon0(TODAY), dd=ensureDay(TODAY);
-  var plan=IS_PRESTART?PLAN_DAY_TASKS:DAY_PLAN[d];
+  var manualPh=!!(state.dayPhase && state.dayPhase!=="auto");
+  var plan=manualPh ? getDayPlan(TODAY, state.dayPhase) : getDayPlan(TODAY);
   var tot=plan.length+dd.custom.length, done=0;
-  plan.forEach(function(_,i){ var k=IS_PRESTART?("p_"+i):("t"+d+"_"+i); if(dd.done[k]) done++; });
+  plan.forEach(function(_,i){ if(dd.done[taskKeyFor(TODAY,d,i)]) done++; });
   dd.custom.forEach(function(_,i){ if(dd.done["c"+i]) done++; });
   return {tot:tot,done:done,pct:tot?Math.round(done/tot*100):0};
 }
 function renderStreak(){
   var st=todayStat();
   document.getElementById("todayPct").textContent=st.pct+"%";
-  // 连续打卡：当天或昨天起往前，完成率>=60% 算打卡
   var streak=0, cur=new Date(TODAY);
-  function checked(d){ if(dstr(d)<START_S) return false; var dd=ensureDay(d), wk=weekdayMon0(d), tot=DAY_PLAN[wk].length+dd.custom.length, done=0;
-    DAY_PLAN[wk].forEach(function(_,i){if(dd.done["t"+wk+"_"+i])done++;});
-    dd.custom.forEach(function(_,i){if(dd.done["c"+i])done++;});
-    return tot>0 && done/tot>=0.6; }
+  function checked(d){
+    var ds=dstr(d); if(ds<START_S) return false;
+    var dd=ensureDay(d), wk=weekdayMon0(d), plan=getDayPlan(d);
+    var tot=plan.length+dd.custom.length, done=0;
+    plan.forEach(function(_,i){ if(dd.done[taskKeyFor(d,wk,i)]) done++; });
+    dd.custom.forEach(function(_,i){ if(dd.done["c"+i]) done++; });
+    return tot>0 && done/tot>=0.6;
+  }
   if(!checked(cur)) cur.setDate(cur.getDate()-1);
   while(checked(cur)){ streak++; cur.setDate(cur.getDate()-1); }
   document.getElementById("streakN").textContent=streak;
@@ -772,16 +1179,22 @@ function renderStreak(){
 }
 function renderTodayHead(){
   var wkNames=["周一","周二","周三","周四","周五","周六","周日"];
-  var ws=weekStart(TODAY), wno=Math.floor((TODAY-ws)/604800000)+1;
   var banner=document.getElementById("startBanner");
   if(IS_PRESTART){
     document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
       '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+' · 计划制定日（正式执行 12/31 启动）</span>';
     banner.style.display="block";
-    banner.innerHTML="<b>📅 计划制定日</b>：今天只做全年规划与确认，不排执行任务；<b>八条主线全部工作计划自明日 12/31 正式启动</b>，届时按星期自动排定每日清单并开始打卡。";
+    banner.innerHTML="<b>📅 计划制定日</b>：今天只做全年规划与确认，不排执行任务；全部工作计划自明日 12/31 启动。";
   }else{
+    var extra="";
+    if(TODAY_S>="2027-03-01" && TODAY_S<="2027-07-04"){
+      var wn=springWeekNum(TODAY);
+      extra=" · 春季校历第 "+wn+" 周"+((wn===10)?"（课设启动周）":(wn>=16?"（课堂收尾/考试衔接）":""));
+    }else if(TODAY_S<"2027-03-01" && TODAY_S>="2027-01-01"){
+      extra=" · 3/1 开课前备课期";
+    }
     document.getElementById("todayDate").innerHTML=(TODAY.getMonth()+1)+"月"+TODAY.getDate()+"日"+
-      '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+' · 2027 第 '+wno+' 周（当前日期 '+TODAY.getFullYear()+' 年）</span>';
+      '<span class="wk">'+wkNames[weekdayMon0(TODAY)]+extra+'（'+TODAY.getFullYear()+' 年）</span>';
     banner.style.display="none";
   }
   var sel=document.getElementById("addLine"); sel.innerHTML="";
@@ -796,20 +1209,48 @@ function renderTodayHead(){
   document.getElementById("addText").addEventListener("keydown",function(e){ if(e.key==="Enter") document.getElementById("btnAdd").click(); });
 }
 
-/* ============ 周模板渲染 ============ */
+/* ============ 周模板渲染（随阶段选择器联动） ============ */
 function renderWkgrid(){
   var box=document.getElementById("wkgrid"); box.innerHTML="";
+  var selKey=state.wkPhase||"auto";
+  var metaKey = selKey==="auto" ? detectPhase(TODAY_S) : selKey;
+  if(metaKey==="makeup_day") metaKey = TODAY_S<"2027-02-22" ? "prep_winter" : "teach_h1";
+  if(metaKey==="legacy") metaKey="teach_h1";
+  /* 对假期/春节显示假期/春节模板 */
+  var meta=PHASE_META[metaKey]||PHASE_META.teach_h1;
+  var sel=document.getElementById("wkPhaseSel");
+  if(sel){
+    if(sel.options.length!==PHASE_KEYS.length){
+      sel.innerHTML="";
+      PHASE_KEYS.forEach(function(k){ var o=document.createElement("option"); o.value=k; o.textContent=PHASE_META[k].name; sel.appendChild(o); });
+      sel.onchange=function(){ state.wkPhase=this.value; save(); renderWkgrid(); };
+    }
+    sel.value=selKey;
+  }
+  var btnAuto=document.getElementById("wkPhaseAuto");
+  if(btnAuto) btnAuto.onclick=function(){ state.wkPhase="auto"; save(); renderWkgrid(); };
+  var info=document.getElementById("wkPhaseInfo");
+  if(info) info.innerHTML="<b>"+meta.name+"</b>（"+meta.range+"）："+meta.desc+"。"+(selKey!=="auto"?" <span style='color:#B45309'>当前为手动预览，今日打卡仍按「今日排期阶段」计算</span>":"");
+
   var names=["周一","周二","周三","周四","周五","周六","周日"];
-  DAY_PLAN.forEach(function(items,i){
+  /* 取该阶段在学期中间的一个代表周一用于生成 7 天模板 */
+  var refMap={newyear:"2027-01-04",fall_wrap:"2027-01-05",fall_exam:"2027-01-11",prep_winter:"2027-01-25",spring_fest:"2027-02-08",
+              prep_final:"2027-02-22",holiday:"2027-04-03",teach_h1:"2027-03-08",teach_h2:"2027-05-10",exam_spring:"2027-06-21",
+              summer:"2027-07-05",autumn:"2027-09-13"};
+  var ref=parseD(refMap[metaKey]||"2027-03-08");
+  for(var i=0;i<7;i++){
+    var d=new Date(ref); d.setDate(ref.getDate()+i);
+    /* 对 holiday 阶段强制取假期任务：构造清明日期 */
+    var items = (metaKey==="holiday") ? getDayPlan(parseD("2027-04-04"),"holiday") : getDayPlan(d, metaKey);
     var col=document.createElement("div");
-    var isTodayCol=!IS_PRESTART && i===weekdayMon0(TODAY);
+    var isTodayCol=(i===weekdayMon0(TODAY) && selKey==="auto");
     col.className="wkcol"+(isTodayCol?" hd":"");
-    var h='<div class="d">'+names[i]+(isTodayCol?' <small>今天</small>':'')+'</div>';
+    var h='<div class="d">'+names[i]+(isTodayCol?' <small>今天</small>':'')+(metaKey==="holiday"?' <small>节假日模板</small>':'')+'</div>';
     items.forEach(function(it){
       h+='<div class="wkitem"><span class="slot">'+it[2]+'</span><b>'+LINES[it[0]].name+'</b> · '+it[1]+'</div>';
     });
     col.innerHTML=h; box.appendChild(col);
-  });
+  }
 }
 
 /* ============ 里程碑 ============ */

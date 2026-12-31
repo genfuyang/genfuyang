@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木铎教学 · FDE 导向五课协同育人方案（木铎的 2027 知行历）</title>
+<meta name="description" content="木铎教学：对齐杭州电子科技大学 2027 校历与 3 月 1 日开课，将 FDE 工程师素养融入网页前端技术、专业课程设计（网站）、Web 服务器编程、生产实习、创新实践五门课程。">
+<meta name="theme-color" content="#1B365D">
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --amber:#D97706; --amber-soft:#FFFBEB;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --orange:#C2410C; --orange-soft:#FFF7ED;
+  --shadow:0 6px 22px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;font-size:15.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:9px 26px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 1px 6px rgba(15,23,42,.03)}
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:14px;padding:2px 0;color:var(--brand)!important;font-weight:780;font-size:15px;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{text-decoration:none}
+.brand-logo{width:30px;height:30px;border-radius:7px;display:block;flex:0 0 30px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:12px;font-weight:600;opacity:.8;padding-left:8px;border-left:1px solid var(--line2)}
+.site-nav a.nav-link{color:#475569;font-size:13.5px;font-weight:650;padding:6px 12px;border-radius:8px;white-space:nowrap}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important;text-decoration:none}
+.site-nav a.nav-link.active{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11.5px;color:var(--mute);background:#F1F5F9;border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 70px}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:32px 36px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden;margin-bottom:18px}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.11),transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;font-size:12.5px;letter-spacing:.08em;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:600}
+.hero h1{font-size:33px;line-height:1.25;margin:0 0 10px;font-weight:780;letter-spacing:-.02em}
+.hero .lead{font-size:16px;color:rgba(255,255,255,.9);max-width:980px;line-height:1.8;margin:0}
+.hero .creed{margin-top:14px;color:#FCD34D;font-weight:650;font-size:15px}
+.hero-actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-actions a{display:inline-block;padding:7px 15px;border-radius:9px;font-size:13.5px;font-weight:650;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero-actions a.primary{background:#FCD34D;color:#1B365D;border-color:#FCD34D}
+.hero-actions a:hover{text-decoration:none;background:rgba(255,255,255,.24);color:#fff}
+.hero-actions a.primary:hover{background:#FDE68A;color:#14294B}
+.jumpbar{position:sticky;top:49px;z-index:45;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 3px 12px rgba(15,23,42,.05)}
+.jumpbar .jb-label{font-size:12.5px;font-weight:750;color:var(--brand);margin:0 6px 0 4px}
+.jumpbar a{font-size:12.5px;font-weight:650;color:var(--sub);padding:4px 10px;border-radius:7px}
+.jumpbar a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.jumpbar a.on{background:var(--accent);color:#fff}
+.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;margin:14px 0 18px;line-height:1.85;font-size:15.5px;color:var(--ink);box-shadow:var(--shadow)}
+.tldr .k{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:750;padding:1px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.tldr.gold{border-left-color:var(--amber);background:#FFFCF5}
+.tldr.gold .k{background:var(--amber);color:#1B365D}
+section.sec{margin:26px 0}
+.sec-head{display:flex;align-items:baseline;gap:11px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.sec-num{font-size:15px;font-weight:780;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:7px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.sec-head h2{margin:0;font-size:22px;font-weight:760;color:var(--brand);letter-spacing:-.01em}
+.sec-head .hint{margin-left:auto;font-size:13px;color:var(--mute)}
+h3.sub-h{font-size:18px;font-weight:740;color:var(--brand);margin:22px 0 10px}
+h4{font-size:16px;font-weight:720;margin:14px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);margin-bottom:14px}
+.grid{display:grid;gap:14px}
+.grid > *{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:25px;font-weight:800;color:var(--accent);line-height:1.2;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.kpi.g .v{color:var(--gold)} .kpi.t .v{color:var(--teal)} .kpi.m .v{color:var(--moss)}
+.kpi .l{font-size:13.5px;font-weight:700;margin-top:6px;color:var(--ink)}
+.kpi .s{font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.55}
+.ct{font-size:16.5px;font-weight:740;color:var(--brand);margin:0 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs{font-size:13px;color:var(--mute);margin-bottom:10px;line-height:1.65}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.tag.gold{background:#FEF3C7;color:#B45309} .tag.teal{background:#ECFEFF;color:#0E7490} .tag.moss{background:#ECFDF5;color:#047857}
+.tag.indigo{background:#EEF2FF;color:#4338CA} .tag.orange{background:#FFF7ED;color:#C2410C} .tag.gray{background:#F1F5F9;color:#475569}
+.badge-soft{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#F1F5F9;color:var(--sub);font-weight:650}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;line-height:1.65}
+th{background:#F1F5F9;color:#1B365D;font-weight:750;text-align:left;padding:10px 11px;border-bottom:1px solid var(--line2);white-space:nowrap;font-size:13.5px}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#F8FAFC}
+tr.hl td{background:#EFF6FF!important}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{color:var(--mute)} .sub{color:var(--sub)}
+.btn{display:inline-block;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:8px;padding:6px 14px;font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.gold{background:#FFFBEB;border-color:#FCD34D;color:#92400E}
+.btn.gold:hover{background:#FEF3C7;border-color:#D97706;color:#92400E}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.tab-btn{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:10px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:all .15s}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(27,54,93,.18)}
+.panel{display:none}
+.panel.on{display:block}
+.filter-pills{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.fp{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:20px;padding:4px 12px;font:inherit;font-size:12.5px;font-weight:650;cursor:pointer}
+.fp.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.callout{background:var(--accent-soft);border:1px solid #BFDBFE;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.callout.gold{background:#FFFBEB;border-color:#FDE68A;border-left-color:#D97706}
+.callout.orange{background:#FFF7ED;border-color:#FED7AA;border-left-color:#C2410C}
+.callout.teal{background:#ECFEFF;border-color:#A5F3FC;border-left-color:#0891B2}
+blockquote{margin:12px 0;padding:11px 16px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:0 10px 10px 0;color:var(--ink);font-weight:550}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flow .step{flex:1;min-width:140px;background:#fff;border:1px solid var(--line2);border-top:4px solid var(--accent);border-radius:10px;padding:10px 12px}
+.flow .step.gold{border-top-color:var(--amber)}
+.flow .step .n{font-size:12px;font-weight:800;color:var(--accent);font-family:ui-monospace,monospace}
+.flow .step.gold .n{color:var(--gold)}
+.flow .step .t{font-size:15px;font-weight:750;margin:2px 0 4px}
+.flow .step .d{font-size:12.5px;color:var(--sub);line-height:1.55}
+.ck-item{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.65}
+.ck-item:last-child{border-bottom:none}
+.ck-item:hover{background:#F8FAFC}
+.ck-item input{margin-top:5px;width:16px;height:16px;accent-color:#1D4ED8;flex:0 0 16px;cursor:pointer}
+.ck-item.done label{text-decoration:line-through;color:var(--mute)}
+.ck-item label{cursor:pointer;flex:1}
+.pbar{height:8px;background:#E2E8F0;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar > i{display:block;height:100%;background:linear-gradient(90deg,#1D4ED8,#0E7490);border-radius:99px;transition:width .25s}
+.mat-lv{display:inline-block;min-width:42px;text-align:center;font-size:12.5px;font-weight:750;border-radius:6px;padding:2px 6px;cursor:pointer;border:none;font-family:inherit}
+.mat-3{background:#1D4ED8;color:#fff}.mat-2{background:#DBEAFE;color:#1E40AF}.mat-1{background:#FEF3C7;color:#92400E}
+.wk-row{cursor:pointer}
+.wk-row.selected td{background:#DBEAFE!important;border-top:1px solid #93C5FD;border-bottom:1px solid #93C5FD}
+.rng-row{display:grid;grid-template-columns:170px 1fr 48px;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.rng-row input[type=range]{width:100%;accent-color:#1D4ED8}
+.chart{width:100%;height:360px}
+.chart-lg{width:100%;height:420px}
+.fb{display:none;padding:14px;background:#F8FAFC;border:1px dashed var(--line2);border-radius:10px;color:var(--sub);font-size:13.5px}
+details.fold{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:10px;overflow:hidden}
+details.fold summary{cursor:pointer;padding:12px 16px;font-weight:720;color:var(--brand);background:#F8FAFC;list-style:none;display:flex;align-items:center;gap:8px}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::before{content:"▸";color:var(--accent);font-size:15px}
+details.fold[open] summary::before{content:"▾"}
+details.fold .fold-body{padding:14px 18px;border-top:1px solid var(--line)}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ref-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.ref-card .rc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ref-card .rc-title{font-size:15px;font-weight:730;color:var(--ink);line-height:1.45}
+.ref-card .rc-meta{font-size:12px;color:var(--mute);margin:4px 0 8px}
+.ref-card .rc-pts{font-size:13.5px;color:var(--sub);line-height:1.7}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+code.inline{background:#F1F5F9;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0F172A}
+@media(max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ref-grid{grid-template-columns:1fr}
+  .jumpbar{position:static}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:16px 14px 60px}
+  .hero{padding:24px 20px}
+  .hero h1{font-size:26px}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rng-row{grid-template-columns:1fr;gap:4px}
+  .site-nav{padding:8px 12px}
+  .nav-brand-sub{display:none}
+}
+@media print{
+  .site-nav,.jumpbar,.bt-btn,.tabs,.filter-pills,.btn{display:none!important}
+  .panel{display:block!important}
+  .hero{background:#fff!important;color:#000!important;border:1px solid #ccc}
+  .hero .lead,.hero .creed{color:#111!important}
+  body{background:#fff;font-size:12px}
+}
+</style>
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{--brand:#1B365D;--accent:#1D4ED8;--bg:#F4F7FB;--ink:#1E293B;--sub:#475569;--mute:#5B6B7F;--gold:#B45309;--amber:#D97706}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+</head>
+<body>
+<nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link active" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+<div class="wrap">
+<div class="jumpbar"><span class="jb-label">本页跳转</span><a href="#sec-calendar">00 校历 18 周</a><a href="#sec-prep">01 备课清单</a><a href="#sec-model">02 六域×五课矩阵</a><a href="#sec-courses">03 五门课方案</a><a href="#sec-synergy">04 跨课协同机制</a><a href="#sec-self">05 我的半年 FDE</a><a href="#sec-refs">06 依据与链接</a></div>
+
+<div class="hero">
+  <div class="hero-tag">木铎教学 · FDE 导向五课协同育人方案 · 2027 春季学期</div>
+  <h1>木铎教学</h1>
+  <p class="lead">把五门课连成一条「AI 应用交付链」：以《前线部署工程师（FDE）三级人才能力标准（试行）》的<b>双轨 · 三级 · 六域 · 四维</b>为共同语言，让学生在真实场景里从「做出页面 / 写完接口」走向「交付可运行、可评测、可复用的系统」；同时让教师本人的<b>半年 FDE 成长（1/1–6/30）</b>与备课、课堂示范、项目评审同轨推进。</p>
+  <div class="creed">核心方法论：备课即场景诊断 · 示范代码即生产交付 · 课堂试用即用户验证 · 跨课接力即组织复用</div>
+  <div class="hero-actions">
+    <a class="primary" href="#sec-courses">查看五门课程方案</a>
+    <a href="#sec-calendar">校历 18 周排布</a>
+    <a href="#sec-prep">开课备课清单</a>
+    <a href="#sec-self">我的半年 FDE 路线</a>
+    <a href="fde.html">FDE 独立专页 →</a>
+    <a href="index.html">返回 2027 知行历</a>
+  </div>
+</div>
+<div class="tldr">
+  <span class="k">结论先行</span><b>3 月 1 日（周一）正式上课，之前全部教学动作聚焦备课；后半学期《专业课程设计（网站）》在第 10 周（5 月 3 日）启动</b>。按杭电官方《2026-2027 学年校历》：第 1 教学周为 3/1–3/7，第 10 周为 5/3–5/9（恰逢 5/1–5/5 劳动节法定假，实际首课窗口为 <b>5/6–5/9</b>，第 11 周 5/10 起满负荷），常规课堂教学至第 16 周（6/14–6/20，建议课设答辩排在 6/14–6/19），<b>6/20–6/30 全校停课考试</b>，7/1 学生放暑假、7/5 教职工轮休。
+  <br><b>口径说明（诚实不虚构）</b>：网页前端按既有课改研究的 <b>64 学时 / 16 周</b>方案做完整示范；其余 4 门课的正式学时、周次节次与课程代码请以<b>教务系统个人课表与现行教学大纲</b>为准——本页提供的是「模块顺序 + 校历周锚点 + 交付物 + Rubric」，学时不同可按模块比例缩放。教务处 2026-12-24 课表公示通知要求核查个人课表、实验室地点与学时划分，已列入备课清单。
+</div>
+<div class="kpis">
+  <div class="kpi"><div class="v">3/1</div><div class="l">正式上课（校历第 1 周）</div><div class="s">2/22 教职工上班 · 2/26 学生报到 · 3/1 行课</div></div>
+  <div class="kpi g"><div class="v">5/3</div><div class="l">课设后半学期启动</div><div class="s">第 10 周锚点；5/1–5/5 假期后 5/6–5/9 首课</div></div>
+  <div class="kpi t"><div class="v">5 门 × 6 域</div><div class="l">一张 FDE 能力网</div><div class="s">前端界面 · 服务底座 · 整合交付 · 真实现场 · 创新转化</div></div>
+  <div class="kpi m"><div class="v">6/30</div><div class="l">教师 FDE 半年验收</div><div class="s">M1–M6 走通 L1→L2→L3 核心闭环并交出证据包</div></div>
+</div>
+
+<section class="sec" id="sec-calendar">
+  <div class="sec-head"><span class="sec-num">00</span><h2>校历锚点与 18 周教学时序</h2><span class="hint">点击任意周次查看该周课程排布、交付物与 AI 使用规则</span></div>
+  <div class="grid g2">
+    <div class="card">
+      <div class="ct">官方硬节点（杭州电子科技大学 2026-2027 校历）</div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>日期</th><th>校历官方安排</th><th>对五门课的意义</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">2027/1/10–1/20</td><td>全校停课考试（秋季）</td><td>减少备课排程密度，穿插教学日历初稿</td></tr>
+          <tr><td class="mono">2027/1/21 / 1/25</td><td>学生放寒假 / 教职工开始轮休</td><td>寒假备课黄金窗口开启（1/25–2/4 首轮集中备）</td></tr>
+          <tr><td class="mono">2027/2/5–2/13</td><td>春节法定放假调休（叠加寒假）</td><td>知行历自动切轻量任务，不安排重备课</td></tr>
+          <tr class="hl"><td class="mono">2027/2/22 / 2/26</td><td>教职工上班 / 全体学生报到</td><td>课表核验、试讲、环境与 API 联调最后窗口</td></tr>
+          <tr class="hl"><td class="mono">2027/3/1（周一）</td><td>正式上课 · 第 1 教学周（3/1–3/7）</td><td>前端、Web 服务器等正式开课</td></tr>
+          <tr><td class="mono">2027/4/3–4/5、5/1–5/5、6/9</td><td>清明、劳动节、端午（国务院安排；校历标 4/5、5/1、6/9）</td><td>调休补课以学校通知为准，知行历节假日自动减负</td></tr>
+          <tr class="hl"><td class="mono">2027/5/3–5/9</td><td>校历第 10 周（后半学期起点）</td><td>《专业课程设计（网站）》启动周，首课落 5/6–5/9</td></tr>
+          <tr><td class="mono">2027/6/10–6/20</td><td>本科生、研究生毕业教育及离校</td><td>涉及毕业生课程/实习需提前留好成绩与答辩时间</td></tr>
+          <tr class="hl"><td class="mono">2027/6/20–6/30</td><td>全校停课考试（校历第 17–18 周）</td><td>课设与期末答辩务必在 6/19 前主体完成</td></tr>
+          <tr><td class="mono">2027/7/1 / 7/5</td><td>学生放暑假 / 教职工轮休</td><td>暑期短学期实践、实习与竞赛集训启动</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <div class="ct">怎么读「后半学期开课」</div>
+      <p>官方校历周次圆圈明确标到第 18 周（第 1 周 3/1–3/7 … 第 10 周 5/3–5/9 … 第 16 周 6/14–6/20 … 第 18 周 6/28–7/4），其中 6/20–6/30 为全校停课考试。按「学期 18 周的后半段」理解，课程设计从<b>第 10 周（5/3）</b>进入最自然。</p>
+      <div class="callout gold">
+        <b>为什么首课不是 5/3，而是 5/6–5/9？</b><br>
+        2027 年 5 月 3 日是周一，但国务院办公厅通知劳动节 5 月 1 日至 5 月 5 日放假调休。因此第 10 周前三天属于法定假，真正可安排首课的窗口是<b>周四 5/6 至周日 5/9</b>（若学校安排 5/8 周六补周五课，按教务通知执行）。第 11 周（5/10）起进入完整教学周。
+      </div>
+      <p><b>课设备课何时开始？</b>虽然 5 月才正式上课，但课设的题目库、企业命题、Rubric 和预习包必须在<b>4 月（W5–W8）全部备好</b>，W9（4/26–5/2）向学生开放非正式预习与组队意向，避免 5 月开课才发现没有真题目。</p>
+      <p><b>秋季学期说明</b>：截至 2026-12-31，杭电《2027–2028 学年校历》尚未公开发布。下半年教学排期（含 9 月短学期实践）在知行历中标为「预排」，发布后可在知行历阶段选择器一键手动校准。</p>
+      <p class="cs">官方出处：
+        <a href="https://intedu.hdu.edu.cn/2026/0511/c12713a295185/page.htm" target="_blank" rel="noopener">杭电校历公告页 ↗</a> ·
+        <a href="https://intedu.hdu.edu.cn/_upload/article/files/6d/50/1d633b124618ac6d2ba5a192931f/38adf1e5-6256-45ad-ac7d-d3c73c34e6a6.pdf" target="_blank" rel="noopener">校历 PDF ↗</a> ·
+        <a href="https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html" target="_blank" rel="noopener">国务院 2027 放假通知 ↗</a> ·
+        <a href="https://jwc.hdu.edu.cn/2026/1224/c13476a304057/page.htm" target="_blank" rel="noopener">教务处课表公示通知 ↗</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <div class="ct">五门课程在校历时间轴上的叠加关系</div>
+    <div class="cs">蓝色段 = 课堂教学推进；琥珀段 = 假期/缓冲或预热；青绿段 = 项目冲刺与交付；灰段 = 停课考试与归档（宽度按周数比例）</div>
+    <div id="ganttBox">
+      <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--mute);margin:4px 0"><span>3/1</span><span>W5 3/29</span><span>W9 4/26</span><span>W10 5/3 课设启动</span><span>W13 5/24</span><span>W16 6/14</span><span>6/20 考试</span><span>7/4</span></div>
+      <div style="border:1px solid var(--line);border-radius:10px;padding:10px;background:#F8FAFC" id="ganttRows"></div>
+    </div>
+    <div class="table-wrap" style="margin-top:14px">
+      <table id="wk18Table">
+        <thead><tr><th>周次</th><th>校历日期</th><th>网页前端</th><th>Web 服务器</th><th>专业课程设计（网站）</th><th>AI 规则（前端）</th></tr></thead>
+        <tbody><tr class="wk-row" data-w="1" style="cursor:pointer"><td><span class="tag">W1</span></td><td class="mono">3/1–3/7</td><td>FDE 标准与课程地图</td><td>HTTP/REST 契约、OpenAPI 与服务端环境</td><td>未开课（教师做题目库与场景方储备）</td><td>禁用</td></tr><tr class="wk-row" data-w="2" style="cursor:pointer"><td><span class="tag">W2</span></td><td class="mono">3/8–3/14</td><td>前端技术栈与开发环境</td><td>路由与控制器/服务分层</td><td>未开课（教师做题目库与场景方储备）</td><td>禁用</td></tr><tr class="wk-row" data-w="3" style="cursor:pointer"><td><span class="tag">W3</span></td><td class="mono">3/15–3/21</td><td>场景诊断与价值定义</td><td>参数校验与统一异常处理</td><td>未开课（教师做题目库与场景方储备）</td><td>禁用</td></tr><tr class="wk-row" data-w="4" style="cursor:pointer"><td><span class="tag">W4</span></td><td class="mono">3/22–3/28</td><td>语义化与可访问性</td><td>数据库建模与 CRUD</td><td>未开课（教师做题目库与场景方储备）</td><td>禁用</td></tr><tr class="wk-row" data-w="5" style="cursor:pointer"><td><span class="tag">W5</span></td><td class="mono">3/29–4/4</td><td>CSS 布局与响应式</td><td>事务、索引与数据访问层</td><td>未开课（教师做题目库与场景方储备）</td><td>禁用</td></tr><tr class="wk-row" data-w="6" style="cursor:pointer"><td><span class="tag">W6</span></td><td class="mono">4/5–4/11</td><td>JavaScript 与 DOM 交互</td><td>鉴权 JWT 与 RBAC</td><td>未开课（教师做题目库与场景方储备）</td><td>草稿可用*</td></tr><tr class="wk-row" data-w="7" style="cursor:pointer"><td><span class="tag">W7</span></td><td class="mono">4/12–4/18</td><td>组件化与前端框架</td><td>CORS 与前后端联调、单元测试</td><td>未开课（教师做题目库与场景方储备）</td><td>草稿可用*</td></tr><tr class="wk-row" data-w="8" style="cursor:pointer"><td><span class="tag">W8</span></td><td class="mono">4/19–4/25</td><td>构建部署与阶段评审 I</td><td>Docker 与反向代理部署（联调 I）</td><td>未开课（教师做题目库与场景方储备）</td><td>草稿可用*</td></tr><tr class="wk-row" data-w="9" style="cursor:pointer"><td><span class="tag gold">W9</span></td><td class="mono">4/26–5/2</td><td>LLM API 与提示词工程</td><td>知识库文档解析与清洗入库</td><td>开题预热（非正式授课）</td><td>协作</td></tr><tr class="wk-row" data-w="10" style="cursor:pointer"><td><span class="tag gold">W10</span></td><td class="mono">5/3–5/9</td><td>RAG 与知识库构建</td><td>向量检索与 RAG 检索接口</td><td>开题与客户诊断（启动周）</td><td>协作</td></tr><tr class="wk-row" data-w="11" style="cursor:pointer"><td><span class="tag">W11</span></td><td class="mono">5/10–5/16</td><td>Evals 评测集与基线</td><td>LLM 网关与 SSE 流式输出</td><td>系统架构与接口契约评审</td><td>协作</td></tr><tr class="wk-row" data-w="12" style="cursor:pointer"><td><span class="tag">W12</span></td><td class="mono">5/17–5/23</td><td>置信度分流与阶段评审 II</td><td>置信度分流 API（联调 II）</td><td>核心链路 Sprint 1（Alpha）</td><td>协作</td></tr><tr class="wk-row" data-w="13" style="cursor:pointer"><td><span class="tag">W13</span></td><td class="mono">5/24–5/30</td><td>系统集成与运行保障</td><td>归档、审计、监控与灰度</td><td>AI 能力与评测 Sprint 2（Beta）</td><td>协作</td></tr><tr class="wk-row" data-w="14" style="cursor:pointer"><td><span class="tag">W14</span></td><td class="mono">5/31–6/6</td><td>四维指标看板与成效验证</td><td>缓存、限流与压测</td><td>生产化冲刺（RC 版）</td><td>协作</td></tr><tr class="wk-row" data-w="15" style="cursor:pointer"><td><span class="tag">W15</span></td><td class="mono">6/7–6/13</td><td>用户测试、交接与复用</td><td>安全自查与 Runbook</td><td>真实用户试用与四维采集</td><td>协作</td></tr><tr class="wk-row" data-w="16" style="cursor:pointer"><td><span class="tag">W16</span></td><td class="mono">6/14–6/20</td><td>结课答辩与认证对标</td><td>备份回滚与结课验收</td><td>结课答辩与作品集市</td><td>协作</td></tr><tr class="wk-row" data-w="17" style="cursor:pointer"><td><span class="tag gray">W17</span></td><td class="mono">6/21–6/27</td><td>停课考试/成绩归档（不排常规课堂授课）</td><td>停课考试/成绩归档（不排常规课堂授课）</td><td>考试周归档（已在前 16 周完成答辩）</td><td>按考试纪律</td></tr><tr class="wk-row" data-w="18" style="cursor:pointer"><td><span class="tag gray">W18</span></td><td class="mono">6/28–7/4</td><td>停课考试/成绩归档（不排常规课堂授课）</td><td>停课考试/成绩归档（不排常规课堂授课）</td><td>考试周归档（已在前 16 周完成答辩）</td><td>按考试纪律</td></tr></tbody></table></div>
+    <div class="callout" id="wkDetail" style="margin-top:12px"></div>
+  </div>
+</section>
+
+<section class="sec" id="sec-prep">
+  <div class="sec-head"><span class="sec-num">01</span><h2>开课前备课倒排（1 月–2 月）</h2><span class="hint">勾选自动保存在本机浏览器，实时显示五门课备课完成度</span></div>
+  <div class="flow">
+    <div class="step"><div class="n">阶段 A · 1/1–1/24</div><div class="t">搭骨架与对齐大纲</div><div class="d">研修班方法内化；核对教务课表与现行大纲；确定 5 门课项目主线、学时映射与评分结构；完成首轮前 4 周教案。</div></div>
+    <div class="step"><div class="n">阶段 B · 1/25–2/4</div><div class="t">首轮集中备课冲刺</div><div class="d">教职工轮休第一周整块投入：前端周教案、服务器示例仓库、课设题目库、实习指导书、创新项目库初稿成形。</div></div>
+    <div class="step gold"><div class="n">阶段 C · 2/5–2/21</div><div class="t">春节轻量周 + 二轮精备</div><div class="d">2/5–2/13 春节减负休整；2/14–2/21 完成二轮资源开发（实验代码全跑通、Rubric、API 配额与知识库样本）。</div></div>
+    <div class="step"><div class="n">阶段 D · 2/22–2/28</div><div class="t">上班核验与试讲冲刺</div><div class="d">2/22 上班核对个人课表与实验教室；2/24 完整试讲；2/26 学生报到发通知；2/28 双备份物料，3/1 准时开课。</div></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <div class="ct" style="margin:0">五门课备课核验清单（共 <span id="prepTotalN">0</span> 项）</div>
+      <div><button class="btn" type="button" onclick="prepReset()">清空勾选</button> <button class="btn primary" type="button" onclick="expandPrep(true)">全部展开</button></div>
+    </div>
+    <div class="cs" style="margin-top:6px">总完成度 <b id="prepPct">0%</b>（<span id="prepDone">0</span>/<span id="prepAll">0</span>）</div>
+    <div class="pbar"><i id="prepBar" style="width:0%"></i></div>
+<details class="fold prep-g" open><summary><span class="tag">5 项</span>网页前端技术（3/1 开课）<span class="badge-soft" data-pg="0" style="margin-left:auto">0/5</span></summary><div class="fold-body"><div class="ck-item" id="pck-0"><input type="checkbox" id="pchk-0" data-pid="0" onchange="prepToggle(0,this.checked)"><label for="pchk-0">对齐现行教学大纲：确认 64 学时（或教务批复学时）、先修要求、实验学时与期末/过程成绩比例</label></div><div class="ck-item" id="pck-1"><input type="checkbox" id="pchk-1" data-pid="1" onchange="prepToggle(1,this.checked)"><label for="pchk-1">选定 1 个教师主示范场景 + 3 个学生备选场景（附公开需求出处链接），写好 12–15 个选题卡</label></div><div class="ck-item" id="pck-2"><input type="checkbox" id="pchk-2" data-pid="2" onchange="prepToggle(2,this.checked)"><label for="pchk-2">完成 W1–W4 教案与课件（语义化、Git/Vite、场景诊断访谈提纲、表单与可访问性）</label></div><div class="ck-item" id="pck-3"><input type="checkbox" id="pchk-3" data-pid="3" onchange="prepToggle(3,this.checked)"><label for="pchk-3">编写 W1–W5 随堂手写小测题库与代码走查提问清单（守住禁 AI 生成代码期）</label></div><div class="ck-item" id="pck-4"><input type="checkbox" id="pchk-4" data-pid="4" onchange="prepToggle(4,this.checked)"><label for="pchk-4">制作《AI 使用说明》模板与六域×四维评分 Rubric（开学第 1 节课就发给学生）</label></div></div></details><details class="fold prep-g" open><summary><span class="tag">5 项</span>Web服务器编程（3/1 开课）<span class="badge-soft" data-pg="5" style="margin-left:auto">0/5</span></summary><div class="fold-body"><div class="ck-item" id="pck-5"><input type="checkbox" id="pchk-5" data-pid="5" onchange="prepToggle(5,this.checked)"><label for="pchk-5">确定课程主技术栈与版本基线（如 Node.js/Express 或 Python/FastAPI），冻结示例仓库依赖版本</label></div><div class="ck-item" id="pck-6"><input type="checkbox" id="pchk-6" data-pid="6" onchange="prepToggle(6,this.checked)"><label for="pchk-6">编写 16 周实验示例仓库：每个分支对应一周可运行代码，学生能从干净环境一键启动</label></div><div class="ck-item" id="pck-7"><input type="checkbox" id="pchk-7" data-pid="7" onchange="prepToggle(7,this.checked)"><label for="pchk-7">搭建统一 LLM API 代理通道、Key 权限隔离与调用配额上限，准备断网/限流时的本地 Mock 服务</label></div><div class="ck-item" id="pck-8"><input type="checkbox" id="pchk-8" data-pid="8" onchange="prepToggle(8,this.checked)"><label for="pchk-8">制作 Docker 部署模板、数据库初始化脚本与压测小脚本，提前在实验室机房实测</label></div><div class="ck-item" id="pck-9"><input type="checkbox" id="pchk-9" data-pid="9" onchange="prepToggle(9,this.checked)"><label for="pchk-9">准备 W8 / W12 两次前后端联合评审的接口检查清单与安全自查表</label></div></div></details><details class="fold prep-g" open><summary><span class="tag">5 项</span>专业课程设计（网站）【后半学期 5/3 启动】<span class="badge-soft" data-pg="10" style="margin-left:auto">0/5</span></summary><div class="fold-body"><div class="ck-item" id="pck-10"><input type="checkbox" id="pchk-10" data-pid="10" onchange="prepToggle(10,this.checked)"><label for="pchk-10">建立企业命题与校内真实命题库（12–15 个，标明业务方联系人、数据来源与预期四维指标）</label></div><div class="ck-item" id="pck-11"><input type="checkbox" id="pchk-11" data-pid="11" onchange="prepToggle(11,this.checked)"><label for="pchk-11">提前与图书馆/学院教务/合作企业沟通，确认 5–6 月访谈窗口与答辩可到场评委名单</label></div><div class="ck-item" id="pck-12"><input type="checkbox" id="pchk-12" data-pid="12" onchange="prepToggle(12,this.checked)"><label for="pchk-12">设计 W10–W16 冲刺甘特与契约模板（OpenAPI、ER 图、变更单、站会纪要模板）</label></div><div class="ck-item" id="pck-13"><input type="checkbox" id="pchk-13" data-pid="13" onchange="prepToggle(13,this.checked)"><label for="pchk-13">制定团队分与个人贡献系数规则（Git 提交、代码走查、个人陈述三部分交叉核验）</label></div><div class="ck-item" id="pck-14"><input type="checkbox" id="pchk-14" data-pid="14" onchange="prepToggle(14,this.checked)"><label for="pchk-14">W9（4/26–5/2）预热包准备好：预习材料、组队意向问卷与劳动节假期后首课通知文案</label></div></div></details><details class="fold prep-g" open><summary><span class="tag">5 项</span>生产实习（实践环节按学院计划）<span class="badge-soft" data-pg="15" style="margin-left:auto">0/5</span></summary><div class="fold-body"><div class="ck-item" id="pck-15"><input type="checkbox" id="pchk-15" data-pid="15" onchange="prepToggle(15,this.checked)"><label for="pchk-15">编制《生产实习指导书》：含 FDE 六域工作法、日/周报模板、安全与保密纪律</label></div><div class="ck-item" id="pck-16"><input type="checkbox" id="pchk-16" data-pid="16" onchange="prepToggle(16,this.checked)"><label for="pchk-16">落实合作企业/校内实习岗位与校企双导师名单，明确实习批次与集中实践时段</label></div><div class="ck-item" id="pck-17"><input type="checkbox" id="pchk-17" data-pid="17" onchange="prepToggle(17,this.checked)"><label for="pchk-17">设计企业真实数据合规流程：保密协议、数据脱敏规范、外部模型调用审批清单</label></div><div class="ck-item" id="pck-18"><input type="checkbox" id="pchk-18" data-pid="18" onchange="prepToggle(18,this.checked)"><label for="pchk-18">制定《场景诊断报告》评分表与企业导师评价表（对齐效果/效率/使用/合规四维）</label></div><div class="ck-item" id="pck-19"><input type="checkbox" id="pchk-19" data-pid="19" onchange="prepToggle(19,this.checked)"><label for="pchk-19">暑期短学期实践备选方案：若现场名额不足，准备可远程接入的校内真实服务运营项目池</label></div></div></details><details class="fold prep-g" open><summary><span class="tag">5 项</span>创新实践（课内外贯通）<span class="badge-soft" data-pg="20" style="margin-left:auto">0/5</span></summary><div class="fold-body"><div class="ck-item" id="pck-20"><input type="checkbox" id="pchk-20" data-pid="20" onchange="prepToggle(20,this.checked)"><label for="pchk-20">汇总 4C 计算机设计大赛、省人工智能竞赛、文旅会展、省多媒体等年度赛程时间轴</label></div><div class="ck-item" id="pck-21"><input type="checkbox" id="pchk-21" data-pid="21" onchange="prepToggle(21,this.checked)"><label for="pchk-21">建立「课程作品 → 竞赛苗子」选拔标准与首轮评审时间表（3 月组队、4–5 月省赛冲刺）</label></div><div class="ck-item" id="pck-22"><input type="checkbox" id="pchk-22" data-pid="22" onchange="prepToggle(22,this.checked)"><label for="pchk-22">组建跨课程导师小组（前端/后端/视觉/AI），为每组配 1 名高年级助教</label></div><div class="ck-item" id="pck-23"><input type="checkbox" id="pchk-23" data-pid="23" onchange="prepToggle(23,this.checked)"><label for="pchk-23">设计创新实践立项模板：强制回答用户、基线、预期指标与复用价值四问</label></div><div class="ck-item" id="pck-24"><input type="checkbox" id="pchk-24" data-pid="24" onchange="prepToggle(24,this.checked)"><label for="pchk-24">提前规划专利挖掘节点：对涉及算法/交互创新的项目，公开发表或参赛前先做专利检索与交底</label></div></div></details></div>
+</section>
+
+<section class="sec" id="sec-model">
+  <div class="sec-head"><span class="sec-num">02</span><h2>FDE 素养目标与「六域 × 五课」融入矩阵</h2><span class="hint">点击矩阵色块查看具体教学落点</span></div>
+  <div class="grid g3">
+    <div class="card">
+      <div class="ct">FDE 素养的四种内核（比工具更重要）</div>
+      <ul>
+        <li><b>客户同理与现场感</b>：先理解一线怎么做，再决定写什么代码；听得懂业务语言。</li>
+        <li><b>结果责任与指标诚信</b>：对上线后的效果负责；before/after 基线真实可查，不造漂亮数字。</li>
+        <li><b>人机协同判断力</b>：知道哪步交给 AI 提速、哪步必须人拍板（阈值、伦理、合规）；审阅 AI 产出。</li>
+        <li><b>资产沉淀与复用意识</b>：做完一个项目留下模板、SOP 和文档，让下一个人少走弯路。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="ct">三级能力在学生作品中的标尺</div>
+      <div class="callout" style="margin:8px 0"><span class="tag">L1 初级</span><b> 把点做对</b><br>在指导下解决一个环节（如做出带引用的知识库问答组件、写出一个可靠鉴权接口）。<b>前端课主力目标。</b></div>
+      <div class="callout teal" style="margin:8px 0"><span class="tag teal">L2 中级</span><b> 对链负责</b><br>独立牵头改进一条完整流程（如「咨询→置信度分流→人工修订→归档」）。<b>前端优秀生 + 课设主力目标。</b></div>
+      <div class="callout gold" style="margin:8px 0"><span class="tag gold">L3 高级</span><b> 让方法复制</b><br>沉淀知识回流 SOP、回归评测与资产包，跨班组复用。<b>课设延伸 + 生产实习/创新实践重点体验（不要求一门课全包）。</b></div>
+    </div>
+    <div class="card">
+      <div class="ct">课程思政与学术诚信自然落点</div>
+      <ul>
+        <li><b>数据诚信</b>：评测报告复跑可验证，严禁编造准确率与用户满意度——本身就是工程伦理课。</li>
+        <li><b>文化自信与科技惠民</b>：选题优先对接浙江非遗数字化、无障碍适老化、基层健康科普。</li>
+        <li><b>安全合规底线</b>：个人信息脱敏、不越权抓取、不给医疗/金融高风险场景做无监管自动决策。</li>
+        <li><b>诚实标注 AI 贡献</b>：每份作业附《AI 使用说明》，把「用了什么、改了什么、为什么改」说清楚。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ct">六域 × 五课承载强度矩阵</div>
+    <div class="cs"><span class="mat-lv mat-3">强</span> 主承载（直接考核）　<span class="mat-lv mat-2">中</span> 次承载（部分训练）　<span class="mat-lv mat-1">补</span> 课堂化替代/延伸　—— 颜色越深代表课程对该能力域的直接承载越强，点击任一格看实施细节</div>
+    <div class="table-wrap"><table id="matTable">
+      <thead><tr><th style="min-width:170px">FDE 能力域</th><th>网页前端技术</th><th>Web服务器编程</th><th>专业课程设计（网站）</th><th>生产实习</th><th>创新实践</th></tr></thead>
+      <tbody><tr><td><b>① 需求诊断与价值定义</b></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(0,0)">中</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-1" onclick="showMat(0,1)">补</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(0,2)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(0,3)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(0,4)">中</button></td></tr><tr><td><b>② 方案设计与技术适配</b></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(1,0)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(1,1)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(1,2)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(1,3)">中</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(1,4)">中</button></td></tr><tr><td><b>③ 数据治理与模型评测</b></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(2,0)">中</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(2,1)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(2,2)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(2,3)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(2,4)">强</button></td></tr><tr><td><b>④ 系统集成与运行保障</b></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(3,0)">中</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(3,1)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(3,2)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(3,3)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(3,4)">中</button></td></tr><tr><td><b>⑤ 应用运营与成效验证</b></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(4,0)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(4,1)">中</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(4,2)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(4,3)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-2" onclick="showMat(4,4)">中</button></td></tr><tr><td><b>⑥ 组织协同与经验复用</b></td><td style="text-align:center"><button type="button" class="mat-lv mat-1" onclick="showMat(5,0)">补</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-1" onclick="showMat(5,1)">补</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(5,2)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(5,3)">强</button></td><td style="text-align:center"><button type="button" class="mat-lv mat-3" onclick="showMat(5,4)">强</button></td></tr></tbody></table></div>
+    <div class="callout" id="matDetail" style="margin-top:12px"></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card">
+      <div class="ct">学生六域能力自评雷达（课堂 W1 与 W16 各测一次）</div>
+      <div class="cs">1 = 听说过　3 = 能在指导下完成　5 = 能独立交付并讲清方法。W1 与 W16 各保存一次对比，直观看到成长</div>
+<div class="rng-row"><label for="srng0"><b>①需求诊断</b></label><input type="range" min="1" max="5" step="1" value="2" id="srng0" oninput="radarChange()"><span class="mono" id="sval0" style="font-weight:700">2</span></div><div class="rng-row"><label for="srng1"><b>②方案设计</b></label><input type="range" min="1" max="5" step="1" value="2" id="srng1" oninput="radarChange()"><span class="mono" id="sval1" style="font-weight:700">2</span></div><div class="rng-row"><label for="srng2"><b>③数据评测</b></label><input type="range" min="1" max="5" step="1" value="2" id="srng2" oninput="radarChange()"><span class="mono" id="sval2" style="font-weight:700">2</span></div><div class="rng-row"><label for="srng3"><b>④集成保障</b></label><input type="range" min="1" max="5" step="1" value="2" id="srng3" oninput="radarChange()"><span class="mono" id="sval3" style="font-weight:700">2</span></div><div class="rng-row"><label for="srng4"><b>⑤成效验证</b></label><input type="range" min="1" max="5" step="1" value="2" id="srng4" oninput="radarChange()"><span class="mono" id="sval4" style="font-weight:700">2</span></div><div class="rng-row"><label for="srng5"><b>⑥组织复用</b></label><input type="range" min="1" max="5" step="1" value="2" id="srng5" oninput="radarChange()"><span class="mono" id="sval5" style="font-weight:700">2</span></div>      <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn primary" type="button" onclick="saveRadarSnapshot('w1')">存为期初（W1）快照</button>
+        <button class="btn" type="button" onclick="saveRadarSnapshot('w16')">存为期末（W16）快照</button>
+        <button class="btn" type="button" onclick="resetRadar()">重置</button>
+      </div>
+      <div class="cs" id="snapInfo" style="margin-top:8px"></div>
+    </div>
+    <div class="card">
+      <div class="ct">自评画像与补强建议</div>
+      <div id="radarChart" class="chart"></div>
+      <div id="radarFb" class="fb">图表库离线时，下方文字建议仍可正常使用。</div>
+      <div class="callout gold" id="radarAdvice" style="margin-top:10px"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sec-courses">
+  <div class="sec-head"><span class="sec-num">03</span><h2>五门课程 FDE 融入实施方案</h2><span class="hint">点击标签切换课程 · 打印时自动展开全部</span></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+    <div class="tabs" id="courseTabs" style="margin:0"><button type="button" class="tab-btn on" data-ci="0" onclick="switchCourse(0)">网页前端技术</button><button type="button" class="tab-btn" data-ci="1" onclick="switchCourse(1)">Web服务器编程</button><button type="button" class="tab-btn" data-ci="2" onclick="switchCourse(2)">专业课程设计（网站）（5/3 启动）</button><button type="button" class="tab-btn" data-ci="3" onclick="switchCourse(3)">生产实习</button><button type="button" class="tab-btn" data-ci="4" onclick="switchCourse(4)">创新实践</button></div>
+    <div><button class="btn" type="button" id="btnAllC" onclick="toggleAllCourses()">全部展开浏览</button></div>
+  </div>
+<div class="panel on" data-cpanel="0">
+  <div class="tldr"><span class="k">课程定位</span><b>升级为「AI 应用交付型前端课程」</b>：HTML5 / CSS3 / JavaScript / 组件化框架仍是技术主体，但学习目的从「做出页面」升级为「交付被业务方认可、有数据证明效果的 AI 应用界面」。64 学时（16 周 × 4 学时）可稳定达成 <b>FDE 初级（L1）能力闭环</b>，优秀项目达到 <b>中级雏形</b>；高级跨班组规模化留给课设、实习与创新实践接力。</div>
+  <div class="grid g3">
+    <div class="card"><div class="ct">贯穿项目与分组机制</div><ul>
+      <li><b>教师主示范</b>：「电商退换货智能客服」前端（L1 问答界面 → L2 三档分流与草稿修订界面 → L3 知识回流审核界面），与 FDE 标准官方示例完全对齐。</li>
+      <li><b>学生分组项目</b>：4–5 人/组，设场景负责人、前端负责人、AI 负责人、交付负责人，<b>每两周轮岗</b>，确保每人至少经历 2 个能力域。</li>
+      <li><b>2 + 2 课堂结构</b>：前 2 学时精讲与案例拆解 + 后 2 学时项目工位实践；第 8、12、16 周用于阶段评审与答辩。</li>
+    </ul></div>
+    <div class="card"><div class="ct">分层融入 AI（防代码搬运工）</div>
+      <table><thead><tr><th>阶段</th><th>规则</th><th>核验方式</th></tr></thead><tbody>
+      <tr><td><b>W1–W5 禁用期</b></td><td>严禁 AI 生成代码，仅可语法查询</td><td>无网/限网随堂手写测验、现场改 Bug</td></tr>
+      <tr><td><b>W6–W8 草稿期</b></td><td>允许草稿，关键组件须手动重构</td><td>提交《AI 使用说明》+ 代码鉴别问答</td></tr>
+      <tr><td><b>W9–W16 协作期</b></td><td>AI 参与提示词与排错，人负责审阅测试</td><td>评测集质量、归因报告、Git 历史</td></tr>
+      </tbody></table>
+    </div>
+    <div class="card"><div class="ct">三个真实场景备选（附需求出处）</div><ul>
+      <li><b>A · 文博/非遗智能导览门户</b>：数字曲牌库、越剧智能体已有真实实践。<a href="https://zjnews.zjol.com.cn/gdxw2021/202605/t20260529_31692536.shtml" target="_blank" rel="noopener">浙江在线报道 ↗</a>、<a href="https://ct.zj.gov.cn/col/col1652990/art/2026/art_10f3d5f910624cacaf808ab85688eddf.html" target="_blank" rel="noopener">省文旅厅数智化专班 ↗</a></li>
+      <li><b>B · 高校图书馆 AI 馆员门户（最易验收）</b>：本校借阅规则、数据库指南公开可核，馆员就是天然验收人。<a href="https://www.edu.cn/xxh/xy/xytp/202610/t20261010_2780864.shtml" target="_blank" rel="noopener">高校未来图书馆实践报道 ↗</a></li>
+      <li><b>C · 睡眠健康科普与就医导引</b>：只做科普与流程导引，不做诊断用药建议，低置信转人工。<a href="https://wsjkw.zj.gov.cn/col/col1202099/art/2026/art_103f49462a4641b986e1a5f0a4118618.html" target="_blank" rel="noopener">浙江省卫健委 · 中试基地 ↗</a></li>
+    </ul></div>
+  </div>
+  <div class="card">
+    <div class="ct">64 学时 · 16 周逐周实施表（精确对齐杭电 2027 校历日期）</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>周次 / 校历日期</th><th>主题与课堂任务（4 学时）</th><th>阶段交付物</th><th>FDE 域</th><th>AI 规则</th><th>节假日/联动提示</th></tr></thead><tbody><tr><td class="mono" style="white-space:nowrap"><b>W1</b><br>3/1–3/7</td><td><b>FDE 标准与课程地图</b><br>讲：FDE 起源、双轨/三级/六域/四维、前端在 AI 交付中的位置、课程地图与考核规则。练：六域能力自评、分组（4–5人）与选题。</td><td>分组名单 + 场景选题表</td><td>全景</td><td><span class="tag orange">禁用</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W2</b><br>3/8–3/14</td><td><b>前端技术栈与开发环境</b><br>讲：HTML5 语义化、DevTools、Git 版本管理、Vite 脚手架。练：环境搭建、小组主页骨架、首次 Git 提交。</td><td>可运行页面骨架 + Git 仓库</td><td>②</td><td><span class="tag orange">禁用</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr class=hl><td class="mono" style="white-space:nowrap"><b>W3</b><br>3/15–3/21</td><td><b>场景诊断与价值定义</b><br>讲：访谈方法、as-is 流程图、返工点识别、量化基线与价值假设。练：访谈 ≥3 名真实用户、画流程图、定四维目标值。</td><td>《场景诊断报告》（附需求出处链接）</td><td>①</td><td><span class="tag orange">禁用</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W4</b><br>3/22–3/28</td><td><b>语义化与可访问性</b><br>讲：语义标签、表单与校验、ARIA 与键盘可达、WCAG 基础。练：业务表单页开发 + 可访问性自检。</td><td>业务表单页 + a11y 自检表</td><td>②④</td><td><span class="tag orange">禁用</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W5</b><br>3/29–4/4</td><td><b>CSS 布局与响应式</b><br>讲：Flex/Grid、媒体查询、BEM 命名、设计令牌。练：响应式业务看板布局与多端断点适配。</td><td>响应式业务看板</td><td>②④</td><td><span class="tag orange">禁用</span></td><td style="font-size:12.5px;color:var(--sub)">4/3–4/4 周末清明假起，实操排 3/29–4/2 工作日</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W6</b><br>4/5–4/11</td><td><b>JavaScript 与 DOM 交互</b><br>讲：ES6、事件模型、异步与 fetch、状态管理入门。练：筛选、折叠、表单联动交互组件。</td><td>交互组件代码与单元自测记录</td><td>②④</td><td><span class="tag gold">草稿可用*</span></td><td style="font-size:12.5px;color:var(--sub)">4/5 清明放假，4 学时可能被冲抵 1 次，预留机动实验任务</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W7</b><br>4/12–4/18</td><td><b>组件化与前端框架</b><br>讲：Vue/React 组件、props/状态、组件通信、组件库建设。练：页面拆成可复用组件并建立小组组件清单。</td><td>组件库 + 组件复用清单</td><td>②⑥</td><td><span class="tag gold">草稿可用*</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr class=hl><td class="mono" style="white-space:nowrap"><b>W8</b><br>4/19–4/25</td><td><b>构建部署与阶段评审 I</b><br>讲：构建优化、静态托管、反向代理、Lighthouse 性能与错误监控。练：一键部署脚本 + 界面交付阶段评审。</td><td>已部署前端界面 + 评审记录</td><td>②④</td><td><span class="tag gold">草稿可用*</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W9</b><br>4/26–5/2</td><td><b>LLM API 与提示词工程</b><br>讲：API 调用、SSE 流式输出、提示词结构、提示注入与安全边界。练：接入第一个流式智能问答框。</td><td>可调用的流式 AI 问答前端</td><td>②</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">5/1–5/2 周末劳动节假；开始为课设储备</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W10</b><br>5/3–5/9</td><td><b>RAG 与知识库构建</b><br>讲：文档切分、向量检索、召回与重排、引用溯源。练：用真实业务文档建知识库，做带引用的问答。</td><td>知识库 + 带引用来源的问答页</td><td>③</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">5/1–5/5 劳动节调休，按教务通知补课或压缩 4 学时至假期后</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W11</b><br>5/10–5/16</td><td><b>Evals 评测集与基线</b><br>讲：评测集设计、边界与对抗样本、准确率/拒答率、错误类型归因。练：建 50–100 条评测集，跑基线并做错误分布。</td><td>评测集 + 基线评测报告</td><td>③</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr class=hl><td class="mono" style="white-space:nowrap"><b>W12</b><br>5/17–5/23</td><td><b>置信度分流与阶段评审 II</b><br>讲：置信度分级、高/中/低三档分流、人工兜底、幻觉抑制。练：实现分流交互 + AI 能力阶段评审。</td><td>带三档分流的应用 + 分流设计书</td><td>③⑤</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W13</b><br>5/24–5/30</td><td><b>系统集成与运行保障</b><br>讲：前后端联调、鉴权 Token 刷新、日志、监控告警、异常降级、灰度。练：联调部署到生产环境并跑通监控。</td><td>生产环境可访问系统</td><td>④</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W14</b><br>5/31–6/6</td><td><b>四维指标看板与成效验证</b><br>讲：效果/效率/使用/合规指标定义、埋点、看板与归因分析。练：采集 before/after 数据，做四维看板与归因。</td><td>四维看板 + 成效验证报告初稿</td><td>⑤</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">—</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W15</b><br>6/7–6/13</td><td><b>用户测试、交接与复用</b><br>讲：用户测试方法、反馈收集、迭代优先级、Runbook/FAQ 写作。练：真实用户测试一轮，产出交接文档并做微场景复用。</td><td>Runbook/FAQ + 复用资产包</td><td>⑤⑥</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">6/9 端午放假 1 天（周三），周四/周五排课受影响看课表</td></tr><tr class=hl><td class="mono" style="white-space:nowrap"><b>W16</b><br>6/14–6/20</td><td><b>结课答辩与认证对标</b><br>讲：FDE 分级认证对标、成长路径与就业地图。练：小组四维验收答辩 + 个人贡献陈述 + 课程复盘。</td><td>完整六域项目包 + 结课答辩</td><td>①–⑥</td><td><span class="tag teal">协作</span></td><td style="font-size:12.5px;color:var(--sub)">建议答辩排在 6/14–6/19，避开 6/20 起的停课考试</td></tr></tbody></table></div>
+  </div>
+  <div class="card">
+    <div class="ct">考核方案参考（过程 70% + 答辩 30%）</div>
+    <div class="table-wrap"><table><thead><tr><th>考核块</th><th>权重</th><th>评分要点</th></tr></thead><tbody>
+      <tr><td>场景诊断与价值定义</td><td class="mono">10%</td><td>访谈真实性、流程图准确度、基线与目标可量化、业务方确认</td></tr>
+      <tr><td>方案设计与技术适配</td><td class="mono">10%</td><td>2 套方案对比、选型理由可追溯、非技术听众能听懂</td></tr>
+      <tr><td>前端界面交付质量</td><td class="mono">15%</td><td>语义化、响应式、可访问性、跨浏览器、Git 提交规范</td></tr>
+      <tr><td>数据治理与评测</td><td class="mono">15%</td><td>知识库质量、边界/对抗评测集、错误归因、无指标造假</td></tr>
+      <tr><td>系统集成与运行保障</td><td class="mono">10%</td><td>生产可访问、鉴权/日志/异常处理、照文档可部署</td></tr>
+      <tr><td>四维成效与复用文档</td><td class="mono">10%</td><td>四维数据可回溯、归因合理、Runbook/资产被他人采用</td></tr>
+      <tr><td><b>结课答辩（含个人贡献陈述）</b></td><td class="mono"><b>30%</b></td><td>按四维验收评分，证据链优先；个人贡献陈述占答辩分一半</td></tr>
+    </tbody></table></div>
+    <p class="cs">对标说明：总评 ≥85 且六域交付物齐全者可推荐对标 FDE 初级能力；独立完成度高且成效显著者可记为「中级雏形」。课程成绩 ≠ 认证资格，需另行对接认证试点。</p>
+  </div>
+</div>
+
+<div class="panel" data-cpanel="1">
+  <div class="tldr"><span class="k">课程定位</span><b>FDE 的「生产级后端底座」</b>。模型 API 人人都能调，客户真正付钱的是稳定、安全、可审计、可运维的业务链路。本课强承载第④域「系统集成与运行保障」，并把第③域「数据治理与模型评测」从概念落到可批量运行的评测服务。<b>与《网页前端技术》共用同一组项目与同一套接口契约</b>，第 8 周和第 12 周做两次跨课联合评审。</div>
+  <div class="callout gold"><b>示例口径说明</b>：本课具体学时与授课语言以现行教学大纲为准（若大纲采用 Node.js/Express 或 Python/FastAPI 均可直接映射）。下表按 W1–W16 周次给出<b>与前端逐周对齐的模块内容</b>：若周学时少于 4 学时，将「压测、缓存、灰度」等模块转为实验选做与自学包，优先保住 <b>数据库 → 鉴权 → 部署 → 评测接口 → 分流与日志</b> 主链。</div>
+  <div class="card">
+    <div class="ct">前后端 16 周同步推进与接口对齐表</div>
+    <div class="cs">亮点：前端学到哪，后端接口就提前一周或同周备好——学生不再用纯假 JSON 做 semester 项目</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>周次/日期</th><th>Web 服务器教学模块</th><th>本周实验内容</th><th>后端交付物</th><th>前端同步主题（接口协同）</th></tr></thead><tbody><tr><td class="mono" style="white-space:nowrap"><b>W1</b> 3/1–3/7</td><td><b>HTTP/REST 契约、OpenAPI 与服务端环境</b></td><td>HTTP 报文、状态码、REST 资源命名、OpenAPI 文档与项目脚手架；统一接口前缀与错误码规范</td><td>OpenAPI v1 文档 + 可启动服务骨架</td><td>FDE 标准与课程地图</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W2</b> 3/8–3/14</td><td><b>路由与控制器/服务分层</b></td><td>路由、控制器、Service 分层；与前端 W2 目录规范对齐</td><td>分层清晰的接口服务仓库</td><td>前端技术栈与开发环境</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W3</b> 3/15–3/21</td><td><b>参数校验与统一异常处理</b></td><td>参数校验（类型/边界/必填）、统一响应包、全局异常与友好错误提示</td><td>带参数校验的表单提交 API（对接前端 W4 表单预设计）</td><td>场景诊断与价值定义</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W4</b> 3/22–3/28</td><td><b>数据库建模与 CRUD</b></td><td>关系模型与 ER 图、SQL 与 ORM/查询构造器、核心业务表 CRUD</td><td>业务数据库建表脚本 + CRUD 接口</td><td>语义化与可访问性</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W5</b> 3/29–4/4</td><td><b>事务、索引与数据访问层</b></td><td>事务一致性、常用索引与慢查询排查、Repository 数据访问层</td><td>带事务保护的业务接口（防部分写入脏数据）</td><td>CSS 布局与响应式</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W6</b> 4/5–4/11</td><td><b>鉴权 JWT 与 RBAC</b></td><td>密码哈希存储、JWT/Session 机制、RBAC 角色权限与接口鉴权中间件</td><td>登录/刷新/权限拦截完整鉴权服务（供前端 W6 对接）</td><td>JavaScript 与 DOM 交互</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W7</b> 4/12–4/18</td><td><b>CORS 与前后端联调、单元测试</b></td><td>CORS 白名单、跨域凭证配置、接口测试用例（正常/边界/越权）</td><td>联调测试报告 + 单元测试集</td><td>组件化与前端框架</td></tr><tr class=hl><td class="mono" style="white-space:nowrap"><b>W8</b> 4/19–4/25</td><td><b>Docker 与反向代理部署（联调 I）</b></td><td>Dockerfile、环境变量隔离、Nginx/Caddy 反向代理、HTTPS 与静态资源部署</td><td>与前端 W8 同步上线的容器化服务</td><td>构建部署与阶段评审 I</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W9</b> 4/26–5/2</td><td><b>知识库文档解析与清洗入库</b></td><td>PDF/Word/Markdown 解析、文本切分策略、元数据（标题/来源页/适用条件）抽取与去重</td><td>结构化知识条目库（CSV/JSON）与入库接口</td><td>LLM API 与提示词工程</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W10</b> 5/3–5/9</td><td><b>向量检索与 RAG 检索接口</b></td><td>Embedding 与向量库、Top-K 召回、阈值过滤与重排思路、返回引用片段</td><td>带引用来源与相似度分数的检索 API（供前端 W10）</td><td>RAG 与知识库构建</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W11</b> 5/10–5/16</td><td><b>LLM 网关与 SSE 流式输出</b></td><td>统一代理 Key、配额限流与超时重试、SSE 流式转发、模型与 Prompt 版本记录</td><td>流式问答网关 + 可批量调用的评测接口（供前端 W11）</td><td>Evals 评测集与基线</td></tr><tr class=hl><td class="mono" style="white-space:nowrap"><b>W12</b> 5/17–5/23</td><td><b>置信度分流 API（联调 II）</b></td><td>三档置信度分流规则执行、人工接管队列、低置信度拒绝硬答保护与会话暂存</td><td>三档分流与人工接管 API（供前端 W12 阶段评审）</td><td>置信度分流与阶段评审 II</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W13</b> 5/24–5/30</td><td><b>归档、审计、监控与灰度</b></td><td>会话归档、关键操作审计日志、Trace ID 链路追踪、Prometheus/简易监控告警与灰度发布</td><td>监控看板 + 灰度发布与回滚记录</td><td>系统集成与运行保障</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W14</b> 5/31–6/6</td><td><b>缓存、限流与压测</b></td><td>Redis/内存缓存、令牌桶限流、并发压测与慢接口优化、运行指标采集</td><td>压测报告（QPS/P95 延迟/错误率）</td><td>四维指标看板与成效验证</td></tr><tr><td class="mono" style="white-space:nowrap"><b>W15</b> 6/7–6/13</td><td><b>安全自查与 Runbook</b></td><td>SQL 注入/XSS/CSRF/越权防护清单、密钥管理、敏感数据脱敏与运维 Runbook 编写</td><td>安全自查表 + 运维 Runbook</td><td>用户测试、交接与复用</td></tr><tr class=hl><td class="mono" style="white-space:nowrap"><b>W16</b> 6/14–6/20</td><td><b>备份回滚与结课验收</b></td><td>数据库备份与恢复演练、版本回滚演练、服务 SLA 总结与结课答辩</td><td>可恢复的生产级服务 + 交接文档包</td><td>结课答辩与认证对标</td></tr></tbody></table></div></div>
+  <div class="grid g2">
+    <div class="card"><div class="ct">主示范后端案例：客服分流与归档服务</div><ul>
+      <li><code class="inline">POST /api/chat</code>：接收问题与置信度计算所需上下文，返回 <code class="inline">{tier, answer, sources, confidence}</code>。</li>
+      <li><b>高置信（如 ≥0.85）</b>：直接返回答案与知识出处；<b>中置信（0.6–0.85）</b>：返回 <code class="inline">draft</code> 标记进入人工修订队列；<b>低置信（&lt;0.6）</b>：只返回候选依据并转人工，不硬答。</li>
+      <li><code class="inline">POST /api/feedback</code>：记录人工修订结果（不直接入知识库），生成待审核条目。</li>
+      <li><code class="inline">POST /api/knowledge/review</code>：教师/管理员审核通过后升版本，触发回归评测脚本。</li>
+      <li><b>安全要点</b>：阈值参数放服务端配置而非前端可篡改参数；API Key 只放服务端环境变量；用户手机号/订单号入日志前脱敏。</li>
+    </ul></div>
+    <div class="card"><div class="ct">考核建议（按学校规定比例校准）</div>
+      <table><thead><tr><th>考核块</th><th>建议权重</th><th>评分锚点</th></tr></thead><tbody>
+        <tr><td>接口契约与代码规范</td><td class="mono">20%</td><td>OpenAPI 文档一致、分层清晰、Git 提交规范</td></tr>
+        <tr><td>数据、鉴权与安全</td><td class="mono">20%</td><td>数据库设计合理、权限拦截有效、注入/越权防护到位</td></tr>
+        <tr><td>系统集成与部署运维</td><td class="mono">25%</td><td>容器化一键启动、日志监控可用、他人照 Runbook 独立部署成功</td></tr>
+        <tr><td>评测接口与性能可靠性</td><td class="mono">15%</td><td>批量评测可复跑、异常与超时处理、压测指标达标</td></tr>
+        <tr><td>联调交付与答辩复盘</td><td class="mono">20%</td><td>与前端稳定联调、故障定位清晰、技术取舍讲得明白</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</div>
+
+<div class="panel" data-cpanel="2">
+  <div class="tldr gold"><span class="k">开课硬约束</span><b>后半学期开课：第 10 周（5 月 3 日）启动，主体在第 10–16 周完成</b>。因 5/1–5/5 劳动节法定假，首课落 <b>5/6–5/9</b>；第 11 周（5/10）起满负荷；第 16 周（6/14–6/19）完成结课答辩；<b>6/20–6/30 全校停课考试</b>期间只做成绩评定与归档。按校历计算，W10–W16 共 7 个校历周（含劳动节 3 天工作日与端午 1 天假期冲抵），属「短周期高强度交付型课程」，必须提前在 4 月备好题目库与接口模板。</div>
+  <div class="grid g3">
+    <div class="card"><div class="ct">课程角色：五课交汇的「总装车间」</div><ul>
+      <li><b>前导输入</b>：直接复用前端课组件库与页面骨架、Web 服务器课 API 网关与鉴权中间件。</li>
+      <li><b>本课增量</b>：不再单独考语法，专考<b>跨域整合、客户沟通、进度管理、生产上线与四维成效</b>。</li>
+      <li><b>输出方向</b>：优秀系统进入生产实习真实试用池、4C/文旅/多媒体竞赛打磨池与专利挖掘池。</li>
+    </ul></div>
+    <div class="card"><div class="ct">教师 4 月必须完成的四项前置</div><ol>
+      <li><b>4/12 前</b>：确定 ≥12 道真实命题（每题标明业务方、数据获取方式、难度星级）。</li>
+      <li><b>4/19 前</b>：向图书馆/学院部门/合作企业发出《课设验收嘉宾邀请》并敲定 5 月下旬–6 月中旬时间窗。</li>
+      <li><b>4/25 前</b>：备好「标准起步模板仓库」（含前端脚手架 + 后端鉴权/RAG 接口 + Docker 一键启动）。</li>
+      <li><b>4/26–5/2（W9）</b>：非正式开放选题浏览与组队意向登记，让学生在劳动节前知道要做什么。</li>
+    </ol></div>
+    <div class="card"><div class="ct">防「搭便车」机制</div><ul>
+      <li><b>角色轮值 + 模块署名</b>：4 人组每人认领 1 个核心子模块并兼任一次站会主持。</li>
+      <li><b>三源交叉核验</b>：Git commit 质量（非看行数）+ 随机抽代码走查提问 + 答辩个人问题回答。</li>
+      <li><b>个人贡献系数 0.85–1.15</b>：小组项目分 × 个人贡献系数 = 个人课程分（上限 100）。</li>
+      <li><b>里程碑不过夜</b>：W11 契约评审未通过的小组当天给出修改清单，48 小时内复审，不带病进入 Sprint。</li>
+    </ul></div>
+  </div>
+  <div class="card">
+    <div class="ct">W9 预热 + W10–W16 逐周冲刺计划（校历精确日期）</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:150px">周次 / 日期</th><th style="width:130px">阶段</th><th>课堂与项目任务</th><th style="width:210px">硬性交付物</th><th>质量闸口 / 风险控制</th></tr></thead><tbody><tr><td class="mono">W9<br>4/26–5/2</td><td><b>开题预热（非正式授课）</b></td><td>教师侧发布题目库与企业命题征集；开放组队意向登记；上传前置知识预习包与评分 Rubric。不向学生布置正式课堂学时。</td><td><b>预习包 + 组队意向表</b></td><td style="font-size:13px;color:var(--sub)">W9 仅做信息准备，不挤占学生第 9 周其他课程考试/作业；4/26 后可自愿预组队。</td></tr><tr class=hl><td class="mono">W10<br>5/3–5/9</td><td><b>开题与客户诊断（启动周）</b></td><td>5/1–5/5 劳动节法定假；5/6–5/9 首课窗口：发布命题、讲解案例、现场/线上访谈客户、完成 4–5 人组队与角色分工。</td><td><b>《开题与场景诊断书》+ 需求出处 + 四维基线目标</b></td><td style="font-size:13px;color:var(--sub)">未附真实需求出处、未完成访谈、基线不可量化的开题不予通过（限期 1 周补正）。</td></tr><tr><td class="mono">W11<br>5/10–5/16</td><td><b>系统架构与接口契约评审</b></td><td>前端组件结构、服务端 API 契约（OpenAPI）、数据库 ER 与 AI 调用方案联合评审；确定 Sprint 迭代计划与代码分支规范。</td><td><b>《架构与接口契约确认单》+ ER 图 + 原型图</b></td><td style="font-size:13px;color:var(--sub)">前端、后端学生交叉评审签字；契约一旦锁定，变更须写变更单。</td></tr><tr><td class="mono">W12<br>5/17–5/23</td><td><b>核心链路 Sprint 1（Alpha）</b></td><td>业务 CRUD、登录鉴权、数据库事务与基础页面联调；每周 2 次 15 分钟站会，记录阻塞与分工。</td><td><b>Alpha 可运行系统 + Git 提交记录 + 站会纪要</b></td><td style="font-size:13px;color:var(--sub)">查 Git 个人贡献与代码走查随机提问，防止「一人写全队挂名」。</td></tr><tr><td class="mono">W13<br>5/24–5/30</td><td><b>AI 能力与评测 Sprint 2（Beta）</b></td><td>接入知识库/AI 接口（复用前端 W10–12 与服务器 W10–12 成果），建立 ≥60 条评测集（含边界与对抗），实现三档置信度分流或人工兜底。</td><td><b>Beta 版本 + 评测集与基线评测报告</b></td><td style="font-size:13px;color:var(--sub)">评测集必须可重跑；报告数据与脚本输出一致，抽查 5 条复跑。</td></tr><tr><td class="mono">W14<br>5/31–6/6</td><td><b>生产化冲刺（RC 版）</b></td><td>Docker 部署上线、日志与异常监控、权限与隐私合规自查、接口压测与降级预案演练。</td><td><b>RC 可访问系统 + 部署脚本 + 安全自查表</b></td><td style="font-size:13px;color:var(--sub)">教师现场从干净环境按 README 部署一次；跑不通扣工程保障分。</td></tr><tr><td class="mono">W15<br>6/7–6/13</td><td><b>真实用户试用与四维采集</b></td><td>邀请 ≥10 名目标用户或业务方代表试用（图书馆馆员/客服/非遗讲解员等），采集任务完成率、耗时、满意度与持续使用意愿。</td><td><b>用户试用原始记录 + 《四维成效报告》初稿</b></td><td style="font-size:13px;color:var(--sub)">6/9 端午放假 1 天，课堂环节按教务调课通知平移，不挤占假期。</td></tr><tr class=hl><td class="mono">W16<br>6/14–6/20</td><td><b>结课答辩与作品集市</b></td><td>6/14–6/19 完成正式结课答辩与作品展示集市；按六域证据包归档；优秀作品进入竞赛/专利孵化池。6/20 起停课考试。</td><td><b>完整项目证据包 + 个人贡献陈述 + 成绩初评</b></td><td style="font-size:13px;color:var(--sub)">6/20–6/30 考试周只做缓考/补交与成绩归档，不再安排新课与大型答辩。</td></tr></tbody></table></div></div>
+  <div class="card">
+    <div class="ct">课设评分 Rubric（四维结果导向，团队 + 个人结合）</div>
+    <div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>优秀（90–100）</th><th>达标（70–84）</th><th>不及格/重做（&lt;60）</th></tr></thead><tbody>
+      <tr><td><b>业务诊断与开题</b></td><td class="mono">15%</td><td>真实出处、深入访谈、基线与目标获业务方确认</td><td>有真实用户和访谈，但基线测量较粗</td><td>虚构题目或纯照搬模板、无访谈记录</td></tr>
+      <tr><td><b>架构与工程质量</b></td><td class="mono">20%</td><td>契约清晰、代码规范、Git 历史可追溯、扩展性好</td><td>能运行但模块耦合偏高、测试较少</td><td>核心功能无法运行或严重抄袭拼装</td></tr>
+      <tr><td><b>前后端与 AI 集成</b></td><td class="mono">20%</td><td>全链路稳定、引用溯源、三档分流/兜底有效</td><td>主链路可用，异常和边界处理不全</td><td>只有静态页面或写死假回答</td></tr>
+      <tr><td><b>四维成效数据</b></td><td class="mono">20%</td><td>效果/效率/使用/合规四维有真实对比与归因</td><td>有试用反馈和部分指标，对比归因较弱</td><td>编造数据或无真实用户试用</td></tr>
+      <tr><td><b>交付与复用资产</b></td><td class="mono">15%</td><td>一键部署、Runbook/FAQ 完备，模板被别组复用</td><td>文档基本齐全，可照步骤部署</td><td>无部署文档，离开作者机器跑不起来</td></tr>
+      <tr><td><b>答辩与个人贡献</b></td><td class="mono">10%</td><td>讲清取舍与数据，个人贡献陈述扎实</td><td>完成分工任务，能回答主要问题</td><td>说不清自己写了什么、答非所问</td></tr>
+    </tbody></table></div>
+  </div>
+</div>
+
+<div class="panel" data-cpanel="3">
+  <div class="tldr"><span class="k">课程定位</span><b>FDE 真实生产现场的主战场</b>。校内项目可以重来，客户现场不能——生产实习要把学生从「老师布置作业」推进到「在客户的制度、权限、老系统与真实用户约束下交付」。由于校历注明暑期短学期实践环节由各学院制定计划，本方案采用<b>「学期内预实习与诊断准备 + 分散/集中现场实践 + 暑期集中交付强化」</b>三段弹性结构，具体周次按学院实习计划执行。</div>
+  <div class="card">
+    <div class="ct">三阶段实施路径（与春季学期及暑期衔接）</div>
+    <div class="flow">
+      <div class="step"><div class="n">阶段一 · W1–W8（3/1–4/25）</div><div class="t">校内预实习与岗前训</div><div class="d">企业认知讲座、保密与数据合规培训、模拟客户访谈、Git 协作与工单规范；完成实习岗位匹配与双导师结对。</div></div>
+      <div class="step"><div class="n">阶段二 · W9–W16（4/26–6/19）</div><div class="t">现场跟岗与需求诊断</div><div class="d">按教务/学院实习安排进入企业或校内服务部门；跟班作业 ≥3 天、访谈 ≥5 名一线人员，完成 as-is 流程图与基线测量。</div></div>
+      <div class="step gold"><div class="n">阶段三 · 7/1–8/31（暑期）</div><div class="t">真实项目交付与验收</div><div class="d">结合暑期短学期实践开展 POC→上线→四维验收，与暑期竞赛集训协同；8 月底前完成企业导师评分与实习答辩。</div></div>
+    </div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><div class="ct">学生在企业里的 FDE 六项标准动作</div><ol>
+      <li><b>先观察，不急着写代码</b>：坐在一线员工旁边看他们实际怎么操作系统、在哪里复制粘贴、哪里容易出错。</li>
+      <li><b>画出 as-is 流程并标浪费</b>：标出至少 3 个返工点/等待点，量化「谁、每周浪费多少时间」。</li>
+      <li><b>写一页价值假设给客户看</b>：用业务语言而非技术黑话说明「做完以后哪个指标会怎么变」。</li>
+      <li><b>在客户技术栈里做最小 POC</b>：遵守企业分支、评审、发布与保密规定，不私自带数据出场。</li>
+      <li><b>跑一轮四维对比</b>：记录上线前后准确率/耗时/使用率/合规项变化。</li>
+      <li><b>留下交接包</b>：Runbook、FAQ、培训一次客户人员，确保自己离开后系统仍能运转。</li>
+    </ol></div>
+    <div class="card"><div class="ct">数据安全与职业红线（进现场前签承诺书）</div>
+      <div class="callout orange" style="margin:6px 0">
+        <b>三条绝对禁止：</b><br>
+        ① 严禁将含客户个人信息、订单明细、商业机密的原始数据直接粘贴到未经企业批准的外部公共模型；<br>
+        ② 严禁在生产环境无审批直接改库或发布，所有变更走企业测试环境验证流程；<br>
+        ③ 医疗、金融、政务等敏感场景只做流程辅助与科普导引，不输出未经专业人员审核的最终决策。
+      </div>
+      <table><thead><tr><th>实习考核项</th><th>权重</th><th>依据</th></tr></thead><tbody>
+        <tr><td>职业规范与现场纪律</td><td class="mono">20%</td><td>出勤、保密执行、企业导师日常评价</td></tr>
+        <tr><td>《场景诊断报告》</td><td class="mono">20%</td><td>流程图、访谈纪要、量化基线</td></tr>
+        <tr><td>可运行项目交付物</td><td class="mono">25%</td><td>系统/工具/脚本与部署文档</td></tr>
+        <tr><td>四维成效验证报告</td><td class="mono">20%</td><td>真实 before/after 数据与归因</td></tr>
+        <tr><td>交接答辩与用户反馈</td><td class="mono">15%</td><td>Runbook 完整性、培训记录、用户访谈</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+</div>
+
+<div class="panel" data-cpanel="4">
+  <div class="tldr"><span class="k">课程定位</span><b>FDE 项目的「非共识探索」与成果转化器</b>。课程作业追求可靠达标，创新实践鼓励挑战更难的痛点（如复杂意图识别失败率、方言/专业术语检索、低资源非遗语料构建、可访问性创新交互），并通过竞赛、发明专利、开源工具与真实机构试点完成外部验证。</div>
+  <div class="grid g2">
+    <div class="card"><div class="ct">创新项目「四问准入」评审</div><ol>
+      <li><b>谁的真实痛点？</b>有具体角色和使用场景，附至少 1 条公开需求来源或访谈记录。</li>
+      <li><b>现在的基线是多少？</b>没有改进前数字，就不立「提效/提质」项。</li>
+      <li><b>创新点能不能被验证？</b>是算法/交互机制创新，还是仅仅换了个界面颜色？</li>
+      <li><b>别人能不能复用？</b>能否抽象成组件、模型工作流或方法模板？</li>
+    </ol>
+    <p class="cs">知识产权提示：凡拟申请发明专利的方案，<b>先提交专利申请再公开发表论文或公开代码仓库</b>，避免丧失新颖性；竞赛用 AI 工具须核对组委会指定工具清单或自主知识产权要求并如实声明。</p>
+    </div>
+    <div class="card"><div class="ct">与 2027 竞赛主线的全年孵化节奏</div>
+      <table><thead><tr><th>时段</th><th>主攻赛事与动作</th><th>课程来源</th></tr></thead><tbody>
+        <tr><td class="mono">3 月（W1–W5）</td><td>4C 计算机设计大赛 + 文旅会展组队立项</td><td>前端 W3 场景诊断选题 + 创新实践种子库</td></tr>
+        <tr><td class="mono">4–5 月（W6–W11）</td><td>4C 浙江省赛（杭电承办）、省人工智能竞赛提交</td><td>课设前置原型 + 服务器接口能力</td></tr>
+        <tr><td class="mono">6 月（W12–W17）</td><td>文旅与会展竞赛作品定稿（与课设答辩联动）</td><td>课设 W15–16 优秀作品直接转化</td></tr>
+        <tr><td class="mono">7–8 月（暑期）</td><td>4C 国赛答辩、未来设计师大赛提交</td><td>暑期集训 + 生产实习真实场景背书</td></tr>
+        <tr><td class="mono">9–12 月（秋季）</td><td>文旅国赛、省多媒体作品设计竞赛 + ≥6 件专利推进</td><td>秋季课程迭代 + 年度项目资产库</td></tr>
+      </tbody></table>
+    </div>
+  </div>
+  <div class="card"><div class="ct">创新实践考核建议</div>
+    <table><thead><tr><th>考核块</th><th>建议权重</th><th>评分要点</th></tr></thead><tbody>
+      <tr><td>立项论证与文献/专利检索</td><td class="mono">15%</td><td>痛点真实、现有方案对比充分、创新点明确不空泛</td></tr>
+      <tr><td>迭代日志与工程证据</td><td class="mono">25%</td><td>实验记录完整、失败原因有分析、版本演进可追溯</td></tr>
+      <tr><td>原型技术难度与完成度</td><td class="mono">20%</td><td>核心难点真正攻克，不是简单拼装现成模板</td></tr>
+      <tr><td>外部验证成效</td><td class="mono">25%</td><td>真实用户/机构试用数据、竞赛成绩或试点证明</td></tr>
+      <tr><td>成果沉淀与公开路演</td><td class="mono">15%</td><td>专利交底/软著/开源文档/可复用模板与现场表达</td></tr>
+    </tbody></table>
+  </div>
+</div>
+</section>
+
+<section class="sec" id="sec-synergy">
+  <div class="sec-head"><span class="sec-num">04</span><h2>跨课协同与防 AI 代写的通用机制</h2><span class="hint">同一套契约、同一套证据格式，五门课才能互相借力</span></div>
+  <div class="grid g2">
+    <div class="card">
+      <div class="ct">五课共享的「四件套」标准模板</div>
+      <ul>
+        <li><b>统一 Git 与分支规范</b>：<code class="inline">main</code> 保护 + 个人功能分支 <code class="inline">feat/学号-模块</code> + Pull Request 互审。前端、服务器、课设通用。</li>
+        <li><b>统一 OpenAPI 与数据字典</b>：接口字段、错误码、置信度枚举（high/mid/low）统一定义，换课不换语言。</li>
+        <li><b>统一评测集格式</b>：CSV/JSONL 固定字段 <code class="inline">id, question, expected_answer, source_id, difficulty, tag</code>（难度分常规/边界/对抗），前端 W11、服务器 W11、课设 W13 直接互用。</li>
+        <li><b>统一四维验收报告模板</b>：一页写清基线、目标、实测值、样本量、测量日期与局限，杜绝「效果良好」四个字交差。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="ct">防「AI 代码搬运工」的三道防线</div>
+      <ol>
+        <li><b>课堂无 AI 抽样实操（每 3 周 10 分钟）</b>：给一个 15 行小需求或一段有 Bug 的代码，关 AI 现场改。写不出自己项目核心逻辑的，启动一对一复核。</li>
+        <li><b>随机代码走查答辩（每次阶段验收抽 3 人/组）</b>：只问三句——「这段为什么这么写？」「如果用户传空值会怎样？」「AI 写错的地方你改了哪？」</li>
+        <li><b>《AI 使用说明》与 Git 比对</b>：要求注明 AI 工具、提示词摘要、采纳/拒绝的部分；Git 提交有渐进过程，而非一次性提交上千行陌生代码。</li>
+      </ol>
+      <p class="cs">依据：既有前端课改研究指出，基础阶段过早用 AI 生成代码会削弱语法与调试能力，因此 W1–W5 禁用是底层逻辑保护线，而非排斥新技术。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sec-self">
+  <div class="sec-head"><span class="sec-num">05</span><h2>教师本人半年成为 FDE（2027.1.1–6.30）与教学反哺</h2><span class="hint">与知行历 f0–f5 里程碑一一对应</span></div>
+  <div class="tldr"><span class="k">半年目标</span>在 <b>2027 年 6 月 30 日</b>前，走通一个真实场景的 <b>L1（知识库/RAG 可靠答疑）→ L2（置信度分流全流程与四维验收）→ L3（知识回流 SOP、回归评测与跨场景复用）</b> 主链闭环，交付可核查的个人 FDE 作品集、复用对比报告、方法论白皮书初稿与认证试点材料，具备独立承担生产级 AI 交付的能力。<br>
+  <b>如何把原 12 个月压缩到半年又不虚胖？</b>把 12 个月路线中的「单点学习期」与「备课」合并，把「多场景逐个摸索」改为<b>「1 个主场景打透 + 1 个教学场景并行复用验证」</b>；每周投入 6–8 小时（寒暑假高峰可到 10 小时，考试周不低于 4 小时），不额外挤占专著与论文核心深写时段。</div>
+  <div class="card">
+    <div class="ct">M1–M6 逐月作战与课堂反哺对照表</div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>月份</th><th>对标</th><th>教师 FDE 核心任务</th><th>出阶段交付证据</th><th>对课堂的直接反哺</th></tr></thead><tbody>
+      <tr><td><b>M1</b><br>1/1–1/31</td><td><span class="tag">准备 → L1</span></td><td>1/1–1/4 参加研修班；锁定真实场景方与四项基线；清洗规则建知识库 v1，跑 50–100 条评测集</td><td>需求确认单、基线表、知识库 v1、评测集、《错答归因报告》</td><td>直接成为前端 W1–W3 课程地图与场景诊断的真实案例；基线表就是课设模板</td></tr>
+      <tr class="hl"><td><b>M2</b><br>2/1–2/28</td><td><span class="tag gold">L2 链路开发</span></td><td>与业务方共同拍板三档阈值；开发分流、草稿修订、一键转人工核心链路（春节周只做轻量思考，2/22–28 让位试讲）</td><td>分流决策记录、核心服务接口与前端组件、本地联调记录</td><td>教师亲手写的分流组件和接口就是学生 W6–W12 最好的课程代码库</td></tr>
+      <tr class="hl"><td><b>M3</b><br>3/1–3/31</td><td><span class="tag gold">L2 上线试运行</span></td><td>部署试运行、接日志监控与权限；面向首批种子用户开放试用</td><td>试运行系统、Docker 部署脚本、Runbook 初稿、首月试用日志</td><td>3/1 开学第一课现场演示老师自己做的真实系统；同步支撑 Web 服务器 W3–W4</td></tr>
+      <tr><td><b>M4</b><br>4/1–4/30</td><td><span class="tag teal">L2 中级验收</span></td><td>采集四维指标、调优阈值、处理「转人工率降但错答升」类失衡；月底完成 L2 验收</td><td>四维指标看板、《L2 成效验证报告》、第二轮回归评测报告</td><td>4 月底教师已完整跑过 RAG 与评测，5 月前端 W9–W11 教学底气十足；且正好给课设提供 W13 评测样板</td></tr>
+      <tr><td><b>M5</b><br>5/1–5/31</td><td><span class="tag indigo">L3 回流与迁移</span></td><td>上线人工修订「审核→回归评测→无退化→发布」回流 SOP；把模板迁移到第二场景（图书馆/学院教务 FAQ）</td><td>回流 SOP、回归评测脚本、知识版本表、第二场景 POC 系统</td><td>把第二场景 POC 直接开放为课设 W12–W13 的参考架构，带学生一起做迁移</td></tr>
+      <tr class="hl"><td><b>M6</b><br>6/1–6/30</td><td><span class="tag orange">L3 半年验收</span></td><td>采集 ≥2 个场景/班组复用对比（冲刺 ≥3）；写白皮书初稿、整理认证证据包；6/30 在知行历勾选 f5</td><td>复用对比报告、个人 FDE 作品集、白皮书初稿、认证试点材料</td><td>学生课设 6/14–6/19 答辩时，教师自己的 L3 复用报告也已成型，实现师生同榜复盘</td></tr>
+      <tr><td><b>H2</b><br>7–12 月</td><td><span class="tag gray">深化与规模化</span></td><td>跨行业第三场景、分级认证申报、白皮书定稿与公开分享</td><td>白皮书定稿、认证申报包、公开课材料（对应 f6）</td><td>沉淀为秋季一流课程/教改项目与 FDE 教改论文素材</td></tr>
+    </tbody></table></div>
+  </div>
+  <div class="grid g2">
+    <div class="card"><div class="ct">每周固定 6–8 小时怎么排（上课期）</div><ul>
+      <li><b>周三晚间 2h</b>：FDE 主线研发（与知行历周三 FDE 时段对齐）。</li>
+      <li><b>周四晚间 1.5h</b>：FDE 联调与评测跑批（结果留档）。</li>
+      <li><b>周日晚间 1.5h</b>：六域证据归档与下周补差（与知行历周日 FDE 周复盘对齐）。</li>
+      <li><b>教学融合 1–2h（不算加班）</b>：备课演示案例、批改中发现的好点子直接转化为自己的第二场景验证。</li>
+    </ul></div>
+    <div class="card"><div class="ct">三大风险与 14 天兜底预案</div><ul>
+      <li><b>企业场景方拖延或数据拿不到</b>：设 1 月 20 日为最后确认期限；逾期未拿到数据，立即切换备用场景「高校图书馆咨询 / 学院教务 FAQ」——公开规则文档当天可用、师生就是真实用户。</li>
+      <li><b>教学高峰挤占进度</b>：每月只保「1 个核心出阶段证据」，非必要新功能一律砍到下半年；阈值和成功标准绝不因赶工而下调造假。</li>
+      <li><b>复用域（⑥）做不到</b>：第⑥域是 6 个月里最容易空的坑。从 4 月起强制每次复盘写「哪段代码/文档下一个场景能原样用」，并把第二场景定为硬交付而非可选项。</li>
+    </ul>
+    <p><a class="btn primary" href="fde.html">进入 FDE 独立专页（含每月可勾选训练任务与一键复制提示词） →</a></p></div>
+  </div>
+</section>
+
+<section class="sec" id="sec-refs">
+  <div class="sec-head"><span class="sec-num">06</span><h2>方案依据与核验链接</h2><span class="hint">官方校历、课程标准报道与真实场景出处</span></div>
+  <div class="ref-grid">
+<div class="ref-card"><div class="rc-top"><span class="tag">校历官方</span></div>
+      <div class="rc-title">杭州电子科技大学 2026-2027 学年校历（PDF）</div><div class="rc-meta">杭州电子科技大学（国际教育学院发布） · 2026-05-11</div>
+      <div class="rc-pts">2/22 教职工上班、2/26 学生报到、3/1 上课、4/5 清明、5/1 劳动节、6/9 端午、6/10–20 毕业教育、6/20–30 停课考试、7/1 学生暑假、7/5 教职工轮休；教学周圆圈标注第 1–18 周。</div>
+      <div style="margin-top:10px"><a href="https://intedu.hdu.edu.cn/_upload/article/files/6d/50/1d633b124618ac6d2ba5a192931f/38adf1e5-6256-45ad-ac7d-d3c73c34e6a6.pdf" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">校历公告页</span></div>
+      <div class="rc-title">2026-2027 学年校历发布公告</div><div class="rc-meta">杭州电子科技大学国际教育学院</div>
+      <div class="rc-pts">官方网页存档与 PDF 原件下载入口。</div>
+      <div style="margin-top:10px"><a href="https://intedu.hdu.edu.cn/2026/0511/c12713a295185/page.htm" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">教学任务</span></div>
+      <div class="rc-title">关于 2026-2027-2 学期课表公示通知</div><div class="rc-meta">杭州电子科技大学教务处 · 2026-12-24</div>
+      <div class="rc-pts">提醒教师进教务系统核对个人课表（教学班、实验室、学时划分、跨校区时间）；课程调整截止与学生选课后不再变动规则。本方案故以教务个人课表为最终节次依据。</div>
+      <div style="margin-top:10px"><a href="https://jwc.hdu.edu.cn/2026/1224/c13476a304057/page.htm" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">国家假期</span></div>
+      <div class="rc-title">国务院办公厅关于 2027 年部分节假日安排的通知</div><div class="rc-meta">国办发明电〔2026〕10 号 · 新华网</div>
+      <div class="rc-pts">元旦 1/1–3、春节 2/5–13（1/31、2/14 补班）、清明 4/3–5、劳动节 5/1–5（5/8 补班）、端午 6/9、中秋 9/15、国庆 10/1–7（9/26、10/9 补班）。</div>
+      <div style="margin-top:10px"><a href="https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">人才标准</span></div>
+      <div class="rc-title">全国首份由多方共建的 FDE 人才能力标准在杭州发布</div><div class="rc-meta">澎湃新闻 · 2026-12-19</div>
+      <div class="rc-pts">解读《前线部署工程师（FDE）三级人才能力标准（试行）》双轨、三级、六域、四维与电商客服三级示例；12 家共建单位含杭州电子科技大学。</div>
+      <div style="margin-top:10px"><a href="https://www.thepaper.cn/newsDetail_forward_34749576" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">标准全文报道</span></div>
+      <div class="rc-title">浙江省人工智能学院发布前线部署工程师三级人才能力标准</div><div class="rc-meta">中国日报网转载（据发布材料）</div>
+      <div class="rc-pts">详述满减部分退货场景下 L1/L2/L3 分工、知识审核回流与回归评测机制，以及学院推进分级认证试点与配套课程建设方向。</div>
+      <div style="margin-top:10px"><a href="https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/j3u3t6/stories/WS6b28d6e6e4b0e14252fd28fa.html" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">内部研究</span></div>
+      <div class="rc-title">木铎资料库 · FDE 人才能力标准研究报告（2026.12）</div><div class="rc-meta">个人研究资料整理（基于澎湃等公开来源）</div>
+      <div class="rc-pts">提供六域逐项训练卡、四维验收设计、能力三角与高校「课程/认证/场景」落地建议。</div>
+      <div style="margin-top:10px"><a href="https://www.thepaper.cn/newsDetail_forward_34749576" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">内部研究</span></div>
+      <div class="rc-title">木铎资料库 ·《网页前端技术》FDE 导向课程改革研究报告（64 学时）</div><div class="rc-meta">个人研究资料整理 · 2026-12-21</div>
+      <div class="rc-pts">提供前端 16 周逐周方案、分层防 AI 搬运规则、过程 70%+答辩 30% 考核与 L1–L3 指标基线；本页将其与校历精确日期逐周对齐。</div>
+      <div style="margin-top:10px"><a href="https://www.thepaper.cn/newsDetail_forward_34749576" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">场景 A 出处</span></div>
+      <div class="rc-title">浙江省文旅厅数智化专班会议 &amp; 数字曲牌库报道</div><div class="rc-meta">浙江省文化广电和旅游厅 / 浙江在线</div>
+      <div class="rc-pts">支持「做精做透场景应用」、文旅语料库与 AI 智能问答建设；数字曲牌库覆盖 18 个剧种、归集曲牌 2916 条（报道口径）。</div>
+      <div style="margin-top:10px"><a href="https://ct.zj.gov.cn/col/col1652990/art/2026/art_10f3d5f910624cacaf808ab85688eddf.html" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">场景 A 补充</span></div>
+      <div class="rc-title">浙江在线《数字技术点染文化根脉》</div><div class="rc-meta">浙江在线</div>
+      <div class="rc-pts">数字曲牌库与 AI 智能问答落地情况公开报道，供非遗导览选题作为真实需求佐证。</div>
+      <div style="margin-top:10px"><a href="https://zjnews.zjol.com.cn/gdxw2021/202605/t20260529_31692536.shtml" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">场景 B 出处</span></div>
+      <div class="rc-title">浙江大学「未来图书馆 1.0」建设实践</div><div class="rc-meta">中国教育和科研计算机网（edu.cn）</div>
+      <div class="rc-pts">AI 馆员统一入口，基于馆内知识库回答并打通馆藏检索、座位预约与借还，支撑图书馆 AI 咨询场景设计。</div>
+      <div style="margin-top:10px"><a href="https://www.edu.cn/xxh/xy/xytp/202610/t20261010_2780864.shtml" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div><div class="ref-card"><div class="rc-top"><span class="tag">场景 C 出处</span></div>
+      <div class="rc-title">国家人工智能应用中试基地（医疗）7 个医研企合作中心成立</div><div class="rc-meta">浙江省卫生健康委员会</div>
+      <div class="rc-pts">医学人工智能场景开发、睡眠健康防筛诊治康管全链条建设背景；杭电为医疗人工智能产业学院共建单位。</div>
+      <div style="margin-top:10px"><a href="https://wsjkw.zj.gov.cn/col/col1202099/art/2026/art_103f49462a4641b986e1a5f0a4118618.html" target="_blank" rel="noopener" style="font-weight:700;font-size:13.5px">阅读原文 / 官方出处 ↗</a></div></div></div>
+</section>
+
+<div class="foot"><span><b>木铎</b> · 2027 知行历 ｜ 资料整理与课程方案仅供教学规划参考</span><span>交互数据仅存本机浏览器 localStorage · 丁未年 木铎 署</span></div>
+</div>
+
+<script>
+(function(){
+  var links=Array.prototype.slice.call(document.querySelectorAll(".jumpbar a[href^='#']"));
+  if(!links.length) return;
+  function onScroll(){
+    var pos=window.scrollY+150, cur=null;
+    links.forEach(function(a){
+      var el=document.getElementById(a.getAttribute("href").slice(1));
+      if(el && el.offsetTop<=pos) cur=a;
+    });
+    links.forEach(function(a){ a.classList.toggle("on", a===cur); });
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+
+<script>
+var MATRIX_DATA = [[["2", "中承载：W3 场景诊断专周训练访谈、流程图与四维基线；后续周强调用户视角与界面同理心。产出《场景诊断报告》。"], ["1", "拓展：服务端以接口实现为主，在 W1–W3 通过需求转 API 契约与数据字典参与需求澄清。"], ["3", "强承载：开题硬门槛——无真实出处、无访谈记录、无量化基线不予通过。"], ["3", "强承载：企业现场跟岗与一线访谈是实习核心，标出至少 3 个返工/等待点并测算耗时。"], ["2", "中强承载：立项四问（谁在用、基线多少、指标改多少、能否复用）过滤伪需求。"]], [["3", "强承载：技术选型、组件化架构、设计令牌与向非技术人员陈述方案，写《选型决策记录》。"], ["3", "强承载：REST/服务分层、数据库建模、RAG/规则/Agent/微调路线对比与容量估算。"], ["3", "强承载：W11 前后端与 AI 联合架构评审，锁定 OpenAPI 契约与成本约束。"], ["2", "中强承载：在企业既有系统、权限与老接口约束下做适配，学会不推倒重来。"], ["2", "中强承载：对比多条创新技术路线，用最小原型快速验证可行性假设。"]], [["2", "中强承载：知识库前端、引用溯源 UI 与 Evals 评测面板（W10–W11），让评测结果可读可操作。"], ["3", "强承载：文档清洗入库、向量检索 API、评测集版本管理与批量自动评测。"], ["3", "强承载：W13 强制 ≥60 条含边界/对抗评测集 + 基线复跑抽查，严查数据造假。"], ["3", "强承载：处理企业脏数据、统一标注口径、落实隐私脱敏并测得真实基线。"], ["3", "强承载：对照实验与消融设计，产出支撑竞赛创新点与教改/科研论文的可靠数据。"]], [["2", "中强承载：API 联调、鉴权状态、异常降级 UI、构建与静态部署；深度服务运维由后端主导。"], ["3", "强承载（核心域）：JWT/RBAC、日志监控、Docker、反向代理、备份回滚与 Runbook。"], ["3", "强承载：端到端系统上线是结课硬门槛，安排「教师按文档独立部署」现场测试。"], ["3", "强承载：真实客户环境部署、审批流、变更窗口与灰度发布实践。"], ["2", "中强承载：把原型封装为评委与用户可稳定体验的演示/试用系统。"]], [["3", "强承载：Lighthouse、交互埋点、任务完成率与 W14 四维看板归因。"], ["2", "中强承载：提供响应时长、错误率、吞吐与调用链 Trace 指标数据。"], ["3", "强承载：W15 真实用户试用 + before/after 对比报告直接计入答辩权重。"], ["3", "强承载：以客户现场四维指标改善与持续使用为实习最终验收标准。"], ["2", "中强承载：用外部评委、真实试用机构反馈检验创新价值，但周期相对较短。"]], [["1", "课堂化替代（短板诚实补）：角色轮值、组件复用清单、Runbook 与第二个微场景复用任务。"], ["1", "课堂化替代：可复用后端模板仓库、中间件封装与「下一组接手部署」交接演练。"], ["3", "强承载：直接复用前端组件库、服务器网关与评测模板，对比「首次开发 vs 复用」周期。"], ["3", "强承载：把现场 SOP 写成带教手册，培训下一批实习生或企业新同事。"], ["3", "强承载：沉淀竞赛作品模板、开源组件与专利方案，传递给下一届团队。"]]];
+var WEEK18_DATA = [{"w": 1, "range": "3/1–3/7", "ds0": "2027-03-01", "ds1": "2027-03-07", "fe": "FDE 标准与课程地图", "sv": "HTTP/REST 契约、OpenAPI 与服务端环境", "ks": "未开课（教师做题目库与场景方储备）", "prac": "短学期实践/实习岗位对接与调研", "innov": "选题孵化与组队（3 月对接 4C 通知）", "hol": "", "ai": "禁用", "focus": "前端重点：FDE 标准与课程地图。后端重点：HTTP/REST 契约、OpenAPI 与服务端环境。 实践与创新：短学期实践/实习岗位对接与调研；选题孵化与组队（3 月对接 4C 通知）。", "evid": "需求诊断报告/选题表"}, {"w": 2, "range": "3/8–3/14", "ds0": "2027-03-08", "ds1": "2027-03-14", "fe": "前端技术栈与开发环境", "sv": "路由与控制器/服务分层", "ks": "未开课（教师做题目库与场景方储备）", "prac": "短学期实践/实习岗位对接与调研", "innov": "选题孵化与组队（3 月对接 4C 通知）", "hol": "", "ai": "禁用", "focus": "前端重点：前端技术栈与开发环境。后端重点：路由与控制器/服务分层。 实践与创新：短学期实践/实习岗位对接与调研；选题孵化与组队（3 月对接 4C 通知）。", "evid": "需求诊断报告/选题表"}, {"w": 3, "range": "3/15–3/21", "ds0": "2027-03-15", "ds1": "2027-03-21", "fe": "场景诊断与价值定义", "sv": "参数校验与统一异常处理", "ks": "未开课（教师做题目库与场景方储备）", "prac": "短学期实践/实习岗位对接与调研", "innov": "选题孵化与组队（3 月对接 4C 通知）", "hol": "", "ai": "禁用", "focus": "前端重点：场景诊断与价值定义。后端重点：参数校验与统一异常处理。 实践与创新：短学期实践/实习岗位对接与调研；选题孵化与组队（3 月对接 4C 通知）。", "evid": "需求诊断报告/选题表"}, {"w": 4, "range": "3/22–3/28", "ds0": "2027-03-22", "ds1": "2027-03-28", "fe": "语义化与可访问性", "sv": "数据库建模与 CRUD", "ks": "未开课（教师做题目库与场景方储备）", "prac": "短学期实践/实习岗位对接与调研", "innov": "选题孵化与组队（3 月对接 4C 通知）", "hol": "", "ai": "禁用", "focus": "前端重点：语义化与可访问性。后端重点：数据库建模与 CRUD。 实践与创新：短学期实践/实习岗位对接与调研；选题孵化与组队（3 月对接 4C 通知）。", "evid": "已部署界面与联调报告"}, {"w": 5, "range": "3/29–4/4", "ds0": "2027-03-29", "ds1": "2027-04-04", "fe": "CSS 布局与响应式", "sv": "事务、索引与数据访问层", "ks": "未开课（教师做题目库与场景方储备）", "prac": "短学期实践/实习岗位对接与调研", "innov": "选题孵化与组队（3 月对接 4C 通知）", "hol": "周末起进入清明假期（4/3–4/5）", "ai": "禁用", "focus": "前端重点：CSS 布局与响应式。后端重点：事务、索引与数据访问层。 实践与创新：短学期实践/实习岗位对接与调研；选题孵化与组队（3 月对接 4C 通知）。", "evid": "已部署界面与联调报告"}, {"w": 6, "range": "4/5–4/11", "ds0": "2027-04-05", "ds1": "2027-04-11", "fe": "JavaScript 与 DOM 交互", "sv": "鉴权 JWT 与 RBAC", "ks": "未开课（教师做题目库与场景方储备）", "prac": "现场跟岗与 FDE 场景诊断", "innov": "选题孵化与组队（3 月对接 4C 通知）", "hol": "4/5 清明节法定假（调课以学校通知为准）", "ai": "草稿可用*", "focus": "前端重点：JavaScript 与 DOM 交互。后端重点：鉴权 JWT 与 RBAC。 实践与创新：现场跟岗与 FDE 场景诊断；选题孵化与组队（3 月对接 4C 通知）。", "evid": "已部署界面与联调报告"}, {"w": 7, "range": "4/12–4/18", "ds0": "2027-04-12", "ds1": "2027-04-18", "fe": "组件化与前端框架", "sv": "CORS 与前后端联调、单元测试", "ks": "未开课（教师做题目库与场景方储备）", "prac": "现场跟岗与 FDE 场景诊断", "innov": "省赛作品打磨与路演演练", "hol": "", "ai": "草稿可用*", "focus": "前端重点：组件化与前端框架。后端重点：CORS 与前后端联调、单元测试。 实践与创新：现场跟岗与 FDE 场景诊断；省赛作品打磨与路演演练。", "evid": "已部署界面与联调报告"}, {"w": 8, "range": "4/19–4/25", "ds0": "2027-04-19", "ds1": "2027-04-25", "fe": "构建部署与阶段评审 I", "sv": "Docker 与反向代理部署（联调 I）", "ks": "未开课（教师做题目库与场景方储备）", "prac": "现场跟岗与 FDE 场景诊断", "innov": "省赛作品打磨与路演演练", "hol": "", "ai": "草稿可用*", "focus": "前端重点：构建部署与阶段评审 I。后端重点：Docker 与反向代理部署（联调 I）。 实践与创新：现场跟岗与 FDE 场景诊断；省赛作品打磨与路演演练。", "evid": "已部署界面与联调报告"}, {"w": 9, "range": "4/26–5/2", "ds0": "2027-04-26", "ds1": "2027-05-02", "fe": "LLM API 与提示词工程", "sv": "知识库文档解析与清洗入库", "ks": "开题预热（非正式授课）", "prac": "现场跟岗与 FDE 场景诊断", "innov": "省赛作品打磨与路演演练", "hol": "5/1–5/2 劳动节假期；课设仅预热非正式上课", "ai": "协作", "focus": "前端重点：LLM API 与提示词工程。后端重点：知识库文档解析与清洗入库。 课设重点：开题预热（非正式授课）。 实践与创新：现场跟岗与 FDE 场景诊断；省赛作品打磨与路演演练。", "evid": "AI 评测集与分流系统"}, {"w": 10, "range": "5/3–5/9", "ds0": "2027-05-03", "ds1": "2027-05-09", "fe": "RAG 与知识库构建", "sv": "向量检索与 RAG 检索接口", "ks": "开题与客户诊断（启动周）", "prac": "现场跟岗与 FDE 场景诊断", "innov": "省赛作品打磨与路演演练", "hol": "5/1–5/5 劳动节法定假，首课窗口 5/6–5/9", "ai": "协作", "focus": "前端重点：RAG 与知识库构建。后端重点：向量检索与 RAG 检索接口。 课设重点：开题与客户诊断（启动周）。 实践与创新：现场跟岗与 FDE 场景诊断；省赛作品打磨与路演演练。", "evid": "AI 评测集与分流系统"}, {"w": 11, "range": "5/10–5/16", "ds0": "2027-05-10", "ds1": "2027-05-16", "fe": "Evals 评测集与基线", "sv": "LLM 网关与 SSE 流式输出", "ks": "系统架构与接口契约评审", "prac": "现场跟岗与 FDE 场景诊断", "innov": "作品定稿与竞赛/课设联动", "hol": "", "ai": "协作", "focus": "前端重点：Evals 评测集与基线。后端重点：LLM 网关与 SSE 流式输出。 课设重点：系统架构与接口契约评审。 实践与创新：现场跟岗与 FDE 场景诊断；作品定稿与竞赛/课设联动。", "evid": "AI 评测集与分流系统"}, {"w": 12, "range": "5/17–5/23", "ds0": "2027-05-17", "ds1": "2027-05-23", "fe": "置信度分流与阶段评审 II", "sv": "置信度分流 API（联调 II）", "ks": "核心链路 Sprint 1（Alpha）", "prac": "现场跟岗与 FDE 场景诊断", "innov": "作品定稿与竞赛/课设联动", "hol": "", "ai": "协作", "focus": "前端重点：置信度分流与阶段评审 II。后端重点：置信度分流 API（联调 II）。 课设重点：核心链路 Sprint 1（Alpha）。 实践与创新：现场跟岗与 FDE 场景诊断；作品定稿与竞赛/课设联动。", "evid": "AI 评测集与分流系统"}, {"w": 13, "range": "5/24–5/30", "ds0": "2027-05-24", "ds1": "2027-05-30", "fe": "系统集成与运行保障", "sv": "归档、审计、监控与灰度", "ks": "AI 能力与评测 Sprint 2（Beta）", "prac": "项目交付/实习成果整理与答辩", "innov": "作品定稿与竞赛/课设联动", "hol": "", "ai": "协作", "focus": "前端重点：系统集成与运行保障。后端重点：归档、审计、监控与灰度。 课设重点：AI 能力与评测 Sprint 2（Beta）。 实践与创新：项目交付/实习成果整理与答辩；作品定稿与竞赛/课设联动。", "evid": "端到端项目包与四维报告"}, {"w": 14, "range": "5/31–6/6", "ds0": "2027-05-31", "ds1": "2027-06-06", "fe": "四维指标看板与成效验证", "sv": "缓存、限流与压测", "ks": "生产化冲刺（RC 版）", "prac": "项目交付/实习成果整理与答辩", "innov": "作品定稿与竞赛/课设联动", "hol": "", "ai": "协作", "focus": "前端重点：四维指标看板与成效验证。后端重点：缓存、限流与压测。 课设重点：生产化冲刺（RC 版）。 实践与创新：项目交付/实习成果整理与答辩；作品定稿与竞赛/课设联动。", "evid": "端到端项目包与四维报告"}, {"w": 15, "range": "6/7–6/13", "ds0": "2027-06-07", "ds1": "2027-06-13", "fe": "用户测试、交接与复用", "sv": "安全自查与 Runbook", "ks": "真实用户试用与四维采集", "prac": "项目交付/实习成果整理与答辩", "innov": "作品定稿与竞赛/课设联动", "hol": "6/9 端午放假 1 天（调课以通知为准）", "ai": "协作", "focus": "前端重点：用户测试、交接与复用。后端重点：安全自查与 Runbook。 课设重点：真实用户试用与四维采集。 实践与创新：项目交付/实习成果整理与答辩；作品定稿与竞赛/课设联动。", "evid": "端到端项目包与四维报告"}, {"w": 16, "range": "6/14–6/20", "ds0": "2027-06-14", "ds1": "2027-06-20", "fe": "结课答辩与认证对标", "sv": "备份回滚与结课验收", "ks": "结课答辩与作品集市", "prac": "项目交付/实习成果整理与答辩", "innov": "作品定稿与竞赛/课设联动", "hol": "6/20（周日）起进入全校停课考试", "ai": "协作", "focus": "前端重点：结课答辩与认证对标。后端重点：备份回滚与结课验收。 课设重点：结课答辩与作品集市。 实践与创新：项目交付/实习成果整理与答辩；作品定稿与竞赛/课设联动。", "evid": "端到端项目包与四维报告"}, {"w": 17, "range": "6/21–6/27", "ds0": "2027-06-21", "ds1": "2027-06-27", "fe": "停课考试/成绩归档（不排常规课堂授课）", "sv": "停课考试/成绩归档（不排常规课堂授课）", "ks": "考试周归档（已在前 16 周完成答辩）", "prac": "考试与归档；7/1 学生放暑假", "innov": "暑期国赛备赛准备", "hol": "", "ai": "按考试纪律", "focus": "前端重点：停课考试/成绩归档（不排常规课堂授课）。后端重点：停课考试/成绩归档（不排常规课堂授课）。 课设重点：考试周归档（已在前 16 周完成答辩）。 实践与创新：考试与归档；7/1 学生放暑假；暑期国赛备赛准备。", "evid": "端到端项目包与四维报告"}, {"w": 18, "range": "6/28–7/4", "ds0": "2027-06-28", "ds1": "2027-07-04", "fe": "停课考试/成绩归档（不排常规课堂授课）", "sv": "停课考试/成绩归档（不排常规课堂授课）", "ks": "考试周归档（已在前 16 周完成答辩）", "prac": "考试与归档；7/1 学生放暑假", "innov": "暑期国赛备赛准备", "hol": "", "ai": "按考试纪律", "focus": "前端重点：停课考试/成绩归档（不排常规课堂授课）。后端重点：停课考试/成绩归档（不排常规课堂授课）。 课设重点：考试周归档（已在前 16 周完成答辩）。 实践与创新：考试与归档；7/1 学生放暑假；暑期国赛备赛准备。", "evid": "端到端项目包与四维报告"}];
+var DOM_NAMES = ["需求诊断", "方案设计", "数据评测", "集成保障", "成效验证", "组织复用"];
+var COURSE_NAMES = ["网页前端技术", "Web服务器编程", "专业课程设计（网站）", "生产实习", "创新实践"];
+var STORE_P = "muduo_teach_prep_v1";
+var STORE_R = "muduo_teach_radar_v1";
+var STORE_S = "muduo_teach_snap_v1";
+function lsGet(k, d){ try{ var s=localStorage.getItem(k); return s?JSON.parse(s):d; }catch(e){ return d; } }
+function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+
+/* 校历甘特简易条形图（纯 DOM，无库也显示） */
+(function renderGantt(){
+  var rows=[
+    {name:"网页前端技术", a:1, b:16, color:"#1D4ED8"},
+    {name:"Web服务器编程", a:1, b:16, color:"#0E7490"},
+    {name:"生产实习", a:1, b:16, color:"#0D9488", sub:"3–4月预实习与岗位对接，4–6月现场跟岗/实习，暑期集中交付"},
+    {name:"创新实践", a:1, b:16, color:"#4338CA"},
+    {name:"专业课程设计（网站）", a:10, b:16, color:"#D97706", preA:9, preB:9},
+    {name:"停课考试/成绩归档", a:17, b:18, color:"#94A3B8"}
+  ];
+  var html="";
+  rows.forEach(function(r){
+    var left=((r.a-1)/18*100).toFixed(3), w=((r.b-r.a+1)/18*100).toFixed(3);
+    var pre = r.preA ? '<div title="第9周非正式预热" style="position:absolute;left:'+((r.preA-1)/18*100).toFixed(3)+'%;width:'+((r.preB-r.preA+1)/18*100).toFixed(3)+'%;top:4px;bottom:4px;background:#FDE68A;border:1px dashed #D97706;border-radius:4px"></div>' : "";
+    html+='<div style="display:grid;grid-template-columns:180px 1fr;align-items:center;gap:8px;margin:5px 0">'
+      +'<div style="font-size:12.5px;font-weight:650;color:#334155">'+r.name+'</div>'
+      +'<div style="position:relative;height:28px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:6px">'
+      +pre+'<div title="'+r.name+'" style="position:absolute;left:'+left+'%;width:'+w+'%;top:4px;bottom:4px;background:'+r.color+';border-radius:4px;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700">'+(r.a===10?'W10–W16':(r.a>=17?'考试周':'W'+r.a+'–W'+r.b))+'</div></div></div>';
+  });
+  var el=document.getElementById("ganttRows"); if(el) el.innerHTML=html;
+})();
+
+/* 18 周表点击交互 */
+var curWeekSel = 1;
+function selectWeek(w){
+  curWeekSel=w;
+  var d=WEEK18_DATA[w-1]; if(!d) return;
+  var rows=document.querySelectorAll("#wk18Table tbody tr");
+  for(var i=0;i<rows.length;i++){ rows[i].classList.toggle("selected", i+1===w); }
+  document.getElementById("wkDetail").innerHTML="<b>W"+w+"（"+d.range+"）详情</b><br>"
+    +"<b>前端</b>："+d.fe+"　｜　<b>Web 服务器</b>："+d.sv+"<br>"
+    +"<b>专业课程设计（网站）</b>："+d.ks+"<br>"
+    +"<b>生产实习</b>："+d.prac+"　｜　<b>创新实践</b>："+d.innov+"<br>"
+    +"<b>前端 AI 使用规则</b>："+d.ai+"　｜　<b>本周代表证据</b>："+d.evid
+    +(d.hol?("<br><span style='color:#B45309;font-weight:700'>⚠ 节假日提示</span>："+d.hol):"");
+}
+(function initWkTable(){
+  var rows=document.querySelectorAll("#wk18Table tbody tr");
+  for(var i=0;i<rows.length;i++){ (function(w){ rows[w-1].addEventListener("click",function(){ selectWeek(w); }); })(i+1); }
+  var todayStr=new Date(); var iso=todayStr.getFullYear()+"-"+String(todayStr.getMonth()+1).padStart(2,"0")+"-"+String(todayStr.getDate()).padStart(2,"0");
+  var pick=1;
+  WEEK18_DATA.forEach(function(d){ if(iso>=d.ds0 && iso<=d.ds1) pick=d.w; });
+  selectWeek(pick);
+})();
+
+/* 备课清单持久化 */
+var PREP_GROUPS_META = [{"start": 0, "n": 5}, {"start": 5, "n": 5}, {"start": 10, "n": 5}, {"start": 15, "n": 5}, {"start": 20, "n": 5}];
+var prepDoneMap = lsGet(STORE_P, {});
+function prepSave(){ lsSet(STORE_P, prepDoneMap); }
+function prepRefresh(){
+  var boxes=document.querySelectorAll("[data-pid]");
+  var total=boxes.length, done=0;
+  boxes.forEach(function(b){
+    var id=parseInt(b.getAttribute("data-pid"),10); b.checked=!!prepDoneMap[id];
+    var item=document.getElementById("pck-"+id); if(item) item.classList.toggle("done",b.checked);
+    if(b.checked) done++;
+  });
+  document.getElementById("prepPct").textContent = (total?Math.round(done/total*100):0)+"%";
+  document.getElementById("prepDone").textContent=done;
+  document.getElementById("prepAll").textContent=total;
+  document.getElementById("prepTotalN").textContent=total;
+  document.getElementById("prepBar").style.width=(total?done/total*100:0)+"%";
+  var badges=document.querySelectorAll("[data-pg]");
+  PREP_GROUPS_META.forEach(function(g,gi){
+    var gd=0;
+    for(var j=0;j<g.n;j++){ if(prepDoneMap[g.start+j]) gd++; }
+    if(badges[gi]) badges[gi].textContent=gd+"/"+g.n;
+  });
+}
+function prepToggle(id, val){ prepDoneMap[id]=!!val; prepSave(); prepRefresh(); }
+function prepReset(){ if(confirm("清空备课勾选进度？")){ prepDoneMap={}; prepSave(); prepRefresh(); } }
+function expandPrep(open){ document.querySelectorAll(".prep-g").forEach(function(d){ d.open=open; }); }
+prepRefresh();
+
+/* 矩阵点击说明 */
+function showMat(r,c){
+  var d=MATRIX_DATA[r][c];
+  var names=["需求诊断与价值定义","方案设计与技术适配","数据治理与模型评测","系统集成与运行保障","应用运营与成效验证","组织协同与经验复用"];
+  var lvTxt={"3":"强承载","2":"中等承载","1":"课堂化替代 / 延伸"};
+  document.getElementById("matDetail").innerHTML="<b>能力域 "+names[r]+" × "+COURSE_NAMES[c]+"</b>　"
+    +'<span class="tag">'+lvTxt[d[0]]+'</span><div style="margin-top:6px">'+d[1]+"</div>";
+}
+showMat(0,0);
+
+/* 课程 tabs */
+var allCoursesOpen=false;
+function switchCourse(i){
+  allCoursesOpen=false; document.getElementById("btnAllC").textContent="全部展开浏览";
+  document.querySelectorAll("#courseTabs .tab-btn").forEach(function(b){ b.classList.toggle("on", parseInt(b.getAttribute("data-ci"),10)===i); });
+  document.querySelectorAll("[data-cpanel]").forEach(function(p){ p.classList.toggle("on", parseInt(p.getAttribute("data-cpanel"),10)===i); });
+}
+function toggleAllCourses(){
+  allCoursesOpen=!allCoursesOpen;
+  document.getElementById("btnAllC").textContent=allCoursesOpen?"收起为单标签浏览":"全部展开浏览";
+  document.querySelectorAll("[data-cpanel]").forEach(function(p){ p.classList.toggle("on", allCoursesOpen || parseInt(p.getAttribute("data-cpanel"),10)===0); });
+  if(!allCoursesOpen) switchCourse(0);
+}
+
+/* 学生六域雷达 */
+var radarState = lsGet(STORE_R, [2,2,2,2,2,2]);
+var snapData = lsGet(STORE_S, {});
+var radarChart = null;
+var ADVICE = [
+  "需求诊断偏弱：下周主动找 3 位目标用户做 20 分钟访谈，先画现状流程图再谈功能，把「我觉得用户需要」换成「用户在哪里卡了多久」。",
+  "方案设计偏弱：做 2 套技术方案（保守/激进）对比表，写清为什么选这个框架、成本与维护代价是什么，并向非技术同学讲一遍。",
+  "数据评测偏弱：为你的项目建 30–50 条评测题（含 10 条刁钻边界问法），跑出准确率基线，把每个错答归类为检索错/生成错/知识缺失。",
+  "集成保障偏弱：试着把项目打包成一条命令就能启动的形式（Docker 或一键脚本），请同桌不看你的口述、只按 README 部署一遍。",
+  "成效验证偏弱：给你的系统加一个简单使用记录（访问次数/任务完成耗时/反馈按钮），收集 1 周 before/after 数据。",
+  "组织复用偏弱：把本周重复做过的配置或代码抽成一个模板，写 10 行使用说明交给下一组同学试用，记录他们节省的时间。"
+];
+function radarChange(){
+  for(var i=0;i<6;i++){ radarState[i]=parseInt(document.getElementById("srng"+i).value,10); document.getElementById("sval"+i).textContent=radarState[i]; }
+  lsSet(STORE_R, radarState); drawRadar();
+}
+function saveRadarSnapshot(k){
+  radarChange(); snapData[k]={vals:radarState.slice(), at:new Date().toLocaleString()}; lsSet(STORE_S, snapData); drawRadar();
+}
+function resetRadar(){
+  radarState=[2,2,2,2,2,2];
+  for(var i=0;i<6;i++) document.getElementById("srng"+i).value=2;
+  radarChange();
+}
+function drawRadar(){
+  for(var i=0;i<6;i++){ document.getElementById("srng"+i).value=radarState[i]; document.getElementById("sval"+i).textContent=radarState[i]; }
+  var si=document.getElementById("snapInfo");
+  var t=[];
+  if(snapData.w1) t.push("期初 W1："+snapData.w1.vals.join("/")+"（"+snapData.w1.at+"）");
+  if(snapData.w16) t.push("期末 W16："+snapData.w16.vals.join("/")+"（"+snapData.w16.at+"）");
+  si.textContent=t.length?t.join("　｜　"):"尚未保存期初/期末快照，移动滑块后点击上方按钮保存。";
+  /* 建议：找最低的 2 个域 */
+  var order=[0,1,2,3,4,5].sort(function(a,b){ return radarState[a]-radarState[b]; });
+  var low1=order[0], low2=order[1];
+  document.getElementById("radarAdvice").innerHTML="<b>优先补强两块短板</b>（当前分数："+DOM_NAMES[low1]+" <b>"+radarState[low1]+"</b> 分，"+DOM_NAMES[low2]+" <b>"+radarState[low2]+"</b> 分）<br>① "+ADVICE[low1]+"<br>② "+ADVICE[low2];
+
+  if(typeof echarts==="undefined"){ document.getElementById("radarFb").style.display="block"; return; }
+  try{
+    var el=document.getElementById("radarChart");
+    radarChart=echarts.getInstanceByDom(el)||echarts.init(el);
+    var series=[{ value:radarState, name:"当前自评", itemStyle:{color:"#1D4ED8"}, areaStyle:{color:"rgba(29,78,216,0.18)"}, lineStyle:{width:2.5} }];
+    if(snapData.w1) series.push({value:snapData.w1.vals, name:"W1 期初快照", itemStyle:{color:"#94A3B8"}, lineStyle:{type:"dashed",width:1.5}, areaStyle:{opacity:0}});
+    if(snapData.w16) series.push({value:snapData.w16.vals, name:"W16 期末快照", itemStyle:{color:"#D97706"}, lineStyle:{width:2}, areaStyle:{color:"rgba(217,119,6,0.10)"}});
+    radarChart.setOption({
+      tooltip:{},
+      legend:{bottom:0,textStyle:{fontSize:12,color:"#475569"}},
+      radar:{ indicator:DOM_NAMES.map(function(n){return {name:n,max:5};}), radius:"62%", center:["50%","46%"],
+        axisName:{color:"#1E293B",fontSize:12,fontWeight:600}, splitArea:{areaStyle:{color:["#F8FAFC","#EFF6FF"]}} },
+      series:[{ type:"radar", data:series }]
+    }, true);
+  }catch(e){ document.getElementById("radarFb").style.display="block"; }
+}
+drawRadar();
+window.addEventListener("resize",function(){ if(radarChart) radarChart.resize(); });
+</script>
+
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(15,23,42,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,background .18s,color .18s}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.bt-arr{font-size:18px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;font-weight:600}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop"); if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+</body>
+</html>

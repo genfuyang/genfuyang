@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FDE 前线部署工程师 · 标准框架与半年成长计划（木铎的 2027 知行历）</title>
+<meta name="description" content="FDE 前线部署工程师专题：工信部 414 号文政策、三级人才能力标准（双轨三级六域四维）、技术选型、半年成为 FDE 42 项训练清单与六域自评雷达。">
+<meta name="theme-color" content="#1B365D">
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --amber:#D97706; --amber-soft:#FFFBEB;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --orange:#C2410C; --orange-soft:#FFF7ED;
+  --shadow:0 6px 22px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;font-size:15.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:9px 26px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 1px 6px rgba(15,23,42,.03)}
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:14px;padding:2px 0;color:var(--brand)!important;font-weight:780;font-size:15px;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{text-decoration:none}
+.brand-logo{width:30px;height:30px;border-radius:7px;display:block;flex:0 0 30px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:12px;font-weight:600;opacity:.8;padding-left:8px;border-left:1px solid var(--line2)}
+.site-nav a.nav-link{color:#475569;font-size:13.5px;font-weight:650;padding:6px 12px;border-radius:8px;white-space:nowrap}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important;text-decoration:none}
+.site-nav a.nav-link.active{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11.5px;color:var(--mute);background:#F1F5F9;border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 70px}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:32px 36px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden;margin-bottom:18px}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.11),transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;font-size:12.5px;letter-spacing:.08em;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:600}
+.hero h1{font-size:33px;line-height:1.25;margin:0 0 10px;font-weight:780;letter-spacing:-.02em}
+.hero .lead{font-size:16px;color:rgba(255,255,255,.9);max-width:980px;line-height:1.8;margin:0}
+.hero .creed{margin-top:14px;color:#FCD34D;font-weight:650;font-size:15px}
+.hero-actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-actions a{display:inline-block;padding:7px 15px;border-radius:9px;font-size:13.5px;font-weight:650;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero-actions a.primary{background:#FCD34D;color:#1B365D;border-color:#FCD34D}
+.hero-actions a:hover{text-decoration:none;background:rgba(255,255,255,.24);color:#fff}
+.hero-actions a.primary:hover{background:#FDE68A;color:#14294B}
+.jumpbar{position:sticky;top:49px;z-index:45;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 3px 12px rgba(15,23,42,.05)}
+.jumpbar .jb-label{font-size:12.5px;font-weight:750;color:var(--brand);margin:0 6px 0 4px}
+.jumpbar a{font-size:12.5px;font-weight:650;color:var(--sub);padding:4px 10px;border-radius:7px}
+.jumpbar a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.jumpbar a.on{background:var(--accent);color:#fff}
+.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;margin:14px 0 18px;line-height:1.85;font-size:15.5px;color:var(--ink);box-shadow:var(--shadow)}
+.tldr .k{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:750;padding:1px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.tldr.gold{border-left-color:var(--amber);background:#FFFCF5}
+.tldr.gold .k{background:var(--amber);color:#1B365D}
+section.sec{margin:26px 0}
+.sec-head{display:flex;align-items:baseline;gap:11px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.sec-num{font-size:15px;font-weight:780;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:7px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.sec-head h2{margin:0;font-size:22px;font-weight:760;color:var(--brand);letter-spacing:-.01em}
+.sec-head .hint{margin-left:auto;font-size:13px;color:var(--mute)}
+h3.sub-h{font-size:18px;font-weight:740;color:var(--brand);margin:22px 0 10px}
+h4{font-size:16px;font-weight:720;margin:14px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);margin-bottom:14px}
+.grid{display:grid;gap:14px}
+.grid > *{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:25px;font-weight:800;color:var(--accent);line-height:1.2;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.kpi.g .v{color:var(--gold)} .kpi.t .v{color:var(--teal)} .kpi.m .v{color:var(--moss)}
+.kpi .l{font-size:13.5px;font-weight:700;margin-top:6px;color:var(--ink)}
+.kpi .s{font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.55}
+.ct{font-size:16.5px;font-weight:740;color:var(--brand);margin:0 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs{font-size:13px;color:var(--mute);margin-bottom:10px;line-height:1.65}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.tag.gold{background:#FEF3C7;color:#B45309} .tag.teal{background:#ECFEFF;color:#0E7490} .tag.moss{background:#ECFDF5;color:#047857}
+.tag.indigo{background:#EEF2FF;color:#4338CA} .tag.orange{background:#FFF7ED;color:#C2410C} .tag.gray{background:#F1F5F9;color:#475569}
+.badge-soft{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#F1F5F9;color:var(--sub);font-weight:650}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;line-height:1.65}
+th{background:#F1F5F9;color:#1B365D;font-weight:750;text-align:left;padding:10px 11px;border-bottom:1px solid var(--line2);white-space:nowrap;font-size:13.5px}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#F8FAFC}
+tr.hl td{background:#EFF6FF!important}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{color:var(--mute)} .sub{color:var(--sub)}
+.btn{display:inline-block;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:8px;padding:6px 14px;font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.gold{background:#FFFBEB;border-color:#FCD34D;color:#92400E}
+.btn.gold:hover{background:#FEF3C7;border-color:#D97706;color:#92400E}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.tab-btn{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:10px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:all .15s}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(27,54,93,.18)}
+.panel{display:none}
+.panel.on{display:block}
+.filter-pills{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.fp{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:20px;padding:4px 12px;font:inherit;font-size:12.5px;font-weight:650;cursor:pointer}
+.fp.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.callout{background:var(--accent-soft);border:1px solid #BFDBFE;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.callout.gold{background:#FFFBEB;border-color:#FDE68A;border-left-color:#D97706}
+.callout.orange{background:#FFF7ED;border-color:#FED7AA;border-left-color:#C2410C}
+.callout.teal{background:#ECFEFF;border-color:#A5F3FC;border-left-color:#0891B2}
+blockquote{margin:12px 0;padding:11px 16px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:0 10px 10px 0;color:var(--ink);font-weight:550}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flow .step{flex:1;min-width:140px;background:#fff;border:1px solid var(--line2);border-top:4px solid var(--accent);border-radius:10px;padding:10px 12px}
+.flow .step.gold{border-top-color:var(--amber)}
+.flow .step .n{font-size:12px;font-weight:800;color:var(--accent);font-family:ui-monospace,monospace}
+.flow .step.gold .n{color:var(--gold)}
+.flow .step .t{font-size:15px;font-weight:750;margin:2px 0 4px}
+.flow .step .d{font-size:12.5px;color:var(--sub);line-height:1.55}
+.ck-item{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.65}
+.ck-item:last-child{border-bottom:none}
+.ck-item:hover{background:#F8FAFC}
+.ck-item input{margin-top:5px;width:16px;height:16px;accent-color:#1D4ED8;flex:0 0 16px;cursor:pointer}
+.ck-item.done label{text-decoration:line-through;color:var(--mute)}
+.ck-item label{cursor:pointer;flex:1}
+.pbar{height:8px;background:#E2E8F0;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar > i{display:block;height:100%;background:linear-gradient(90deg,#1D4ED8,#0E7490);border-radius:99px;transition:width .25s}
+.mat-lv{display:inline-block;min-width:42px;text-align:center;font-size:12.5px;font-weight:750;border-radius:6px;padding:2px 6px;cursor:pointer;border:none;font-family:inherit}
+.mat-3{background:#1D4ED8;color:#fff}.mat-2{background:#DBEAFE;color:#1E40AF}.mat-1{background:#FEF3C7;color:#92400E}
+.wk-row{cursor:pointer}
+.wk-row.selected td{background:#DBEAFE!important;border-top:1px solid #93C5FD;border-bottom:1px solid #93C5FD}
+.rng-row{display:grid;grid-template-columns:170px 1fr 48px;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.rng-row input[type=range]{width:100%;accent-color:#1D4ED8}
+.chart{width:100%;height:360px}
+.chart-lg{width:100%;height:420px}
+.fb{display:none;padding:14px;background:#F8FAFC;border:1px dashed var(--line2);border-radius:10px;color:var(--sub);font-size:13.5px}
+details.fold{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:10px;overflow:hidden}
+details.fold summary{cursor:pointer;padding:12px 16px;font-weight:720;color:var(--brand);background:#F8FAFC;list-style:none;display:flex;align-items:center;gap:8px}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::before{content:"▸";color:var(--accent);font-size:15px}
+details.fold[open] summary::before{content:"▾"}
+details.fold .fold-body{padding:14px 18px;border-top:1px solid var(--line)}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ref-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.ref-card .rc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ref-card .rc-title{font-size:15px;font-weight:730;color:var(--ink);line-height:1.45}
+.ref-card .rc-meta{font-size:12px;color:var(--mute);margin:4px 0 8px}
+.ref-card .rc-pts{font-size:13.5px;color:var(--sub);line-height:1.7}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+code.inline{background:#F1F5F9;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0F172A}
+@media(max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ref-grid{grid-template-columns:1fr}
+  .jumpbar{position:static}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:16px 14px 60px}
+  .hero{padding:24px 20px}
+  .hero h1{font-size:26px}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rng-row{grid-template-columns:1fr;gap:4px}
+  .site-nav{padding:8px 12px}
+  .nav-brand-sub{display:none}
+}
+@media print{
+  .site-nav,.jumpbar,.bt-btn,.tabs,.filter-pills,.btn{display:none!important}
+  .panel{display:block!important}
+  .hero{background:#fff!important;color:#000!important;border:1px solid #ccc}
+  .hero .lead,.hero .creed{color:#111!important}
+  body{background:#fff;font-size:12px}
+}
+</style>
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{--brand:#1B365D;--accent:#1D4ED8;--bg:#F4F7FB;--ink:#1E293B;--sub:#475569;--mute:#5B6B7F;--gold:#B45309;--amber:#D97706}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+</head>
+<body>
+<nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link active" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+<div class="wrap">
+<div class="jumpbar"><span class="jb-label">本页跳转</span><a href="#sec-what">00 一页看懂 FDE</a><a href="#sec-standard">01 标准框架</a><a href="#sec-stack">02 技术栈与 SOP</a><a href="#sec-plan">03 半年 42 项训练</a><a href="#sec-career">04 误区与前景</a><a href="#sec-scenes">05 场景模板</a><a href="#sec-refs">06 原文资料库</a></div>
+
+<div class="hero">
+  <div class="hero-tag">FDE · 前线部署工程师 · 双轨三级六域四维</div>
+  <h1>FDE｜从客户现场，到可复用的业务结果</h1>
+  <p class="lead">FDE（Forward Deployed Engineer，前线部署工程师）不是「高级驻场写代码」，而是把<b>业务诊断、全栈交付、模型评测、运营成效与经验复用</b>串成一条链的人。本页是我的 FDE 学习与行动总页：对照工信部 414 号文与 2026-12-19 在杭发布的全国首份多方共建《FDE 三级人才能力标准（试行）》，执行 <b>2027 上半年（1/1–6/30）成为具备 L1→L3 核心闭环能力的 FDE</b> 计划，并把培养体系同步融入下学期五门课程。</p>
+  <div class="creed">三条铁律：人定目标、机做执行 ｜ 人在回路（Human-in-the-loop）｜ 证据留痕（每个效果数字都有出处）</div>
+  <div class="hero-actions">
+    <a class="primary" href="#sec-plan">直达半年训练清单（42 项）</a>
+    <a href="teaching.html">前往「木铎教学」看五课融入</a>
+    <a href="index.html">返回 2027 知行历</a>
+    <a href="https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_331b6f1d28ad410aa9df711acf42dbfe.html" target="_blank" rel="noopener">工信部 414 号文原文 ↗</a>
+  </div>
+</div>
+
+<div class="tldr gold"><span class="k">结论先行</span>① <b>政策与标准已经就位</b>：工信部 414 号文明确「鼓励服务商搭建前线部署工程师（FDE）团队，扎根用户现场」，并提出服务商池 2026 年底突破 2000 家、2027 年底不少于 3000 家的培育目标；2026-12-19 杭州发布多方共建 FDE 标准，12 家共建单位含我校。② <b>我的半年目标</b>：2027/1/1–6/30 完成「真实场景 → L1 把点做对 → L2 对链负责 → L3 让方法复制核心闭环」，6 月 30 日交出六域证据包、不少于 2 个（冲刺 3 个）班组复用数据和白皮书初稿。③ <b>诚实边界</b>：「能力闭环达成」不等于自动获得官方认证证书，认证资格与流程以主管部门及试点单位正式通知为准。④ 媒体报道中的大额投入与薪资数字均为<b>媒体/公开信息口径</b>，非审计数据或薪酬承诺。</div>
+
+<div class="kpis">
+  <div class="kpi"><div class="v">≥3000 家</div><div class="l">2027 年底服务商池目标</div><div class="s">工信部 414 号文：2026 年底突破 2000 家；明确鼓励搭建 FDE 团队</div></div>
+  <div class="kpi g"><div class="v">12 家</div><div class="l">首批标准共建单位（含杭电）</div><div class="s">2026-12-19 杭州发布，浙江省人工智能学院牵头</div></div>
+  <div class="kpi t"><div class="v">6 域 × 4 维</div><div class="l">能力框架 × 成效标尺</div><div class="s">六域覆盖从需求到复用；效果/效率/使用/合规衡量结果</div></div>
+  <div class="kpi m"><div class="v">180 天</div><div class="l">我的半年闭环周期</div><div class="s">1/1–6/30 跑通 L1→L2→L3 核心复用；下半年做跨行业规模化</div></div>
+</div>
+
+<section class="sec" id="sec-what">
+  <div class="sec-head"><span class="sec-num">00</span><h2>一页看懂 FDE：从哪里来，到底是什么</h2><span class="hint">先分清岗位本质，再决定学什么</span></div>
+  <div class="grid g2">
+    <div class="card">
+      <div class="ct">1. 起源：Palantir 的「Dev」与「Delta」分工</div>
+      <p>FDE 模式因 Palantir 而闻名。其内部经典分工是：</p>
+      <ul>
+        <li><b>Dev（产品开发工程师）</b>：「一种能力，多个客户」——围绕平台通用能力写代码，追求规模化、稳定的产品底座。</li>
+        <li><b>Delta / FDE（前线部署工程师）</b>：「一个客户，多种能力」——派驻到客户真实业务环境里，把平台的多种能力、客户的数据与复杂业务规则组合起来，<b>对客户最终拿到的业务结果负责</b>。</li>
+      </ul>
+      <div class="callout">最关键的一条闭环：<b>Delta 在前线发现的共性痛点与打磨出的解决方案，必须回流给 Dev 沉淀进产品</b>。如果这个回流断了，FDE 就会退化成「按人天计费的定制外包」。</div>
+      <p class="muted" style="font-size:13px">参考：<a href="https://palantir.com/docs/foundry/ontology/overview/" target="_blank" rel="noopener">Palantir Ontology 官方文档 ↗</a>、<a href="https://fde.beauty/zh/articles/39534" target="_blank" rel="noopener">FDE Atlas 方法研究 ↗</a></p>
+    </div>
+    <div class="card">
+      <div class="ct">2. 中国落地：政策定调 + 标准共建</div>
+      <ul>
+        <li><b>政策层面</b>：工信部《关于开展人工智能应用服务商培育专项行动的通知》（工信厅科函〔2026〕414 号）把服务商培育与「人工智能+」落地挂钩，明确写出「鼓励服务商搭建前线部署工程师（FDE）团队，扎根用户现场」。</li>
+        <li><b>标准层面</b>：2026-12-19，《前线部署工程师（FDE）三级人才能力标准（试行）》在杭州发布，由浙江省人工智能学院牵头，<b>12 家单位共建（包含杭州电子科技大学）</b>，填补了「招什么样的人、怎么评价培养」的标尺空白。</li>
+        <li><b>行业热度</b>：OpenAI、Anthropic 等海外模型公司设立 FDE 团队的规模与投入，国内多家财经与科技媒体报道了相关数字（均属<b>媒体报道口径</b>）。产业共识是：大模型能力溢出，但企业不会用、落不了地，需要既懂技术又懂现场的人补「最后一公里」。</li>
+      </ul>
+      <p class="muted" style="font-size:13px">参考：<a href="https://www.thepaper.cn/newsDetail_forward_34749576" target="_blank" rel="noopener">澎湃政务发布 ↗</a>、<a href="https://gxt.hlj.gov.cn/gxt/c107049/202611/c00_31995762.shtml" target="_blank" rel="noopener">工信系统解读 ↗</a>、<a href="https://news.qq.com/rain/a/20261229A0533E00" target="_blank" rel="noopener">ROI 分析 ↗</a></p>
+    </div>
+  </div>
+  <h3 class="sub-h">FDE 与相近岗位的本质区别</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>维度</th><th>软件工程师（研发/Dev）</th><th>售前解决方案工程师</th><th>管理/IT 咨询顾问</th><th>传统驻场外包</th><th>FDE 前线部署工程师</th></tr></thead>
+      <tbody>
+        <tr><td><b>核心目标</b></td><td>把通用产品功能做稳定、做可扩展</td><td>赢下订单：方案演示、招投标与 POC</td><td>输出诊断结论与战略/流程建议</td><td>按需求文档完成人天工作量</td><td><b>让客户业务指标真实改善，并沉淀可复用资产</b></td></tr>
+        <tr><td><b>是否写生产代码</b></td><td>重度（核心产品代码）</td><td>少量（演示原型、胶水代码）</td><td>通常不写</td><td>写，但多为被动接单开发</td><td><b>写，而且要能上线、能运维、能迭代</b></td></tr>
+        <tr><td><b>介入阶段</b></td><td>产品规划与迭代周期</td><td>签约前为主</td><td>项目制交付报告阶段</td><td>需求确定后的实施阶段</td><td><b>从需求模糊期一直跟到上线运营与复用</b></td></tr>
+        <tr><td><b>考核标尺</b></td><td>系统可用性、性能、缺陷率</td><td>赢单率、方案转化率</td><td>方案采纳率、客户满意度</td><td>工时、交付节点、缺陷返工</td><td><b>效果 / 效率 / 使用 / 合规四维 + 复用率</b></td></tr>
+        <tr><td><b>经验是否回流产品</b></td><td>本就在产品内</td><td>回流给销售与产品需求池（弱代码）</td><td>回流为方法论报告</td><td>通常不回流，人走经验走</td><td><b>强回流：模板、SOP、组件与平台能力</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec" id="sec-standard">
+  <div class="sec-head"><span class="sec-num">01</span><h2>标准框架：双轨 · 三级 · 六域 · 四维</h2><span class="hint">依据《FDE 三级人才能力标准（试行）》公开报道整理</span></div>
+
+  <div class="card">
+    <div class="ct">双轨：两条发展路径，不是非此即彼（做个 30 秒小测试）</div>
+    <p class="sub">标准提出「双轨」结构：<span class="tag">工程技术轨</span>偏架构、代码、模型工程与系统可靠性；<span class="tag gold">业务专家轨</span>偏行业 know-how、流程重构、组织推动与价值核算。最顶尖的 FDE 往往是「一轨为主、另一轨能对话」。回答下面 6 题看看你的起点倾向（自动保存在本机）：</p>
+    <div id="trackQuiz"></div>
+    <div style="margin-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <button class="btn primary" type="button" onclick="calcTrack()">计算我的轨道倾向</button>
+      <button class="btn" type="button" onclick="resetTrack()">重测</button>
+      <span id="trackResult" style="font-weight:700;color:#1B365D"></span>
+    </div>
+    <div id="trackAdvice" class="callout teal" style="display:none"></div>
+  </div>
+
+  <h3 class="sub-h">三级：从 L1「把点做对」到 L3「让方法复制」</h3>
+  <div class="grid g3">
+    <div class="card" style="border-top:4px solid #1D4ED8">
+      <div class="ct"><span class="tag">L1 初级</span> 把点做对</div>
+      <div class="cs">关键词：在明确边界内可靠地完成一个环节</div>
+      <p><b>典型表现</b>：给定业务规则与数据，能做出可用的功能模块或知识库问答；写好测试用例，交付物稳定、有文档、别人能接手。</p>
+      <p><b>学生对应</b>：前端课 W6–W16 主体目标（独立做出带引用溯源的 AI 交互模块）。</p>
+      <p><b>教师半年定位</b>：M1–M2（1–2 月）扎实达成，准确率 ≥70%、错答可归因率 100%（教学示例基线）。</p>
+    </div>
+    <div class="card" style="border-top:4px solid #0E7490">
+      <div class="ct"><span class="tag teal">L2 中级</span> 对链负责</div>
+      <div class="cs">关键词：对一条完整业务流程的最终结果负责</div>
+      <p><b>典型表现</b>：不只交付一个功能，而是把上下游流程、人工审核节点、异常兜底、权限与数据回流全部打通；上线后盯业务指标。</p>
+      <p><b>学生对应</b>：Web 服务器接口契约 + 课设 W10–W16 主力目标（前端优秀生冲刺 L2）。</p>
+      <p><b>教师半年定位</b>：M3–M4（3–4 月）核心突破，转人工率 ≤25%、单均时长降 ≥40%（教学示例基线）。</p>
+    </div>
+    <div class="card" style="border-top:4px solid #D97706">
+      <div class="ct"><span class="tag gold">L3 高级</span> 让方法复制</div>
+      <div class="cs">关键词：把一次成功变成一群人的标准打法</div>
+      <p><b>典型表现</b>：能把项目抽象成可配置模板、SOP 与培训体系，让第 2、第 3 个客户/班组低成本快速上线，并推动组织机制改变。</p>
+      <p><b>学生对应</b>：课设延伸 + 生产实习/创新实践重点体验（体验组织复用，不要求一门课全包）。</p>
+      <p><b>教师半年定位</b>：M5–M6（5–6 月）冲刺核心复用闭环：≥2 个（冲刺 ≥3 个）班组可核查复用、上线周期缩短 ≥50%（示例基线），下半年再做跨行业规模化。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ct">用一个例子吃透三级差异：电商「满减叠加部分退货」规则混乱导致客服投诉</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>级别</th><th>怎么切入</th><th>交付物</th><th>怎么算做好</th><th>容易掉的坑</th></tr></thead>
+        <tbody>
+          <tr><td><b>L1 把点做对</b></td><td>客服手工查规则慢，做一个「满减规则问答助手」</td><td>规则知识库 + 带条款引用的问答界面 + 40 条评测题</td><td>规则问题答得准、有出处；答不了转人工</td><td>只做 UI 不建评测集，遇到组合满减就瞎编</td></tr>
+          <tr><td><b>L2 对链负责</b></td><td>发现根因不是「查不到规则」，而是「售后审批链太长」</td><td>订单退款金额试算 API + 客服确认按钮 + 超时自动升级工单 + 对接订单系统</td><td>单笔售后处理时长降 40%+，差错赔付下降，低置信硬答率为 0</td><td>直接自动退款给 AI 决定，出现资损事故</td></tr>
+          <tr><td><b>L3 让方法复制</b></td><td>把「规则结构化 + 试算引擎 + 人审兜底 + 评测回流」做成通用售后模板</td><td>配置化规则引擎模板 + 接入 SOP + 运营培训课 + 复用度量看板</td><td>3 个以上店铺/品类复用，新品类上线从 2 周缩到 2 天</td><td>只做代码复制粘贴，每家改一版最后维护爆炸</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ct">六域：可点击的六块能力拼图</div>
+    <div class="cs">点击任一能力域，查看定义、关键动作、代表产出物、自检问题与五课对应关系。</div>
+    <div class="grid g3" id="domainBtns" style="gap:10px"></div>
+    <div id="domainDetail" style="margin-top:14px"></div>
+  </div>
+
+  <div class="card">
+    <div class="ct">四维：效果 · 效率 · 使用 · 合规（所有项目验收的统一标尺）</div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>维度</th><th>回答什么问题</th><th>常用度量指标</th><th>教学/个人示例基线（非官方强制阈值）</th></tr></thead>
+        <tbody>
+          <tr><td><span class="tag">效果</span></td><td>做得对不对、好不好？</td><td>任务准确率、引用正确率、错答可归因率、低置信硬答率</td><td>L1 准确率 ≥70% 且错答可归因率 100%；L2 准确率 ≥85% 且低置信硬答率 = 0</td></tr>
+          <tr><td><span class="tag teal">效率</span></td><td>有没有更快、更省？</td><td>单均处理时长、端到端响应延迟、单均 Token 成本、复用上线人时</td><td>L2 单均处理时长较基线下降 ≥40%；新场景上线周期缩短 ≥50%</td></tr>
+          <tr><td><span class="tag gold">使用</span></td><td>真有人持续用吗？</td><td>周活跃使用率、任务完成率、用户采纳率、转人工率、留存率</td><td>L2 转人工率 ≤25%；L3 ≥3 个班组稳定使用（个人半年底线 ≥2 个）</td></tr>
+          <tr><td><span class="tag indigo">合规</span></td><td>安全、隐私与责任边界守住了吗？</td><td>敏感数据泄露事件数、越权访问拦截率、AI 生成内容标识与日志留痕率、人工兜底覆盖率</td><td>敏感数据外泄 = 0；关键决策 100% 人在回路；日志可追溯率 100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout gold">指标口径提示：上表具体数值为课程设计与个人训练所用的<b>示例基线</b>，用于让学生和自己有明确的靶子；不是官方标准强制规定的统一及格线。真实项目中，基线值必须与业务方根据场景难度共同约定，且先测 before 再谈 after。</div>
+  </div>
+
+  <div class="card">
+    <div class="ct">我的六域成熟度自评雷达（0–5 分，每月底更新一次）</div>
+    <p class="sub">打分标尺建议：0=完全没接触；1=知道概念；2=在指导下做过；3=能独立交付（约 L1）；4=能对整条链结果负责（约 L2）；5=能沉淀方法并跨团队复制（约 L3）。移动滑块实时更新右侧建议与雷达图，进度自动保存在本机浏览器。</p>
+    <div class="grid g2">
+      <div>
+        <div id="fRadarSliders"></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+          <button class="btn primary" type="button" onclick="saveFRadarBase()">存为基线快照</button>
+          <button class="btn" type="button" onclick="resetFRadar()">重置为 2 分</button>
+          <button class="btn gold" type="button" onclick="exportFRadar()">导出 JSON 证据</button>
+        </div>
+        <div id="fSnapInfo" class="cs" style="margin-top:10px"></div>
+      </div>
+      <div>
+        <div id="fRadarChart" class="chart"></div>
+        <div id="fRadarFb" class="fb">图表库未加载（离线状态），不影响上方滑块自评与下方文字建议正常使用。</div>
+      </div>
+    </div>
+    <div id="fRadarAdvice" class="callout" style="margin-top:12px"></div>
+  </div>
+</section>
+
+<section class="sec" id="sec-stack">
+  <div class="sec-head"><span class="sec-num">02</span><h2>FDE 技术栈与选型：不追新，追「可交付、可运维」</h2><span class="hint">工具会变，工程判断不变</span></div>
+  <div class="grid g3">
+    <div class="card"><div class="ct">① 业务与需求层</div><ul><li>现场观察与访谈提纲、服务蓝图/泳道图</li><li>用户故事地图、MoSCoW 优先级</li><li>ROI / before-after 测算表</li><li>原型工具（Figma / 即时设计 / HTML 原型）</li></ul><div class="cs">产出：一页纸立项卡 + 基线数据</div></div>
+    <div class="card"><div class="ct">② 模型与智能体层</div><ul><li>大模型 API（多模型可切换，避免单一绑定）</li><li>RAG：解析、切块、混合检索（BM25+向量）、Rerank 重排</li><li>Prompt 工程、结构化输出（JSON Schema）</li><li>Agent 工作流与工具调用（Function Calling / MCP 等开放协议）</li></ul><div class="cs">产出：提示词版本库 + Evals 评测集</div></div>
+    <div class="card"><div class="ct">③ 后端与数据层</div><ul><li>Python FastAPI / Node.js（Express/NestJS）</li><li>PostgreSQL + pgvector / Qdrant / Milvus</li><li>Redis 缓存与任务队列、对象存储</li><li>OpenAPI 契约优先、鉴权（JWT/OAuth2）</li></ul><div class="cs">产出：干净可联调的 API 与数据字典</div></div>
+    <div class="card"><div class="ct">④ 前端交互层</div><ul><li>HTML/CSS/JS 扎实基本功 → Vue 或 React</li><li>流式输出（SSE）、打字机与中断生成</li><li>引用溯源卡片、置信度标识、一键转人工/纠错</li><li>可访问性（键盘可达、对比度、表单标签）</li></ul><div class="cs">产出：嵌入真实入口的生产级界面</div></div>
+    <div class="card"><div class="ct">⑤ 部署运维与安全层</div><ul><li>Docker / Docker Compose 一键部署、环境变量隔离</li><li>反向代理与 HTTPS（Nginx / Caddy）、CI 自动评测门禁</li><li>日志、链路 trace_id、Token 成本与延迟监控</li><li>提示词注入防护、越权校验、敏感数据脱敏（参照 OWASP LLM Top 10 与 NIST AI RMF）</li></ul><div class="cs">产出：监控面板 + 应急预案 + 回滚方案</div></div>
+    <div class="card" style="background:#FFFBEB;border-color:#FCD34D"><div class="ct" style="color:#92400E">教师自学的工程取舍</div><p>半年内不要试图精通所有框架。我的主线固定为：<b>FastAPI + PostgreSQL/pgvector + 一套前端框架 + Docker Compose</b>。把省下来的精力投入到<b>评测集建设、业务流理解与客户沟通</b>上——这才是 FDE 与纯代码员拉开差距的地方。</p><a href="teaching.html">查看这套栈如何与五门课共用 →</a></div>
+  </div>
+
+  <h3 class="sub-h">模型技术路线选型：规则 vs RAG vs 微调 vs Agent</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>方案</th><th>最适合的场景</th><th>典型成本与上线速度</th><th>主要风险</th><th>首选验收指标</th></tr></thead>
+      <tbody>
+        <tr><td><b>确定性规则 / 表单流程</b></td><td>规则明确、分支有限（如学分计算、固定格式审批）</td><td>极低，几天上线</td><td>需求一变就要改代码</td><td>100% 可解释、0 幻觉</td></tr>
+        <tr><td><b>RAG 检索增强生成</b></td><td>知识频繁更新、必须给出出处（规章制度、产品手册、馆藏指南）</td><td>低到中，1–3 周出可用版</td><td>检索召回不到、文档过期、引用张冠李戴</td><td>检索命中率、引用正确率、拒答正确率</td></tr>
+        <tr><td><b>微调（SFT / LoRA）</b></td><td>固定输出风格/格式、特定领域表达习惯，或蒸馏小模型降成本</td><td>中高，需标注数据与训练评估周期</td><td>知识照样会过时（微调不擅长灌新知识）、灾难性遗忘</td><td>格式合规率、目标任务盲测胜率</td></tr>
+        <tr><td><b>Agent（工具调用/多步规划）</b></td><td>需要跨多个系统查数、执行操作（查库存→算优惠→建工单）</td><td>中到高，调试链路长</td><td>多步误差累积、死循环、越权操作、成本失控</td><td>端到端任务成功率、步骤收敛率、人审拦截率</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout"><b>铁律经验</b>：能写规则就别上模型；单轮 RAG 能解决就别上多步 Agent。FDE 的专业性体现在「用最简单可靠的方案解决最贵的问题」。</div>
+
+  <h3 class="sub-h">从进场到复用的 8 步 SOP（现场交付标准动作）</h3>
+  <div class="flow">
+    <div class="step"><div class="n">STEP 01</div><div class="t">线索筛选</div><div class="d">找「高频、规则可述、错了可救」的小切口，不接一上来就要替代核心决策的大饼</div></div>
+    <div class="step"><div class="n">STEP 02</div><div class="t">现场诊断</div><div class="d">跟岗半天胜过开会十次，画现状流程与耗时分布</div></div>
+    <div class="step gold"><div class="n">STEP 03</div><div class="t">价值基线</div><div class="d">和业务方一起写下 before 数字与四维验收线，白纸黑字确认</div></div>
+    <div class="step"><div class="n">STEP 04</div><div class="t">MVP 冲刺</div><div class="d">1–2 周做出能点、能查真实数据的窄场景原型</div></div>
+    <div class="step"><div class="n">STEP 05</div><div class="t">评测筑基</div><div class="d">建黄金评测集与错答归因表，把「感觉不错」变成数字</div></div>
+    <div class="step gold"><div class="n">STEP 06</div><div class="t">人在回路灰度</div><div class="d">先给真人当副驾驶（AI 建议、人拍板），逐步放开高置信场景</div></div>
+    <div class="step"><div class="n">STEP 07</div><div class="t">四维验收</div><div class="d">用上线后真实日志核算效果/效率/使用/合规，签验收单</div></div>
+    <div class="step gold"><div class="n">STEP 08</div><div class="t">资产化复制</div><div class="d">抽离配置与通用组件，写 SOP 和手册，让下一组 48 小时接入</div></div>
+  </div>
+</section>
+
+<section class="sec" id="sec-plan">
+  <div class="sec-head"><span class="sec-num">03</span><h2>半年成为 FDE（2027.1.1–6.30）· 42 项实战训练</h2><span class="hint">勾选自动保存本机 · 每月可一键复制 AI 教练提示词</span></div>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <div class="ct" style="margin:0">半年总进度：<b id="fPctAll" style="color:#1D4ED8">0%</b>（<span id="fDoneAll">0</span> / <span id="fTotalAll">42</span> 项完成）</div>
+      <div><button class="btn" type="button" onclick="fResetAll()">清空全部勾选</button> <button class="btn primary" type="button" onclick="toggleAllM()">全部展开浏览</button></div>
+    </div>
+    <div class="pbar" style="height:11px;margin-top:10px"><i id="fBarAll" style="width:0%"></i></div>
+    <div class="tabs" id="mTabs"></div>
+    <div id="copyTip" class="cs" style="min-height:20px;color:#047857;font-weight:700"></div>
+  </div>
+  <div id="monthPanels"></div>
+
+  <div class="grid g2">
+    <div class="card">
+      <div class="ct">14 天场景兜底机制（防止死在「等企业数据」上）</div>
+      <p><b>触发条件</b>：到 <b>2027 年 1 月 20 日</b>，如果外部合作企业的真实数据、接口权限或业务验收人仍未明确落实，立即启动 14 天切换预案（最迟 2/3 前完成切换，不占春节假期精力）。</p>
+      <div class="callout teal" style="margin-bottom:8px"><b>兜底场景 A（首选）：高校图书馆 AI 馆员</b><br>借阅规则、数据库使用指南、开放时间全部公开可查；图书馆员就是现成的业务访谈对象和验收人；不涉及敏感个人信息，合规风险极低。</div>
+      <div class="callout teal" style="margin-bottom:8px"><b>兜底场景 B：学院教务 FAQ 与办事导引</b><br>培养方案、选课规则、毕业审核常见问答、各类证明办理流程；师生高频刚需，天然适合「人在回路 + 低置信转辅导员/教务员」。</div>
+      <div class="callout"><b>兜底场景 C：文博非遗数字导览</b><br>依托浙江省内公开的非遗数字化资源做策展式问答与参观路线推荐，数据公开、展示效果直观，适合做前端与课设标杆。</div>
+    </div>
+    <div class="card">
+      <div class="ct">三条铁律每周自检（勾选本周是否守住）</div>
+      <div id="ironBox">
+        <div class="ck-item"><input type="checkbox" id="iron0" onchange="ironSave()"><label for="iron0"><b>人定目标、机做执行</b>：本周我没有让 AI 替我决定业务目标和价值优先级；所有验收口径都是我或业务方拍板的。</label></div>
+        <div class="ck-item"><input type="checkbox" id="iron1" onchange="ironSave()"><label for="iron1"><b>人在回路</b>：涉及资金、成绩、医疗建议、对外承诺或数据删除的操作，全部保留了真人确认节点与撤销机制。</label></div>
+        <div class="ck-item"><input type="checkbox" id="iron2" onchange="ironSave()"><label for="iron2"><b>证据留痕</b>：我记录的每个准确率、耗时节省或复用数据，都能拿出评测 JSONL、日志导出或访谈纪要支撑。</label></div>
+      </div>
+      <div id="ironMsg" class="cs" style="margin-top:8px;font-weight:700"></div>
+      <hr style="border:none;border-top:1px solid #E2E8F0;margin:14px 0">
+      <h4>下半年（2027.7–12）衔接：从「半年闭环」走向「跨行业深化」</h4>
+      <ul>
+        <li><b>7–8 月（暑期短学期/竞赛集训）</b>：避开春季教学高峰，带竞赛学生把课设优秀模板打磨成正式参赛作品；拓展第 2 个跨行业场景（如文旅/制造服务）。</li>
+        <li><b>9–11 月（秋季学期）</b>：秋季课程继续复用 FDE 案例库；追踪官方 FDE 认证试点正式申报通道（若开放则按规申报）。秋季开课周次以届时发布的 2027–2028 学年校历为准。</li>
+        <li><b>12 月</b>：完成白皮书定稿与教改/案例论文投稿，将 FDE 方法论沉淀为长期教学品牌。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sec-career">
+  <div class="sec-head"><span class="sec-num">04</span><h2>常见误区、招聘区间与教师转型优势</h2><span class="hint">保持清醒：FDE 不是风口标签，而是硬交付</span></div>
+  <div class="grid g2">
+    <div>
+      <details class="fold" open><summary>误区 1：把 FDE 当成「高级售前 + 驻场外包」</summary><div class="fold-body">只做演示 POC 不接上线运维，或者客户说什么就写死什么、绝不抽象。半年后留下一地一次性代码。纠偏：每个项目立项时就问「第 2 个客户怎么复用」，并把代码资产回流写进验收项。</div></details>
+      <details class="fold" open><summary>误区 2：没有评测集（Evals）就上线</summary><div class="fold-body">凭几个演示问题觉得「挺聪明」就推给用户，一改提示词老问题复发。纠偏：L1 之前就建 30–60 条题，L2 扩展到 100+ 条并接入 CI 自动回归。</div></details>
+      <details class="fold"><summary>误区 3：一上来就让 Agent 全自动执行</summary><div class="fold-body">跳过人在回路直接自动退款、自动改数据，出了错客户对整个系统失去信任。纠偏：先当「副驾驶」积累信任与日志，再按置信度分级放权。</div></details>
+      <details class="fold"><summary>误区 4：用「技术参数」汇报，不用「业务账」汇报</summary><div class="fold-body">跟馆长汇报向量维度、参数量，馆长只关心「馆员每天少接多少个重复电话」。纠偏：用效果/效率/使用/合规四维说话。</div></details>
+      <details class="fold"><summary>误区 5：忽视数据合规与模型幻觉的底线行业</summary><div class="fold-body">把企业内部未公开文件直接传外部公有模型，或在健康场景给诊断建议。纠偏：先过保密与合规审查，做数据脱敏、本地部署或企业级专有通道；健康只做科普导引。</div></details>
+    </div>
+    <div>
+      <div class="card">
+        <div class="ct">招聘需求与薪酬量级（谨慎参考）</div>
+        <p class="sub">综合 2026–2027 年公开招聘报道与行业讨论整理，<b>以下为公开市场量级参考，受城市、企业规模、行业（大模型原厂/AI 独角兽/传统软件转型）影响极大，不构成任何薪酬承诺</b>。具体数字请以招聘平台实时岗位 JD 为准（可在 <a href="https://openai.com/careers/search/" target="_blank" rel="noopener">OpenAI 官方招聘站 ↗</a> 或主流招聘网站检索 Forward Deployed Engineer / 前线部署工程师核对）。</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>层级参考</th><th>市场常见年薪包量级（公开整理）</th><th>对应能力门槛</th></tr></thead>
+            <tbody>
+              <tr><td>初级 / L1 方向</td><td>约 20–40 万元/年</td><td>扎实全栈基本功 + 能独立交付带评测的知识库/业务模块</td></tr>
+              <tr><td>中级 / L2 方向</td><td>约 40–80 万元/年</td><td>有完整企业项目上线经验，能打通接口、权限与业务流程</td></tr>
+              <tr><td>资深 / L3 与大厂原厂</td><td>部分头部企业报道可达百万级总包（个案，非普遍水平）</td><td>能带小队做跨行业标杆交付、定义方法论并规模化复制</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card" style="border-left:4px solid #047857">
+        <div class="ct">高校教师转型 FDE：我的独特优势与短板</div>
+        <p><b>四大迁移优势</b>：</p>
+        <ul>
+          <li><b>课程设计 ≈ 任务拆解与知识结构化</b>：把复杂知识体系拆成循序渐进的模块，正是把行业知识库与 Agent SOP 教给模型的过程。</li>
+          <li><b>评分量规（Rubric）≈ 评测集与验收标准</b>：教师最擅长制定可操作的评分标准，只需迁移到 Evals 自动评测上。</li>
+          <li><b>课堂讲授与沟通 ≈ 客户培训与组织协同</b>：给非技术用户讲清复杂系统、推动组织采纳，是教师的老本行。</li>
+          <li><b>学生团队 ≈ 天然的敏捷交付与复用试验场</b>：五门课提供了多班组并行验证「模板能否被复制」的真实环境。</li>
+        </ul>
+        <p><b>必须补齐的短板</b>：工程运维与线上稳定性（监控、容灾、安全攻防）、商务边界（范围蔓延控制、需求变更收费意识）、真实商业 ROI 核算。下半年用企业真实项目继续打磨这三块。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sec-scenes">
+  <div class="sec-head"><span class="sec-num">05</span><h2>三个可立即启动的场景模板（与教学共用）</h2><span class="hint">点击链接查看公开需求出处</span></div>
+  <div class="grid g3">
+    <div class="card">
+      <div class="ct">场景 A · 文博非遗导览</div>
+      <p><b>业务痛点</b>：非遗知识分散在图文、口述史和展品说明中，游客自助导览内容浅、互动弱，讲解员资源有限。</p>
+      <p><b>个人 L1</b>：越剧/丝绸等主题知识库问答 + 引用出处。<br><b>个人 L2</b>：按参观时长/兴趣生成路线 + 问答纠错回流。<br><b>学生课设 L3 延伸</b>：做成可切换不同展馆配置包的「一馆一策」导览模板。</p>
+      <p><b>四维指标</b>：讲解咨询重复问题分流率、游客平均浏览时长、满意度评分、史实准确性（零容忍虚构史料）。</p>
+      <p style="font-size:13px"><a href="https://zjnews.zjol.com.cn/gdxw2021/202605/t20260529_31692536.shtml" target="_blank" rel="noopener">浙江在线报道 ↗</a> · <a href="https://ct.zj.gov.cn/col/col1652990/art/2026/art_10f3d5f910624cacaf808ab85688eddf.html" target="_blank" rel="noopener">省文旅厅数智化专班 ↗</a></p>
+    </div>
+    <div class="card" style="border:2px solid #1D4ED8">
+      <div class="ct">场景 B · 高校图书馆 AI 馆员 <span class="tag gold">首选兜底</span></div>
+      <p><b>业务痛点</b>：开馆时间、借阅规则、数据库访问、文献传递等高频重复咨询占用馆员大量精力，官网指南分散难找。</p>
+      <p><b>个人 L1</b>：分库分主题精准问答 + 原文链接溯源。<br><b>个人 L2</b>：读者行为理解 → 推荐检索词 → 复杂问题一键转馆员留言/工单。<br><b>学生课设</b>：馆员维护后台 + 多维统计看板，多班组复用同一套 FAQ 引擎。</p>
+      <p><b>四维指标</b>：FAQ 准确率 ≥85%、转人工率 ≤25%、读者查找平均耗时降低 ≥40%、读者隐私与借阅记录严格隔离。</p>
+      <p style="font-size:13px"><a href="https://www.edu.cn/xxh/xy/xytp/202610/t20261010_2780864.shtml" target="_blank" rel="noopener">高校未来图书馆实践报道 ↗</a></p>
+    </div>
+    <div class="card">
+      <div class="ct">场景 C · 健康科普与就医导引</div>
+      <p><b>业务痛点</b>：公众面对海量真假难辨的健康信息无所适从，医院科室分诊流程复杂，患者常挂错号。</p>
+      <p><b>个人/学生定位</b>：健康科普知识问答 + 医院科室导航与就诊流程指引（<b>严格禁止诊断与用药剂量建议</b>）。</p>
+      <p><b>四维指标</b>：权威来源引用率 100%、超范围医疗提问正确拒答并建议就医率 100%、流程导航完成率、敏感健康信息不外传。</p>
+      <p style="font-size:13px"><a href="https://wsjkw.zj.gov.cn/col/col1202099/art/2026/art_103f49462a4641b986e1a5f0a4118618.html" target="_blank" rel="noopener">省卫健委医疗 AI 中试动态 ↗</a></p>
+      <div class="callout orange" style="margin:8px 0 0">合规红线：只做科普与流程导引，任何诊断、处方、剂量问题一律拒答并提示前往正规医疗机构。</div>
+    </div>
+  </div>
+  <div class="callout" style="font-size:15px"><b>与课程的闭环连接</b>：这三个场景已经写入「木铎教学」的六域×五课矩阵和五门课方案中，并同步映射到 2027 知行历每日任务引擎。前往：<a href="teaching.html"><b>木铎教学</b></a> ｜ <a href="index.html"><b>2027 知行历首页</b></a></div>
+</section>
+
+<section class="sec" id="sec-refs">
+  <div class="sec-head"><span class="sec-num">06</span><h2>资料与原文链接库（22 条已核验公开来源）</h2><span class="hint">点击卡片标题跳转原文（新窗口打开）</span></div>
+  <div class="card">
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <input type="search" id="refQ" placeholder="搜索关键词（如：414、六域、非遗、Docker、校历）…" oninput="filterRefs()" style="flex:1;min-width:240px;padding:8px 12px;border:1px solid #CBD5E1;border-radius:8px;font:inherit;font-size:14px">
+      <span id="refCount" class="cs" style="margin:0">共 22 条</span>
+    </div>
+    <div class="filter-pills"><button type="button" class="fp on" data-fcat="全部" onclick="filterRefs()">全部</button><button type="button" class="fp" data-fcat="政策与标准" onclick="filterRefs()">政策与标准</button><button type="button" class="fp" data-fcat="企业一手与方法" onclick="filterRefs()">企业一手与方法</button><button type="button" class="fp" data-fcat="行业与成效观察" onclick="filterRefs()">行业与成效观察</button><button type="button" class="fp" data-fcat="真实场景与需求出处" onclick="filterRefs()">真实场景与需求出处</button><button type="button" class="fp" data-fcat="校历与教学对齐" onclick="filterRefs()">校历与教学对齐</button></div>
+  </div>
+  <div class="ref-grid" id="refGrid">
+    <div class="ref-card" data-cat="政策与标准"><div class="rc-top"><span class="tag gray">政策与标准</span><span class="muted" style="font-size:12px">#1</span></div><div class="rc-title"><a href="https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_331b6f1d28ad410aa9df711acf42dbfe.html" target="_blank" rel="noopener">工业和信息化部办公厅关于开展人工智能应用服务商培育专项行动的通知（工信厅科函〔2026〕414 号） ↗</a></div><div class="rc-meta">工业和信息化部 · 2026 年</div><div class="rc-pts">提出服务商池培育目标（2026 年底突破 2000 家、2027 年底不少于 3000 家），明确「鼓励服务商搭建前线部署工程师（FDE）团队，扎根用户现场」。</div></div><div class="ref-card" data-cat="政策与标准"><div class="rc-top"><span class="tag gray">政策与标准</span><span class="muted" style="font-size:12px">#2</span></div><div class="rc-title"><a href="https://www.thepaper.cn/newsDetail_forward_34749576" target="_blank" rel="noopener">全国首份由多方共建的 FDE 人才能力标准在杭州发布 ↗</a></div><div class="rc-meta">澎湃新闻 · 政务发布</div><div class="rc-pts">2026-12-19 发布《前线部署工程师（FDE）三级人才能力标准（试行）》，浙江省人工智能学院牵头、12 家单位共建（含杭州电子科技大学），确立双轨、三级、六域框架。</div></div><div class="ref-card" data-cat="政策与标准"><div class="rc-top"><span class="tag gray">政策与标准</span><span class="muted" style="font-size:12px">#3</span></div><div class="rc-title"><a href="https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/j3u3t6/stories/WS6b28d6e6e4b0e14252fd28fa.html" target="_blank" rel="noopener">浙江省人工智能学院发布前线部署工程师三级人才能力标准 ↗</a></div><div class="rc-meta">中国日报网（转载/合作频道）</div><div class="rc-pts">解读标准的三级能力定位与产业背景：把 AI 技术能力转化为企业可感知、可考核的业务结果。</div></div><div class="ref-card" data-cat="政策与标准"><div class="rc-top"><span class="tag gray">政策与标准</span><span class="muted" style="font-size:12px">#4</span></div><div class="rc-title"><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI Risk Management Framework（人工智能风险管理框架） ↗</a></div><div class="rc-meta">美国国家标准与技术研究院（NIST）</div><div class="rc-pts">权威 AI 风险治理框架：Govern（治理）、Map（映射）、Measure（测量）、Manage（管理），可作为 FDE「合规」维度的国际对照。</div></div><div class="ref-card" data-cat="政策与标准"><div class="rc-top"><span class="tag gray">政策与标准</span><span class="muted" style="font-size:12px">#5</span></div><div class="rc-title"><a href="https://www.news.cn/politics/20261105/f90cd6ad4df94ab4833b141e52ccfc13/c.html" target="_blank" rel="noopener">国务院办公厅关于 2027 年部分节假日安排的通知 ↗</a></div><div class="rc-meta">新华网（受权发布）· 2026-11-05</div><div class="rc-pts">核验 2027 年春节（2/5–2/13）、劳动节（5/1–5/5）、清明（4/3–4/5）等法定假期与调休安排，是排课与备课日历的法定依据。</div></div><div class="ref-card" data-cat="企业一手与方法"><div class="rc-top"><span class="tag gray">企业一手与方法</span><span class="muted" style="font-size:12px">#6</span></div><div class="rc-title"><a href="https://palantir.com/docs/foundry/ontology/overview/" target="_blank" rel="noopener">Palantir Ontology 官方文档：Overview ↗</a></div><div class="rc-meta">Palantir 官方技术文档</div><div class="rc-pts">理解 FDE 工程落地的核心载体 Ontology（本体）：把企业数据、逻辑、行动与权限统一建模为业务对象，而不只是做聊天窗口。</div></div><div class="ref-card" data-cat="企业一手与方法"><div class="rc-top"><span class="tag gray">企业一手与方法</span><span class="muted" style="font-size:12px">#7</span></div><div class="rc-title"><a href="https://openai.com/careers/search/" target="_blank" rel="noopener">OpenAI Careers（官方招聘入口） ↗</a></div><div class="rc-meta">OpenAI 官方招聘站</div><div class="rc-pts">可在职位检索中查看 Forward Deployed Engineer 类岗位的实时职责描述与能力要求（岗位与地点以官网实时发布为准）。</div></div><div class="ref-card" data-cat="企业一手与方法"><div class="rc-top"><span class="tag gray">企业一手与方法</span><span class="muted" style="font-size:12px">#8</span></div><div class="rc-title"><a href="https://fde.beauty/zh/articles/39534" target="_blank" rel="noopener">前沿部署工程师：一个真实存在的职位，只要该领域反哺产品 ↗</a></div><div class="rc-meta">FDE Atlas（行业方法研究）</div><div class="rc-pts">系统梳理 FDE 与售前、咨询、高级驻场外包的本质分界：现场经验必须反哺产品与可复用资产，否则只是高级外包。</div></div><div class="ref-card" data-cat="企业一手与方法"><div class="rc-top"><span class="tag gray">企业一手与方法</span><span class="muted" style="font-size:12px">#9</span></div><div class="rc-title"><a href="https://docs.docker.com/get-started/" target="_blank" rel="noopener">Docker Get Started 官方教程 ↗</a></div><div class="rc-meta">Docker 官方文档</div><div class="rc-pts">FDE 集成保障域基本功：把应用和依赖打包成可迁移容器，解决「在我电脑上能跑」的问题。</div></div><div class="ref-card" data-cat="企业一手与方法"><div class="rc-top"><span class="tag gray">企业一手与方法</span><span class="muted" style="font-size:12px">#10</span></div><div class="rc-title"><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener">FastAPI 官方中文/英文文档 ↗</a></div><div class="rc-meta">FastAPI 官方文档</div><div class="rc-pts">适合教师与 FDE 快速交付生产级 Python 后端、自动生成交互式 OpenAPI 文档，便于课堂前后端契约协同。</div></div><div class="ref-card" data-cat="企业一手与方法"><div class="rc-top"><span class="tag gray">企业一手与方法</span><span class="muted" style="font-size:12px">#11</span></div><div class="rc-title"><a href="https://developer.mozilla.org/zh-CN/docs/Learn" target="_blank" rel="noopener">MDN Web Docs：学习 Web 开发（中文版） ↗</a></div><div class="rc-meta">Mozilla 开发者社区</div><div class="rc-pts">前端工程与原生 Web 标准权威参考；也是学生度过 W1–W5「禁用 AI 生成代码期」的最佳自学手册。</div></div><div class="ref-card" data-cat="行业与成效观察"><div class="rc-top"><span class="tag gray">行业与成效观察</span><span class="muted" style="font-size:12px">#12</span></div><div class="rc-title"><a href="https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexn9916608.shtml" target="_blank" rel="noopener">全国首份 FDE 人才能力标准出台 前线部署工程师要算复用账和结果账 ↗</a></div><div class="rc-meta">新浪财经转载报道 · 2026-12-29</div><div class="rc-pts">强调 FDE 考核的两本账：结果账（客户业务指标改善）与复用账（经验资产能否跨场景复制），以及媒体报道中的市场热度。</div></div><div class="ref-card" data-cat="行业与成效观察"><div class="rc-top"><span class="tag gray">行业与成效观察</span><span class="muted" style="font-size:12px">#13</span></div><div class="rc-title"><a href="https://news.qq.com/rain/a/20261229A0533E00" target="_blank" rel="noopener">95% 的 AI 项目半年看不到 ROI，FDE 能补上哪一环？ ↗</a></div><div class="rc-meta">腾讯新闻转载行业分析 · 2026-12-29</div><div class="rc-pts">剖析 AI 项目试点失败的原因（脱离流程、无评测、缺运营），解释 FDE 在需求翻译、流程嵌入和价值验证上的补位逻辑。</div></div><div class="ref-card" data-cat="行业与成效观察"><div class="rc-top"><span class="tag gray">行业与成效观察</span><span class="muted" style="font-size:12px">#14</span></div><div class="rc-title"><a href="https://gxt.hlj.gov.cn/gxt/c107049/202611/c00_31995762.shtml" target="_blank" rel="noopener">FDE 深入最后一公里 「人工智能+」行动走向工程实施 ↗</a></div><div class="rc-meta">黑龙江省工业和信息化厅 · 智改数转栏目</div><div class="rc-pts">地方工信部门视角看 FDE：大模型落地难点不在模型本身，而在行业 know-how、数据孤岛与工程化交付人才缺口。</div></div><div class="ref-card" data-cat="真实场景与需求出处"><div class="rc-top"><span class="tag gray">真实场景与需求出处</span><span class="muted" style="font-size:12px">#15</span></div><div class="rc-title"><a href="https://zjnews.zjol.com.cn/gdxw2021/202605/t20260529_31692536.shtml" target="_blank" rel="noopener">数字技术点染文化根脉 加快探索新时代非遗传播路径 ↗</a></div><div class="rc-meta">浙江在线 · 2026-05-29</div><div class="rc-pts">浙江非遗数字化真实案例与需求背景：越剧、传统技艺的数字展陈与互动体验，适合作为前端/课设场景。</div></div><div class="ref-card" data-cat="真实场景与需求出处"><div class="rc-top"><span class="tag gray">真实场景与需求出处</span><span class="muted" style="font-size:12px">#16</span></div><div class="rc-title"><a href="https://www.zj.gov.cn/art/2025/12/11/art_1229496094_94205.html" target="_blank" rel="noopener">浙江省文化广电和旅游厅关于省政协十三届三次会议第 91 号提案的答复 ↗</a></div><div class="rc-meta">浙江省人民政府门户网站 · 2025-12-11</div><div class="rc-pts">官方提案答复披露文旅数字化政策方向与重点项目（含数字曲牌、智能导览等公共文化服务建设方向）。</div></div><div class="ref-card" data-cat="真实场景与需求出处"><div class="rc-top"><span class="tag gray">真实场景与需求出处</span><span class="muted" style="font-size:12px">#17</span></div><div class="rc-title"><a href="http://epaper.shaoxing.com.cn/sxrb/pc/content/202608/26/content_660369.html" target="_blank" rel="noopener">AI 搭桥 越韵新生 ↗</a></div><div class="rc-meta">绍兴日报 · 2026-08-26</div><div class="rc-pts">地方媒体记录 AI 与越剧融合的具体实践形态，为「文博非遗导览」场景提供真实的受众与业务素材。</div></div><div class="ref-card" data-cat="真实场景与需求出处"><div class="rc-top"><span class="tag gray">真实场景与需求出处</span><span class="muted" style="font-size:12px">#18</span></div><div class="rc-title"><a href="https://ct.zj.gov.cn/col/col1652990/art/2026/art_10f3d5f910624cacaf808ab85688eddf.html" target="_blank" rel="noopener">浙江省文广旅厅数智化专班会议：从实在场景切入 夯实「人工智能+文旅」底座 ↗</a></div><div class="rc-meta">浙江省文化广电和旅游厅</div><div class="rc-pts">官方强调「从实在场景切入」，反对为技术而技术，是训练学生需求诊断与价值定义域的优质一手材料。</div></div><div class="ref-card" data-cat="真实场景与需求出处"><div class="rc-top"><span class="tag gray">真实场景与需求出处</span><span class="muted" style="font-size:12px">#19</span></div><div class="rc-title"><a href="https://wsjkw.zj.gov.cn/col/col1202099/art/2026/art_103f49462a4641b986e1a5f0a4118618.html" target="_blank" rel="noopener">国家人工智能应用中试基地（医疗）医研企合作 7 大中心正式成立 ↗</a></div><div class="rc-meta">浙江省卫生健康委员会</div><div class="rc-pts">了解医疗 AI 中试与医研企协同机制。用于健康科普场景时务必牢记：只做科普与流程导引，诊断与用药必须交给医生。</div></div><div class="ref-card" data-cat="真实场景与需求出处"><div class="rc-top"><span class="tag gray">真实场景与需求出处</span><span class="muted" style="font-size:12px">#20</span></div><div class="rc-title"><a href="https://www.edu.cn/xxh/xy/xytp/202610/t20261010_2780864.shtml" target="_blank" rel="noopener">高校「未来图书馆」与智慧学习空间建设报道 ↗</a></div><div class="rc-meta">中国教育和科研计算机网（CERNET）</div><div class="rc-pts">高校图书馆智能化转型的实践报道。图书馆借阅规则与数据库指南公开透明，是教师启动 FDE 项目最容易核验的低门槛场景。</div></div><div class="ref-card" data-cat="校历与教学对齐"><div class="rc-top"><span class="tag gray">校历与教学对齐</span><span class="muted" style="font-size:12px">#21</span></div><div class="rc-title"><a href="https://intedu.hdu.edu.cn/2026/0511/c12713a295185/page.htm" target="_blank" rel="noopener">杭州电子科技大学 2026-2027 学年校历 ↗</a></div><div class="rc-meta">杭州电子科技大学（国际教育学院公告转载官方校历）</div><div class="rc-pts">官方教学周与假期锚点：2027/3/1 正式上课（第 1 周 3/1–3/7），1/10–1/20 与 6/20–6/30 停课考试，7/1 学生放暑假。</div></div><div class="ref-card" data-cat="校历与教学对齐"><div class="rc-top"><span class="tag gray">校历与教学对齐</span><span class="muted" style="font-size:12px">#22</span></div><div class="rc-title"><a href="https://jwc.hdu.edu.cn/2026/1224/c13476a304057/page.htm" target="_blank" rel="noopener">关于 2026-2027-2 学期课表公示通知 ↗</a></div><div class="rc-meta">杭州电子科技大学教务处 · 2026-12-24</div><div class="rc-pts">核对 2027 春季学期开课、排课与公示时间的教务依据；2/22 教职工上班后应再次核对个人最终课表。</div></div>
+  </div>
+</section>
+
+<div class="foot"><span><b>木铎</b> · 2027 知行历 ｜ 资料整理与课程方案仅供教学规划参考</span><span>交互数据仅存本机浏览器 localStorage · 丁未年 木铎 署</span></div>
+</div>
+
+<script>
+(function(){
+  var links=Array.prototype.slice.call(document.querySelectorAll(".jumpbar a[href^='#']"));
+  if(!links.length) return;
+  function onScroll(){
+    var pos=window.scrollY+150, cur=null;
+    links.forEach(function(a){
+      var el=document.getElementById(a.getAttribute("href").slice(1));
+      if(el && el.offsetTop<=pos) cur=a;
+    });
+    links.forEach(function(a){ a.classList.toggle("on", a===cur); });
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+
+<script>
+var DOMAINS = [{"name": "需求诊断与价值定义", "short": "需求诊断", "def": "深入业务现场，把「感觉效率低」翻译成可量化、可验收的业务问题，并界定哪些事该由 AI 做、哪些必须人做。", "actions": ["现场跟岗与干系人访谈（至少 3 类角色）", "画现状流程图并标注耗时、返工点与断点", "定义 before 基线与北极星指标", "写出范围边界：不做什么、失败兜底是什么"], "outputs": ["场景诊断报告", "现状/目标流程图", "业务基线数据表", "一页纸立项卡"], "ask": "我能否在 5 分钟内说清：谁在什么环节卡了多久？改造后用什么数字证明变好？", "course": "前端 W1–W4 选题诊断；生产实习场景报告"}, {"name": "方案设计与技术适配", "short": "方案设计", "def": "根据数据、成本、时延与风险约束选最合适的技术路线（规则 / RAG / 微调 / Agent），而不是什么火用什么。", "actions": ["设计人机分工与人审节点", "对比 2–3 种技术方案的准确率、成本、延迟", "设计降级与兜底策略（模型超时/答不上怎么办）", "产出接口契约与原型给业务方确认"], "outputs": ["方案选型对比表", "OpenAPI/数据契约", "可点击原型", "异常与降级方案"], "ask": "这个场景用规则或简单检索是否已经够用？我为什么需要 Agent？", "course": "Web 服务器接口契约；前端原型与交互"}, {"name": "数据治理与模型评测", "short": "数据评测", "def": "把知识源清洗成可追溯的数据集，建立评测集（Evals）并持续度量准确率、错答归因与合规风险。", "actions": ["梳理知识源版本、有效期与权限", "构建 30–100 条黄金评测题（含边界/对抗题）", "做错误归因：检索错、生成错还是知识缺失", "设定置信度阈值与转人工规则"], "outputs": ["数据字典与清洗记录", "JSONL 评测集", "评测基线报告", "错答归因台账"], "ask": "没有评测集的 AI 系统就是黑箱：我改的每次提示词，到底让准确率升了还是降了？", "course": "W10–W12 前端评测面板；后端评测接口"}, {"name": "系统集成与运行保障", "short": "集成保障", "def": "把模型能力接进真实业务系统与权限体系，保证可部署、可监控、可回滚、可追责。", "actions": ["对接现有账号/权限/数据库或业务 API", "封装一键部署（Docker / 一键脚本）与配置分离", "接入日志、链路追踪、Token 成本与告警", "做安全测试（越权、提示词注入、敏感信息泄露）"], "outputs": ["部署镜像与 README", "接口联调报告", "监控面板与告警规则", "安全自查表"], "ask": "换一台干净电脑，业务方按 README 能在 10 分钟内把系统跑起来吗？", "course": "Web 服务器全周期；课设 W12–W13 联调"}, {"name": "应用运营与成效验证", "short": "成效验证", "def": "上线不是终点：推动真实用户用起来，并用「效果、效率、使用、合规」四维数据证明 ROI。", "actions": ["设计种子用户试用计划与培训材料", "收集真实使用日志与反馈（采纳率、转人工率）", "对比上线前后耗时与质量指标", "建立每周复盘与 badcase 回流机制"], "outputs": ["试运行方案", "四维成效周报", "用户访谈纪要", "ROI / 价值核算表"], "ask": "上线两周后，除了我自己还有谁在稳定用？他们省下的时间有数据记录吗？", "course": "课设试点运行；生产实习现场交付"}, {"name": "组织协同与经验复用", "short": "组织复用", "def": "把一次项目里踩过的坑、调好的提示词、组件与 SOP 沉淀为资产，让第二个班组能低成本复制（L3 核心）。", "actions": ["把场景专属代码与可复用引擎解耦", "编写交付手册、运营手册与培训课件", "建立配置化模板，让新场景只改配置不改主代码", "组织跨班组复盘，追踪复用节省的周期"], "outputs": ["可复用组件/模板包", "交付与运营 SOP", "知识回流白皮书", "跨班组复用数据"], "ask": "第二个客户/班组接入时，新场景上线周期能否缩短一半以上？", "course": "创新实践竞赛打磨；课设 L3 延伸与教师白皮书"}];
+var MONTHS = [{"m": "M1", "title": "1 月｜夯实工程底座 + 锁定真实场景", "dates": "2027/1/1–1/31（1/10–1/20 停课考试、1/21 起寒假自动减负）", "goal": "完成 FDE 认知与全栈工程链路摸底，确定 1 个主攻真实场景（企业/校内优先，备选兜底），跑通「数据→模型→界面→评测」最小骨架。", "tasks": [["精读工信部 414 号文与《FDE 三级人才能力标准（试行）》公开报道，写 1500 字笔记画出「双轨·三级·六域·四维」结构图", "1 张自绘框架图 + 六域自评基线雷达快照"], ["选定工程底座：Python/FastAPI 或 Node.js + 前端框架（React/Vue），用 Docker 把「前端+后端+向量库」一键跑通", "干净电脑 10 分钟内一键启动录屏"], ["通过校友/合作企业/图书馆完成至少 5 次现场或线上访谈，收集 30 个真实用户问题原话", "访谈纪要（脱敏）与原始问题清单"], ["确定主战场场景并写一页纸立项卡：用户是谁、现状耗时、四维指标、业务方验收人、合规红线", "业务方确认或导师/同事评审签字的一页纸"], ["收集该场景知识文档，完成清洗、切块、去重与版本标注，整理成带来源 ID 的知识目录", "知识源台账 + 不少于 80 篇有效文档"], ["用纯规则/关键词检索先做对照基线（不用大模型），记录它的准确率与失败模式", "规则基线评测表（用于后续证明 AI 增益）"], ["1/20 场景兜底检查：若企业数据与接口仍未落实，14 天内切换至「高校图书馆 AI 馆员」或「学院教务 FAQ」公开数据场景", "1/20 检查记录（主场景继续或兜底切换决议）"]], "prompt": "你是我的 FDE 成长教练。本月是 2027 年 1 月（M1），目标是夯实工程底座并锁定真实场景。我已有的条件：一名高校教师，能投入每周 8–10 小时，会前端与基础后端。请按周帮我拆解：①Docker+FastAPI+向量库最小链路；②场景访谈提纲（10 个直击痛点的问题）；③before 基线测量方法；④1/20 场景兜底判据。要求每项产出都有可核查证据，不写空泛口号。"}, {"m": "M2", "title": "2 月｜备课融合 + 完成 L1「把点做对」闭环", "dates": "2027/2/1–2/28（2/5–2/13 春节轻量；2/22 上班后全力备课）", "goal": "把 FDE 主示范案例与《网页前端技术》《Web 服务器编程》W1–W4 备课同步完成；做出 L1 级「带引用溯源的知识库问答」单点能力并通过首轮评测。", "tasks": [["搭建 RAG 最小闭环：文档解析→向量化→检索→带引用编号的答案生成，前端展示来源片段可点击展开", "可运行 L1 演示链接 + 引用溯源截图"], ["构建首版 60 条黄金评测集（40 条常规 + 10 条易混淆 + 10 条无答案应拒答），用 JSONL 管理", "eval_v1.jsonl（含 expected_answer 与 source_id）"], ["写自动评测脚本：批量跑准确率、引用正确率、拒答正确率，输出错答归因分类（检索漏/生成编/知识缺）", "eval_report_v1.html 或 markdown 报告"], ["针对评测中最差的 10 个 badcase 做专项优化（改写/切块/混合检索重排三选二），做前后对比", "L1 准确率 ≥70%、错答可归因率 100%（教学示例基线）"], ["将 RAG 接口整理成 OpenAPI 契约与模拟数据 Mock，供春季学生直接上手联调", "openapi.yaml + Mock 服务"], ["完成前端课与服务器课 W1–W4 教案更新：把「场景诊断、引用溯源、AI 禁用期基本功」写进课件", "4 周课件 + 教案终稿"], ["2/22 教职工上班当天：对照教务处最新课表公示核对五门课时间与教室，微调 W1 教学安排", "课表核对记录（2/22–2/26 完成）"]], "prompt": "你是我的 FDE 技术评审。当前是 M2（2 月），目标完成 L1 知识库问答单点闭环。请作为资深架构师审查我的 RAG 方案：①检索 chunk 大小与 top-k 怎么设基线；②无答案拒答如何用置信度+规则兜底；③60 条评测集如何分层抽样；④前端引用溯源的最小交互。请直接给出可执行的参数起点、评测脚本骨架与常见坑，不要泛泛而谈。"}, {"m": "M3", "title": "3 月｜借课堂实战推进「数据治理与模型评测」域", "dates": "2027/3/1–3/31（W1–W4，3/1 正式上课）", "goal": "开学第 1 周即把个人项目开放为学生观察样本；带领前端/服务器课学生完成各自选题诊断，同时让自己的系统达到可灰度试用的工程质量。", "tasks": [["3/1 开学第一课：向学生展示 FDE 半年路线与主示范系统，讲清「为什么 95% 的 AI demo 死在最后一公里」（引用公开报道并讨论）", "开学第一课课件 + 课堂讨论纪要"], ["把个人系统的知识库维护后台做出来：支持上传新文档、下线过期文档、查看知识缺口", "知识运营后台可用版本 v0.3"], ["增加日志与反馈按钮（有用/没用/转人工），落库记录 trace_id、耗时、token 消耗与用户评分", "日志表结构 + 一周调用统计"], ["完成第 1 次外部真实用户测试：邀请 5 名非技术用户（学生/馆员/行政人员）不看说明独立完成任务", "5 份可用性测试记录（任务成功率与卡点）"], ["按测试结果修复 3 个最影响使用的交互问题（如答案太长、引用看不懂、出错没提示）", "v0.4 迭代前后对比清单"], ["指导前端课 W3–W4 学生完成选题访谈与现状流程图，用自己写的《场景诊断评分表》批改反馈", "不少于 15 份学生选题诊断批改样例"], ["月度复盘：更新六域自评雷达，对比 M1 基线，标出「数据评测」与「集成保障」的提升证据", "3 月底雷达快照 + 300 字证据说明"]], "prompt": "你是我的 FDE 现场运营顾问。M3（3 月）我的 RAG 系统要接受首批 5 名真实用户测试。请帮我设计：①一份不引导用户的 20 分钟可用性测试脚本；②用户不说「模型幻觉」而说「不好用」时，如何把反馈归类到检索、生成、交互三类；③知识库过期内容的治理 SOP；④前端课堂如何让学生安全观摩而不泄露内部测试数据。"}, {"m": "M4", "title": "4 月｜打通 L2「对链负责」：人在回路与业务流集成", "dates": "2027/4/1–4/30（W5–W9，含 4/3–4/5 清明假期；W9 课设非正式预热）", "goal": "从「答一个问题」升级为「负责一整条业务流程」：加入置信度分流、人工修订、结果回流知识库闭环，让业务方真正接手日常运营。", "tasks": [["实现三级置信度路由：高置信直接答、中置信给建议并标黄待确认、低置信直接转人工（低置信硬答率压到 0）", "分流策略代码 + 阈值配置说明"], ["开发「人工修订台」最小流程：客服/馆员/教务修改答案→一键审核→进入待入库知识候选区（人审后才入库）", "人工修订闭环演示视频"], ["将人工修订数据自动转成新的评测题，实现「每次线上出错都变成永久回归测试」", "回归评测集扩至 100+ 条，CI 一键跑评测"], ["对接一个真实业务入口（如现有网站挂件、企业微信/公众号菜单或部门门户 iframe），而不只是孤立 localhost 页面", "真实入口可访问截图或链接"], ["做 L2 阶段四维测评：对比 AI 辅助前后单均处理时长、转人工率、准确率，整理前后对照曲线", "L2 阶段报告（目标：转人工率 ≤25%、单均时长降 ≥40%，示例基线）"], ["W9（4/26–5/2）启动课设非正式预热：发布 12–15 个命题库、组队意向问卷与 W10 首课须知", "课设预热包 + 报名统计表"], ["给合作方做 1 次 45 分钟培训并录制操作手册，让对方人员独立操作后台完成知识更新", "培训签到/录屏 + 《业务方运营手册 v1》"]], "prompt": "你是我的 L2 级 FDE 方案架构师。M4（4 月）我要把问答 demo 升级为「业务流闭环」：置信度分流→低置信转人工→人工修订→审核入库→回流评测集。请帮我设计状态机、异常分支（人工超时未处理怎么办）、幂等入库机制、以及向业务负责人汇报 before/after 数据的一页 PPT 结构。"}, {"m": "M5", "title": "5 月｜冲刺 L3「让方法复制」：五课协同跨组复用", "dates": "2027/5/1–5/31（W9 末–W13；劳动节 5/1–5/5，课设首课窗口 5/6–5/9，W11 满负荷）", "goal": "把 M1–M4 的个人项目抽象成「可配置的场景引擎 + 模板包」，借助专业课程设计（网站）多个学生班组验证跨组复用，算清「复用账」。", "tasks": [["抽象可复用内核：把行业知识、提示词、UI 配色、分流阈值抽成配置文件，主代码不随场景改动", "config-driven 模板仓库 v1.0"], ["为课设第 10 周开课做好技术底座托管：统一 Git 仓库规范、API 密钥代理池与配额限制、防刷限流", "课设统一开发环境说明 + 配额看板"], ["5/6–5/9 首课窗口启动课设：现场演示如何直接 fork 模板包，在 48 小时内替换知识库上线本组 L1 原型", "至少 4 个班组成功 fork 并跑通本组数据"], ["组织跨班组 Code Review 与接口对齐：用统一 Evals JSONL 格式互测别组系统", "交叉评测结果汇总表（每组 ≥30 题互测）"], ["度量「复用账」：记录第 2 个班组从零部署到 L1 上线所花的人时，对比 M2 首次开发的人时", "复用周期对比数据（目标：上线周期缩短 ≥50%）"], ["从课设班组中遴选 1 个优秀场景（如非遗导览或教务助手）冲刺竞赛，补齐创新性与推广价值论证", "竞赛项目商业/应用计划书初稿"], ["月底中期核验：对照 L1–L2–L3 三级标准做自评打分，找出仍未闭环的证据缺口并在 6 月前半月补齐", "5/31 三级自评表 + 缺口清单"]], "prompt": "你是我的 FDE 方法论提炼教练。M5（5 月）我要把一个项目沉淀成可供至少 3–4 个学生班组复制的模板。请帮我：①划分「通用引擎层 / 场景配置层 / 定制插件层」边界；②设计一份让学生 2 小时内跑通的 README 模板；③制定「复用周期缩短率」的统计口径（起点和终点怎么算才诚实）；④指出容易假复用的 5 个信号。"}, {"m": "M6", "title": "6 月｜六域证据包定稿 + 白皮书初稿 + 下半年规模化衔接", "dates": "2027/6/1–6/30（W14–W18；6/14–6/19 课设答辩，6/20–6/30 停课考试仅做成绩归档）", "goal": "在 6 月 30 日前交出可核查的「半年成为 FDE」证据包（能力闭环达成），完成白皮书初稿并对接官方认证试点信息；下半年转入跨行业复制与深化。", "tasks": [["完成课设 W10–W16 收官：组织至少 2–3 个班组在真实业务方场景完成连续 2 周以上试运行与四维验收", "不少于 2 个（冲刺 3 个）班组的验收报告与使用日志"], ["汇总六域证据包：每个域挑选 2–3 件最强证据（文档/代码 commit/评测报告/用户数据），建立索引目录", "fde_evidence_2027H1/ 目录 + 证据索引 README"], ["撰写《从现场到复用：高校教师半年 FDE 实践白皮书》初稿（不少于 8000 字，含真实失败案例与数据表）", "白皮书 v0.9（Markdown/PDF）"], ["对标六域与四维逐项自评：请 1 位企业导师/同行专家做外部盲审，收集书面反馈", "外部评审意见表（签字或邮件截图）"], ["检索浙江省人工智能学院/共建单位最新认证试点与培训通知，按要求准备申报材料（注意：能力达成 ≠ 自动获得官方认证）", "认证试点政策跟踪记录 + 申报材料包（如开放）"], ["将半年成果反哺教学档案：整理课程案例库、学生优秀作品与评价量规，形成可复用的课程改革论文素材", "教改论文提纲（对接下半年论文/竞赛计划）"], ["制定 7–12 月深化计划：跨行业第 2 场景拓展、L3 复用率提升、专著与科研主线协同排期（避开 6/20–6/30 考试周重活）", "下半年 FDE 深化路线表 v1"]], "prompt": "你是我的 FDE 结业评审专家。现在是 2027 年 6 月（M6），我需要在 6 月 30 日前证明自己在「需求诊断、方案设计、数据评测、集成保障、成效验证、组织复用」六域完成了从 L1 到 L3 核心闭环。请用挑剔的评审眼光帮我做差距审计：逐项指出什么证据才算硬证据、什么只是自我感动，并帮我设计一份 10 页答辩/汇报 PPT 的大纲（每页结论一句话 + 一张证据图）。"}];
+var TRACK_Q = [["面对一个新项目，我更兴奋的第一步是…", "画架构图、写接口和跑通数据 pipeline", "跑去业务现场问人、画流程图找瓶颈"], ["遇到模型答错问题，我第一反应是…", "检查 chunk、召回率、Embedding 和代码逻辑", "问业务专家「这个问题在他们的行话里到底指什么」"], ["我更愿意花时间打磨…", "系统并发、部署稳定性、自动化评测脚本", "汇报 PPT 的商业价值逻辑、用户培训和推动采纳"], ["和客户沟通时，我最拿手的是…", "把需求翻译成数据结构、API 和技术方案", "听懂各方利益诉求，在扯皮中找到折中落地路径"], ["下面哪种成就感更强？", "写出一个别人能直接复用的干净框架/组件库", "让一个原本抗拒新系统的部门老大真心说「离不开它了」"], ["我更常读哪类资料？", "技术文档、源码 issue、模型评测论文", "行业研究报告、业务流程规范、政策法规"]];
+function lsGet(k,d){ try{ var s=localStorage.getItem(k); return s?JSON.parse(s):d; }catch(e){ return d; } }
+function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+function escH(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+/* 六域点击 */
+var curDom = 0;
+(function(){
+  var html="";
+  DOMAINS.forEach(function(d,i){
+    html+='<button type="button" class="tab-btn" data-dbtn="'+i+'" onclick="showDomain('+i+')" style="width:100%;text-align:left;padding:11px 13px">'+escH(d.short)+'<div style="font-size:11.5px;font-weight:500;opacity:.85;margin-top:2px">'+escH(d.name)+'</div></button>';
+  });
+  document.getElementById("domainBtns").innerHTML=html;
+  showDomain(0);
+})();
+function showDomain(i){
+  curDom=i; var d=DOMAINS[i];
+  document.querySelectorAll("[data-dbtn]").forEach(function(b){
+    b.classList.toggle("on", parseInt(b.getAttribute("data-dbtn"),10)===i);
+  });
+  var act=d.actions.map(function(x){return "<li>"+escH(x)+"</li>";}).join("");
+  var outs=d.outputs.map(function(x){return '<span class="tag teal" style="margin:2px 4px 2px 0">'+escH(x)+'</span>';}).join("");
+  document.getElementById("domainDetail").innerHTML='<div class="callout" style="margin:0;background:#F8FAFC;border-color:#CBD5E1;border-left-color:#1D4ED8">'
+    +'<div class="ct" style="font-size:17px">'+escH(d.name)+'</div>'
+    +'<p>'+escH(d.def)+'</p>'
+    +'<div class="grid g2"><div><b>关键动作</b><ul>'+act+'</ul></div><div><b>代表产出物</b><div style="margin:6px 0">'+outs+'</div><div class="cs" style="margin-top:8px"><b>自检提问</b>：'+escH(d.ask)+'</div></div></div>'
+    +'<div style="margin-top:6px;font-size:13.5px"><b>五课对应</b>：'+escH(d.course)+'</div></div>';
+}
+
+/* 双轨小测试 */
+var trackAns = lsGet("muduo_fde_track_v1", [null,null,null,null,null,null]);
+(function(){
+  var html="";
+  TRACK_Q.forEach(function(q,i){
+    var v=trackAns[i];
+    html+='<div style="padding:9px 0;border-bottom:1px dashed #E2E8F0"><div style="font-weight:650;margin-bottom:5px">'+(i+1)+'. '+escH(q[0])+'</div>'
+      +'<label style="margin-right:16px;cursor:pointer;font-size:13.5px;color:#1E40AF"><input type="radio" name="tq'+i+'" value="1"'+(v===1?' checked':'')+' onchange="setTrackAns('+i+',1)"> A. '+escH(q[1])+'</label>'
+      +'<label style="cursor:pointer;font-size:13.5px;color:#92400E"><input type="radio" name="tq'+i+'" value="0"'+(v===0?' checked':'')+' onchange="setTrackAns('+i+',0)"> B. '+escH(q[2])+'</label></div>';
+  });
+  document.getElementById("trackQuiz").innerHTML=html;
+})();
+function setTrackAns(i,v){ trackAns[i]=v; lsSet("muduo_fde_track_v1",trackAns); }
+function calcTrack(){
+  if(trackAns.some(function(x){return x===null;})){ alert("还有题目没选完哦"); return; }
+  var eng=trackAns.reduce(function(a,b){return a+b;},0), biz=6-eng;
+  var title="", adv="";
+  if(eng>=4){ title="工程技术轨（得分：工程 "+eng+" / 业务 "+biz+"）";
+    adv="<b>建议路线</b>：以工程深度立身（模型评测、RAG 工程、部署可靠性），刻意补足需求访谈和商业价值表达。你的短板往往不是代码写不好，而是容易一头扎进技术细节忘了问「业务方真正要什么」。建议每月强制做 3 次非技术干系人访谈。"; }
+  else if(biz>=4){ title="业务专家轨（得分：工程 "+eng+" / 业务 "+biz+"）";
+    adv="<b>建议路线</b>：发挥行业理解、流程诊断和组织推动优势，重点补齐工程落地与评测能力（SQL/API/向量检索原理、Docker 部署、日志监控）。避免只停留在「画原型、提需求」而被客户或研发团队质疑交付力。"; }
+  else { title="双轨融合型（得分：工程 "+eng+" / 业务 "+biz+"）—— FDE 的典型甜点位";
+    adv="<b>建议路线</b>：你的技术栈与沟通力较均衡，是 FDE 最理想的基础结构。下一步重点不是继续摊大饼学新框架，而是选定一个垂直场景打穿 L2（完整业务链）并做出 L3 模板复用证据。"; }
+  document.getElementById("trackResult").textContent=title;
+  var box=document.getElementById("trackAdvice"); box.style.display="block"; box.innerHTML=adv;
+}
+function resetTrack(){ trackAns=[null,null,null,null,null,null]; lsSet("muduo_fde_track_v1",trackAns);
+  document.querySelectorAll("#trackQuiz input[type=radio]").forEach(function(r){r.checked=false;});
+  document.getElementById("trackResult").textContent=""; document.getElementById("trackAdvice").style.display="none";
+}
+
+/* 六域自评雷达 */
+var FR_KEYS=["muduo_fde_radar_v1","muduo_fde_radar_base_v1"];
+var frState=lsGet(FR_KEYS[0],[2,2,2,2,2,2]), frBase=lsGet(FR_KEYS[1],null), frChart=null;
+var F_ADVICE=[
+  "需求诊断补强：本周找 3 个真实用户做 20 分钟跟岗访谈，只问「上次遇到这个问题你花了多久、怎么绕过去的」，不许问「你想不想要个 AI」。",
+  "方案设计补强：给一个需求同时写「纯规则版」和「大模型版」两套方案，比较开发工时、每月 API 成本与失败兜底，强迫自己证明为什么选贵的那个。",
+  "数据评测补强：今天就把评测集建起来（哪怕先 30 条 JSONL），每次改 prompt 后跑一遍脚本，把准确率变化记进表格。",
+  "集成保障补强：用 Docker Compose 把项目一键打包，找一台没装过环境的电脑（或同学电脑）从零启动，把踩坑写进 README。",
+  "成效验证补强：给系统加上「有用/没用」反馈按钮和使用日志，算出一周真实活跃用户数和任务完成率，而不是只看自己测了多少次。",
+  "组织复用补强：把项目里写死的东西（提示词、路径、配色、阈值）抽进 config.json，再拉一个同学只靠配置文件换成他自己的主题跑一遍。"
+];
+(function(){
+  var h="";
+  DOMAINS.forEach(function(d,i){
+    h+='<div class="rng-row"><label for="frng'+i+'">'+escH(d.short)+'</label><input type="range" id="frng'+i+'" min="0" max="5" step="1" value="'+frState[i]+'" oninput="frChange()"><b id="fval'+i+'" style="text-align:right;color:#1D4ED8">'+frState[i]+'</b></div>';
+  });
+  document.getElementById("fRadarSliders").innerHTML=h;
+  drawFRadar();
+})();
+function frChange(){
+  for(var i=0;i<6;i++){ frState[i]=parseInt(document.getElementById("frng"+i).value,10); }
+  lsSet(FR_KEYS[0],frState); drawFRadar();
+}
+function saveFRadarBase(){
+  frChange(); frBase={vals:frState.slice(), at:new Date().toLocaleString()}; lsSet(FR_KEYS[1],frBase); drawFRadar();
+}
+function resetFRadar(){
+  frState=[2,2,2,2,2,2]; lsSet(FR_KEYS[0],frState); drawFRadar();
+}
+function exportFRadar(){
+  var payload={standard:"FDE 三级人才能力标准六域自评（个人参考）", updatedAt:new Date().toISOString(), current:DOMAINS.map(function(d,i){return {domain:d.name, score:frState[i]};}), baseline:frBase};
+  var blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="fde_six_domain_self_eval.json"; a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+function drawFRadar(){
+  for(var i=0;i<6;i++){ document.getElementById("frng"+i).value=frState[i]; document.getElementById("fval"+i).textContent=frState[i]; }
+  var avg=(frState.reduce(function(a,b){return a+b;},0)/6).toFixed(1);
+  document.getElementById("fSnapInfo").textContent="当前均分："+avg+" / 5.0　｜　"+(frBase?("基线快照（"+frBase.at+"）："+frBase.vals.join("/")):"尚未保存基线快照（建议 M1 立刻存一次，方便 6 月对比成长）");
+  var order=[0,1,2,3,4,5].sort(function(a,b){return frState[a]-frState[b];});
+  var l1=order[0], l2=order[1];
+  document.getElementById("fRadarAdvice").innerHTML="<b>本月优先补强两块短板</b>："+escH(DOMAINS[l1].name)+"（"+frState[l1]+" 分）与 "+escH(DOMAINS[l2].name)+"（"+frState[l2]+" 分）<br>① "+F_ADVICE[l1]+"<br>② "+F_ADVICE[l2];
+  if(typeof echarts==="undefined"){ document.getElementById("fRadarFb").style.display="block"; return; }
+  try{
+    var el=document.getElementById("fRadarChart");
+    frChart=echarts.getInstanceByDom(el)||echarts.init(el);
+    var series=[{value:frState, name:"当前自评", itemStyle:{color:"#1D4ED8"}, areaStyle:{color:"rgba(29,78,216,0.20)"}, lineStyle:{width:2.5}}];
+    if(frBase) series.push({value:frBase.vals, name:"基线快照", itemStyle:{color:"#D97706"}, lineStyle:{type:"dashed",width:2}, areaStyle:{opacity:0}});
+    frChart.setOption({
+      tooltip:{},
+      legend:{bottom:0,textStyle:{fontSize:12,color:"#475569"}},
+      radar:{ indicator:DOMAINS.map(function(d){return {name:d.short,max:5};}), radius:"62%", center:["50%","46%"],
+        axisName:{color:"#1E293B",fontSize:12,fontWeight:600}, splitArea:{areaStyle:{color:["#F8FAFC","#EFF6FF"]}} },
+      series:[{type:"radar", data:series}]
+    },true);
+  }catch(e){ document.getElementById("fRadarFb").style.display="block"; }
+}
+window.addEventListener("resize",function(){ if(frChart) frChart.resize(); });
+
+/* 半年清单 */
+var FSTORE="muduo_fde6m_v1";
+var fDone=lsGet(FSTORE,{});
+var fCurM=0, fAllOpen=false;
+(function(){
+  var tabs="", panels="";
+  MONTHS.forEach(function(m,mi){
+    var items=m.tasks.map(function(t,ti){
+      var fid=mi+"_"+ti;
+      return '<div class="ck-item" id="fck-'+fid+'"><input type="checkbox" data-fid="'+fid+'" id="fchk-'+fid+'" onchange="ftoggle(\''+fid+'\',this.checked)"><label for="fchk-'+fid+'">'+escH(t[0])+'<div style="font-size:12.5px;color:#0E7490;margin-top:2px">✓ 验收证据：'+escH(t[1])+'</div></label></div>';
+    }).join("");
+    tabs+='<button type="button" class="tab-btn" data-mb="'+mi+'" onclick="switchM('+mi+')">'+m.m+' <span class="badge-soft" id="mbadge'+mi+'" style="margin-left:4px">0/'+m.tasks.length+'</span></button>';
+    panels+='<div class="panel" data-mp="'+mi+'"><div class="card">'
+      +'<div class="ct">'+m.m+' '+escH(m.title)+' <span class="tag gold" id="mpct'+mi+'">0%</span></div>'
+      +'<div class="cs">'+escH(m.dates)+'</div>'
+      +'<div class="callout teal" style="margin:8px 0"><b>本月目标</b>：'+escH(m.goal)+'</div>'
+      +'<div class="pbar"><i id="mbar'+mi+'" style="width:0%"></i></div>'
+      +items
+      +'<div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button class="btn primary" type="button" onclick="copyMPrompt('+mi+')">复制本月「AI 协同伙伴」提示词</button><span class="cs" style="margin:0">复制后可直接粘贴给你常用的 AI 助手使用</span></div>'
+      +'</div></div>';
+  });
+  document.getElementById("mTabs").innerHTML=tabs;
+  document.getElementById("monthPanels").innerHTML=panels;
+  switchM(0);
+  fRefresh();
+})();
+function switchM(mi){
+  fCurM=mi; fAllOpen=false;
+  document.getElementById("btnAllM") && (document.getElementById("btnAllM").textContent="全部展开浏览");
+  syncMTabs();
+}
+function syncMTabs(){
+  document.querySelectorAll("[data-mb]").forEach(function(b){ b.classList.toggle("on", parseInt(b.getAttribute("data-mb"),10)===fCurM); });
+  document.querySelectorAll("[data-mp]").forEach(function(p){
+    var idx=parseInt(p.getAttribute("data-mp"),10);
+    p.classList.toggle("on", fAllOpen || idx===fCurM);
+  });
+  var btn=document.querySelector('button[onclick="toggleAllM()"]');
+  if(btn) btn.textContent=fAllOpen?"收起为单标签浏览":"全部展开浏览";
+}
+function toggleAllM(){ fAllOpen=!fAllOpen; syncMTabs(); }
+function ftoggle(fid,val){ fDone[fid]=!!val; lsSet(FSTORE,fDone); fRefresh(); }
+function fResetAll(){ if(confirm("确定清空半年 42 项训练勾选？")){ fDone={}; lsSet(FSTORE,fDone); fRefresh(); } }
+function fRefresh(){
+  var total=0, done=0;
+  document.querySelectorAll("[data-fid]").forEach(function(b){
+    var fid=b.getAttribute("data-fid"); b.checked=!!fDone[fid];
+    var box=document.getElementById("fck-"+fid); if(box) box.classList.toggle("done",b.checked);
+    total++; if(b.checked) done++;
+  });
+  document.getElementById("fDoneAll").textContent=done;
+  document.getElementById("fTotalAll").textContent=total;
+  var pct=total?Math.round(done/total*100):0;
+  document.getElementById("fPctAll").textContent=pct+"%";
+  document.getElementById("fBarAll").style.width=pct+"%";
+  MONTHS.forEach(function(m,mi){
+    var md=0;
+    for(var ti=0;ti<m.tasks.length;ti++){ if(fDone[mi+"_"+ti]) md++; }
+    var mp=Math.round(md/m.tasks.length*100);
+    var badge=document.getElementById("mbadge"+mi); if(badge) badge.textContent=md+"/"+m.tasks.length;
+    var bar=document.getElementById("mbar"+mi); if(bar) bar.style.width=mp+"%";
+    var tag=document.getElementById("mpct"+mi); if(tag) tag.textContent=mp+"%";
+  });
+}
+function copyMPrompt(mi){
+  var txt=MONTHS[mi].prompt, tip=document.getElementById("copyTip");
+  function ok(){ tip.textContent="已复制 "+MONTHS[mi].m+" 提示词到剪贴板，可直接粘贴给你的 AI 助手。"; }
+  function fallback(){
+    var ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); ok(); }catch(e){ tip.textContent="复制失败，请手动复制："+txt; }
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(txt).then(ok,fallback); } else fallback();
+}
+
+/* 铁律 */
+(function(){
+  var st=lsGet("muduo_fde_iron_v1",[false,false,false]);
+  for(var i=0;i<3;i++) document.getElementById("iron"+i).checked=!!st[i];
+  ironRefreshText(st.filter(Boolean).length);
+})();
+function ironSave(){
+  var arr=[document.getElementById("iron0").checked,document.getElementById("iron1").checked,document.getElementById("iron2").checked];
+  lsSet("muduo_fde_iron_v1",arr); ironRefreshText(arr.filter(Boolean).length);
+}
+function ironRefreshText(n){
+  document.getElementById("ironMsg").textContent = n===3 ? "本周三条铁律全部守住，干得漂亮！" : ("本周已自检 "+n+"/3 条，未勾选的条目请在本周末复盘原因。");
+}
+
+/* 资料筛选 */
+function filterRefs(){
+  var cat="全部", on=document.querySelector(".fp.on"); if(on) cat=on.getAttribute("data-fcat");
+  var q=(document.getElementById("refQ").value||"").trim().toLowerCase(), shown=0;
+  document.querySelectorAll("#refGrid .ref-card").forEach(function(c){
+    var okC=(cat==="全部"||c.getAttribute("data-cat")===cat);
+    var okQ=(!q || c.textContent.toLowerCase().indexOf(q)>=0);
+    var show=okC&&okQ; c.style.display=show?"block":"none"; if(show) shown++;
+  });
+  document.getElementById("refCount").textContent="显示 "+shown+" 条";
+}
+document.querySelectorAll(".fp").forEach(function(p){
+  p.addEventListener("click",function(){
+    document.querySelectorAll(".fp").forEach(function(x){x.classList.remove("on");});
+    p.classList.add("on"); filterRefs();
+  });
+});
+</script>
+
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(15,23,42,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,background .18s,color .18s}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.bt-arr{font-size:18px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;font-weight:600}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop"); if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+</body>
+</html>
