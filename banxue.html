@@ -185,6 +185,9 @@ code.inline{background:#F1F5F9;border:1px solid var(--line);border-radius:5px;pa
 <!-- /木铎配色体系 -->
 <style>
 html,body{overflow-x:clip}
+#overview .kpis{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kpi.i .v{color:#4338CA}
+@media(max-width:980px){#overview .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .subj-head{display:flex;align-items:center;gap:13px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--line2)}
 .subj-no{color:#fff;font-size:16px;font-weight:800;width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 44px}
 .subj-title{flex:1;min-width:200px}
@@ -218,7 +221,7 @@ html,body{overflow-x:clip}
 <header class="hero">
   <span class="hero-tag">木铎伴学 · 高一五科专题</span>
   <h1>高一五科 · 知识点 · 学情 · 辅导台账</h1>
-  <p class="lead">把数学、生物、地理、物理、英语五科的<b>知识体系</b>、<b>孩子 12 月月考学情</b>与<b>我辅导孩子的执行方案</b>收在一处：一科一张独立卡片，结论先行、按失分权重排优先级，全部依据资料库诊断与知识体系报告，不虚构分数与题型。</p>
+  <p class="lead">把数学、生物、地理、物理、英语五科的<b>知识体系</b>、<b>孩子 12 月月考学情</b>与<b>我辅导孩子的执行方案</b>收在一处：一科一张独立卡片，结论先行、按失分权重排优先级，全部依据资料库诊断、知识体系报告与原卷答题卡，不虚构分数与题型。</p>
   <p class="creed">共同病灶：不是「基础全面差」，而是「点状记忆能拿分，过程推导 / 规范输出成片失守」——补法不是多刷题，是搭可迁移的母模型。</p>
   <div class="hero-actions">
     <a class="primary" href="#overview">成绩总览</a>
@@ -227,24 +230,25 @@ html,body{overflow-x:clip}
   </div>
 </header>
 <div class="tldr"><span class="k">结论先行</span>
-<b>五科同一病根：会「记结论」、不会「搭过程」。</b>12 月月考（杭州学军中学桐庐学校 · 高一 102 考场）成绩：英语 107.5/150（72%）相对稳，数学 87/150（58%）两极分化，地理 37/100、生物 32/100 板块塌陷，物理暂无独立月考诊断待建档。数学崩在<b>函数主线</b>（填空 0/15），生物崩在<b>细胞代谢＋有丝分裂</b>（22 题 2/11），地理崩在<b>大气整章</b>，英语崩在<b>非谓语/定语从句/主动词汇</b>这三条输出线。<b>我的辅导原则：一科只抓第一优先板块，按 7 天节奏默画过程图、规范输出、限时闭环，其余板块先维持。</b>
+<b>五科同一病根：会「记结论」、不会「搭过程」。</b>12 月月考（杭州学军中学桐庐学校 · 高一 102 考场）成绩：英语 107.5/150（72%）相对稳，数学 87/150（58%）两极分化，地理 37/100、生物 32/100、物理 36/100（期中 37/100）板块塌陷。数学崩在<b>函数主线</b>（填空 0/15），生物崩在<b>细胞代谢＋有丝分裂</b>（22 题 2/11），地理崩在<b>大气整章</b>，物理崩在<b>压轴双题连续 0 分</b>（17/18 题各 0/12，两次月考 24 分全丢）＋斜面正交分解与多选漏选，英语崩在<b>非谓语/定语从句/主动词汇</b>这三条输出线。<b>我的辅导原则：一科只抓第一优先板块，按 7 天节奏默画过程图、规范输出、限时闭环，其余板块先维持。</b>
 </div>
 <section class="sec" id="overview"><div class="sec-head"><span class="sec-num">01</span><h2>成绩总览 · 12 月月考一页对照</h2><span class="hint">按失分权重与可补性排优先</span></div>
 <div class="kpis">
   <div class="kpi"><div class="v">87<span style="font-size:15px">/150</span></div><div class="l">数学 · 58%</div><div class="s">填空 0/15，函数主线塌陷</div></div>
   <div class="kpi m"><div class="v">32<span style="font-size:15px">/100</span></div><div class="l">生物 · 32%</div><div class="s">代谢主线＋有丝分裂 2/11</div></div>
   <div class="kpi g"><div class="v">37<span style="font-size:15px">/100</span></div><div class="l">地理 · 37%</div><div class="s">大气整章系统性塌陷</div></div>
-  <div class="kpi t"><div class="v">107.5<span style="font-size:15px">/150</span></div><div class="l">英语 · 72%</div><div class="s">输入能懂、输出崩盘</div></div>
+  <div class="kpi t"><div class="v">36<span style="font-size:15px">/100</span></div><div class="l">物理 · 36%</div><div class="s">压轴 17/18 连续 0 分</div></div>
+  <div class="kpi i"><div class="v">107.5<span style="font-size:15px">/150</span></div><div class="l">英语 · 72%</div><div class="s">输入能懂、输出崩盘</div></div>
 </div>
-<div class="table-wrap"><table class=""><thead><tr><th>学科</th><th>月考分数</th><th>得分率</th><th>首要薄弱板块</th><th>第一优先补强</th><th>状态</th></tr></thead><tbody><tr><td>数学</td><td>87 / 150</td><td>58%</td><td>函数主线（填空 0/15、19题 4/17）</td><td>指对运算→恒成立/存在性→新定义建模</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>生物</td><td>32 / 100</td><td>32%</td><td>细胞代谢主线＋有丝分裂</td><td>酶→ATP→呼吸→光合 过程图</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>地理</td><td>37 / 100</td><td>37%</td><td>大气热力作用＋热力环流</td><td>大气受热三步链＋热力环流四步法</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>物理</td><td>待建档</td><td>—</td><td>矢量意识＋受力分析（体系预习）</td><td>先补数学工具，再立受力分析</td><td><span class="tag gray">待月考数据</span></td></tr><tr><td>英语</td><td>107.5 / 150</td><td>72%</td><td>非谓语＋定语从句＋主动词汇</td><td>语法规律内化＋写作五级阶梯</td><td><span class="tag indigo">稳中提输出</span></td></tr></tbody></table></div>
-<div class="callout gold"><b>口径说明：</b>数学总分以《个体学情诊断研究报告》答题卡确证口径 <b>87/150（58%）</b>为准（单选30＋多选10＋填空0＋解答47＝87，逐项相加无矛盾）；另有报告写作「87/100」系早期口径不一，此处统一采用 150 分制。地理 37 分来自卷面教师红笔批注，建议与系统登记分核对；物理暂无独立月考学情诊断报告，故不虚构分数。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>学科</th><th>月考分数</th><th>得分率</th><th>首要薄弱板块</th><th>第一优先补强</th><th>状态</th></tr></thead><tbody><tr><td>数学</td><td>87 / 150</td><td>58%</td><td>函数主线（填空 0/15、19题 4/17）</td><td>指对运算→恒成立/存在性→新定义建模</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>生物</td><td>32 / 100</td><td>32%</td><td>细胞代谢主线＋有丝分裂</td><td>酶→ATP→呼吸→光合 过程图</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>地理</td><td>37 / 100</td><td>37%</td><td>大气热力作用＋热力环流</td><td>大气受热三步链＋热力环流四步法</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>物理</td><td>36 / 100</td><td>36%</td><td>压轴 17/18 连续 0/12＋斜面正交分解＋多选漏选</td><td>斜面正交分解＋压轴四格分段建模</td><td><span class="tag orange">重点攻坚</span></td></tr><tr><td>英语</td><td>107.5 / 150</td><td>72%</td><td>非谓语＋定语从句＋主动词汇</td><td>语法规律内化＋写作五级阶梯</td><td><span class="tag indigo">稳中提输出</span></td></tr></tbody></table></div>
+<div class="callout gold"><b>口径说明：</b>数学总分以《个体学情诊断研究报告》答题卡确证口径 <b>87/150（58%）</b>为准（单选30＋多选10＋填空0＋解答47＝87，逐项相加无矛盾）；另有报告写作「87/100」系早期口径不一，此处统一采用 150 分制。地理 37 分来自卷面教师红笔批注，建议与系统登记分核对。<b>物理 36/100（12 月月考）、37/100（期中）均据红笔批改答题卡逐题核分</b>，配套 18 页错题解析佐证；两次月考 17、18 题均 0 分，物理分项之和与总分一致，无虚构分数。</div>
 <h3 class="sub-h">得分率横向对比</h3>
 <div class="card">
 <div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>英语</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:72%;height:100%;background:#4338CA;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">72% · 输入型稳，输出待补</span></div>
 <div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>数学</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:58%;height:100%;background:#1D4ED8;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">58% · 中档可靠，填空/压轴失守</span></div>
 <div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>地理</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:37%;height:100%;background:#B45309;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">37% · 大气整章塌陷</span></div>
 <div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>生物</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:32%;height:100%;background:#047857;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">32% · 代谢主线＋有丝分裂塌陷</span></div>
-<div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>物理</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:0%;height:100%;background:#0E7490;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">待建档 · 暂无月考诊断，不虚构</span></div>
+<div class="rng-row" style="grid-template-columns:56px 1fr 170px"><b>物理</b><div style="background:#E2E8F0;border-radius:99px;height:14px;overflow:hidden"><div style="width:36%;height:100%;background:#0E7490;border-radius:99px"></div></div><span class="muted" style="font-size:12.5px">36% · 压轴 17/18 连续 0 分，期中 37</span></div>
 </div></section>
 <section class="sec" id="subjects"><div class="sec-head"><span class="sec-num">02</span><h2>五科独立卡片 · 知识点 / 学情 / 辅导 / 资料</h2><span class="hint">每科一张，四段式结构</span></div>
 <div class="card subj" id="s-math" style="border-top:5px solid #1D4ED8">
@@ -340,27 +344,28 @@ html,body{overflow-x:clip}
 </div></div>
 </div>
 <div class="card subj" id="s-phy" style="border-top:5px solid #0E7490">
-<div class="subj-head"><div class="subj-no" style="background:#0E7490">04</div><div class="subj-title"><h3 style="color:#0E7490">物理</h3><div class="cs">人教版 2019 · 必修第一册 · 四章一条力学因果链</div></div><div class="subj-score" style="background:#ECFEFF;color:#0E7490"><b>—</b><span>/ 体系预习 · 待建档</span></div><span class="tag gray">暂无月考诊断</span></div>
+<div class="subj-head"><div class="subj-no" style="background:#0E7490">04</div><div class="subj-title"><h3 style="color:#0E7490">物理</h3><div class="cs">人教版 2019 · 必修第一册 · 期中 37 / 12 月月考 36 · 压轴建模断层</div></div><div class="subj-score" style="background:#ECFEFF;color:#0E7490"><b>36</b><span>/ 100 · 36%</span></div><span class="tag orange">压轴双题连续0分</span></div>
 <div class="subj-block"><h4>① 知识点体系与高频陷阱</h4>
-<div class="table-wrap"><table class=""><thead><tr><th>章节 / 模块</th><th>核心知识点</th><th>易错 / 地位</th></tr></thead><tbody><tr><td>第一章 运动的描述</td><td>质点、参考系、时刻与时间间隔、位移/路程、速度/速率、加速度</td><td>门槛＝矢量化；x-t 斜率是速度，非轨迹</td></tr><tr><td>第二章 匀变速直线运动的研究</td><td>三个基本公式＋三个推论、v-t 图、自由落体、逐差法实验</td><td>高一上第一个分水岭；刹车先算停止时间</td></tr><tr><td>第三章 相互作用——力</td><td>重力/弹力（胡克定律）/摩擦力、力的合成与分解、共点力平衡、牛顿第三定律</td><td>受力分析是全书灵魂；一重二弹三摩擦四其他</td></tr><tr><td>第四章 运动和力的关系</td><td>牛顿第一/第二定律（F合=ma 四性）、单位制、超重失重、连接体、临界</td><td>打通力与运动；两类基本问题</td></tr></tbody></table></div>
-<div class="callout" style="margin-top:10px"><b>方法主线：</b>必修一不是四个并列单元，而是一条因果链：<b>描述运动 → 找运动规律 → 分析力的来源 → 用牛顿第二定律把力和运动接通</b>。五大通用方法＝理想化模型、矢量方向性、图像系统、受力分析、分段与临界；标准解题七步＝审题圈条件→定对象→画运动/受力图→规定正方向→选公式→分段求解→结合物理事实检验。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>章节 / 模块</th><th>核心知识点</th><th>易错 / 地位</th></tr></thead><tbody><tr><td>第一章 运动的描述</td><td>质点、参考系、时刻与时间间隔、位移/路程、速度/速率、加速度</td><td>门槛＝矢量化；月考第1题「矢量和标量」答 C（参考 D），把速率当矢量</td></tr><tr><td>第二章 匀变速直线运动的研究</td><td>三个基本公式＋三个推论、v-t 图、自由落体、逐差法实验</td><td>月考第12题比例关系漏选、第10题板块 v-t 图错选</td></tr><tr><td>第三章 相互作用——力</td><td>重力/弹力（胡克定律）/摩擦力、力的合成与分解、共点力平衡、牛顿第三定律</td><td>月考第8题静摩擦方向、第6题弹簧瞬时性失守；受力分析仍是地基</td></tr><tr><td>第四章 运动和力的关系</td><td>牛顿第一/第二定律（F合=ma 四性）、正交分解、连接体、平抛与圆周临界</td><td>连续两次压轴（斜面极值、圆周＋传送带）0 分，是最大失分源</td></tr></tbody></table></div>
+<div class="callout" style="margin-top:10px"><b>方法主线：</b>必修一不是四个并列单元，而是一条因果链：<b>描述运动 → 找运动规律 → 分析力的来源 → 用牛顿第二定律把力和运动接通</b>。五大通用方法＝理想化模型、矢量方向性、图像系统、受力分析、分段与临界；标准解题七步＝审题圈条件→定对象→画运动/受力图→规定正方向→选公式→分段求解→结合物理事实检验。孩子当前不是不会套公式，而是<b>面对多过程、多对象题无法分段建模</b>。</div>
 </div>
 <div class="subj-block"><h4>② 孩子学情诊断</h4>
-<p>资料库暂无高一物理独立月考学情诊断报告（地理诊断报告曾注明目录中《答案和解析.docx》实为物理卷答案、未用于地理分析）。本卡片以知识体系与学习方法为主，<b>待补充物理月考卷与学情数据后建档</b>，不虚构分数。</p>
-<div class="callout teal"><b>优势区（务必守住）：</b>初高中断层集中在五处（现象描述→建模推演、定性→定量、零散→闭环、套公式→分析过程、单过程→多过程临界），属学法未转型而非智力问题。</div>
-<div class="table-wrap"><table class=""><thead><tr><th>优先级</th><th>薄弱知识点 / 模块</th><th>题号 / 表现</th><th>失分本质</th></tr></thead><tbody><tr><td>门槛1</td><td>矢量化与加速度概念</td><td>第一章/第二章</td><td>速度大≠加速度大；加速度为负≠减速；a与v同向即加速</td></tr><tr><td>门槛2</td><td>受力分析顺序化</td><td>第三章</td><td>把「向前的运动」当成「受向前的力」；凭感觉添力、漏静摩擦</td></tr><tr><td>门槛3</td><td>多过程与临界</td><td>第四章</td><td>刹车超时、弹簧弹力不突变、连接体整体法/隔离法切换</td></tr><tr><td>易错</td><td>20 条高频易错清单</td><td>全书</td><td>f=μN 的 N 是正压力非重力；作用力反作用力≠平衡力；超重失重看加速度方向</td></tr></tbody></table></div>
-<div class="callout orange"><b>第一优先补强：</b><b>把四章按因果链顺序推进，先立「矢量意识」与「受力分析」两块地基</b>。第三章受力分析是高中物理基本功：顺序化（一重二弹三摩擦四其他）＋「每力必有施力物体」是防漏防添的关键。<b>数学准备最易被低估</b>：一次函数斜率、直角三角形、特殊角三角函数、矢量运算缺位会直接卡在第三章，预习应先补数学工具而非先刷物理难题。</div>
+<p><b>已建档（依据 4 份原卷与答题卡）：</b>12 月月考 <b>36/100</b>（杭州学军中学桐庐学校，红笔总分），期中 <b>37/100</b>（学军中学，红笔总分），两次稳定在 36–37 分。12 月月考分项：客观题 15 分、实验 14 题 6 分、15 题平抛 6/9、<b>16 题弹簧＋摩擦 9/9 满分</b>、<b>17 题斜面极值 0/12、18 题圆周＋传送带压轴 0/12</b>。期中分项：实验 14Ⅱ 4/4、15 题自由落体 7/9、16 题斜面受力 2/11、<b>17 题拖把摩擦 0/12、18 题纸巾盒牛顿定律 0/12</b>。失分高度结构化：<b>压轴两道（共 24 分）连续两次 0 分</b>＋多选题系统性漏选，而非均匀粗心。</p>
+<div class="callout teal"><b>优势区（务必守住）：</b><b>单对象、套路清晰的基础题能稳拿：</b>月考第 16 题弹簧 F=kx＋摩擦因数 9/9 满分，期中第 15 题自由落体 7/9，实验读数与基本操作尚可（期中 14Ⅱ 4/4）。这说明基本公式与单次运算在线，问题出在「斜面正交分解／多过程／临界极值」的建模断层，属可训练的结构性短板，不是基础全面崩塌。</div>
+<div class="table-wrap"><table class=""><thead><tr><th>优先级</th><th>薄弱知识点 / 模块</th><th>题号 / 表现</th><th>失分本质</th></tr></thead><tbody><tr><td>P0</td><td>压轴综合建模（多过程＋临界＋极值）</td><td>期中 17/18、月考 17/18 均 0/12</td><td>见长题即放弃：不会分过程画运动图、每段列受力与方程；连续两次 24 分全丢</td></tr><tr><td>P0</td><td>斜面受力正交分解＋摩擦方向／整体法</td><td>期中 16 题 2/11、月考第 8 题、17 题</td><td>水平推力下错判正压力 FN；分不清地面给斜面体的静摩擦方向（月考 8 题答 B、参考 D）</td></tr><tr><td>P1</td><td>多选题系统性漏选＋概念辨析</td><td>月考 11(B/BCD)、12(C/BC)、13(C/BC)、1(C/D)</td><td>只挑一个正确项就收手；矢量标量、物理模型法（极限/微元/比值定义）概念不清</td></tr><tr><td>P1</td><td>圆周临界／牛顿第二定律瞬时性／板块 v-t</td><td>月考第 9(A/D)、6(C/D)、10(C/D)、3(A/D)</td><td>斜面内等效重力临界、剪断细线瞬间弹簧弹力不突变、板块撞墙 v-t 综合判断失守</td></tr><tr><td>P2</td><td>平抛速度合成与实验迁移</td><td>月考 15 题 6/9、14 题 6 分</td><td>平抛末速度矢量合成计算涂改；向心力演示器、平抛轨迹坐标原点等迁移设问不稳</td></tr></tbody></table></div>
+<div class="callout orange"><b>第一优先补强：</b><b>第一优先＝「斜面正交分解＋整体法/隔离法」和「压轴四格分段建模」，直接对准连续两次 0 分的 17、18 题。</b>先拿下斜面受力这一最大公约数（期中 16、月考 8/17 都卡在此）：沿斜面/垂直斜面建系，一重二弹三摩擦顺序化，每力标出施力物体与方向依据。再练压轴拆解框架：<b>分过程 → 每段画受力图 → 每段列方程 → 写衔接条件</b>，先求写出框架与第(1)问，破「见压轴就空白」。同步纠多选漏选（逐选项判 √/×）。</div>
 </div>
 <div class="subj-block"><h4>③ 我辅导孩子的执行方案</h4>
 <div class="flow" style="margin-top:6px">
-<div class="step"><div class="n">STEP 1</div><div class="d">第1步 · 补数学工具：一次函数与图像斜率、勾股定理、特殊角三角函数、矢量运算</div></div>
-<div class="step"><div class="n">STEP 2</div><div class="d">第2步 · 第一章：用「能否忽略大小形状」判质点；练 x-t、v-t 图像斜率与面积</div></div>
-<div class="step"><div class="n">STEP 3</div><div class="d">第3步 · 第二章：三个公式＋v-t 图覆盖主干，练逐差法与「刹车先算停止时间」</div></div>
-<div class="step"><div class="n">STEP 4</div><div class="d">第4步 · 第三章：受力分析顺序化，每力标出施力物体；练正交分解与共点力平衡</div></div>
-<div class="step"><div class="n">STEP 5</div><div class="d">第5步 · 第四章：F合=ma 四性＋两类基本问题；练超重失重、整体法/隔离法、临界</div></div>
-<div class="step"><div class="n">STEP 6</div><div class="d">第6步 · 闭环：标准解题七步成习惯，每次算出结果回头检验物理事实（时间/正压力不能为负）</div></div>
+<div class="step"><div class="n">STEP 1</div><div class="d">第1步 · 止血多选漏选：多选题逐选项独立判 √/× 并写理由，重做月考 11/12/13，禁止只挑一项就交</div></div>
+<div class="step"><div class="n">STEP 2</div><div class="d">第2步 · 斜面正交分解：沿斜面/垂直斜面建系，重做期中 16 题(2)、月考 17 题(1)，订正 FN 与摩擦方向</div></div>
+<div class="step"><div class="n">STEP 3</div><div class="d">第3步 · 摩擦方向与整体法/隔离法：重做月考第 8 题，练「整体看加速度、隔离看内力」判地面摩擦</div></div>
+<div class="step"><div class="n">STEP 4</div><div class="d">第4步 · 瞬时性与临界：月考第 6 题（弹簧弹力不突变 vs 绳张力突变）、第 9 题（斜面内圆周临界）</div></div>
+<div class="step"><div class="n">STEP 5</div><div class="d">第5步 · 平抛＋板块图像：月考 15 题速度矢量合成、第 10 题板块撞墙 v-t、第 13 题平抛临界</div></div>
+<div class="step"><div class="n">STEP 6</div><div class="d">第6步 · 压轴四格建模：限时 15 分钟，用「分过程→受力图→方程→衔接条件」四格纸拆 17/18 题，先稳拿第(1)问</div></div>
+<div class="step"><div class="n">STEP 7</div><div class="d">第7步 · 闭环：限时重做 12 月月考错题（矢量/瞬时性/斜面/平抛/多选），正确率≥80% 再进下一专题</div></div>
 </div>
-<div class="callout gold"><b>家长陪跑动作：</b>① 先确认数学工具是否到位（物理卡壳常在数学而非物理）；② 陪孩子把每道力学题的受力图规范画出来，逐个追问「这个力的施力物体是谁」；③ 要求每次算出答案后做一次「物理事实检验」；④ 待拿到物理月考卷后，按其他四科口径补建学情档案。</div>
+<div class="callout gold"><b>家长陪跑动作：</b>① 用 12 月月考 36 分、期中 37 分作基线，目标下次月考压轴题先拿到第(1)问分、总分先破 50；② 每周陪孩子限时 15 分钟只攻 17、18 题的<b>分段框架与第(1)问</b>，先破「见压轴就空白」的心理关；③ 每道多选题要求逐项写出 √/× 理由，专治漏选；④ 每道力学题先规范画受力图，逐个追问「施力物体是谁、摩擦方向凭什么」，算完做一次物理事实检验。</div>
 </div>
 <div class="subj-block"><h4>④ 资料库原文直达 <span class="muted" style="font-weight:400;font-size:12.5px">（需本人账号登录）</span></h4>
 <div class="ref-grid">
@@ -403,7 +408,7 @@ html,body{overflow-x:clip}
   <div class="card"><div class="ct">② 输入型守成，输出型攻坚</div><p class="cs">英语听力阅读、地理记忆题、生物色素实验、数学常规计算都稳；失分集中在<b>填空/压轴、主观题、首字母、作文</b>这类「只认最终结果或规范表达」的题型。对策是强制草稿结构、规范术语与自查清单，把「会想」变成「会写、写全」。</p></div>
   <div class="card"><div class="ct">③ 限时独立 + 归因复盘</div><p class="cs">孩子依赖逐步提示、缺独立从头算到底并验算的训练。每科 7 天节奏的收尾都是<b>限时重做错题、正确率≥80% 再进下一板块</b>；错题按「点状记忆 / 过程模型缺失 / 输出链路断裂」归类，不按题号堆砌。</p></div>
 </div>
-<div class="callout"><b>一科只抓第一优先：</b>数学函数主线、生物细胞代谢、地理大气热力、物理受力分析、英语非谓语＋定语从句。优势板块维持即可，切忌五科平均用力同时铺开——按 7 天一科滚动推进，先见效再攻坚。</div>
+<div class="callout"><b>一科只抓第一优先：</b>数学函数主线、生物细胞代谢、地理大气热力、物理斜面正交分解＋压轴四格建模、英语非谓语＋定语从句。优势板块维持即可，切忌五科平均用力同时铺开——按 7 天一科滚动推进，先见效再攻坚。</div>
 </section>
 <section class="sec" id="parent"><div class="sec-head"><span class="sec-num">04</span><h2>我的辅导陪跑清单</h2><span class="hint">勾选状态仅存本机浏览器</span></div>
 <div class="card"><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><b>陪跑进度</b><div class="pbar" style="flex:1;min-width:160px;margin:0"><i id="pbar" style="width:0%"></i></div><span id="pstat" class="muted" style="font-size:13px">0 / 10</span></div>
@@ -413,7 +418,7 @@ html,body{overflow-x:clip}
 <div class="ck-item"><input type="checkbox" id="pt2"><label for="pt2"><b>数学 · 函数主线 7 天</b> — <span class="sub">指对运算→同构法→对数函数→量词转化→新定义建模，限时闭环</span></label></div>
 <div class="ck-item"><input type="checkbox" id="pt3"><label for="pt3"><b>生物 · 默画代谢主线</b> — <span class="sub">陪画「酶→ATP→呼吸→光合」过程图＋有丝分裂三条数量曲线</span></label></div>
 <div class="ck-item"><input type="checkbox" id="pt4"><label for="pt4"><b>地理 · 默画三张图</b> — <span class="sub">大气受热三步链、热力环流四步箭头、水循环六环节</span></label></div>
-<div class="ck-item"><input type="checkbox" id="pt5"><label for="pt5"><b>物理 · 补数学工具＋受力图</b> — <span class="sub">先确认斜率/三角函数到位，再逐题规范画受力图与物理事实检验</span></label></div>
+<div class="ck-item"><input type="checkbox" id="pt5"><label for="pt5"><b>物理 · 斜面正交分解＋压轴四格建模</b> — <span class="sub">限时 15 分钟拆 17/18 题「分过程→受力图→方程→衔接条件」，先稳拿第(1)问；多选逐项判√/×</span></label></div>
 <div class="ck-item"><input type="checkbox" id="pt6"><label for="pt6"><b>英语 · 非谓语＋定语从句 7 天</b> — <span class="sub">规则先内化，配合 L1 单句改错与 L2 100 词四形默写</span></label></div>
 <div class="ck-item"><input type="checkbox" id="pt7"><label for="pt7"><b>英语 · 写作自查清单</b> — <span class="sub">打印 10 条语法规则＋考前 2 分钟清单，逐条对照并先审题</span></label></div>
 <div class="ck-item"><input type="checkbox" id="pt8"><label for="pt8"><b>统一错题归因</b> — <span class="sub">错题按「点状记忆 / 过程模型缺失 / 输出链路断裂」归类，不按题号堆砌</span></label></div>
@@ -421,7 +426,7 @@ html,body{overflow-x:clip}
 </div></div></section>
 <section class="sec" id="docs"><div class="sec-head"><span class="sec-num">05</span><h2>资料库原文总索引</h2><span class="hint">共 14 篇 · 需本人账号登录</span></div>
 <div class="table-wrap"><table class=""><thead><tr><th>学科</th><th>资料文档</th><th>直达</th></tr></thead><tbody><tr><td><span class="tag">数学</span></td><td>高一数学12月月考_个体学情诊断研究报告（终版·答题卡确证）</td><td><a href="https://www.workbuddy.cn/space/d/jwGFjHcWel75dvArZr4u0Z" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">数学</span></td><td>高一数学12月月考-学情诊断与补强报告</td><td><a href="https://www.workbuddy.cn/space/d/DZCipgVIs3HQIitLYNe2OZ" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">数学</span></td><td>高一数学12月月考_逐题精讲（第13/14/19/10/11题）</td><td><a href="https://www.workbuddy.cn/space/d/pSHnWbBqnx0mKCvJQ9uZtC" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">数学</span></td><td>胡源高一数学章节知识与方法研究报告</td><td><a href="https://www.workbuddy.cn/space/d/U8IdWO4HOHv3XuGbxqJk3E" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>高一生物学12月月考-学情诊断与补强报告</td><td><a href="https://www.workbuddy.cn/space/d/kP6TgiYbt260xmxA4YwAtn" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>高一生物必修1_研究报告（知识体系＋五层法）</td><td><a href="https://www.workbuddy.cn/space/d/yaHBdF1s8h4FSTmMwEuBRa" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>必修1 · 十分钟讲清「从分子到细胞命运」.pdf</td><td><a href="https://www.workbuddy.cn/space/d/e8Ykg0joW8TtxIdMxnV3o1" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">生物</span></td><td>必修1_十分钟完整串讲稿</td><td><a href="https://www.workbuddy.cn/space/d/6TA17R4UZZbUydslKOxpaC" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">地理</span></td><td>高一地理12月月考-学情诊断与补强报告</td><td><a href="https://www.workbuddy.cn/space/d/9kqKNwkhp9rYc8kAF3vINs" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">地理</span></td><td>浙江省高一地理必修一知识体系研究报告（含超纲边界）</td><td><a href="https://www.workbuddy.cn/space/d/oViRi5g8P7rj9SeZbwzyGb" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">地理</span></td><td>必修一核心内容10分钟讲授体系（十大锚点）</td><td><a href="https://www.workbuddy.cn/space/d/X2ZypPSNgzVd1OKn4f6zYi" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">物理</span></td><td>高一物理必修1知识体系与学习方法研究报告（含20条高频易错）</td><td><a href="https://www.workbuddy.cn/space/d/M9fMu6jMjU9OYoFiGhXp0Z" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">英语</span></td><td>高一英语12月月考-学情诊断与补强报告（含五级阶梯＋自查清单）</td><td><a href="https://www.workbuddy.cn/space/d/cAHJDRmwi8Sime98PuGzss" target="_blank" rel="noopener">打开 ↗</a></td></tr><tr><td><span class="tag">英语</span></td><td>高一英语12月月考-L1L2专项练习（学生版无答案）</td><td><a href="https://www.workbuddy.cn/space/d/A9Ur4kMmIdl5EIcioGFF9I" target="_blank" rel="noopener">打开 ↗</a></td></tr></tbody></table></div>
-<div class="callout gold"><b>数据与口径说明：</b>本页知识点、学情分数、薄弱清单、补强节奏均整理自资料库 14 篇高一研究报告与月考诊断报告；所有分数与分析以原报告为准，物理量、化学量等示例数值不构成实测结论；物理学科待补充月考卷后建档。学生姓名与个人信息均未收录，仅以「孩子」称谓呈现。</div>
+<div class="callout gold"><b>数据与口径说明：</b>本页知识点、学情分数、薄弱清单、补强节奏均整理自资料库高一研究报告与月考诊断报告，以及物理 4 份原始试卷/答题卡/错题解析（期中原卷、期中答题卡、12 月月考答题卡、12 月月考错题解析）；所有分数与分析以原卷红笔批注与报告为准，物理量、化学量等示例数值不构成实测结论。学生姓名与个人信息均未收录，仅以「孩子」称谓呈现。</div>
 </section>
 <div class="foot"><span><b>木铎</b> · 2027 知行历 ｜ 资料整理与课程方案仅供教学规划参考</span><span>交互数据仅存本机浏览器 localStorage · 丁未年 木铎 署</span></div>
 </div>
