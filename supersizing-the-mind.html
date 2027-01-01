@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 放大心灵</title>
+<meta name="description" content="安迪·克拉克《放大心灵：具身、行为与认知延展》精读专题：延展心智论题、奥托的笔记本、功能等价原则、具身与工具整合、物质符号、边界争论与信任校准——含作者年表、思想五幕、著作谱系、章节细读、核心命题、颅内观/延展观对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F0F9FF!important;background-image:linear-gradient(135deg,#E0F2FE 0%,#F8FCFF 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#0369A1,#075985)!important}
+.hero-quote{border-left-color:#0369A1!important}
+.eyebrow{color:#0369A1!important;background:#0369A11A!important}
+.eyebrow i{background:#0369A1!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>两部分章节细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>颅内观 / 延展观 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 章节结构、出版信息按 Oxford University Press 2008 原版与商务印书馆 2022 中译本口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原书与中译目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="origins-of-modern-mind.html">现代心智的起源 <span class="ar">↗</span></a>
+        <a href="darwins-dangerous-idea.html">达尔文的危险思想 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 心智的边界与延展</div>
+        <h1>放大心灵<span class="thin">ANDY CLARK · SUPERSIZING THE MIND · 2008</span></h1>
+        <div class="hero-meta"><span>作者 <b>安迪·克拉克（Andy Clark）</b></span><span>原版 <b>Oxford University Press · 2008</b></span><span>中译 <b>商务印书馆 · 2022（李艳鸽、胡水周译）</b></span><span>结构 <b>2 部分 · 277 页（英版）</b></span></div>
+        <div class="hero-quote">
+          「心智并不止于颅骨之内：只要外部工具与大脑可靠耦合、功能等价，它就能成为心智的一部分——我们是天生的赛博格。」
+          <em>——《放大心灵》延展心智论题主旨（据原书与中译本意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">放大<br>心灵</div>
+          <div class="bp-r">A. CLARK · 2008</div>
+        </div>
+        <div class="cap">大历史精读专题<br>心智如何延伸到世界</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>心智的边界不必画在颅骨处——大脑、身体与外部符号工具会按任务需要耦合为一个统一的认知系统；「延展心智」不是比喻，而是可辩护的哲学论题。</b></p>
+      <div class="tldr">
+        <h3>颅内观错了，心智是「混搭」出来的</h3>
+        <p>安迪·克拉克（Andy Clark，1957 年生）是当代心灵哲学与认知科学最重要的学者之一，曾任爱丁堡大学哲学教授，长期致力于具身认知（embodied cognition）、延展心智（extended mind）与预测加工（predictive processing）研究。2016 年被 The Best Schools 评为「全球 50 位最具影响力的在世哲学家」之一。他的思想跨越认知科学、神经科学、人工智能、机器人学与考古学，与神经科学家卡尔·弗里斯顿就「自由能量原理」有过合作。</p>
+        <p>《放大心灵：具身、行为与认知延展》（Supersizing the Mind: Embodiment, Action, and Cognitive Extension，Oxford University Press，2008；大卫·查默斯作序）系统捍卫他自 1998 年与查默斯合著〈延展心智〉以来发展的论题。<b>第一部分「从具身到认知延展」</b>依次论证身体分担计算、工具被纳入身体图式、物质符号改造思维、认知生态位建构；<b>第二部分「边界争论」</b>正面回应「心灵是否可重新分界」的各种反驳，并细化「黏合剂与信任」的判准。</p>
+        <p>本书是理解「混合心智」与生成式 AI 讨论的必备底座：唐纳德给「外部符号存储」的历史谱系，克拉克给「什么算心智的一部分」的划界标准。按他的判据（可靠可得、自动调用、自动认同），会幻觉、来源不可追溯的生成式模型多数情况下不满足「自动认同」，因此更像「被高度信任的认知人工物」而非心智的一部分——<b>「信任校准」由此成为耦合的关键变量</b>。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 等价原则</div><h4>脑内脑外一视同仁</h4><p>「奥托的笔记本」：若外部笔记本与生物记忆在功能上等价，就没有原则理由把它排除在认知系统之外。</p></div>
+          <div class="tldr-card"><div class="n">02 · 心智即混搭</div><h4>人是天生的赛博格</h4><p>认知系统按任务灵活组合神经、身体动作与外部工具；我们不是「用工具的人」，而是与环境耦合的系统。</p></div>
+          <div class="tldr-card"><div class="n">03 · 黏合剂与信任</div><h4>边界由信任校准</h4><p>工具能否算心智的一部分，取决于可靠可得、自动调用、自动认同；信任是否校准，决定了耦合的强度。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>2</small> 部分</div><div class="l">从具身到认知延展 · 边界争论</div></div>
+        <div class="stat"><div class="v">2008</div><div class="l">Oxford University Press 英文原版，277 页（精装）</div></div>
+        <div class="stat"><div class="v"><small>2022</small></div><div class="l">商务印书馆中译本（李艳鸽、胡水周译，416 页）</div></div>
+        <div class="stat"><div class="v">1998</div><div class="l">与查默斯合著〈延展心智〉，论题起点</div></div>
+        <div class="stat"><div class="v"><small>50</small> 位</div><div class="l">2016 年 The Best Schools 全球最具影响力在世哲学家之一</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从符号主义 AI 到具身与延展：<b>克拉克一步步把「心智」从脑袋里请出来，放进身体、工具与世界。</b>生平据百度百科与公开学术资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1957</div><h4>出生</h4><p>英国哲学家、认知科学家，长期任教于爱丁堡大学哲学系。</p></div>
+        <div class="tl-i"><div class="yr">1993</div><h4>《Associative Engines》</h4><p>研究联接主义、概念与表征变化，早期偏向并行分布式处理。</p></div>
+        <div class="tl-i"><div class="yr">1997</div><h4>《Being There》</h4><p>中译《此在》；提出「把脑、身体与世界重新放到一起」，转向具身认知。</p></div>
+        <div class="tl-i"><div class="yr">1998</div><h4>〈延展心智〉（与查默斯合著）</h4><p>在 Analysis 发表经典论文，正式提出延展心智论题与「奥托的笔记本」思想实验。</p></div>
+        <div class="tl-i"><div class="yr">2001</div><h4>《Mindware》</h4><p>中译《心智构件》；认知科学哲学导论。</p></div>
+        <div class="tl-i"><div class="yr">2003</div><h4>《Natural-Born Cyborgs》</h4><p>中译《天生的赛博格》；人与技术协同演化的先声。</p></div>
+        <div class="tl-i"><div class="yr">2008</div><h4>《放大心灵》出版</h4><p>Oxford University Press；系统捍卫延展心智，大卫·查默斯作序。</p></div>
+        <div class="tl-i"><div class="yr">2015</div><h4>《Surfing Uncertainty》</h4><p>中译《预测算法》；把具身认知推进到预测加工与自由能量框架。</p></div>
+        <div class="tl-i"><div class="yr">2016</div><h4>全球 50 位最具影响力在世哲学家</h4><p>The Best Schools 评选；曾于谷歌（英国）任临时学术顾问。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从联接主义出发，经具身、延展、技术耦合，最后走向预测加工。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">联接主义起步（1993）</div><div class="flow-body">《Associative Engines》：从符号主义 AI 转向神经网络与表征变化，质疑「心智是纯符号运算」。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">把脑放回世界（1997）</div><div class="flow-body">《Being There》：认知不是脑内对世界的镜像，而是身体在环境中「栖居互动」的产物。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">延展心智论题（1998—2008）</div><div class="flow-body">〈延展心智〉与《放大心灵》：用等价原则与「奥托的笔记本」论证外部工具可成为心智的一部分。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">技术耦合与赛博格（2003—）</div><div class="flow-body">《天生的赛博格》：人类天生擅于把技术整合进思维，与技术环境协同演化，而非「使用工具」的旁观者。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">预测加工（2015—）</div><div class="flow-body">《Surfing Uncertainty》：心智是不断用生成模型预测并校正感觉输入的具身过程，与弗里斯顿自由能量原理对话。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">克拉克著作多为认知科学哲学的里程碑，<b>《放大心灵》是「延展心智」论题最完整的辩护。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1993</td><td><b>Associative Engines</b></td><td>专著</td><td>联接主义、概念与表征变化</td></tr>
+            <tr><td>1997</td><td><b>Being There</b></td><td>专著</td><td>中译《此在》；把脑、身体与世界重新放到一起</td></tr>
+            <tr><td>1998</td><td><b>The Extended Mind</b>（与 Chalmers 合著）</td><td>论文</td><td>Analysis；延展心智论题起点，「奥托的笔记本」</td></tr>
+            <tr><td>2001</td><td><b>Mindware</b></td><td>专著</td><td>中译《心智构件》；认知科学哲学导论</td></tr>
+            <tr><td>2003</td><td><b>Natural-Born Cyborgs</b></td><td>专著</td><td>中译《天生的赛博格》；人与技术的协同演化</td></tr>
+            <tr><td>2008</td><td><b>Supersizing the Mind</b></td><td>专著</td><td>本页主角；具身、行动与认知延展</td></tr>
+            <tr><td>2015</td><td><b>Surfing Uncertainty</b></td><td>专著</td><td>中译《预测算法》；预测加工与具身智能</td></tr>
+            <tr><td>2023</td><td><b>The Experience of Machines</b></td><td>论文/讲座</td><td>延展至机器心智与 AI 耦合的讨论</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>阅读顺序建议：</b>若时间有限，可直接读 1998 年〈延展心智〉短文（十几页）立住论题，再读《放大心灵》第 1、4、5 章看系统辩护与边界争论；对生成式 AI 感兴趣者，重点在「黏合剂与信任」及「物质符号」两处。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>两部分章节细读</h2></div>
+      <p class="sec-sub">结构是一条「身体 → 工具 → 符号 → 世界 → 边界」的推进线：<b>先证明认知溢出颅骨，再正面回答『那心智的边界究竟在哪』。</b></p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">Ⅰ·1</span><div class="chap-t">主动的身体（The Active Body）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「野外漫步」与「栖居互动」：认知始于身体在环境中的主动探测，而非被动接收。</li>
+            <li>主动感知、分布式功能分解与感应耦合：身体物理特性分担了本以为由脑完成的计算。</li>
+            <li>「时间和心灵」「动力学与软计算」：认知是随时间展开的动态过程，不能截成瞬时快照。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">Ⅰ·2</span><div class="chap-t">可协同变化的身体（The Body That Co-Varies）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「害怕与厌恶」「分界面里有什么」：情绪与身体状态参与认知，而非与理性分离。</li>
+            <li>「整合对阵使用」：区分「把工具真正纳入身体图式」与「仅仅把工具当外部物件使用」。</li>
+            <li>「具身的三种层次」与「通向认知延展」：为下一章的延展论题铺路。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">Ⅰ·3</span><div class="chap-t">物质符号（Material Symbols）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「语言支架」与「扩增实境」：文字、记号与符号系统不是思想的外衣，而是塑造注意力的支架。</li>
+            <li>「混合的思维?」「从翻译到协调」「二阶认知动力学」：人与符号系统形成互相改写的耦合回路。</li>
+            <li>「自造的心灵」：外化过程本身就在生成思想，而不只是记录已经想好的思想。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">Ⅰ·4</span><div class="chap-t">合为一体的世界（The World Made One）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「认知的生态位建构」：人主动改造环境来降低认知负担，环境反过来成为认知系统的一部分。</li>
+            <li>「开发性表征与宽计算」「思考的空间」：把认知摊到世界里的纸张、屏幕与器物上。</li>
+            <li>「延展心灵」与「颅内观对阵延展观」：正式收束第一部分的论证，给出功能等价原则。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">Ⅱ·5</span><div class="chap-t">心灵重新分界？（Redrawing the Boundaries）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>正面回应反驳：如果什么都算心智，会不会「心智无处不在」而失去解释力？</li>
+            <li>「黏合剂与信任」：可靠可得、自动调用、自动认同——三个条件决定外部物是否真正进入认知系统。</li>
+            <li>区分「整合」与「使用」：耦合强度有程度，不是非黑即白的边界。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">Ⅱ·6</span><div class="chap-t">边界、耦合与认知人工物</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>讨论认知人工物（cognitive artifacts）与「半机器人」隐喻：人是心智、身体与环境工具耦合的系统。</li>
+            <li>回应「心身问题」与「耦合的可靠性」：幻觉、不可追溯的输出会削弱「自动认同」，从而影响边界判定。</li>
+            <li>为「信任校准」留下接口：这正是把本书接到生成式 AI 讨论的关键一节。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">Ⅱ·7</span><div class="chap-t">延展观的意义与限度</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>澄清延展心智不等于「万物有灵」或「心智无限扩张」，而是一种可检验的功能主义判准。</li>
+            <li>对认知科学、教育、人工智能与具身机器人设计的启示。</li>
+            <li>收束：颅内观与延展观之争，本质是「认知系统该如何划界」的方法论之争。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>中译本目录以「部分—章—节」编排，章数在不同版本口径下略有差异，本页按商务印书馆 2022 中译本的「部分 + 章节主题」梳理，不强行对应节号。若只想抓核心，读第 1 章（主动的身体）、第 3 章（物质符号）、第 4 章（延展心灵）与第 5 章（边界争论）即可；对生成式 AI 感兴趣者，重点看「黏合剂与信任」与「整合对阵使用」。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>延展心智、等价原则、奥托的笔记本、具身、黏合剂与信任、生态位建构</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">延展心智（extended mind）</div><p>在一定条件下，人的心智可以超越大脑边界，延展至外部符号、工具与他人造物；这些外物反过来重塑我们的思维。</p></div>
+        <div class="concept"><div class="ct">等价原则（parity principle）</div><p>若外部过程在功能上与脑内过程等价，就没有原则理由拒绝承认它是认知系统的一部分——这是「奥托的笔记本」的核心推论。</p></div>
+        <div class="concept"><div class="ct">奥托的笔记本（Otto's notebook）</div><p>思想实验：记忆受损的奥托随身笔记本，功能等同他人的生物记忆；笔记本因此是奥托认知系统的一部分，而非「外部辅助」。</p></div>
+        <div class="concept"><div class="ct">具身（embodiment）</div><p>认知依赖身体的物理结构、感觉运动耦合与主动感知；身体不是心智的「载体」，而是心智的构成条件。</p></div>
+        <div class="concept"><div class="ct">黏合剂与信任（glue and trust）</div><p>克拉克与查默斯给出的判准：可靠可得、自动调用、自动认同。它决定外部对象是否真正「黏合」进心智，也是讨论 AI 耦合的核心变量。</p></div>
+        <div class="concept"><div class="ct">生态位建构（niche construction）</div><p>人主动改造环境（书写、工具、制度）来分担认知，被改造的环境又成为下一代认知的组成部分——与唐纳德的「外部符号存储」呼应。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>颅内观 / 延展观 · 对照表</h2></div>
+      <p class="sec-sub">这张表不仅区分两种心智观，也直接给出把「生成式 AI」放进这套框架时的判准。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>议题</th><th>颅内观（内部主义）</th><th>延展观（克拉克）</th></tr></thead>
+          <tbody>
+            <tr><td>心智的边界</td><td>止于颅骨 / 神经系统</td><td>可延伸到可靠耦合的外部工具与符号</td></tr>
+            <tr><td>外部物的角色</td><td>认知的输入或辅助工具</td><td>在满足条件时是认知系统的组成部分</td></tr>
+            <tr><td>判定标准</td><td>物理位置在脑内</td><td>功能等价 + 可靠可得 + 自动调用 + 自动认同</td></tr>
+            <tr><td>奥托的笔记本</td><td>只是「外部记忆辅助」</td><td>是奥托记忆系统本身的一部分</td></tr>
+            <tr><td>身体与工具</td><td>身体是载体，工具是附加</td><td>身体分担计算，工具被纳入身体图式</td></tr>
+            <tr><td>对生成式 AI 的判读</td><td>纯外部工具</td><td>多数情况下不满足「自动认同」（会幻觉、不可溯源），宜视为「被高度信任的认知人工物」；信任校准是关键</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>Supersizing the Mind: Embodiment, Action, and Cognitive Extension, Oxford University Press, 2008, 277 pp.（精装）/ 318 pp.（平装）</td></tr>
+            <tr><td>ISBN</td><td>9780195333213（精装）；9780199773688（平装）</td></tr>
+            <tr><td>中译本</td><td>《放大心灵：具身、行为与认知延展》李艳鸽、胡水周译，商务印书馆 2022，xii + 416 页，ISBN 978-7-100-18959-0，95 元（「心灵与认知文库·原典系列」，大卫·查默斯作序）</td></tr>
+            <tr><td>论题起点</td><td>Clark & Chalmers, 'The Extended Mind', Analysis 58(1), 1998</td></tr>
+            <tr><td>作者荣誉</td><td>2016 年 The Best Schools 全球 50 位最具影响力在世哲学家之一</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>延展心智论题常被误读为「任何工具都是心智」。克拉克与查默斯明确设了门槛：<b>不是「用得上」就算，而是要可靠可得、自动调用、自动认同</b>。也正因如此，它能为生成式 AI 提供一个精确的判据——不是问「AI 是不是心智」，而是问「它在什么条件下、以多大强度与用户耦合」。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据原书与中译目录的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>只要外部过程在功能上与脑内过程等价，我们就应当把它算作认知的一部分。</q><cite>—— 功能等价原则（意译，据〈延展心智〉与本书第 4 章）</cite></div>
+      <div class="quote-box"><q>心智并不止于颅骨之内：纸张、笔、符号系统与智能手机都可以成为心智的一部分。</q><cite>—— 第 4 章「延展心灵」主旨（意译）</cite></div>
+      <div class="quote-box"><q>人不是先有一个封闭的心智、再去使用工具；人天生就是与技术耦合的赛博格。</q><cite>—— 全书主旨（意译，参《天生的赛博格》）</cite></div>
+      <div class="quote-box"><q>外化不只是记录思想，它本身就在生成思想。</q><cite>—— 第 3 章「物质符号」主旨（意译）</cite></div>
+      <div class="quote-box"><q>我们主动改造环境来分担认知，而被改造的环境又回过头来塑造我们。</q><cite>—— 第 4 章「认知的生态位建构」主旨（意译）</cite></div>
+      <div class="quote-box"><q>边界不该按颅骨来画，而该按可靠、自动与信任的耦合强度来画。</q><cite>—— 第 5 章「心灵重新分界?」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《放大心灵》，<b>不必从头逐节啃</b>；先读 1998 年〈延展心智〉短文，再挑第 1、3、4、5 章，就能立住整套论证。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（立论题）</b>：先读 Clark & Chalmers (1998)〈延展心智〉（十几页），抓住「奥托的笔记本」与等价原则，再读本书第 4 章「延展心灵」。</li>
+            <li><b>主干（看展开）</b>：第 1 章（主动的身体）看具身，第 3 章（物质符号）看外化如何生成思想，第 5 章（边界争论）看「黏合剂与信任」。</li>
+            <li><b>对读（接主线）</b>：与唐纳德《现代心智的起源》对读「外部符号存储」的历史谱系；与哈钦斯《野地中的认知》对读「分布式认知」；若关心生成式 AI，接读关于「延展心智与 LLM」的当代哲学讨论。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本（推荐）</b>：《放大心灵：具身、行为与认知延展》，李艳鸽、胡水周译，商务印书馆 2022，416 页，ISBN 978-7-100-18959-0（大卫·查默斯作序）。</li>
+            <li><b>英文原版</b>：<i>Supersizing the Mind: Embodiment, Action, and Cognitive Extension</i>, Oxford University Press, 2008, ISBN 9780195333213。</li>
+            <li><b>论题原论文</b>：Clark, A. & Chalmers, D. (1998), 'The Extended Mind', <i>Analysis</i> 58(1): 7—19。</li>
+            <li><b>作者相关</b>：《此在》(1997)、《天生的赛博格》(2003)、《预测算法》(2015)；延伸对读 Donald《现代心智的起源》、Hutchins《Cognition in the Wild》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①延展心智论题在哲学界引发持续争论，主要反驳是「耦合≠构成」「认知负荷的边界仍须主观认同」，以及「若外物也算心智，责任归属如何界定」；②克拉克后来在预测加工框架里重整了这些论点，与本书的 2008 年表述略有发展；③把本书直接套到生成式 AI 上要谨慎——模型会幻觉、输出不可溯源，与「可靠可得、自动认同」的判据有明显张力，这恰是可检验的研究问题，而非现成结论。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一篇论文加一本书，重塑了「心智在哪里」这个哲学基本问题：<b>延展心智从此成为认知科学、AI 与心智哲学的标准议题。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1998</td><td>〈延展心智〉发表</td><td>Clark & Chalmers 在 Analysis 提出论题与「奥托的笔记本」</td></tr>
+            <tr><td>2003</td><td>《天生的赛博格》</td><td>把技术耦合推广到人与技术协同演化</td></tr>
+            <tr><td>2008</td><td>《放大心灵》出版</td><td>Oxford University Press；系统辩护延展心智，查默斯作序</td></tr>
+            <tr><td>2010s—</td><td>具身与预测加工转向</td><td>《预测算法》与自由能量原理对话，影响认知科学与机器人学</td></tr>
+            <tr><td>2016</td><td>全球 50 位最具影响力在世哲学家</td><td>The Best Schools 评选</td></tr>
+            <tr><td>2020s</td><td>生成式 AI 讨论的判准来源</td><td>「黏合剂与信任」被广泛用于讨论 LLM 与人类认知的耦合</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「延展心智」「等价原则」「黏合剂与信任」。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 「奥托的笔记本」思想实验想说明什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 笔记本比生物记忆更可靠</div><div class="q-opt" data-o="B">B. 若外部笔记本与生物记忆功能等价，就应算作认知系统的一部分</div><div class="q-opt" data-o="C">C. 记忆受损者不该依赖笔记本</div><div class="q-opt" data-o="D">D. 所有外部物件都是心智</div></div>
+        <div class="q-exp"><b>答案 B。</b>它是功能等价原则的经典例证：功能等价，就没有原则理由按「脑内/脑外」划界。</div>
+      </div>
+      <div class="q-item" data-a="D">
+        <div class="q-q">2. 按克拉克与查默斯，外部物进入心智的判准不包括下列哪一项？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 可靠可得</div><div class="q-opt" data-o="B">B. 自动调用</div><div class="q-opt" data-o="C">C. 自动认同（信任）</div><div class="q-opt" data-o="D">D. 必须物理植入大脑</div></div>
+        <div class="q-exp"><b>答案 D。</b>判准是「黏合剂与信任」三条，恰恰不要求物理上在脑内。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 「延展心智」论题最容易被误读成什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 心智止于颅骨</div><div class="q-opt" data-o="B">B. 任何工具或外物都算心智的一部分</div><div class="q-opt" data-o="C">C. 心智完全由基因决定</div><div class="q-opt" data-o="D">D. 工具会取代大脑</div></div>
+        <div class="q-exp"><b>答案 B。</b>克拉克设了可靠、自动、信任的门槛，不是「用得上就算」。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 用本书判据看会幻觉、来源不可追溯的生成式模型，较稳妥的判读是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 它已自动成为心智的一部分</div><div class="q-opt" data-o="B">B. 多数情况下不满足「自动认同」，更像被高度信任的认知人工物，信任校准是关键</div><div class="q-opt" data-o="C">C. 它与笔记本完全等价</div><div class="q-opt" data-o="D">D. 它证明延展心智论题是错的</div></div>
+        <div class="q-exp"><b>答案 B。</b>这正体现了判据的精确性：不是问「是不是心智」，而是问「耦合强度与信任条件」。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 「物质符号」一节的核心主张是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 符号只是记录思想</div><div class="q-opt" data-o="B">B. 外化过程本身就在生成思想、塑造注意力</div><div class="q-opt" data-o="C">C. 语言与思维无关</div><div class="q-opt" data-o="D">D. 符号必须储存在脑内才有效</div></div>
+        <div class="q-exp"><b>答案 B。</b>文字、记号与符号系统是塑造思维的支架，而非思想的外衣。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">生平、著作、章节结构与版本信息据以下公开资料整理，<b>中译本章节按「部分—章—节」编排，页内取主题式梳理</b>；引文均节录并标「意译」。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/Supersizing%20the%20Mind/57710868" target="_blank" rel="noopener">百度百科 · Supersizing the Mind ↗</a></div><div class="s-d">原版出版信息、ISBN、页数、延展心智论题与「奥托的笔记本」概述。</div><span class="s-tag">原版信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://space.nankai.edu.cn/space/searchDetailLocal/mec57da40435799dcea27fe8e687be3f7" target="_blank" rel="noopener">南开大学图书馆 ·《放大心灵》 ↗</a></div><div class="s-d">中译本完整目录（部分—章—节）、译者、ISBN 与定价。</div><span class="s-tag">中译目录</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://vstudy.ruc.edu.cn/mystudy/searchDetail/md82d9318c1be2ee1c118bb8c48929c6a" target="_blank" rel="noopener">中国人民大学云书房 ·《放大心灵》 ↗</a></div><div class="s-d">中译本 ISBN、页数、出版项与《自然》评论。</div><span class="s-tag">版本核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="http://sspress.cssn.cn/2010n/1y_29721/26_29860/d6b_29866/201508/t20150826_2653956.shtml" target="_blank" rel="noopener">中国社会科学报 · 哲学界书评 ↗</a></div><div class="s-d">郦全民推荐与延展心灵假设的中文学界评介。</div><span class="s-tag">学界评介</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E5%AE%89%E8%BF%AA%C2%B7%E5%85%8B%E6%8B%89%E5%85%8B/19955308" target="_blank" rel="noopener">百度百科 · 安迪·克拉克 ↗</a></div><div class="s-d">生平、主要著作、中译本与荣誉。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=%22The+Extended+Mind%22+Clark+Chalmers+1998" target="_blank" rel="noopener">Google Scholar · 延展心智论争 ↗</a></div><div class="s-d">1998 年原论文及后续反驳与回应文献。</div><span class="s-tag">学术争论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处并标「意译」，版权归原权利人所有。中译文字以商务印书馆 2022 年版为准，英文引文以 Oxford University Press 2008 年版为参照。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：安迪·克拉克《放大心灵》（2008）结构化梳理，依据原版、中译本目录与公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

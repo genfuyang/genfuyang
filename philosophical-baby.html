@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 宝宝也是哲学家</title>
+<meta name="description" content="艾莉森·高普尼克《宝宝也是哲学家》精读专题：反事实思维、假装游戏、儿童像科学家、灯笼式意识、自我与记忆、共情与道德基础——含作者年表、思想五幕、著作谱系、三部分章节细读、核心命题、儿童/成人心智对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#FDF2F8!important;background-image:linear-gradient(135deg,#FCE7F3 0%,#FFFBFD 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#BE185D,#9D174D)!important}
+.hero-quote{border-left-color:#BE185D!important}
+.eyebrow{color:#BE185D!important;background:#BE185D1A!important}
+.eyebrow i{background:#BE185D!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>三部分章节细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>儿童 / 成人心智 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 章节结构、出版信息按 Farrar, Straus and Giroux 2009 原版与浙江人民出版社 2014 中译本（杨彦捷译）口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据中译本与公开书评的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="genetic-epistemology.html">发生认识论原理 <span class="ar">↗</span></a>
+        <a href="cultural-origins.html">人类认知的文化起源 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 个体认知发展的当代重估</div>
+        <h1>宝宝也是哲学家<span class="thin">ALISON GOPNIK · THE PHILOSOPHICAL BABY · 2009</span></h1>
+        <div class="hero-meta"><span>作者 <b>艾莉森·高普尼克（Alison Gopnik）</b></span><span>原版 <b>Farrar, Straus and Giroux · 2009</b></span><span>中译 <b>浙江人民出版社 · 2014（杨彦捷译）</b></span><span>结构 <b>引言 + 3 部分</b></span></div>
+        <div class="hero-quote">
+          「婴儿不是「尚未完成的成人」：他们像科学家一样用统计与实验理解世界，用假装游戏探索「可能的世界」，并以更开阔的意识照亮四周。」
+          <em>——《宝宝也是哲学家》全书主旨（据中译本与公开书评意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">宝宝<br>哲学家</div>
+          <div class="bp-r">A. GOPNIK · 2009</div>
+        </div>
+        <div class="cap">大历史精读专题<br>重新看见儿童的心智</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>儿童不是「缩小的、不完整的成人」，而是天生会做统计、会做反事实想象、有共情与道德萌芽的学习者——童年之所以漫长，正是人类把「学习与想象」演化成专门阶段的结果。</b></p>
+      <div class="tldr">
+        <h3>推翻「儿童是缩小版成人」，重估童年的认知价值</h3>
+        <p>艾莉森·高普尼克（Alison Gopnik）是加拿大—美国发展心理学家、哲学家，牛津大学心理学博士，加州大学伯克利分校心理学系教授及哲学系客座教授，美国心理学会会员，「心理理论」（theory of mind）创始人之一，也是第一位受邀在美国心理学会开设讲座的儿童心理学家。代表作有《摇篮里的科学家》《宝宝也是哲学家》《孩子如何学习》《园丁与木匠》等。</p>
+        <p>《宝宝也是哲学家：学习与思考的惊奇发现》（The Philosophical Baby: What Children's Minds Tell Us About Truth, Love, and the Meaning of Life，Farrar, Straus and Giroux，2009；中译浙江人民出版社 2014，杨彦捷译，另 2019 年改名《孩子如何思考》再版）以引言「毛毛虫和蝴蝶」开篇，分三部分：<b>第一部分「宝宝是如何想象和学习的」</b>讲假装游戏、假想同伴与「逃离柏拉图洞穴」的发现真理；<b>第二部分「宝宝是如何感知世界的」</b>提出婴儿意识如「灯笼」而非成人「聚光灯」，并讨论自我与记忆；<b>第三部分「人类爱与道德的基础」</b>论婴儿的共情与道德萌芽，以及亲子之间的双向影响。</p>
+        <p>这本书在「个体认知发展」一侧，是对皮亚杰的经典修正：<b>皮亚杰认为幼儿受限于自我中心与前运算，尚不能抽象；高普尼克用近三十年实验表明，婴儿已具备统计推断、因果建模与反事实想象的能力</b>。它与皮亚杰《发生认识论原理》、维果茨基《思维与语言》、巴特利特《记忆》共同构成本馆「个体认知如何发展」的底座，也与托马塞洛《人类认知的文化起源》在「儿童天生社会性」上相互呼应。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 反事实</div><h4>假装游戏不是胡闹</h4><p>儿童能并行穿行于现实与假想世界，思考「事情可以怎样不同」，这正是想象力、创造力与科学假设的源头。</p></div>
+          <div class="tldr-card"><div class="n">02 · 小科学家</div><h4>统计与实验的雏形</h4><p>婴儿像微型统计学家，从频率与证据中更新对世界的信念；「儿童是天生的学习者」有实验支撑。</p></div>
+          <div class="tldr-card"><div class="n">03 · 灯笼意识</div><h4>更开阔而非更贫乏</h4><p>成人注意像聚光灯（聚焦一点、抑制其余），婴儿更像灯笼（同时照亮四周）——童年是一种不同的意识形态。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>3</small> 部分</div><div class="l">想象与学习 · 感知世界 · 爱与道德的基础</div></div>
+        <div class="stat"><div class="v">2009</div><div class="l">Farrar, Straus and Giroux 英文原版</div></div>
+        <div class="stat"><div class="v"><small>2014</small></div><div class="l">浙江人民出版社中译本（杨彦捷译，232 页）</div></div>
+        <div class="stat"><div class="v"><small>2019</small></div><div class="l">改名《孩子如何思考》再版（「天生学习家」系列）</div></div>
+        <div class="stat"><div class="v"><small>3</small> 个</div><div class="l">核心意象：可能的世界 · 灯笼式意识 · 爱与道德</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从心理理论到儿童意识：<b>她把「婴儿到底懂什么」变成了一门严肃的科学，也改写了人们对童年的想象。</b>生平据中译本作者简介与公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">早年</div><h4>牛津大学心理学博士</h4><p>儿童学习与发展研究的领导者，首位从儿童意识角度深刻剖析哲学问题的心理学家。</p></div>
+        <div class="tl-i"><div class="yr">伯克利</div><h4>加州大学伯克利分校</h4><p>任心理学系教授及哲学系客座教授；长期主持儿童认知发展实验研究。</p></div>
+        <div class="tl-i"><div class="yr">心理理论</div><h4>创始人之一</h4><p>与 Alan Leslie、Simon Baron-Cohen 等共同推动「心理理论」研究，探讨儿童如何理解他人信念与欲望。</p></div>
+        <div class="tl-i"><div class="yr">1988</div><h4>《摇篮里的科学家》</h4><p>The Scientist in the Crib（与 Meltzoff、Kuhl 合著）；提出婴儿像科学家一样学习。</p></div>
+        <div class="tl-i"><div class="yr">2009</div><h4>《宝宝也是哲学家》出版</h4><p>Farrar, Straus and Giroux；从儿童意识角度重审真理、爱与生命意义。</p></div>
+        <div class="tl-i"><div class="yr">2014</div><h4>中译本出版</h4><p>浙江人民出版社 / 湛庐文化，杨彦捷译，被 BABBLE 网站列为「50 本最佳育儿书籍」之一。</p></div>
+        <div class="tl-i"><div class="yr">2014</div><h4>《园丁与木匠》</h4><p>The Gardener and the Carpenter；反对把育儿当作「雕琢成品」，主张为孩子提供成长环境。</p></div>
+        <div class="tl-i"><div class="yr">2016</div><h4>《孩子如何学习》</h4><p>How Children Learn；系统总结儿童学习的机制。</p></div>
+        <div class="tl-i"><div class="yr">2019</div><h4>《孩子如何思考》</h4><p>《宝宝也是哲学家》改名再版，列入「天生学习家」系列。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从「心理理论」出发，经「婴儿是科学家」，到反事实想象、灯笼式意识与道德萌芽，最后落到育儿观。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">心理理论（1980s—）</div><div class="flow-body">研究儿童如何把信念、欲望归因于他人，奠定「儿童有社会认知」的实验基础。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">摇篮里的科学家（1988）</div><div class="flow-body">婴儿通过统计、实验与模仿主动构建对物理与社会世界的理解，而非被动接受。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">可能的世界（2009·第一部分）</div><div class="flow-body">假装游戏与反事实推理：儿童在假想世界中探索可能性，与科学、虚构和创造同源。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">灯笼式意识与自我（2009·第二部分）</div><div class="flow-body">婴儿的意识注意模式与成人存在本质差异；自我与自传性记忆在其中逐渐涌现。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">爱与道德、园丁与木匠（2009—2016）</div><div class="flow-body">婴儿的共情与道德基础；亲子双向影响；由「塑造孩子」转向「提供成长生态」。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">高普尼克的著作把发展心理学带进哲学与公共讨论，<b>《宝宝也是哲学家》是「儿童意识」视角最集中、影响最大的一本。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1988</td><td><b>The Scientist in the Crib</b></td><td>专著</td><td>《摇篮里的科学家》（与 Meltzoff、Kuhl 合著）</td></tr>
+            <tr><td>1996</td><td><b>Words, Thoughts, and Theories</b></td><td>专著</td><td>《词语、思维与理论》（与 Meltzoff 合著）；「理论论」代表作</td></tr>
+            <tr><td>2009</td><td><b>The Philosophical Baby</b></td><td>专著</td><td>本页主角；中译《宝宝也是哲学家》/《孩子如何思考》</td></tr>
+            <tr><td>2014</td><td><b>The Gardener and the Carpenter</b></td><td>专著</td><td>《园丁与木匠》；育儿观与童年演化</td></tr>
+            <tr><td>2016</td><td><b>How Children Learn</b></td><td>专著</td><td>《孩子如何学习》；儿童学习机制</td></tr>
+            <tr><td>2020</td><td><b>The Craft of Parenting</b></td><td>论文/文章</td><td>育儿与儿童发展的当代讨论</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>版本说明：</b>《宝宝也是哲学家：学习与思考的惊奇发现》杨彦捷译，浙江人民出版社 / 湛庐文化 2014 年 9 月，232 页，ISBN 978-7-213-06183-7；2019 年 9 月同社改名《孩子如何思考：儿童思维的哲学探讨》再版，256 页，ISBN 9787213093913，同属「天生学习家」系列。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>三部分章节细读</h2></div>
+      <p class="sec-sub">结构是「想象 → 意识 → 爱与道德」三层递进：<b>先重新看见儿童的认知能力，再重新理解他们的意识状态，最后重估他们在情感与道德上的主动性。</b></p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">引言</span><div class="chap-t">毛毛虫和蝴蝶</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>以「毛毛虫与蝴蝶」的比喻开篇：童年不是成人的残缺前奏，而是一种截然不同、自有价值的发展形态。</li>
+            <li>发问：做一个小宝宝是什么感受？两千年哲学几乎不提儿童，本书要补上这一页。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">Ⅰ·1</span><div class="chap-t">可能的世界：孩子们为何要假装？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>假装游戏不是分不清现实，而是主动创造并穿行于「反事实」的可能世界。</li>
+            <li>反事实思维是想象未来、发明创造乃至科学假设的认知根基。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">Ⅰ·2</span><div class="chap-t">假想的同伴：虚构的内容怎样阐明真理？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>假想同伴与虚构叙事，帮助儿童区分「真实」与「可能」，练习表征与心智归因。</li>
+            <li>儿童假装与成人文学虚构之间，存在深刻的连续性。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">Ⅰ·3</span><div class="chap-t">逃离柏拉图的「洞穴」：儿童、科学家、计算机如何发现真理</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>儿童像小科学家一样用统计采样、实验干预与贝叶斯式更新来推断因果。</li>
+            <li>比较儿童、科学家与机器学习三者「从经验中发现真理」的共同机制。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">Ⅱ·4</span><div class="chap-t">做小婴儿是什么感觉？意识与注意</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>核心意象：成人注意像「聚光灯」（聚焦一处、抑制其余），婴儿更像「灯笼」（同时照亮四周）。</li>
+            <li>婴儿的意识更开阔、更具可塑性，是「高意识」状态，而非「低意识」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">Ⅱ·5</span><div class="chap-t">我是谁？自我、记忆与逐渐涌现的意识之流</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>自我感与自传性记忆并非出生即有，而是在语言、叙事与社会互动中逐渐涌现。</li>
+            <li>讨论「意识之流」如何在发展中成形。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">Ⅲ·6—</span><div class="chap-t">人类爱与道德的基础</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>婴儿并非「无涉道德的生物」：深情凝视母亲、对他人痛苦的回应，奠定了共情与道德的萌芽。</li>
+            <li>儿童对父母的影响，等同于父母对他们的影响——发展是双向的。</li>
+            <li>把「人何以为人」的问题，落回早期依恋、共情与学习的经验机制。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>本页按中译本「引言 + 三部分」的章节主题梳理，第三部分各章标题在不同版本略有分合。这本书<b>不是育儿操作手册</b>，而是发展心理学与哲学的交叉著作；读时宜与皮亚杰《发生认识论原理》对读（看「儿童能力是否被低估」），与《园丁与木匠》对读（看它如何落成育儿观）。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>反事实思维、假装游戏、儿童像科学家、灯笼式意识、共情与道德、双向发展</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">反事实思维（counterfactual）</div><p>思考「事情可以怎样不同」的能力；假装游戏让儿童同时把握现实与可能，是想象力、创造力与科学假设的源头。</p></div>
+        <div class="concept"><div class="ct">假装游戏</div><p>不是认知不成熟的表现，而是主动建构可能世界、练习心智归因与因果推理的严肃活动。</p></div>
+        <div class="concept"><div class="ct">儿童像科学家</div><p>婴儿通过统计采样、实验与证据更新主动推断世界，而非被动接收感觉输入。</p></div>
+        <div class="concept"><div class="ct">灯笼式意识</div><p>与成人「聚光灯」式注意相对：婴儿的意识更分散、更开放、更能同时容纳广泛信息，是可塑性与创造力的条件。</p></div>
+        <div class="concept"><div class="ct">共情与道德萌芽</div><p>婴儿已表现出对他人的关注与回应，是「爱」与「道德」的早期基础，推翻「幼童无道德」的旧说。</p></div>
+        <div class="concept"><div class="ct">双向发展</div><p>不只是父母塑造孩子，孩子也深刻改变父母；发展是亲子与环境之间相互作用的过程。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>儿童 / 成人心智 · 对照表</h2></div>
+      <p class="sec-sub">这张表概括高普尼克对「儿童 vs 成人」的重估：<b>差别不是「多与少」，而是「两种不同类型的心智优势」。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>议题</th><th>皮亚杰式传统看法</th><th>高普尼克的当代重估</th></tr></thead>
+          <tbody>
+            <tr><td>婴儿的认知</td><td>自我中心、前运算，尚不能抽象</td><td>具备统计推断、因果建模与初始社会认知</td></tr>
+            <tr><td>假装游戏</td><td>分不清现实与想象（低估）</td><td>主动探索反事实可能世界，与科学和创造同源</td></tr>
+            <tr><td>意识与注意</td><td>未分化、更低级</td><td>「灯笼式」更开阔、更高意识，可塑性强</td></tr>
+            <tr><td>道德能力</td><td>无涉道德、需外部规训</td><td>已有共情与道德萌芽，早期依恋即基础</td></tr>
+            <tr><td>发展方向</td><td>从不足走向成熟（缺陷模型）</td><td>两种心智形态各有优势，成人以专注换可塑性</td></tr>
+            <tr><td>对教育的启示</td><td>训练与塑造</td><td>提供丰富环境与探索空间（园丁而非木匠）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>The Philosophical Baby: What Children's Minds Tell Us About Truth, Love, and the Meaning of Life, Farrar, Straus and Giroux, 2009</td></tr>
+            <tr><td>中译本</td><td>《宝宝也是哲学家：学习与思考的惊奇发现》杨彦捷译，浙江人民出版社 / 湛庐文化 2014，232 页，ISBN 978-7-213-06183-7</td></tr>
+            <tr><td>改名再版</td><td>《孩子如何思考：儿童思维的哲学探讨》，浙江人民出版社 2019，256 页，ISBN 9787213093913，「天生学习家」系列</td></tr>
+            <tr><td>全书结构</td><td>引言「毛毛虫和蝴蝶」+ 三部分（想象与学习 / 感知世界 / 爱与道德的基础）</td></tr>
+            <tr><td>作者身份</td><td>加州大学伯克利分校心理学教授、哲学系客座教授，心理理论创始人之一</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>高普尼克并非全盘否定皮亚杰，而是<b>修正了「幼童完全不能抽象、以缺陷定义童年」的判断</b>：发展心理学近三十年的新实验方法（录像分析、注视偏好、统计推断范式）揭示了婴儿被低估的能力。「灯笼式意识」是一个富有启发的比喻，但「婴儿比成人更有意识」这一强主张在学界仍有争论。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据中译本与公开书评的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>传统上，婴儿被定义为「有缺陷的成人」；新科学发现，他们知道、感受、体验的远比我们以为的多。</q><cite>—— 引言与访谈主旨（意译，据 Berkeley California Magazine 访谈）</cite></div>
+      <div class="quote-box"><q>如果说成人的注意是聚光灯，婴儿的意识更像一盏照亮四周的灯笼。</q><cite>—— 第 4 章「意识与注意」主旨（意译）</cite></div>
+      <div class="quote-box"><q>假装游戏让孩子在真实与可能之间自由穿行，这正是想象与创造的开端。</q><cite>—— 第 1 章「可能的世界」主旨（意译）</cite></div>
+      <div class="quote-box"><q>婴儿像微型统计学家一样，从世界的频率中学习。</q><cite>—— 第 3 章「逃离柏拉图的洞穴」主旨（意译）</cite></div>
+      <div class="quote-box"><q>一个婴儿深情凝视母亲的脸庞，可能奠定了人类爱与道德的基础。</q><cite>—— 第三部分「人类爱与道德的基础」主旨（意译）</cite></div>
+      <div class="quote-box"><q>儿童对父母的影响，等同于父母对他们的影响。</q><cite>—— 第三部分主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《宝宝也是哲学家》，<b>它行文明快、案例丰富，可从引言顺读</b>；重点抓住「反事实」「灯笼意识」「道德萌芽」三组意象。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（换视角）</b>：引言「毛毛虫和蝴蝶」+ 第 1 章「可能的世界」。先接受「儿童不是缩小版成人」这个前提。</li>
+            <li><b>主干（看证据与意象）</b>：第 3 章（儿童像科学家）、第 4 章（灯笼式意识）、第三部分（共情与道德），把三组意象吃透。</li>
+            <li><b>对读（立发展线）</b>：与皮亚杰《发生认识论原理》对读「能力是否被低估」；与维果茨基《思维与语言》对读「社会与语言的作用」；与托马塞洛《人类认知的文化起源》对读「儿童天生的社会性」；再接《园丁与木匠》看育儿观。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本（推荐）</b>：《宝宝也是哲学家：学习与思考的惊奇发现》，杨彦捷译，浙江人民出版社 / 湛庐文化 2014，232 页，ISBN 978-7-213-06183-7。</li>
+            <li><b>改名再版</b>：《孩子如何思考：儿童思维的哲学探讨》，浙江人民出版社 2019，256 页，ISBN 9787213093913（「天生学习家」系列）。</li>
+            <li><b>英文原版</b>：<i>The Philosophical Baby: What Children's Minds Tell Us About Truth, Love, and the Meaning of Life</i>, Farrar, Straus and Giroux, 2009。</li>
+            <li><b>作者相关</b>：《摇篮里的科学家》《孩子如何学习》《园丁与木匠》；延伸对读 Piaget《发生认识论原理》、Vygotsky《思维与语言》、Tomasello《人类认知的文化起源》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①「婴儿比成人更有意识 / 灯笼式高意识」是启发性主张，但意识程度难以直接测量，学界对其强表述仍有保留；②儿童「像科学家」是类比，不等于婴儿具备显式统计推理，更多是隐含的贝叶斯式学习机制；③高普尼克强调儿童能力，与维果茨基强调社会中介、皮亚杰强调阶段建构各有侧重，宜三者并读，避免任一单线。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书改变了公众与学界看儿童的方式：<b>「天生学习家」成为当代发展心理学的标志性视角。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1988</td><td>《摇篮里的科学家》</td><td>提出婴儿主动学习的早期纲领</td></tr>
+            <tr><td>2009</td><td>《宝宝也是哲学家》出版</td><td>Farrar, Straus and Giroux；从儿童意识角度重审哲学问题</td></tr>
+            <tr><td>2014</td><td>中译本出版 · 入选育儿好书</td><td>浙江人民出版社；被 BABBLE 网站列为「50 本最佳育儿书籍」之一</td></tr>
+            <tr><td>2014</td><td>《园丁与木匠》</td><td>把儿童发展研究落成育儿观，影响广泛</td></tr>
+            <tr><td>2016</td><td>《孩子如何学习》</td><td>系统总结儿童学习机制，「天生学习家」系列成形</td></tr>
+            <tr><td>2019</td><td>《孩子如何思考》再版</td><td>《宝宝也是哲学家》改名再版，纳入「天生学习家」系列</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「反事实」「灯笼式意识」「儿童像科学家」「对皮亚杰的修正」。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 高普尼克如何看「假装游戏」？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 儿童分不清现实的认知缺陷</div><div class="q-opt" data-o="B">B. 主动探索反事实可能世界，与想象、创造和科学同源</div><div class="q-opt" data-o="C">C. 纯粹无意义的消遣</div><div class="q-opt" data-o="D">D. 完全由父母教出来</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 1 章「可能的世界」：假装是儿童在真实与可能之间自由穿行。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 「灯笼式意识」用来形容什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 成人高度聚焦的注意</div><div class="q-opt" data-o="B">B. 婴儿更开阔、同时照亮四周的意识与注意模式</div><div class="q-opt" data-o="C">C. 睡眠中的大脑状态</div><div class="q-opt" data-o="D">D. 一种视觉错觉</div></div>
+        <div class="q-exp"><b>答案 B。</b>与成人「聚光灯」式注意相对，婴儿意识像灯笼，更开放、更具可塑性。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 本书对皮亚杰传统的主要修正是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 完全否认发展阶段</div><div class="q-opt" data-o="B">B. 认为婴儿被低估，已具备统计、因果与初始社会认知能力</div><div class="q-opt" data-o="C">C. 认为儿童纯靠模仿</div><div class="q-opt" data-o="D">D. 认为语言决定一切</div></div>
+        <div class="q-exp"><b>答案 B。</b>新实验方法揭示婴儿能力远超皮亚杰时代的判断，并非以「缺陷」定义童年。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 「儿童像科学家」这一说法的含义是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 儿童会写论文</div><div class="q-opt" data-o="B">B. 婴儿通过统计采样、实验与证据更新主动推断世界</div><div class="q-opt" data-o="C">C. 儿童天生懂物理公式</div><div class="q-opt" data-o="D">D. 儿童只靠死记硬背</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 3 章：儿童以隐含的统计与实验机制发现因果与真理。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 第 3 部分「人类爱与道德的基础」主张什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 婴儿毫无道德感，全靠后天规训</div><div class="q-opt" data-o="B">B. 婴儿已有共情与道德萌芽，且亲子影响是双向的</div><div class="q-opt" data-o="C">C. 道德完全由语言决定</div><div class="q-opt" data-o="D">D. 道德与依恋无关</div></div>
+        <div class="q-exp"><b>答案 B。</b>婴儿对他人的回应奠定爱与道德基础，儿童对父母的影响等同于父母对他们的影响。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">生平、著作、章节结构与版本信息据以下公开资料整理，<b>中译本有 2014 与 2019 两版（书名不同）</b>；引文均节录并标「意译」。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E5%AE%9D%E5%AE%9D%E4%B9%9F%E6%98%AF%E5%93%B2%E5%AD%A6%E5%AE%B6/16227403" target="_blank" rel="noopener">百度百科 ·《宝宝也是哲学家》 ↗</a></div><div class="s-d">作者、三部分目录、章节标题与内容简介。</div><span class="s-tag">目录主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E5%AD%A9%E5%AD%90%E5%A6%82%E4%BD%95%E6%80%9D%E8%80%83/56912615" target="_blank" rel="noopener">百度百科 ·《孩子如何思考》 ↗</a></div><div class="s-d">2019 改名再版信息、ISBN、页数与「天生学习家」系列。</div><span class="s-tag">版本核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baby.sina.cn/baike/2015-01-20/detail-ichmifpx4893678.d.html" target="_blank" rel="noopener">新浪育儿 ·《宝宝也是哲学家》 ↗</a></div><div class="s-d">中译本 ISBN、译者、出版社与编辑推荐。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://greatergood.berkeley.edu/article/item/moral_minds_a_review_of_the_philosophical_baby" target="_blank" rel="noopener">Greater Good · 书评 ↗</a></div><div class="s-d">对婴儿道德、共情与统计学习的评述。</div><span class="s-tag">学术书评</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://alumni.berkeley.edu/california-magazine/fall-2009-constant-change/brains-babes" target="_blank" rel="noopener">California Magazine · 高普尼克访谈 ↗</a></div><div class="s-d">作者本人对婴儿意识、哲学忽视儿童与「高意识」的阐述。</div><span class="s-tag">作者访谈</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://age06.edu.sh.cn/age06web/home/content/2024/7266371238430248960.html" target="_blank" rel="noopener">上海学前教育网 · 儿童哲学 ↗</a></div><div class="s-d">中文语境下对高普尼克与皮亚杰对照的介绍。</div><span class="s-tag">中文述评</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处并标「意译」，版权归原权利人所有。中译文字以浙江人民出版社 2014 / 2019 年版为准，英文引文以 Farrar, Straus and Giroux 2009 年版为参照。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：艾莉森·高普尼克《宝宝也是哲学家》（2009）结构化梳理，依据原版、中译本目录与公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 心智探奇</title>
+<meta name="description" content="史蒂芬·平克《心智探奇：人类心智的起源与进化》精读专题：心智计算理论、自然选择与反向工程、心智四大能力（视觉感知、推理、情感、社会关系）——含作者年表、思想五幕、著作谱系、两部分八章细读、核心命题、计算理论 / 文化装配对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#EEF2FF!important;background-image:linear-gradient(135deg,#E0E7FF 0%,#F8FAFF 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#3730A3,#312E81)!important}
+.hero-quote{border-left-color:#3730A3!important}
+.eyebrow{color:#3730A3!important;background:#3730A31A!important}
+.eyebrow i{background:#3730A3!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>两部分八章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>计算主义 / 文化装配 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 章节结构、出版信息按 W. W. Norton 1997 原版与浙江人民出版社 2016 中译本（郝耀伟译）口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据英文原版与中译目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="symbolic-species.html">符号物种 <span class="ar">↗</span></a>
+        <a href="cultural-origins.html">人类认知的文化起源 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 「文化装配」的最强反方</div>
+        <h1>心智探奇<span class="thin">STEVEN PINKER · HOW THE MIND WORKS · 1997</span></h1>
+        <div class="hero-meta"><span>作者 <b>史蒂芬·平克（Steven Pinker）</b></span><span>原版 <b>W. W. Norton · 1997</b></span><span>中译 <b>浙江人民出版社 · 2016（郝耀伟译）</b></span><span>结构 <b>2 部分 8 章 · 约 660 页</b></span></div>
+        <div class="hero-quote">
+          「心智不是大脑，而是大脑所做的事情：它是一套由自然选择「设计」出来的计算器官系统，用以解决我们祖先面临的生存问题。」
+          <em>——《心智探奇》核心命题（据中译本「前言 / 第 1 章」意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">心智<br>探奇</div>
+          <div class="bp-r">S. PINKER · 1997</div>
+        </div>
+        <div class="cap">大历史精读专题<br>把心智拆成计算器官</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>心智是一台由自然选择反向工程出来的「计算装置」——用「心智计算理论」加「自然选择理论」两把钥匙，就能系统解释人为什么看得见、会推理、有情感、能相处、还追问意义。</b></p>
+      <div class="tldr">
+        <h3>两把钥匙，解开心智之谜</h3>
+        <p>史蒂芬·平克（Steven Pinker，1954 年 3 月 18 日生于加拿大蒙特利尔），1976 年获麦吉尔大学心理学学士，1979 年获哈佛大学实验心理学博士；1982—2003 年任教于麻省理工学院脑与认知科学系并主持认知神经科学中心，2003 年起任哈佛大学心理学教授。他是「语言与人性」四部曲的作者（《语言本能》《思想本质》《心智探奇》《白板》），2004 年入选《时代》杂志全球百位最具影响力人物，2013 年在《前景》杂志「最伟大思想家」评选中列第 3。</p>
+        <p>《心智探奇：人类心智的起源与进化》（How the Mind Works，W. W. Norton，1997）分两部分八章。<b>第一部分「心智理论的前世今生」</b>立起两把钥匙：心智计算理论（智能 = 神经网络 + 符号处理）与自然选择理论（心智是被选择「设计」的计算器官系统），并回应「机器人难题」与「标准社会科学模型」；<b>第二部分「心智的四大能力」</b>逐一拆解视觉感知、推理、情感、社会关系，末章「生命的意义」处理艺术、幽默、宗教与哲学。</p>
+        <p>本书在木铎读书馆里的位置很特别：<b>它是「文化如何装配心智」这条主线的正面反方</b>。馆里从维果茨基到亨里奇都在论证「心智由文化装配」，而平克主张心智的底层架构是先天、模块化、由基因演化预装的，文化更多是在这套架构上运行的输入。把平克和迪肯、托马塞洛、海斯放在一起读，这条线才成其为一场真正的争论，而不是一边倒的独白。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 计算理论</div><h4>心智即计算</h4><p>心智不是大脑本身，而是大脑所做的事：一套表征与计算的程序；人工智能的存在是这一理论最有力的佐证。</p></div>
+          <div class="tldr-card"><div class="n">02 · 自然选择</div><h4>反向工程心智</h4><p>用「它解决了什么生存问题」去反推心智的设计：视觉、推理、情感、亲属关系都是被选择塑造的适应。</p></div>
+          <div class="tldr-card"><div class="n">03 · 反方坐标</div><h4>先天架构 vs 文化装配</h4><p>平克主张心智的底层组织有先天模块；与迪肯、托马塞洛、海斯对读，才看得清「文化装配」到底在争什么。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>8</small> 章</div><div class="l">2 部分：心智理论的前世今生（3）· 心智的四大能力（4 + 结语）</div></div>
+        <div class="stat"><div class="v">1997</div><div class="l">W. W. Norton 英文原版，约 660 页</div></div>
+        <div class="stat"><div class="v"><small>2016</small></div><div class="l">浙江人民出版社中译本（郝耀伟译，580 页）</div></div>
+        <div class="stat"><div class="v"><small>2</small> 把</div><div class="l">核心钥匙：心智计算理论 + 自然选择理论</div></div>
+        <div class="stat"><div class="v"><small>4</small> 大</div><div class="l">被拆解的心智能力：视觉感知 · 推理 · 情感 · 社会关系</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从蒙特利尔到哈佛：<b>他一生都在为「心智有先天生物结构」辩护，并把演化心理学推向大众与学界。</b>生平据哈佛大学与公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1954</div><h4>3 月 18 日生于蒙特利尔</h4><p>加拿大裔美国认知心理学家、语言学家。</p></div>
+        <div class="tl-i"><div class="yr">1976</div><h4>麦吉尔大学心理学学士</h4><p>在蒙特利尔完成本科，随后赴哈佛深造。</p></div>
+        <div class="tl-i"><div class="yr">1979</div><h4>哈佛大学实验心理学博士</h4><p>研究语言习得与心理语言学，奠定后续「语言本能」立场。</p></div>
+        <div class="tl-i"><div class="yr">1982—2003</div><h4>麻省理工学院</h4><p>任教于脑与认知科学系，后主持 MIT 认知神经科学中心；研究儿童语言学习模式。</p></div>
+        <div class="tl-i"><div class="yr">1994</div><h4>《语言本能》出版</h4><p>论证语言能力是演化适应、受先天机制支撑；入选《美国科学家》20 世纪 100 本最佳科学书。</p></div>
+        <div class="tl-i"><div class="yr">1997</div><h4>《心智探奇》出版</h4><p>W. W. Norton；获《洛杉矶时报》书卷奖，成为认知科学普及的里程碑。</p></div>
+        <div class="tl-i"><div class="yr">2003—</div><h4>哈佛大学心理学教授</h4><p>2008—2013 年获哈佛学院荣誉教授头衔；出版《白板》《思想本质》《人性中的善良天使》等。</p></div>
+        <div class="tl-i"><div class="yr">2004</div><h4>《时代》全球百大影响力人物</h4><p>2010—2011 两度被《外交政策》评为全球顶尖思想家；2013 年《前景》「最伟大思想家」列第 3。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从语言本能出发，用计算与演化两把钥匙搭起心智理论，再逐一拆解四大能力，最后落到意义与人性。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">语言本能（1994）</div><div class="flow-body">先论证语言不是纯文化产物，而是有生物基础的演化适应；为《心智探奇》的「先天架构」定调。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">两把钥匙（1997·第一部分）</div><div class="flow-body">心智计算理论 + 自然选择理论；以「反向工程」与「机器人难题」确立研究纲领，反驳标准社会科学模型。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">四大能力（1997·第二部分）</div><div class="flow-body">视觉感知、推理、情感、社会关系：用同一套计算—演化框架解释最日常也最复杂的心理现象。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">意义与人类处境（1997·结语）</div><div class="flow-body">艺术、幽默、宗教与哲学：承认它们不完全是适应本身，而是心智能力的「杰作」与副产品。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">人性与进步（2000s—）</div><div class="flow-body">《白板》反对「心智白板说」，《人性中的善良天使》用演化与历史数据讨论暴力下降，立场一贯。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">平克著作横跨语言、心智、社会与人性，<b>《心智探奇》是「语言与人性」四部曲里覆盖面最广的一本。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1994</td><td><b>The Language Instinct</b></td><td>专著</td><td>《语言本能》；语言能力的演化基础，入选 20 世纪 100 本最佳科学书</td></tr>
+            <tr><td>1997</td><td><b>How the Mind Works</b></td><td>专著</td><td>本页主角；获《洛杉矶时报》书卷奖</td></tr>
+            <tr><td>1999</td><td><b>Words and Rules</b></td><td>专著</td><td>《词语与规则》；规则与不规则形式背后的双机制</td></tr>
+            <tr><td>2002</td><td><b>The Blank Slate</b></td><td>专著</td><td>《白板》；反对「人出生时心智空白」的标准社会科学模型</td></tr>
+            <tr><td>2005</td><td><b>The Stuff of Thought</b></td><td>专著</td><td>《思想本质》；语言如何折射心智与人性</td></tr>
+            <tr><td>2011</td><td><b>The Better Angels of Our Nature</b></td><td>专著</td><td>《人性中的善良天使》；暴力在长时段下降的实证论证</td></tr>
+            <tr><td>2018</td><td><b>Enlightenment Now</b></td><td>专著</td><td>《当下的启蒙》；为启蒙理性、科学与进步辩护</td></tr>
+            <tr><td>2021</td><td><b>Rationality</b></td><td>专著</td><td>《理性》；理性在人类生活中的作用与误区</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>版本说明：</b>中译《心智探奇：人类心智的起源与进化》（郝耀伟译，浙江人民出版社 / 湛庐文化，2016）为简体通行本；另有台湾商务印书馆 2006 年译本（韩定中、刘倩娟译，824 页）。英文 2009 年 Norton 平装版附新序。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>两部分八章细读</h2></div>
+      <p class="sec-sub">八章是一条先立方法、再逐项拆解的线：<b>第 1—3 章给「两把钥匙」，第 4—7 章用它拆开四大能力，第 8 章收束到「生命的意义」。</b></p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">心智是什么？（Standard Equipment）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>核心定义：心智不是大脑，而是大脑所做的事情；它是一套由自然选择「设计」的计算器官系统。</li>
+            <li>「机器人难题」：看似简单的「看」与「走」其实极难，正说明心智机制远非直觉所料。</li>
+            <li>以「反向工程」研究心智，并正面回应「进化心理学 vs 标准社会科学模型」之争。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">会思考的机器（Thinking Machines）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>心智计算理论：设计得当的计算机若运行特定程序，也能完成心智的工作；人工智能的存在是重要依据。</li>
+            <li>神经网络模型建立在人脑如何工作之上，具有五个典型特征；符号处理过程是智能产生的关键。</li>
+            <li>人的智能 = 神经网络 + 符号处理过程；驳斥「计算只是隐喻」的质疑。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">书呆子的复仇（Revenge of the Nerds）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「变聪明」不是进化的必然：更大的脑耗能更高、反应更慢，自然选择并未「努力」发展智能。</li>
+            <li>遗传算法的威力：无须设计师，变异—选择就能积累出复杂设计（与丹尼特「达尔文泵」呼应）。</li>
+            <li>人类获得智能的四大有利因素；并讨论「我们是否还在进化」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">心智的眼睛（The Mind's Eye）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>能力一·视觉感知：视觉是「用心语对外界景象进行描述」的过程。</li>
+            <li>立体视觉与「光、影、形」三法则：从二维视网膜图像构建三维立体表征。</li>
+            <li>心理意象是空间想象的引擎，为后续的推理与创造提供表征基础。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 5 章</span><div class="chap-t">好主意（Good Ideas）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>能力二·推理：自然选择并未把人塑造成科学家，而是让人更擅长应对所处环境。</li>
+            <li>分类就是推理；「信念与欲望」是解读他人行为的最好方式（直觉心理学）。</li>
+            <li>逻辑、算术、概率三件工具，以及「我们赖以生存的隐喻」在概念推理中的作用。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">火爆浪子（Hotheads）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>能力三·情感：不同文化中的欢喜、悲伤、恐惧、惊讶相通，情感是适应而来的心智组件。</li>
+            <li>「情感源于进化」：以「位置、位置、位置」解释择偶与住房等选择背后的适应逻辑。</li>
+            <li>专门处理「爱」：亲代投资、择偶偏好与情感的计算—演化解释。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 7 章</span><div class="chap-t">家庭价值（Family Values）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>能力四·社会关系：竞争动机天然存在，但心智同时被适配出爱、友谊、合作、公正感与预测后果的能力。</li>
+            <li>逐一拆解父母与孩子、兄弟姐妹、丈夫与妻子、朋友圈的亲缘与互惠逻辑。</li>
+            <li>把「人为什么相处」还原为可计算的适应问题，而非纯文化规范。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 8 章</span><div class="chap-t">生命的意义（The Meaning of Life）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>艺术、文学、幽默、宗教与哲学并非直接适应的产物，而是心智能力的「杰作」与副产品。</li>
+            <li>「笑有何用？」：以心智的错位与释放解释幽默。</li>
+            <li>结语：超越心智，把自己的思想与情感看作自然选择的宏伟设计——意义由此被重新安放。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这是一本把「心智」当工程系统来拆解的大书，<b>立场鲜明（计算主义 + 适应论），不是文化相对主义的温和综述</b>。第 1—3 章是理解全书的钥匙；若只关心「文化如何装配认知」这条争论，重点读第 1、3、7 章，再与迪肯《符号物种》、托马塞洛《人类认知的文化起源》、海斯《西方文化的特立独行如何形成繁荣世界》对读，看双方在哪里真正分歧。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>心智计算理论、自然选择、反向工程、模块化、直觉心理学、适应与副产品</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">心智计算理论</div><p>心智是一套处理表征的计算系统；「心智不是大脑，而是大脑所做的事」。人工智能的可行性，是这一理论最重要的外部佐证。</p></div>
+        <div class="concept"><div class="ct">自然选择理论</div><p>心智的底层组织由自然选择塑造：不是「越聪明越好」，而是在特定生存问题下的权衡与适应。</p></div>
+        <div class="concept"><div class="ct">反向工程（reverse engineering）</div><p>面对一个心理机制，先问「它解决了什么问题」，再推「它可能是怎样被设计出来的」——这是全书统一的研究方法。</p></div>
+        <div class="concept"><div class="ct">模块化 / 先天架构</div><p>心智由若干专门化的计算器官组成，而非一块通用的白板；这也正是平克与文化装配派分歧最尖锐之处。</p></div>
+        <div class="concept"><div class="ct">直觉心理学</div><p>人天然用「信念与欲望」解释行为，而不是用物理学的「时间、距离、质量」；这套能力本身即是演化的适应。</p></div>
+        <div class="concept"><div class="ct">适应与副产品</div><p>艺术、幽默、宗教等未必是适应本身，却可能是心智其他能力运作时的「杰作」或副产品；平克借此为意义留出自然主义位置。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>计算主义 / 文化装配 · 对照表</h2></div>
+      <p class="sec-sub">这张表把平克放回读书馆的主线争论里：<b>同一批现象，两派给出的「主要解释项」不同。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>议题</th><th>平克（计算主义 / 演化适应）</th><th>文化装配派（维果茨基·托马塞洛·海斯·亨里奇）</th></tr></thead>
+          <tbody>
+            <tr><td>心智的底层架构</td><td>先天、模块化、由基因演化预装</td><td>由文化实践、符号工具与代际学习逐步装配</td></tr>
+            <tr><td>语言从何来</td><td>有生物基础的演化适应（语言本能）</td><td>共享意向性与文化学习的产物（托马塞洛）／与脑协同进化（迪肯）</td></tr>
+            <tr><td>个体差异的主因</td><td>先天机制 + 演化形成的适应逻辑</td><td>所处文化提供的工具、脚本与训练</td></tr>
+            <tr><td>文化扮演什么角色</td><td>在预装架构上运行的输入与内容</td><td>参与构成心智本身，而不只是内容</td></tr>
+            <tr><td>方法偏好</td><td>反向工程、计算建模、演化心理学</td><td>发展心理学、跨文化比较、神经可塑性与考古</td></tr>
+            <tr><td>对 AI 的启示</td><td>若心智即计算，则机器原则上可复现心智</td><td>智能离不开文化嵌套与身体—工具耦合，非纯计算可尽</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>How the Mind Works, W. W. Norton, 1997, xviii + 661 pp.</td></tr>
+            <tr><td>中译本</td><td>《心智探奇：人类心智的起源与进化》郝耀伟译，浙江人民出版社（湛庐文化）2016 年 3 月，580 页，ISBN 9787213070266，139.9 元</td></tr>
+            <tr><td>台版</td><td>《心智探奇》韩定中、刘倩娟译，台湾商务印书馆 2006，824 页，ISBN 9789570520163</td></tr>
+            <tr><td>全书结构</td><td>2 部分 8 章：第一部分 1—3 章；第二部分 4—7 章 + 结语第 8 章</td></tr>
+            <tr><td>主要荣誉</td><td>《洛杉矶时报》书卷奖；入选多份「最佳科学著作」榜单</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>把平克当成「否认文化」是常见误读。他承认文化内容的巨大作用，争的是<b>心智的「底层硬件」是否由演化预装</b>；文化装配派也从不否认生物基础，争的是<b>文化是否参与构成认知机制本身</b>。真正的分歧在「解释的层次与权重」，而不是「有没有基因 / 有没有文化」。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原版与中译目录的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>心智不是大脑，而是大脑所做的事情。</q><cite>—— 第 1 章「心智是什么」主旨（意译）</cite></div>
+      <div class="quote-box"><q>心智是一套由自然选择设计的计算器官系统。</q><cite>—— 全书核心定义（意译，据中译本第 1 章提要）</cite></div>
+      <div class="quote-box"><q>「变聪明」并不是进化的必然。</q><cite>—— 第 3 章「书呆子的复仇」主旨（意译）</cite></div>
+      <div class="quote-box"><q>视觉就是用心语对外界景象进行描述的过程。</q><cite>—— 第 4 章「心智的眼睛」主旨（意译）</cite></div>
+      <div class="quote-box"><q>我们用信念与欲望解释他人行为，因为他人的行为确实由信念与欲望所控制。</q><cite>—— 第 5 章「好主意」主旨（意译）</cite></div>
+      <div class="quote-box"><q>艺术、文学、幽默、宗教与哲学是心智的杰作，我们的生命因此意义非凡。</q><cite>—— 第 8 章「生命的意义」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《心智探奇》，<b>先读第 1—3 章把「两把钥匙」拿稳</b>，再按兴趣挑第二部分的任一能力；它是大书，但行文比多数专著明快。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（立纲领）</b>：第 1—3 章。吃透「心智 = 计算」「自然选择 = 反向工程」「变聪明不是必然」三句，就能理解全书的方法。</li>
+            <li><b>主干（看应用）</b>：第 4 章（视觉）与第 7 章（社会关系）最能体现「计算 + 演化」如何解释具体现象；第 5 章（推理）与第 8 章（意义）适合哲学兴趣者。</li>
+            <li><b>对读（立争论）</b>：与迪肯《符号物种》对读「语言是否先天」，与托马塞洛《人类认知的文化起源》对读「共享意向性」，与海斯《西方文化的特立独行如何形成繁荣世界》对读「文化怎样反过来造心智」。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>简体中文（推荐）</b>：《心智探奇：人类心智的起源与进化》，郝耀伟译，浙江人民出版社 / 湛庐文化，2016 年 3 月，580 页，ISBN 9787213070266。</li>
+            <li><b>繁体中文</b>：《心智探奇》，韩定中、刘倩娟译，台湾商务印书馆，2006，824 页，ISBN 9789570520163。</li>
+            <li><b>英文原版</b>：<i>How the Mind Works</i>, W. W. Norton, 1997；2009 年 Norton 平装版附新序（ISBN 9780393334777）。</li>
+            <li><b>延伸对读</b>：《语言本能》《白板》；Dawkins《自私的基因》；Dennett《达尔文的危险思想》；Deacon《符号物种》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①演化心理学对「适应」的判定常受「泛适应论」批评（参看古尔德与列万廷的「拱肩」论，本馆《达尔文的危险思想》第 10 章有述）；②平克对文化决定论的批评有力，但把「底层架构」划给基因的做法，被发展与文化心理学视为低估了可塑性与文化构成性；③关于「人性 / 性别 / 暴力」的延伸著作争议更大，宜与原始数据和其他立场交叉核对。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书把认知科学带进大众视野：<b>「心智是一套计算器官」从此成为跨学科讨论的默认起点之一。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1994</td><td>《语言本能》</td><td>为「语言本能」立场奠定大众影响，入选 20 世纪 100 本最佳科学书</td></tr>
+            <tr><td>1997</td><td>《心智探奇》出版</td><td>W. W. Norton；获《洛杉矶时报》书卷奖</td></tr>
+            <tr><td>1998</td><td>入围普利策奖</td><td>《心智探奇》入围普利策奖最终名单（一般非虚构类）</td></tr>
+            <tr><td>2002</td><td>《白板》出版</td><td>把「反白板说」推向公共讨论，引发广泛回应</td></tr>
+            <tr><td>2004</td><td>《时代》百大影响力人物</td><td>2013 年《前景》「最伟大思想家」列第 3</td></tr>
+            <tr><td>2011</td><td>《人性中的善良天使》</td><td>以长时段数据论证暴力下降，延续演化—理性立场</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「心智计算理论」「自然选择与反向工程」「与文化装配派的分歧」。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 平克对「心智」的核心定义是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 大脑的重量与体积</div><div class="q-opt" data-o="B">B. 大脑所做的事：一套由自然选择设计的计算器官系统</div><div class="q-opt" data-o="C">C. 纯粹由文化写进白板的内容</div><div class="q-opt" data-o="D">D. 一种不可计算的神秘实体</div></div>
+        <div class="q-exp"><b>答案 B。</b>「心智不是大脑，而是大脑所做的事情」是全书开篇的定义，计算理论 + 自然选择是两把钥匙。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 「反向工程」在本书中的用法是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 把机器拆回零件</div><div class="q-opt" data-o="B">B. 先问一个心理机制「解决了什么生存问题」，再推它如何被选择设计出来</div><div class="q-opt" data-o="C">C. 从化石复原大脑</div><div class="q-opt" data-o="D">D. 把文化还原为基因</div></div>
+        <div class="q-exp"><b>答案 B。</b>反向工程是全书统一的研究方法，与丹尼特「生物学即工程学」同源。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 关于「变聪明是否是进化的必然」，平克的答案是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 是，智力随时间单调上升</div><div class="q-opt" data-o="B">B. 不是：更大的脑耗能高、反应慢，智能是特定条件下的权衡</div><div class="q-opt" data-o="C">C. 只在人类中成立</div><div class="q-opt" data-o="D">D. 取决于文化而非演化</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 3 章「书呆子的复仇」明确反对「进步必然论」。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 平克与文化装配派（如托马塞洛、海斯）的主要分歧在于？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 是否承认基因存在</div><div class="q-opt" data-o="B">B. 心智的底层架构是否由演化预装、文化是否参与构成认知机制本身</div><div class="q-opt" data-o="C">C. 是否承认文化存在</div><div class="q-opt" data-o="D">D. 是否使用实验方法</div></div>
+        <div class="q-exp"><b>答案 B。</b>双方都承认基因与文化，分歧在「解释的层次与权重」：硬件是否预装 vs 文化是否构成机制。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 按第 8 章，艺术、幽默、宗教与哲学在平克看来主要是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 直接的生存适应</div><div class="q-opt" data-o="B">B. 心智能力的杰作或副产品，而非直接的适应本身</div><div class="q-opt" data-o="C">C. 纯粹无意义的计算错误</div><div class="q-opt" data-o="D">D. 由基因直接编码的本能</div></div>
+        <div class="q-exp"><b>答案 B。</b>平克不把它们还原为适应，而是看作心智其他能力运作的「杰作」与副产品。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">生平、著作、章节结构与版本信息据以下公开资料整理，<b>个别奖项与榜单在不同资料间口径略有出入，页内取可交叉核对的主流表述</b>；引文均节录并标「意译」。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/How_the_Mind_Works" target="_blank" rel="noopener">Wikipedia · How the Mind Works ↗</a></div><div class="s-d">出版信息、八章结构、奖项与争议概述。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://book.youth.cn/hsb/201604/t20160422_7900114.htm" target="_blank" rel="noopener">中国青年网读书频道 ·《心智探奇》 ↗</a></div><div class="s-d">简体中文版 ISBN、译者、页数与完整章节提要。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://lib.igc.or.kr/search/detail/CATCAZ000000003810?location=TOT" target="_blank" rel="noopener">Incheon Global Campus Library · 目录 ↗</a></div><div class="s-d">英文原版八章标题与页码（Standard Equipment 至 The Meaning of Life）。</div><span class="s-tag">章节核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E5%BF%83%E6%99%BA%E6%8E%A2%E5%A5%87/15947783" target="_blank" rel="noopener">百度百科 ·《心智探奇》 ↗</a></div><div class="s-d">台版与简体版对照、作者生平与目录。</div><span class="s-tag">版本对照</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.books.com.tw/products/0010317829" target="_blank" rel="noopener">博客來 · 台版《心智探奇》 ↗</a></div><div class="s-d">台湾商务印书馆 2006 年版译者、ISBN 与章节。</div><span class="s-tag">台版核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Steven_Pinker" target="_blank" rel="noopener">Wikipedia · Steven Pinker ↗</a></div><div class="s-d">生卒、学历、任职、著作与荣誉。</div><span class="s-tag">生平核对</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处并标「意译」，版权归原权利人所有。中译文字以浙江人民出版社 2016 年版为准，英文引文以 W. W. Norton 1997 年版为参照。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：史蒂芬·平克《心智探奇》（1997）结构化梳理，依据原书目录、中译本目录与公开资料整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

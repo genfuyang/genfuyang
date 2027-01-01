@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 符号物种</title>
+<meta name="description" content="特伦斯·迪肯《符号物种：语言与脑的共同进化》精读专题：符号思维、指称问题、鲍德温效应、反乔姆斯基先天语法论、语言与脑两百万年协同进化——含作者年表、思想五幕、著作谱系、三部分章节细读、核心命题、对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F0FDFA!important;background-image:linear-gradient(135deg,#CCFBF1 0%,#F7FEFD 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#0F766E,#115E59)!important}
+.hero-quote{border-left-color:#0F766E!important}
+.eyebrow{color:#0F766E!important;background:#0F766E1A!important}
+.eyebrow i{background:#0F766E!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>三部分十四章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>先天论 / 协同进化 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 章节结构、出版信息按 W. W. Norton 1997 年原版（527 页，ISBN 0-393-03838-6）口径；中文书名取学界通行译法；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据英文原文的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="thought-and-language.html">思维与语言 <span class="ar">↗</span></a>
+        <a href="cultural-origins.html">人类认知的文化起源 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 语言与心智的协同进化</div>
+        <h1>符号物种<span class="thin">TERRENCE W. DEACON · THE SYMBOLIC SPECIES · 1997</span></h1>
+        <div class="hero-meta"><span>作者 <b>特伦斯·迪肯（Terrence W. Deacon）</b></span><span>原版 <b>W. W. Norton · 1997</b></span><span>中译 <b>暂无通行全译（学界译名不一）</b></span><span>结构 <b>3 部分 14 章 · 527 页</b></span></div>
+        <div class="hero-quote">
+          「语言并不住在大脑里，它住在生物学与文化的交界处；是语言与脑两百万年的协同进化，把「许多区分人体与人脑的身体特征」写成了思想的结果。」
+          <em>——《符号物种》全书主旨（据原书导言与书评意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">符号<br>物种</div>
+          <div class="bp-r">T. DEACON · 1997</div>
+        </div>
+        <div class="cap">大历史精读专题<br>语言如何反过来改造大脑</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>人类不是因为先有了「语言器官」才学会语言，而是符号思维一经出现，语言与大脑便在两百万年里彼此改造、协同进化——「许多区分人与猿的身体特征，最终是由代代相传的观念造成的。」</b></p>
+      <div class="tldr">
+        <h3>语言不是大脑里的模块，而是生物与文化的交界</h3>
+        <p>特伦斯·威廉·迪肯（Terrence William Deacon）是美国人类学家，兼具比较神经解剖学与语言学的训练：早年在哈佛医学院从事神经解剖研究，后长期任教于加州大学伯克利分校人类学系。他一生关注的核心问题是「人类心智与语言的独特性从何而来」，并因《符号物种》在语言起源、神经进化与符号学之间架起桥梁而闻名。</p>
+        <p>《符号物种：语言与脑的共同进化》（The Symbolic Species: The Co-evolution of Language and the Brain，W. W. Norton，1997）分三部分十四章。<b>第一部分「语言」</b>论证符号指称不是简单的标签，语言能力不可能来自一个先天「语言器官」；<b>第二部分「大脑」</b>用比较神经科学拆解「大脑变大 = 变聪明」的误解，追踪发声、言语与脑重组的演化；<b>第三部分「协同进化」</b>把两股线索合起来，提出语言与脑在鲍德温效应（Baldwin effect）下彼此塑造的协同进化模型，并讨论意识、自我与伦理的涌现。</p>
+        <p>这本书在「文化如何装配认知」这条线上位置特殊：<b>它正面反驳乔姆斯基与平克的先天语法论，主张语言本身就是一种被文化演化塑造、又反过来塑造大脑的符号系统</b>。唐纳德讲「外部符号存储」，迪肯讲「符号如何让大脑变成人脑」；两者一外一内，正好互补。它也因此成为理解「人类认知发展」时绕不开的强代表作——不是「文化装配心智」的附庸，而是这条争论的另一极。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 符号阈值</div><h4>指称不是贴标签</h4><p>符号不同于信号：它靠与其他符号的差异确立意义，需要一套「符号阈值」；这一步把人类认知与动物信号系统彻底分开。</p></div>
+          <div class="tldr-card"><div class="n">02 · 反先天论</div><h4>没有语言器官</h4><p>语言的普遍性不等于「天生写在脑里」；世界语言之所以都易被幼儿学会，是因为语言自身演化出了适应儿童认知约束的结构。</p></div>
+          <div class="tldr-card"><div class="n">03 · 协同进化</div><h4>观念改造身体</h4><p>借鲍德温效应：符号行为改变选择环境，进而改变脑与发声器官；「许多身体特征，最终是代代相传的观念造成的」。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>14</small> 章</div><div class="l">3 部分：语言（4）· 大脑（6）· 协同进化（4）</div></div>
+        <div class="stat"><div class="v">1997</div><div class="l">W. W. Norton 英文原版；527 页</div></div>
+        <div class="stat"><div class="v"><small>2</small> Ma</div><div class="l">语言与脑协同进化的时间尺度：约两百万年人属演化</div></div>
+        <div class="stat"><div class="v"><small>0-393</small></div><div class="l">ISBN 0-393-03838-6（精装）/ 0-393-31754-1（平装）</div></div>
+        <div class="stat"><div class="v"><small>3</small> 层</div><div class="l">符号物种的核心：符号指称 · 脑重组 · 协同进化</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从神经解剖台到人类学田野：<b>迪肯一生都在追问一个鸡生蛋的问题——究竟是先有符号思维，还是先有语言？</b>生平据加州大学伯克利分校与公开学术资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">早年</div><h4>跨学科训练</h4><p>兼修神经科学、语言学与人类学，早年哈佛医学院的神经解剖研究为他后来「语言改造脑」的论证打下基础。</p></div>
+        <div class="tl-i"><div class="yr">比较神经解剖</div><h4>Workspace：脑与发声器官</h4><p>研究人与其他灵长类在大脑结构、喉部与发声控制上的差异，关注「语言能力如何在脑中分布」。</p></div>
+        <div class="tl-i"><div class="yr">伯克利</div><h4>加州大学伯克利分校人类学系</h4><p>长期任教，把比较神经解剖、演化理论与符号学结合，形成独特的「符号物种」研究纲领。</p></div>
+        <div class="tl-i"><div class="yr">1997</div><h4>《符号物种》出版</h4><p>W. W. Norton；提出语言与脑协同进化、符号阈值与反乔姆斯基先天论，引发语言学、神经科学与人类学广泛争论。</p></div>
+        <div class="tl-i"><div class="yr">1998</div><h4>平装版发行</h4><p>ISBN 0-393-31754-1；该书成为语言起源与认知演化课程的常备参考。</p></div>
+        <div class="tl-i"><div class="yr">2000s</div><h4>符号学与涌现论转向</h4><p>与「涌现论」（emergence）与生物符号学（biosemiotics）对话，深化对意义、信息与自我涌现的研究。</p></div>
+        <div class="tl-i"><div class="yr">2012</div><h4>《符号物种的演化》</h4><p>与 Schilhab、Stjernfelt 合编（Springer，Biosemiotics 丛书），汇集跨学科回应与后续讨论。</p></div>
+        <div class="tl-i"><div class="yr">近年</div><h4>《完全-Stupid》等</h4><p>出版《How Did We Become Stupid?》（2023）等，延续对符号、文化与技术如何改变心智的追问。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从「人为什么独一无二」的悖论，经符号指称与脑的重组，最后落到语言—脑的协同进化与意识涌现。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">人类悖论（第一部分·第 1 章）</div><div class="flow-body">人与其他动物在解剖上相近，符号能力却天差地别；「缺失的简单语言」与「希望怪物」都解释不了这个跳跃。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">符号不简单（第一部分·第 2—4 章）</div><div class="flow-body">指称问题、符号阈值、符号的层级性；反驳乔姆斯基「手倒立」式的先天语言模块论，指出语言不在脑内而在生物—文化交界。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">脑的重组（第二部分·第 5—10 章）</div><div class="flow-body">「智力大小」的误解、发育时钟、达尔文式电技师、会说话的脑、符号心智与语言定位——脑不是先变大再装语言，而是被语言重新布线。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">协同进化（第三部分·第 11—12 章）</div><div class="flow-body">借鲍德温效应与基因同化：符号行为改变选择环境，语言与脑在约两百万年间彼此塑造，「道成肉身」。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">意识与伦理（第三部分·第 13—14 章）</div><div class="flow-body">理性意图、意义、信念与自我意识是符号所造「虚拟世界」的涌现属性；首次能触及他人内心，也带来伦理维度。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">迪肯著述不多而跨度极大，<b>《符号物种》是他把神经解剖、语言起源与符号哲学熔于一炉的代表作。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1997</td><td><b>The Symbolic Species</b></td><td>专著</td><td>《符号物种：语言与脑的共同进化》；本页主角，W. W. Norton</td></tr>
+            <tr><td>1998</td><td><b>The Symbolic Species</b>（平装）</td><td>再版</td><td>ISBN 0-393-31754-1，列入 Norton 平装学术系列</td></tr>
+            <tr><td>2012</td><td><b>The Symbolic Species Evolved</b></td><td>编著</td><td>与 Theresa Schilhab、Frederik Stjernfelt 合编，Springer Biosemiotics 第 6 卷</td></tr>
+            <tr><td>2023</td><td><b>How Did We Become Stupid?</b></td><td>专著</td><td>延续符号与心智主题，讨论文化、技术与人类认知的反向效应</td></tr>
+            <tr><td>论文</td><td>比较神经解剖与语言演化系列</td><td>论文</td><td>发声通路神经支配、脑容量与语言分布等经验研究，支撑本书第二部分</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>译名说明：</b>本书尚无公认的简体中文全译本，中文文献中可见「符号物种」「符号化动物」「使用符号的物种」等译法，副题亦译作「语言与大脑的共同进化／双重进化／共进化」。本页以「符号物种」为标题，引用一律据英文原版并标「意译」。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>三部分十四章细读</h2></div>
+      <p class="sec-sub">结构是一条「拆掉先天论 → 重建脑的演化 → 合成协同进化」的论证线：<b>先看符号为何不简单，再看脑如何被语言改写，最后把两者扣成一台两百万年的协同引擎。</b></p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">Ⅰ·1</span><div class="chap-t">人类悖论（The Human Paradox）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>演化异常：人类在体质上与其他人科相近，却拥有独一无二的符号能力，这个落差需要解释。</li>
+            <li>「技术难题与希望怪物」：既反驳「突然出现一个奇迹突变」，也反驳用渐进堆积就能解释符号的跳跃。</li>
+            <li>「缺失的简单语言」：不存在介于动物信号与人类符号语言之间的「半成品语言」，说明这不是量的累加而是质的阈值。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">Ⅰ·2</span><div class="chap-t">失语（A Loss for Words）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「心智的体操」：语言不是给现成思想贴标签，而是参与构成思想本身。</li>
+            <li>「参照问题」（the reference problem）：一个符号如何「指」向世界？这远比刺激—反应复杂。</li>
+            <li>从信号到符号的断裂：动物信号与所指捆绑在一起，人类符号则靠任意约定与差异系统运作。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">Ⅰ·3</span><div class="chap-t">符号不简单（Symbols Aren't Simple）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>指称的层级性：词指向概念，概念指向事物，符号意义来自符号系统内部的差异网络。</li>
+            <li>「符号阈值」（the symbolic threshold）：越过这道门槛，才能有真正的指称、否定与反事实。</li>
+            <li>「忘记一个洞见」：批判把符号当作「更精细的信号」的还原论倾向。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">Ⅰ·4</span><div class="chap-t">大脑之外（Outside the Brain）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「乔姆斯基的手倒立」：普遍语法被当作先天知识，迪肯认为这是把结果误当原因。</li>
+            <li>「另一种演化」：语言自身在数千年里演化，逐渐适配人类（尤其未成熟大脑）的认知约束。</li>
+            <li>「靠失忆更好地学习」：语言的代际传递本身就是一个筛选与简化的演化过程，而非个体脑内预装。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">Ⅱ·5</span><div class="chap-t">智力的大小（The Size of Intelligence）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「一个彻底的误解」：脑容量变大不等于「更聪明」，更不等于语言模块凭空出现。</li>
+            <li>「身体里的脑」：脑是身体的一部分，受代谢、产热与发育约束，不能脱离身体谈演化。</li>
+            <li>「按自己的尺寸思考」：人类智力是特定生态位下的权衡，而非通用算力的无限扩张。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">Ⅱ·6</span><div class="chap-t">渐行渐远（Growing Apart）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「吉娃娃谬误」：不能用体型放大来类推脑的组织变化，尺寸改变会带来结构重组。</li>
+            <li>「用果蝇基因造人脑」：发育基因高度保守，人脑之特不在新基因，而在调控与发育时钟的改变。</li>
+            <li>「发育时钟」：生长时程的改变（异时性）为脑与发声器官的重排提供了演化杠杆。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">Ⅱ·7</span><div class="chap-t">达尔文式的电工（A Darwinian Electrician）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「抢椅子」：脑功能区并非固定不变，演化像重新布线而非新增专用房间。</li>
+            <li>「置换」：原有回路被征用来承担新功能，语言借此「借用」而非「新建」脑区。</li>
+            <li>「外星人脑移植实验」与「超越颅相学」：反对把语言定位到单一「语言中枢」，语言是分布式网络。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">Ⅱ·8</span><div class="chap-t">会说话的脑（The Talking Brain）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「胡佛的海豹脑」：从发声控制与呼吸的神经支配入手，追踪语言所需的精细运动控制。</li>
+            <li>「内脏之声」：人类把本来与情绪、内脏相关的发声系统，改造成可随意控制的符号输出。</li>
+            <li>「杠杆式接管」：细微的神经变化被放大成全新的表达能力，是协同进化中的「杠杆」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">Ⅱ·9</span><div class="chap-t">符号心智（Symbol Minds）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>符号能力如何把感知、记忆与规划组织成「虚拟世界」，使意向、信念与自我意识成为可能。</li>
+            <li>与其他动物心智的对照：能处理关系与工具，却未越过符号指称的阈值。</li>
+            <li>语言不是思维的「外衣」，而是某些思维形式得以存在的前提。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">Ⅱ·10</span><div class="chap-t">定位语言（Locating Language）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>汇总神经影像与临床失语症证据：语言功能分散于多个脑区，且个体差异显著。</li>
+            <li>再次反驳「语言器官」：找不到一个专门的、可独立演化的语言模块。</li>
+            <li>为第三部分的协同进化模型收束：既然语言不在脑里，就必须到「脑—文化」的耦合中去找。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">Ⅲ·11</span><div class="chap-t">道成肉身（And the Word Became Flesh）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>全书枢纽：借鲍德温效应（Baldwin effect）说明「习得的行为如何改变遗传演化方向」。</li>
+            <li>符号行为改变选择环境 → 新选择压力作用于脑、喉、呼吸控制 → 身体被「观念」逐步改造。</li>
+            <li>名言式结论：「许多区分人类身体与脑的物理特征，最终是由一代代共享的观念造成的。」</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">Ⅲ·12</span><div class="chap-t">符号起源（Symbolic Origins）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>追问最初符号沟通如何产生：长期配偶排他性与合作群体觅食之间的演化张力，迫使祖先发展出符号协调。</li>
+            <li>语言与脑互为选择压力，在两百万年人属演化中形成正反馈的协同进化环。</li>
+            <li>反驳「拉马克式的歪曲」：不是环境把答案直接写进基因，而是行为改变生态位、再由自然选择筛选。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">Ⅲ·13</span><div class="chap-t">偶然涌现的心智（A Serendipitous Mind）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>脑为语言重组带来许多「副产品」：精细发声控制、笑与啜泣这类「先天」发声、对精神分裂与孤独症的易感。</li>
+            <li>「偶然性」（serendipity）：演化不是设计，而是挪用与拼接，副产品常比原初功能影响更大。</li>
+            <li>语言改造后的脑，获得给几乎一切物理现象赋予符号意义的冲动。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">Ⅲ·14</span><div class="chap-t">如梦所造（Such Stuff as Dreams Are Made On）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>理性意图、意义、信念与自我意识，都是符号所造虚拟世界的涌现属性。</li>
+            <li>符号能力第一次让一个物种得以触及「他人的思想与情感」，由此产生伦理维度。</li>
+            <li>收束到「理解符号沟通」对人工智能的意义：造出不只是操作符号、而是「理解」符号的机器。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这是一部论证绵密、跨学科的学术大书，<b>不是语言学科普</b>。若时间有限，优先读第 1、3、4、11 章：先抓住「符号阈值」「反先天论」「鲍德温效应下的协同进化」三点，再回补第二部分神经解剖的细节。要对照阅读，可把平克《心智探奇》/《语言本能》当作正面对手，把唐纳德《现代心智的起源》当作「外符号」一侧的补充。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>符号阈值、指称问题、鲍德温效应、协同进化、反先天论、涌现的心智</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">符号阈值（symbolic threshold）</div><p>符号不同于信号：它靠在符号系统内部的差异关系确立意义，能表达否定、抽象与反事实。越过这道门槛，才有真正的人类认知。</p></div>
+        <div class="concept"><div class="ct">指称问题（reference problem）</div><p>一个符号如何「指向」世界？迪肯认为这不是简单的配对，而是需要符号、概念与共享约定的三层中介，是语言演化的核心难题。</p></div>
+        <div class="concept"><div class="ct">协同进化（coevolution）</div><p>语言与大脑并非先有其一，而是在约两百万年间互为选择压力、彼此改造：语言适配脑，脑也被语言重新布线。</p></div>
+        <div class="concept"><div class="ct">鲍德温效应（Baldwin effect）</div><p>习得的行为能改变选择环境，从而改变后续遗传演化的方向。迪肯借它解释「观念如何反过来塑造身体」，同时避免滑向拉马克主义。</p></div>
+        <div class="concept"><div class="ct">反先天语言论</div><p>反驳乔姆斯基式「普遍语法 / 语言模块」：语言的普遍性不是先天写进脑的证据，而是语言自身在文化演化中适配人类认知约束的结果。</p></div>
+        <div class="concept"><div class="ct">涌现的心智</div><p>意义、信念、理性意图与自我意识，是符号所造「虚拟世界」的涌现属性；能触及他人内心，也让人类的社会行为第一次带上伦理维度。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>先天论 / 协同进化 · 对照表</h2></div>
+      <p class="sec-sub">这张表是全书争论的骨架：<b>同样面对「儿童为何轻松学会语言」，乔姆斯基与迪肯给出了方向相反的解释。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>议题</th><th>乔姆斯基 / 平克式先天论</th><th>迪肯的协同进化论</th></tr></thead>
+          <tbody>
+            <tr><td>语言能力从哪来</td><td>脑中预装「普遍语法」与先天语言模块</td><td>无专门语言器官；由符号行为与脑的协同进化逐步形成</td></tr>
+            <tr><td>为何普遍且易学</td><td>先天语法知识是人类共有的生物遗产</td><td>语言自身在代际传递中演化出适配儿童认知约束的结构</td></tr>
+            <tr><td>语言与脑的关系</td><td>语言能力是脑演化的产物、外加文化内容</td><td>语言反过来改造脑：脑区被征用、发育时钟被重排</td></tr>
+            <tr><td>演化机制</td><td>关键突变 + 模块出现</td><td>鲍德温效应：行为改变选择环境，身体被「观念」塑造</td></tr>
+            <tr><td>符号的本质</td><td>句法计算的内生能力</td><td>位于生物学与文化交界，靠差异系统与共享约定运作</td></tr>
+            <tr><td>对 AI 的启示</td><td>语法能力可形式化、可内置</td><td>要「理解」符号，需重建符号与身体、文化的关系，而非只做符号操作</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>The Symbolic Species: The Co-evolution of Language and the Brain, W. W. Norton, 1997, 527 pp.</td></tr>
+            <tr><td>ISBN</td><td>0-393-03838-6（精装）；0-393-31754-1（1998 平装）</td></tr>
+            <tr><td>全书结构</td><td>三部分十四章：Part I Language（1—4）· Part II Brain（5—10）· Part III Co-evolution（11—14）</td></tr>
+            <tr><td>中译情况</td><td>暂无公认简体全译；中文常见译名「符号物种」「符号化动物」「使用符号的物种」</td></tr>
+            <tr><td>后续文集</td><td>The Symbolic Species Evolved（Schilhab, Stjernfelt & Deacon 编，Springer, 2012）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>迪肯并非否认语言有生物基础，而是否认存在「专为语言而生的、可独立演化的先天模块」。他的主张是<b>生物与文化互为因果</b>：「许多区分人体的身体特征，是代代相传的观念造成的」——这句常被误读为「文化决定论」，但迪肯坚持它仍需通过自然选择实现，不是拉马克式直接写入。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原文的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>语言不在个体大脑里，而在生物学与文化的交界处。</q><cite>—— 第 4 章「大脑之外」主旨（意译）</cite></div>
+      <div class="quote-box"><q>许多区分人类身体与脑的物理特征，最终是由一代代共享的观念造成的。</q><cite>—— 第 11 章「道成肉身」主旨（意译，原书封底亦引）</cite></div>
+      <div class="quote-box"><q>符号不是更精细的信号：它靠与其他符号的差异而获得意义。</q><cite>—— 第 3 章「符号不简单」主旨（意译）</cite></div>
+      <div class="quote-box"><q>语言的普遍性，本身并不是「演化已把它写进大脑」的可靠指标。</q><cite>—— 第 4 章评乔姆斯基（意译，据 Favareau 1998 书评转引）</cite></div>
+      <div class="quote-box"><q>自然并不「设计」，它向四面八方分化与散布。</q><cite>—— 第 1 章「人类悖论」主旨（意译，据 Favareau 1998 书评转引）</cite></div>
+      <div class="quote-box"><q>演化不是造一台新机器，而是重新布线、征用了旧回路。</q><cite>—— 第 7 章「达尔文式的电工」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《符号物种》，<b>建议从「争论」进入而非从神经解剖细节进入</b>：先读第 1、3、4、11 章立住主干，再回补第二部分。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（抓论点）</b>：第 1 章（人类悖论）+ 第 3 章（符号不简单）+ 第 4 章（大脑之外）。先弄清「符号阈值」与「为什么没有语言器官」。</li>
+            <li><b>主干（看机制）</b>：第 11—12 章（鲍德温效应与协同进化）是全书的落点；再回读第 7—8 章看脑如何被「重新布线」与「杠杆式接管」。</li>
+            <li><b>对读（立坐标）</b>：与平克《心智探奇》《语言本能》对读，看先天论与协同进化论如何正面交锋；与维果茨基《思维与语言》、唐纳德《现代心智的起源》并读，补上「心理工具」与「外符号存储」两侧。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>英文原版（推荐）</b>：<i>The Symbolic Species: The Co-evolution of Language and the Brain</i>, W. W. Norton, 1997, 527 pp., ISBN 0-393-03838-6。</li>
+            <li><b>平装版</b>：W. W. Norton, 1998, ISBN 0-393-31754-1；另有 2011 年 Norton 电子书（ISBN 9780393343021）。</li>
+            <li><b>中译情况</b>：暂无公认简体全译；检索中文数据库可用「符号物种」「符号化动物」并查。</li>
+            <li><b>延伸对读</b>：Favareau (1998) 书评（Issues in Applied Linguistics 9(2)）；Schilhab, Stjernfelt & Deacon 编《The Symbolic Species Evolved》(2012)；Donald《现代心智的起源》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①书评普遍肯定其跨学科视野，但指出「符号阈值」与「最初符号如何起源」的经验证据仍不充分；②对乔姆斯基的批评被部分语言学家认为简读了形式语言学；③「观念改造身体」需按鲍德温效应理解，不可读成拉马克主义；④因无定本中译，引用中文二手资料时务必核对英文原意。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书把「语言起源」从禁忌重新变回可讨论的科学问题：<b>它是符号学与演化认知科学的交汇点。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1997</td><td>《符号物种》出版</td><td>W. W. Norton；被《纽约时报书评》称为「广度惊人」之作</td></tr>
+            <tr><td>1998</td><td>Favareau 长篇书评</td><td>Issues in Applied Linguistics 9(2)：系统重建其对普遍语法的反驳</td></tr>
+            <tr><td>2000s</td><td>生物符号学兴起</td><td>与 Peirce 符号学、Baldwin 效应、生态位建构等讨论合流</td></tr>
+            <tr><td>2012</td><td>《符号物种的演化》</td><td>Springer Biosemiotics 丛书，汇集十五周年跨学科回应</td></tr>
+            <tr><td>2010s—</td><td>认知考古与 AI 讨论</td><td>被 Donald、Mithen、Deacon 自身后续著作及符号 AI 争论持续引用</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「符号阈值」「反先天论」「鲍德温效应与协同进化」。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 迪肯所说的「符号阈值」（symbolic threshold）指的是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 大脑体积超过某一临界值</div><div class="q-opt" data-o="B">B. 从动物信号跃迁到真正符号指称的门槛</div><div class="q-opt" data-o="C">C. 语言习得的年龄关键期</div><div class="q-opt" data-o="D">D. 声带长度的解剖极限</div></div>
+        <div class="q-exp"><b>答案 B。</b>符号靠系统内差异确立意义、能表达否定与反事实；越过这道门槛，才有人类式符号认知。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 迪肯如何看待乔姆斯基的「普遍语法 / 语言模块」？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 完全接受并为其补充神经证据</div><div class="q-opt" data-o="B">B. 反对：语言普遍性不构成先天写进大脑的证据，语言自身会演化适配儿童认知</div><div class="q-opt" data-o="C">C. 认为语言完全是后天凭空发明</div><div class="q-opt" data-o="D">D. 认为语言模块位于单一脑区</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 4 章「乔姆斯基的手倒立」与「另一种演化」主张语言在生物—文化交界处演化，而非脑内预装模块。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 「协同进化」在本书中的含义是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 基因与语言各自独立演化</div><div class="q-opt" data-o="B">B. 语言与脑在约两百万年间互为选择压力、彼此改造</div><div class="q-opt" data-o="C">C. 只有大脑单方面决定语言</div><div class="q-opt" data-o="D">D. 语言一经出现便不再变化</div></div>
+        <div class="q-exp"><b>答案 B。</b>语言适配脑，脑也被语言重新布线，形成正反馈的协同进化环。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 迪肯借「鲍德温效应」主要想说明什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 环境把适应直接写进基因（拉马克主义）</div><div class="q-opt" data-o="B">B. 习得行为改变选择环境，进而改变后续遗传演化方向，而不必直接写入基因</div><div class="q-opt" data-o="C">C. 个体在一生中靠学习改变基因</div><div class="q-opt" data-o="D">D. 演化完全没有方向性</div></div>
+        <div class="q-exp"><b>答案 B。</b>鲍德温效应让「观念改造身体」通过自然选择实现，是迪肯区别于拉马克式解释的关键。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 关于「许多区分人类的身体特征由观念造成」，正确的理解是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 文化可以无视自然选择直接塑造身体</div><div class="q-opt" data-o="B">B. 符号行为改变选择环境，经代际自然选择逐步改造脑与发声器官</div><div class="q-opt" data-o="C">C. 人体特征与语言无关</div><div class="q-opt" data-o="D">D. 这是一句纯比喻，没有演化机制</div></div>
+        <div class="q-exp"><b>答案 B。</b>这是第 11 章「道成肉身」的核心，须放在鲍德温效应与协同进化框架中理解。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">生平、著作、章节结构与版本信息据以下公开资料整理，<b>本书暂无公认简体全译，中文书名取学界通行译法</b>；引文均节录并标「意译」。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://uberty.org/wp-content/uploads/2016/02/Terrence_W._Deacon_The_Symbolic_Species.pdf" target="_blank" rel="noopener">The Symbolic Species · 原书摘录 ↗</a></div><div class="s-d">原书扉页、版权页、导言与完整目录（Parts I—III 章节标题）。</div><span class="s-tag">原书目录</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://escholarship.org/uc/item/5s07r74v" target="_blank" rel="noopener">Favareau (1998) · 书评 ↗</a></div><div class="s-d">Issues in Applied Linguistics 9(2)；对反乔姆斯基论证、鲍德温效应与基因同化的系统重建。</div><span class="s-tag">学术书评</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://wwyj.henu.edu.cn/info/1107/1341.htm" target="_blank" rel="noopener">楚行军 · 迪肯语言与大脑共同进化思想解读 ↗</a></div><div class="s-d">中文学界对本书主题、学术影响与争议的述评。</div><span class="s-tag">中文研究</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://epaper.gmw.cn/gmrb/html/2019-11/09/nw.D110000gmrb_20191109_1-12.htm" target="_blank" rel="noopener">光明日报 · 重新认识语言 ↗</a></div><div class="s-d">对《符号物种：语言与脑的双重进化》的中文概述与译名用例。</div><span class="s-tag">译名核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://albany.library.link/portal/K5JdlHR_5To" target="_blank" rel="noopener">Albany State University Libraries · 目录 ↗</a></div><div class="s-d">三部分章节标题与平装版 ISBN 0-393-31754-1 核对。</div><span class="s-tag">版本核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://searchworks.stanford.edu/view/9583184" target="_blank" rel="noopener">Stanford SearchWorks · The Symbolic Species Evolved ↗</a></div><div class="s-d">2012 年编著文集信息，佐证后续影响。</div><span class="s-tag">后续著作</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处并标「意译」，版权归原权利人所有。英文原著以 W. W. Norton 1997 年版为准。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：特伦斯·迪肯《符号物种》（1997）结构化梳理，依据原书目录、Favareau 书评与公开中文研究整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>
