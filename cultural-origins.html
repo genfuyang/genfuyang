@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 人类认知的文化起源</title>
+<meta name="description" content="迈克尔·托马塞洛《人类认知的文化起源》精读专题：联合注意、文化学习与棘轮效应如何把人变成文化动物；含作者年表、思想五幕、著作谱系、七章细读、核心命题、三种解释对照表、短引文、阅读路径与版本、荣誉与影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F7FEE7!important;background-image:linear-gradient(135deg,#ECFCCB 0%,#F9FEF2 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#4D7C0F,#365314)!important}
+.hero-quote{border-left-color:#4D7C0F!important}
+.eyebrow{color:#4D7C0F!important;background:#4D7C0F1A!important}
+.eyebrow i{background:#4D7C0F!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书七章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>三种解释 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 书中章节结构、年代与奖项按 Harvard University Press 1999 年英文原版及中国社会科学出版社 2011 年中译本（张敦敏译）的通行口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="cognitive-gadgets.html">认知工具 <span class="ar">↗</span></a>
+        <a href="language-game.html">语言游戏 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 文化学习与共享意向性</div>
+        <h1>人类认知的文化起源<span class="thin">MICHAEL TOMASELLO · THE CULTURAL ORIGINS OF HUMAN COGNITION · 1999</span></h1>
+        <div class="hero-meta"><span>作者 <b>迈克尔·托马塞洛（Michael Tomasello）</b></span><span>原版 <b>Harvard University Press · 1999</b></span><span>中译 <b>中国社会科学出版社 · 2011</b></span><span>结构 <b>7 章</b></span></div>
+        <div class="hero-quote">
+          「人类独有的认知不是从基因里直接长出来的成品，而是在「把同类当作像自己一样有心智的行动者」之后，由文化学习一代代累积出来的。」
+          <em>——《人类认知的文化起源》核心命题（据原书与中译目录意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">文化<br>起源</div>
+          <div class="bp-r">M. TOMASELLO · 1999</div>
+        </div>
+        <div class="cap">大历史精读专题<br>联合注意如何打开文化之门</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>人类与类人猿在感知、记忆、范畴化上共享大部分「基础认知」；真正分岔的地方，是人类能把同类理解为「像我一样有意图的心智」，由此产生联合注意、文化学习与棘轮效应——文化历史于是接进了个体发育。</b></p>
+      <div class="tldr">
+        <h3>人类认知的独特性，来自文化学习而非单纯的基因改造</h3>
+        <p>迈克尔·托马塞洛（Michael Tomasello，1950 年 1 月 18 日生于美国佛罗里达州巴托），杜克大学心理学学士（1972），佐治亚大学实验心理学博士（1980，导师恩斯特·冯·格拉瑟斯菲尔德）；1980—1998 年任教于埃默里大学，并在耶克斯灵长类研究中心任附属科学家；1998—2018 年任莱比锡马克斯·普朗克演化人类学研究所联合所长，1999—2018 年任莱比锡大学荣誉教授；2016 年起任杜克大学心理学与神经科学教授（James F. Bonk 杰出教授）。《人类认知的文化起源》（英文原版 <i>The Cultural Origins of Human Cognition</i>，Harvard University Press，1999）获 2001 年美国心理学会 William James 图书奖，中译本 2011 年由中国社会科学出版社出版（张敦敏译，274 页）。</p>
+        <p>全书要回答的问题是：人类为什么能创造语言、数学、工具、艺术、音乐与幽默，而其他灵长类不能？托马塞洛把人类认知拆成两层：<b>与类人猿共享的部分</b>（感知、记忆、范畴化、空间与因果理解）和<b>人类独有的部分</b>（符号表征、语言结构、社会规范、累积文化）。他拒绝把独有部分归给「语言本能」或「一个大脑袋」，而是给出一个社会认知的答案：<b>人类在演化中获得了把同类当作「像自己一样有意向的心智」来理解的能力；这种理解让联合注意成为可能，联合注意又让文化学习成为可能，文化学习再把一代代人的发明累积成棘轮。</b></p>
+        <p>这里的核心机制是「棘轮效应」（ratchet effect）：个体的发明不会随个体死亡而消失，而被下一代以改良后的形式继承；语言、工具、习俗因此单调递增地变复杂。<b>个体发育（每个孩子如何长大）与文化历史（物种如何积累）由此被同一套机制接在一起</b>——这是本书对「先天 vs 后天」之争最有力的第三答案，也是海斯《认知工具》后来要对话、也要反驳的起点。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 分岔点</div><h4>把同类看作「另一个我」</h4><p>人类与类人猿共享基础认知；分岔点在于人类能理解他人与自己是同类的心智——有意向、有注意、有目标。这一理解方式改变了所有社会互动的性质。</p></div>
+          <div class="tldr-card"><div class="n">02 · 联合注意</div><h4>9 个月左右的革命</h4><p>婴儿开始追随他人视线、共享同一对象与同一意图；联合注意是文化学习的入口，也是语言习得、符号表征与「视角采择」的起点。</p></div>
+          <div class="tldr-card"><div class="n">03 · 棘轮效应</div><h4>文化历史进入个体发育</h4><p>每一代儿童从前人那里继承的不只是工具与词语，还有被改进过的版本；文化因此单调累积，个体发育于是重走了物种文化史的一段。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>7</small> 章</div><div class="l">正文七章：从问题、遗传、联合注意，到语言、话语与文化认知</div></div>
+        <div class="stat"><div class="v">1950</div><div class="l">作者托马塞洛出生于美国佛罗里达州巴托</div></div>
+        <div class="stat"><div class="v"><small>1999</small></div><div class="l">Harvard University Press 英文原版</div></div>
+        <div class="stat"><div class="v"><small>2011</small></div><div class="l">中国社会科学出版社中译本（张敦敏译，274 页）</div></div>
+        <div class="stat"><div class="v"><small>2001</small></div><div class="l">美国心理学会 William James 图书奖</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从佛罗里达到莱比锡：<b>他的学术轨迹，是一条把「儿童怎样学会听人说话」与「人类怎样变成文化动物」接成同一个问题的路。</b>生平据杜克大学官网、托马塞洛实验室、个人简历与公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1950</div><h4>1 月 18 日生于佛罗里达州巴托</h4><p>在美国接受教育，高中就读于康涅狄格州沃特敦的塔夫脱学校。</p></div>
+        <div class="tl-i"><div class="yr">1972</div><h4>杜克大学心理学学士</h4><p>在杜克完成本科，随后进入佐治亚大学攻读实验心理学。</p></div>
+        <div class="tl-i"><div class="yr">1980</div><h4>佐治亚大学实验心理学博士</h4><p>博士论文《早期词汇发展的概念分析》，导师为恩斯特·冯·格拉瑟斯菲尔德；同年起任教于埃默里大学。</p></div>
+        <div class="tl-i"><div class="yr">1980—1998</div><h4>埃默里大学教授 · 耶克斯灵长类研究中心</h4><p>在埃默里任心理学与人类学教授，同时在耶克斯灵长类研究中心任附属科学家，开始系统比较儿童与类人猿的社会认知。</p></div>
+        <div class="tl-i"><div class="yr">1998</div><h4>出任马克斯·普朗克演化人类学研究所联合所长</h4><p>赴德国莱比锡，与沃尔夫冈·科勒灵长类研究中心合作；1999—2018 年任莱比锡大学荣誉教授。</p></div>
+        <div class="tl-i"><div class="yr">1999</div><h4>《人类认知的文化起源》出版</h4><p>Harvard University Press；提出联合注意、文化学习与棘轮效应，获 2001 年 APA William James 图书奖。</p></div>
+        <div class="tl-i"><div class="yr">2003</div><h4>当选德国国家科学院院士</h4><p>此后陆续当选匈牙利科学院（2010）、瑞典皇家科学院（2016）、美国国家科学院与美国艺术与科学院（2017）。</p></div>
+        <div class="tl-i"><div class="yr">2004—2010</div><h4>多项国际奖项</h4><p>Fyssen 基金会奖（2004）、Jean Nicod 奖（2006）、Mind and Brain 奖（2007）、黑格尔奖（2009）、海涅肯认知科学奖（2010）。</p></div>
+        <div class="tl-i"><div class="yr">2016</div><h4>回到杜克大学</h4><p>任心理学与神经科学教授，后为 James F. Bonk 杰出教授；继续研究共享意向性与儿童合作。</p></div>
+        <div class="tl-i"><div class="yr">2018</div><h4>从马普研究所荣休</h4><p>结束在莱比锡的联合所长任期；同年出版《成为人类》（Becoming Human）。</p></div>
+        <div class="tl-i"><div class="yr">2026</div><h4>《人类思维的自然史》新译本《思维的演化》</h4><p>苏彦捷重译，中国人民大学出版社 2026 年 9 月出版，收入「心智·新思」系列。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">把三十多年研究压成五幕：<b>从「类人猿会不会教幼崽」，一路问到「文化历史怎样写进每个孩子的大脑」。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">比较与语言（1980s）</div><div class="flow-body">在埃默里与耶克斯研究中心比较儿童与类人猿的社会认知、工具使用与交流；同时研究儿童语言习得，逐渐形成「使用‐事件」取向的语言观。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">联合注意的发现（1990s）</div><div class="flow-body">团队发现约 9 个月起，婴儿出现追随视线、共享注意与意图的行为；托马塞洛把它称为「9 个月革命」，并视为人类文化学习的入口。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">文化起源论成型（1999）</div><div class="flow-body">《人类认知的文化起源》把联合注意、文化学习、棘轮效应与语言结构串成一条因果链：<b>理解他心 → 联合注意 → 文化学习 → 累积文化 → 符号与语言。</b></div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">共享意向性与自然史（2000s—2010s）</div><div class="flow-body">提出「共享意向性」假设：人类独有的合作、交流与规范来自「我们一起做」的意向结构；2014 年《人类思维的自然史》把这条线写成演化叙事。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">走向「成为人类」（2015— ）</div><div class="flow-body">把研究扩展到道德、能动性与个体发育：人类儿童不是被动的文化接收器，而是在照护关系中主动建构「我们」；《成为人类》（2019）是其总结。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">托马塞洛的著作横跨比较心理学、发展心理学与语言演化，<b>《人类认知的文化起源》是从「发现联合注意」走向「文化起源论」的转折点。</b>下表择要列专著，按初版年份排。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1997</td><td><b>Primate Cognition</b></td><td>专著</td><td>与 Josep Call 合著，Oxford University Press；类人猿认知的系统综述</td></tr>
+            <tr><td>1999</td><td><b>The Cultural Origins of Human Cognition</b></td><td>专著</td><td>本页主角；Harvard University Press，获 2001 年 APA William James 图书奖</td></tr>
+            <tr><td>2003</td><td><b>Constructing a Language: A Usage-Based Theory of Language Acquisition</b></td><td>专著</td><td>Harvard University Press；基于使用的语言习得理论，批评普遍语法</td></tr>
+            <tr><td>2008</td><td><b>Origins of Human Communication</b></td><td>专著</td><td>MIT Press；从手势到语言的合作交流起源</td></tr>
+            <tr><td>2009</td><td><b>Why We Cooperate</b></td><td>专著</td><td>MIT Press；人类合作的「共享意向性」解释</td></tr>
+            <tr><td>2014</td><td><b>A Natural History of Human Thinking</b></td><td>专著</td><td>Harvard University Press；中译《人类思维的自然史》2017 年北师大出版社，2026 年新译《思维的演化》</td></tr>
+            <tr><td>2016</td><td><b>A Natural History of Human Morality</b></td><td>专著</td><td>Harvard University Press；道德的自然史</td></tr>
+            <tr><td>2019</td><td><b>Becoming Human: A Theory of Ontogeny</b></td><td>专著</td><td>Harvard University Press；个体发育理论的总纲</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>表中只列可交叉核对的英文专著与主要中译；托马塞洛发表论文数百篇，主题横跨社会学习、语言习得、合作与规范，此处不逐一罗列。读《人类认知的文化起源》时，可把 1997 年的《灵长类认知》当作「比较基线」，把 2003 年《建构语言》与 2014 年《人类思维的自然史》当作后续展开。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书七章细读</h2></div>
+      <p class="sec-sub">七章走一条清晰的论证线：<b>第 1 章立问题，第 2 章摆出「生物遗传 vs 文化遗传」的对照，第 3 章给出核心机制（联合注意），第 4—6 章依次讲语言、事件认知与话语重述，第 7 章收束为「文化认知」。</b>点开每张卡片看要点。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">迷惑与假说</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>问题：为什么只有人类能创造语言、数学、工具、艺术、音乐与幽默？</li>
+            <li>三类常见答案：先天论（基因写定）、后天论（白板加强化）、以及作者提出的「文化起源」路径。</li>
+            <li>核心假说：人类独有的认知来自「把同类理解为像自己一样的意向性行动者」，由此打开文化学习的大门。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">生物的和文化的遗传</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>先看人类与类人猿共享的部分：感知、记忆、范畴化、对因果与空间的理解。</li>
+            <li>再看动物的「文化」：短尾猴洗甘薯、黑猩猩使用工具与手势、有限的传授行为——它们能社会学习，却缺「棘轮」。</li>
+            <li>人类的文化进化具有棘轮效应：发明被保留、被改良、被累积；个体发育因此与文化历史接轨。</li>
+            <li>哲学上的先天论与发展心理学：作者主张既不退回白板，也不接受「一切预装」，而是看「生物遗传给了什么 + 文化遗传接走了什么」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">联合注意与文化学习</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>早期婴幼儿的认知：理解客观实体、理解他人、理解自我；约 9 个月出现「革命」。</li>
+            <li>联合注意的出现：追随视线、共享注意、共享意图——婴儿开始把他人当作「也在注意同一个东西的人」。</li>
+            <li>自我与他者的联系：模仿他人有意图的行动；黑猩猩与自闭症儿童的对照被用来说明「共享注意」的独特性。</li>
+            <li>文化学习的多种形式：模仿学习、学习人造物的意向性用途、学习用肢体语言交往；「文化小生境」由此形成。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">语言交往与符号表征</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言习得的社会认知基础：联合注意的场合、理解交往意向、角色互换模仿。</li>
+            <li>词汇学习发生在「共同注意一个对象 + 理解对方在指什么」的社会互动中；视角与对比帮助儿童推知词义。</li>
+            <li>从感觉运动表征到符号表征：联合注意被内化为「用一物代表另一物」的能力，这是符号思维的开端。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 5 章</span><div class="chap-t">语言结构与事件认知</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>早期语言结构：表句词、动词岛结构、逐步抽象出的句法框架。</li>
+            <li>叙事与事件认知：儿童如何用语言组织「谁对谁做了什么」，视角选取、隐喻与故事如何进入认知。</li>
+            <li>语言与认知的关系：语言不是思维的外衣，而是把共享的视角「固化」下来，供下一代继承。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">话语与表征重述</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言交往与认知发展：成人的讲解、提问、纠正如何把知识传给儿童。</li>
+            <li>话语与概念视角：同一事物可以被重新描述，儿童由此学会「从别人的角度看」。</li>
+            <li>社会与道德理解、因果与数量理解；元认知与「表征重述」——把已有表征重新组织成更高阶的表征。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 7 章</span><div class="chap-t">文化认知</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>把三个时间尺度放在一起：种群进化（phylogeny）、历史（history）、个体发育（ontogeny）。</li>
+            <li>作者强调「聚焦在过程上」：不要问「先天还是后天」这个静态问题，而要问「哪些过程把文化接进了发育」。</li>
+            <li>结论：人类认知是「文化认知」——一种靠共享注意、文化学习与累积文化运转的认知方式。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这是一本「理论纲领」式的书，不是实验手册；它的论证力量来自把比较心理学、发展心理学与语言习得拼成一条因果链。若只读两章，读<b>第 1 章与第 3 章</b>；想检验它的薄弱处，可同时读第 4—6 章与后来对「联合注意是否真为人类独有」的批评（例如 de Waal、Boesch 等人对「夸大物种差异」的质疑）。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>联合注意、文化学习、棘轮效应、共享意向性、符号表征、文化认知</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">联合注意（joint attention）</div><p>两个或多个个体把注意共同指向同一对象，并知道彼此都在注意。<b>托马塞洛把它当作人类独有的入口机制</b>：它让「教与学」成为可能，让语言有共同的指称，也让儿童学会从他人视角看世界。</p></div>
+        <div class="concept"><div class="ct">文化学习（cultural learning）</div><p>与「社会学习」不同：文化学习不只模仿动作，而是理解他人「为什么这样做」「这个物件的用途是什么」。它包括模仿学习、教学、指示性学习等形式，是把上一代的知识接进下一代心智的管道。</p></div>
+        <div class="concept"><div class="ct">棘轮效应（ratchet effect）</div><p>文化累积的比喻：每一代的改进都被保留下来，下一代在此基础上继续改，像棘轮只能向一个方向转。<b>动物能社会学习，却很难形成棘轮</b>——这是人与其他灵长类的关键差别之一。</p></div>
+        <div class="concept"><div class="ct">共享意向性（shared intentionality）</div><p>「我们一起做」的意向结构：共同目标、分工角色、共享注意与共同承诺。托马塞洛后来把它扩展为解释合作、交流、规范与道德的核心概念。</p></div>
+        <div class="concept"><div class="ct">符号表征（symbolic representation）</div><p>用一物、一词或一个动作代表另一物，且这种代表是被共享的。作者认为符号能力来自联合注意的内化，而不是独立的「语言模块」。</p></div>
+        <div class="concept"><div class="ct">文化认知（cultural cognition）</div><p>本书的收束词：人类认知不是「生物认知 + 一点文化内容」，而是<b>在文化中运转、并靠文化历史累积的认知</b>。种群进化、历史与个体发育由此被同一套过程连起来。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>三种解释 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最值得记下来的一页：<b>「人的认知为什么独特」有哪几种答案，托马塞洛的答案又站在哪里？</b>下表把三种解释并排，再附版本与关键信息速查。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>先天论（nativism）</th><th>后天论（empiricism）</th><th>文化起源论（本书）</th></tr></thead>
+          <tbody>
+            <tr><td>认知的来源</td><td>基因写定的模块与规则</td><td>一般学习机制 + 环境强化</td><td>共享意向性 + 文化学习 + 累积文化</td></tr>
+            <tr><td>语言</td><td>普遍语法、语言本能</td><td>通过强化习得的习惯</td><td>联合注意与使用事件中建构的符号系统</td></tr>
+            <tr><td>与类人猿的差别</td><td>人类有独有模块</td><td>只是学习机会更多</td><td>共享基础认知，分岔在「理解他心」与「棘轮」</td></tr>
+            <tr><td>个体发育</td><td>模块按时间表展开</td><td>环境影响逐步塑造</td><td>儿童在文化小生境中重走文化史的一段</td></tr>
+            <tr><td>主要弱点</td><td>难以解释文化差异与累积</td><td>难以解释儿童的学习速度与创造性</td><td>需说明「共享意向性」如何在演化中出现</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（书中口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>Harvard University Press，1999（平装 2000）</td></tr>
+            <tr><td>中译本</td><td>张敦敏译，中国社会科学出版社，2011 年 11 月，274 页，ISBN 978-7-5161-0287-9，29 元</td></tr>
+            <tr><td>丛书</td><td>国际学术前沿观察丛书</td></tr>
+            <tr><td>全书结构</td><td>7 章</td></tr>
+            <tr><td>核心机制</td><td>联合注意 → 文化学习 → 棘轮效应 → 符号与语言</td></tr>
+            <tr><td>主要奖项</td><td>2001 年美国心理学会 William James 图书奖</td></tr>
+            <tr><td>作者关键年</td><td>1950 年生于佛罗里达；1972 年杜克学士；1980 年佐治亚博士；1998 年赴莱比锡</td></tr>
+            <tr><td>相关中译</td><td>《人类思维的自然史》2017 年北师大出版社；2026 年新译《思维的演化》中国人民大学出版社</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>把本书称为「后天论」是误读。托马塞洛明确承认人类有演化出来的社会认知禀赋（理解他心的倾向、合作动机），他反对的是「把语言、数学等具体认知内容也当作基因预装」；他的主张是<b>「文化过程本身是认知的一部分」</b>，而不是「环境决定一切」。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原版与中译目录所作的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>人类独有的认知，起源于把同类理解为像自己一样有意向的行动者。</q><cite>—— 全书核心命题（据原书导论意译）</cite></div>
+      <div class="quote-box"><q>约 9 个月起，婴儿开始追随他人的视线，与他人共同注意同一个对象。</q><cite>—— 第 3 章「联合注意与文化学习」主旨（意译）</cite></div>
+      <div class="quote-box"><q>动物也能社会学习，但只有人类能把改进累积成棘轮。</q><cite>—— 第 2 章「生物的和文化的遗传」主旨（意译）</cite></div>
+      <div class="quote-box"><q>语言不是思维的外衣，而是把共享视角固化下来供下一代继承的工具。</q><cite>—— 第 4—5 章主旨（意译）</cite></div>
+      <div class="quote-box"><q>要问的不是「先天还是后天」，而是「哪些过程把文化接进了发育」。</q><cite>—— 第 7 章「文化认知」主旨（意译）</cite></div>
+      <div class="quote-box"><q>每个孩子都在自己的成长里，重走了人类文化史的一小段。</q><cite>—— 第 3 章「文化小生境」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《人类认知的文化起源》，<b>不必纠缠每一个实验细节</b>；先抓住「理解他心 → 联合注意 → 文化学习 → 棘轮」这条链，再去第 4—6 章看它如何解释语言与话语。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（框架）</b>：第 1、2 章 + 本页「三种解释」对照表。先弄清作者反对什么、主张什么，再读后面的材料。</li>
+            <li><b>机制（联合注意）</b>：第 3 章是全书枢纽，重点看「9 个月革命」、模仿与指示性学习；可对照本馆《认知工具》第 3—4 章，看海斯如何把「联合注意」改写成「文化装配」。</li>
+            <li><b>延伸（语言与收束）</b>：第 4—6 章看语言、事件认知与表征重述，第 7 章收货；再读《人类思维的自然史》看「共享意向性」如何扩展成演化叙事，读《语言游戏》看另一条「语言是文化发明」的路线。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本</b>：《人类认知的文化起源》，迈克尔·托马塞洛著，张敦敏译，中国社会科学出版社 2011 年 11 月，274 页，ISBN 978-7-5161-0287-9，定价 29 元（国际学术前沿观察丛书）。</li>
+            <li><b>英文原版</b>：<i>The Cultural Origins of Human Cognition</i>, Harvard University Press, 1999（平装 2000）。</li>
+            <li><b>后续作品</b>：《人类思维的自然史》苏彦捷译，北京师范大学出版社 2017；2026 年 9 月新译改名《思维的演化》，中国人民大学出版社。</li>
+            <li><b>延伸对读</b>：海斯《认知工具》；克里斯蒂安森与查特《语言游戏》；托马塞洛《建构语言》（2003）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①「联合注意是否人类独有」有争议：de Waal、Boesch、Whiten 等认为托马塞洛夸大了人与类人猿的差异，实验室条件也影响猿的表现；②他对乔姆斯基「普遍语法」的批评（见《建构语言》）同样受到语言学界的反驳；③书中「文化学习」概念与后来亨里奇、博伊德—里克森一系的「文化进化」理论有重叠也有分歧，宜对读《基因之外》与《未完成的进化》。<b>把本书当作「提出好问题」的著作，而不是「定论」。</b></div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书奠定一个研究纲领：<b>「共享意向性」从此成为发展心理学、比较心理学与文化进化研究的共同词汇。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>2001</td><td>APA William James 图书奖</td><td>美国心理学会对本书的表彰</td></tr>
+            <tr><td>2003</td><td>当选德国国家科学院院士</td><td>Leopoldina</td></tr>
+            <tr><td>2004</td><td>Fyssen 基金会奖</td><td>法国 Fyssen 基金会</td></tr>
+            <tr><td>2006</td><td>Jean Nicod 奖</td><td>巴黎 Jean Nicod 研究所年度认知科学奖</td></tr>
+            <tr><td>2007</td><td>Mind and Brain 奖</td><td>都灵大学</td></tr>
+            <tr><td>2009</td><td>黑格尔奖</td><td>德国斯图加特市</td></tr>
+            <tr><td>2010</td><td>海涅肯认知科学奖</td><td>荷兰皇家科学院</td></tr>
+            <tr><td>2017</td><td>当选美国国家科学院院士</td><td>同年当选美国艺术与科学院院士、瑞典皇家科学院院士（2016）</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「联合注意—文化学习—棘轮」这条链。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 托马塞洛认为，人类与类人猿认知的分岔点主要在哪儿？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 人类的大脑体积更大</div><div class="q-opt" data-o="B">B. 人类能把同类理解为像自己一样有意向的心智，从而产生联合注意与文化学习</div><div class="q-opt" data-o="C">C. 人类有语言本能模块</div><div class="q-opt" data-o="D">D. 人类的感觉器官更灵敏</div></div>
+        <div class="q-exp"><b>答案 B。</b>他承认人类与类人猿共享感知、记忆、范畴化等基础认知；差别在于「理解他心」的能力，以及由此打开的联合注意与文化学习（第 1、3 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 「棘轮效应」在书里指什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 基因突变只能向一个方向进行</div><div class="q-opt" data-o="B">B. 文化发明被保留、改良并累积下来，不会随个体死亡而消失</div><div class="q-opt" data-o="C">C. 儿童模仿成人时的错误被放大</div><div class="q-opt" data-o="D">D. 语言结构只能越来越简单</div></div>
+        <div class="q-exp"><b>答案 B。</b>棘轮效应说的是文化累积的单向性：每代人的改进被下一代继承，工具、语言与习俗因此越来越复杂（第 2 章）。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">3. 「联合注意」大约在婴儿多大时出现？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 出生时</div><div class="q-opt" data-o="B">B. 约 3 个月</div><div class="q-opt" data-o="C">C. 约 9 个月</div><div class="q-opt" data-o="D">D. 约 3 岁</div></div>
+        <div class="q-exp"><b>答案 C。</b>作者称之为「9 个月革命」：婴儿开始追随视线、共享注意与意图，这是文化学习的入口（第 3 章）。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">4. 关于「先天 vs 后天」，托马塞洛的立场更接近下列哪一项？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 人是一张白板</div><div class="q-opt" data-o="B">B. 语言与数学等认知内容由基因预装</div><div class="q-opt" data-o="C">C. 人类有演化出的社会认知禀赋，但文化过程本身接进了认知</div><div class="q-opt" data-o="D">D. 这个问题没有意义</div></div>
+        <div class="q-exp"><b>答案 C。</b>他既不接受白板论，也不接受「具体认知内容预装」；他反对把先天与后天当静态二分，主张看「哪些过程把文化接进了发育」（第 7 章）。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">5. 下列哪一项不是本书重点讨论的语言观？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 语言习得依赖联合注意等社会认知基础</div><div class="q-opt" data-o="B">B. 语言结构从共享的「使用事件」中逐步抽象出来</div><div class="q-opt" data-o="C">C. 语言是普遍语法按成熟时间表自动展开的产物</div><div class="q-opt" data-o="D">D. 叙事与话语帮助儿童重述表征、学会视角采择</div></div>
+        <div class="q-exp"><b>答案 C。</b>普遍语法是托马塞洛明确反对的观点；他在第 4—6 章主张语言在社会互动与使用中建构，后来在《建构语言》中系统展开。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键数字据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://sites.duke.edu/tomasellolabduke/people/" target="_blank" rel="noopener">Duke · Tomasello Lab 成员页 ↗</a></div><div class="s-d">作者学历（1972 杜克学士、1980 佐治亚博士）、任职与主要著作。</div><span class="s-tag">机构主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://psychandneuro.duke.edu/people/michael-tomasello" target="_blank" rel="noopener">Duke 心理学与神经科学系 · Michael Tomasello ↗</a></div><div class="s-d">现任职务（James F. Bonk 杰出教授）与研究兴趣。</div><span class="s-tag">机构主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.sklib.cn/booklib/bookPreview?SiteID=122&ID=4339674" target="_blank" rel="noopener">中国社会科学文库 ·《人类认知的文化起源》 ↗</a></div><div class="s-d">中译本出版社、译者、出版时间、ISBN 与内容简介。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Michael_Tomasello" target="_blank" rel="noopener">Wikipedia · Michael Tomasello ↗</a></div><div class="s-d">生年、出生地、学历、任职与奖项的交叉核对。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/The_Cultural_Origins_of_Human_Cognition" target="_blank" rel="noopener">Wikipedia · The Cultural Origins of Human Cognition ↗</a></div><div class="s-d">英文原版出版信息与主题概述。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E5%9B%BD%E9%99%85%E5%AD%A6%E6%9C%AF%E5%89%8D%E6%B2%BF%E8%A7%82%E5%AF%9F%EF%BC%9A%E4%BA%BA%E7%B1%BB%E8%AE%A4%E7%9F%A5%E7%9A%84%E6%96%87%E5%8C%96%E8%B5%B7%E6%BA%90/51127803" target="_blank" rel="noopener">百度百科 ·《人类认知的文化起源》 ↗</a></div><div class="s-d">中译本目录、创作背景与「联合注意」提要。</div><span class="s-tag">内容核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=%22The+Cultural+Origins+of+Human+Cognition%22+review" target="_blank" rel="noopener">Google Scholar · 检索本书书评 ↗</a></div><div class="s-d">学界对「联合注意」「文化学习」的引用与批评（含 de Waal、Boesch 等对物种差异的质疑）。</div><span class="s-tag">学术争论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以中国社会科学出版社 2011 年版为准，英文原版为 Harvard University Press 1999 年版。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：迈克尔·托马塞洛《人类认知的文化起源》（1999）结构化梳理，依据杜克大学、托马塞洛实验室、中国社会科学文库及公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

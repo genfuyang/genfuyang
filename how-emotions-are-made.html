@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 情绪</title>
+<meta name="description" content="莉萨·费德曼·巴瑞特《情绪》精读专题：情绪不是被触发的天生反应，而是大脑用身体预算、预测与文化习得的概念建构出来的；含作者年表、思想五幕、著作谱系、十二章细读、核心命题、传统情绪观与建构论对照表、短引文、阅读路径与版本、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#FDF2F8!important;background-image:linear-gradient(135deg,#FCE7F3 0%,#FFF7FB 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#9D174D,#831843)!important}
+.hero-quote{border-left-color:#9D174D!important}
+.eyebrow{color:#9D174D!important;background:#9D174D1A!important}
+.eyebrow i{background:#9D174D!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书十二章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>两种情绪观 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 书中章节结构、实验与年代按 Houghton Mifflin Harcourt 2017 年英文原版及中信出版集团 2019 年中译本（周芳芳译）的通行口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="enigma-of-reason.html">理性之谜 <span class="ar">↗</span></a>
+        <a href="cognitive-gadgets.html">认知工具 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 情绪建构论</div>
+        <h1>情绪<span class="thin">LISA FELDMAN BARRETT · HOW EMOTIONS ARE MADE · 2017</span></h1>
+        <div class="hero-meta"><span>作者 <b>莉萨·费德曼·巴瑞特（Lisa Feldman Barrett）</b></span><span>原版 <b>Houghton Mifflin Harcourt · 2017</b></span><span>中译 <b>中信出版集团 · 2019</b></span><span>结构 <b>前言 + 12 章</b></span></div>
+        <div class="hero-quote">
+          「情绪不是被外界「触发」出来的固定反应，而是大脑用身体预算、预测与文化概念主动建构出来的解释：我们不是先有愤怒、再去找理由，而是大脑先用「愤怒」这个概念，把身体状态与情境拼成一个可行动的故事。」
+          <em>——《情绪》核心命题（据英文原版与中译本目录意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">情绪</div>
+          <div class="bp-r">L. F. BARRETT · 2017</div>
+        </div>
+        <div class="cap">大历史精读专题<br>大脑如何建构情绪</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>主流观点认为情绪是进化留下的「基本情绪」——每种情绪有一套固定的身体与神经「指纹」，被情境触发；巴瑞特用二十多年的实验证据说：没有指纹。情绪是大脑在「身体预算 + 预测 + 文化习得的概念」三者之间即兴建构出来的。</b></p>
+      <div class="tldr">
+        <h3>情绪是大脑用概念建构的解释，不是被触发的固定反应</h3>
+        <p>莉萨·费德曼·巴瑞特（Lisa Feldman Barrett，1963 年生于加拿大多伦多），多伦多大学心理学荣誉学士（1986），滑铁卢大学临床心理学博士（1992），后在曼尼托巴大学医学院完成临床实习；1992—1996 年任教于宾夕法尼亚州立大学，1996—2010 年任教于波士顿学院，2010 年起任美国东北大学心理学教授（2013 年起为大学杰出教授）；同时在麻省总医院放射科、哈佛医学院精神病学系任职。她是美国心理科学协会（APS）2019—2020 年主席，曾获 NIH 院长先锋奖（2007）、APS William James 会士奖（2025）、APA 杰出科学贡献奖（2021）、古根海姆奖（2019）；2009 年当选美国科学促进会会士，2012 年当选加拿大皇家学会会士，2018 年当选美国艺术与科学院院士。《情绪》（英文原版 <i>How Emotions Are Made: The Secret Life of the Brain</i>，Houghton Mifflin Harcourt，2017）中译本 2019 年 1 月由中信出版集团出版（周芳芳译，404 页，68 元）。</p>
+        <p>全书要推翻的是「传统情绪观」：情绪是进化写好的基本模块（愤怒、恐惧、快乐、悲伤……），每种有独特的生理与神经「指纹」，被外界事件触发，跨文化普遍。巴瑞特团队做了大量元分析与实验：<b>找不到一致的「愤怒身体」或「恐惧脑区」；同一情绪在不同情境、不同人、不同文化里的身体反应差异极大；甚至连「表情」也不是跨文化可识别的固定信号。</b></p>
+        <p>她提出的替代方案是「情绪建构论」：<b>大脑是一台「预测机器」与「预算管家」（allostasis），不断调节身体能量，并给身体感受赋予意义；情绪就是大脑用「情绪概念」对身体感受与外部情境做的一次解释与行动准备。</b>概念从哪里来？从文化里学：语言、故事、教养、习俗把「什么算愤怒」「什么时候该害怕」教给你。因此，<b>你的情绪生活有多细，取决于你掌握的情绪概念有多细</b>；文化不同，情绪的边界与体验也不同。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 没有指纹</div><h4>同一情绪没有固定身体/神经签名</h4><p>元分析找不到「愤怒身体」或「恐惧脑区」；同一种情绪在不同人、不同情境、不同文化中的生理反应高度可变。传统「基本情绪」图景站不住。</p></div>
+          <div class="tldr-card"><div class="n">02 · 建构</div><h4>情绪 = 身体预算 + 预测 + 概念</h4><p>大脑不断预测身体需要多少能量、外界正在发生什么；当它用「愤怒」「恐惧」这类概念去解释身体信号与情境，情绪就出现了。</p></div>
+          <div class="tldr-card"><div class="n">03 · 文化</div><h4>概念是学来的</h4><p>情绪概念通过语言与教养从文化里习得；你掌握的概念越细，越能分辨与调节情绪——「情绪专家」是可以练出来的。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>12</small> 章</div><div class="l">前言 + 12 章：从「指纹」到动物情绪</div></div>
+        <div class="stat"><div class="v">1963</div><div class="l">作者巴瑞特出生于加拿大多伦多</div></div>
+        <div class="stat"><div class="v"><small>2017</small></div><div class="l">Houghton Mifflin Harcourt 英文原版</div></div>
+        <div class="stat"><div class="v"><small>2019</small></div><div class="l">中信出版集团中译本（404 页）</div></div>
+        <div class="stat"><div class="v"><small>200+</small></div><div class="l">作者发表同行评议论文 275 篇以上</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从多伦多的工人家庭到神经科学实验室：<b>她的学术轨迹，是一条从「临床心理学」走到「情绪建构论」的路。</b>生平据作者官网、东北大学 CV 与公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1963</div><h4>生于加拿大多伦多</h4><p>出身工人家庭，是家族中第一个上大学的人。</p></div>
+        <div class="tl-i"><div class="yr">1986</div><h4>多伦多大学心理学荣誉学士</h4><p>在校期间多次获学术奖学金。</p></div>
+        <div class="tl-i"><div class="yr">1992</div><h4>滑铁卢大学临床心理学博士</h4><p>博士论文研究焦虑与抑郁的自我报告；同年在曼尼托巴大学医学院完成临床实习。</p></div>
+        <div class="tl-i"><div class="yr">1992—1996</div><h4>宾夕法尼亚州立大学助理教授</h4><p>开始从事情绪与情感科学研究。</p></div>
+        <div class="tl-i"><div class="yr">1996—2010</div><h4>波士顿学院任教</h4><p>从助理教授做到教授；逐步转向社会心理学、心理生理学与认知神经科学。</p></div>
+        <div class="tl-i"><div class="yr">2007</div><h4>获 NIH 院长先锋奖</h4><p>美国国立卫生研究院面向高风险、高回报研究的奖项；同年起在麻省总医院与哈佛医学院任职。</p></div>
+        <div class="tl-i"><div class="yr">2010</div><h4>转入美国东北大学</h4><p>任心理学教授，共同主持跨学科情感科学实验室（IASLab）。</p></div>
+        <div class="tl-i"><div class="yr">2013</div><h4>东北大学杰出教授</h4><p>同年获美国心理学会杰出服务奖；2012 年已当选加拿大皇家学会会士。</p></div>
+        <div class="tl-i"><div class="yr">2017</div><h4>《情绪》出版</h4><p>Houghton Mifflin Harcourt；系统阐述情绪建构论。</p></div>
+        <div class="tl-i"><div class="yr">2018</div><h4>当选美国艺术与科学院院士</h4><p>同年获 APS 导师奖；2019 年获古根海姆奖。</p></div>
+        <div class="tl-i"><div class="yr">2019</div><h4>中译本出版；任 APS 主席</h4><p>中信出版集团；2019—2020 年任美国心理科学协会主席。</p></div>
+        <div class="tl-i"><div class="yr">2020—2025</div><h4>继续写作与获奖</h4><p>2020 年出版《关于大脑的七个半课》；2021 年获 APA 杰出科学贡献奖；2025 年获 APS William James 会士奖。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">把三十年的研究压成五幕：<b>从「焦虑与抑郁怎么测量」，一路走到「情绪是大脑建构的意义」。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">临床与情感结构（1990s）</div><div class="flow-body">早期研究情绪的「结构」：情绪体验是否可以分解为效价（愉快—不愉快）与唤醒（激动—平静）两个维度？她开发经验取样方法，把「情绪」从类别问题改写成维度问题。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">质疑基本情绪（2000s）</div><div class="flow-body">团队用元分析检验「基本情绪有固定神经指纹」的说法：结果发现一致性极低。她开始主张：情绪的类别不是自然界现成的「物种」，而是大脑建构的分类。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">情绪建构论成型（2010s）</div><div class="flow-body">把「身体预算」「内感受」「预测加工」「概念」四个概念拼成理论：大脑预测身体状态，用概念给感受分类，情绪是「概念化的身体预算」。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">《情绪》与公众传播（2017）</div><div class="flow-body">《情绪》把二十多年证据写成面向大众的书；TED 演讲与播客使其成为「情绪建构论」最知名的代言人。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">延伸：法律、医学与 AI（2018— ）</div><div class="flow-body">把建构论带进「情绪与法律」（如激情杀人、情绪识别技术）与「情绪与 AI」（面部表情识别是否可靠）的讨论；同时继续做跨文化情绪概念研究。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">巴瑞特的著作以论文与学术编著为主，<b>《情绪》是她面向公众的总结性专著</b>；《关于大脑的七个半课》则是更短的普及版。下表择要列出。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1990s—2000s</td><td>情绪结构、情感神经科学系列论文</td><td>论文</td><td>效价/唤醒维度、经验取样、情绪与认知的交互</td></tr>
+            <tr><td>2007</td><td>Handbook of Emotion Regulation（参编）</td><td>编著</td><td>情绪调节手册相关章节；情绪研究的工具书</td></tr>
+            <tr><td>2017</td><td><b>How Emotions Are Made: The Secret Life of the Brain</b></td><td>专著</td><td>本页主角；Houghton Mifflin Harcourt</td></tr>
+            <tr><td>2019</td><td>《情绪》</td><td>中译</td><td>周芳芳译，中信出版集团 1 月，404 页</td></tr>
+            <tr><td>2020</td><td><b>Seven and a Half Lessons About the Brain</b></td><td>专著</td><td>Houghton Mifflin Harcourt；更短的大脑科普</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>巴瑞特发表同行评议论文 275 篇以上，观点横跨情绪科学、心理生理学与认知神经科学；表中只列面向公众的专著与主要中译，期刊论文从略。读《情绪》时可把她的元分析论文（尤其关于「基本情绪指纹」的）当作证据附录。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书十二章细读</h2></div>
+      <p class="sec-sub">全书从前言「情绪是与生俱来的吗？」出发，<b>第 1—4 章拆掉传统情绪观，第 5—8 章建立建构论，第 9—12 章把理论用到生活、健康、法律与动物</b>。点开每张卡片看要点。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">前言</span><div class="chap-t">情绪是与生俱来的吗？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>传统答案：是。基本情绪是进化写好的，被触发就出现。</li>
+            <li>本书的答案：不是。情绪是大脑建构的，概念是文化教的。</li>
+            <li>全书路线：先破「指纹」，再立「建构」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 1 章</span><div class="chap-t">情绪「指纹」是否存在？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「基本情绪」假设：每种情绪有独特的面部表情、生理反应与脑区。</li>
+            <li>元分析证据：愤怒、恐惧、悲伤等没有一致的生理/神经指纹；同一情绪的身体反应差异极大。</li>
+            <li>连「表情」也不是跨文化固定信号：同一张脸可以被不同文化读成不同情绪。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 2 章</span><div class="chap-t">情绪是怎样炼成的？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>大脑是「预测机器」：不断猜测外界发生了什么、身体需要什么。</li>
+            <li>「身体预算」（body budget）：大脑像财务管家一样分配能量、调节血糖、心跳与免疫。</li>
+            <li>情绪 = 大脑用概念对身体感受与情境做出解释，并准备行动。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 3 章</span><div class="chap-t">情绪具有普遍性吗？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>跨文化研究：不同文化对同一情境的情绪命名与体验并不一致。</li>
+            <li>「情绪概念」是学来的：语言、故事、教养把「什么算愤怒、什么算羞耻」教给你。</li>
+            <li>因此，普遍的不是「基本情绪」，而是「大脑会建构情绪」这一机制。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 4 章</span><div class="chap-t">情绪的源头在哪里？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>内感受（interoception）：大脑对身体内部状态的感知，是情绪体验的原材料。</li>
+            <li>效价与唤醒：情感体验的两个基本维度，不是「情绪类别」。</li>
+            <li>情绪不是从外部「输入」的，而是大脑从内部「预测」出来的。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 5 章</span><div class="chap-t">如何成为一个情绪专家？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「情绪粒度」：你能分辨的情绪概念越细，体验与调节就越精确。</li>
+            <li>情绪专家不是「控制情绪」，而是「更会分辨与解释身体信号」。</li>
+            <li>概念可以学：读书、学新词、练观察，都能提高粒度。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 6 章</span><div class="chap-t">如何利用情绪进行预测？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>大脑用过去经验预测当下：情绪是「预测」的一部分，而不是「反应」。</li>
+            <li>预测错了，身体就会「重算」——这就是情绪变化的机制。</li>
+            <li>因此，改变情境与概念，就能改变情绪。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 7 章</span><div class="chap-t">社会文化对情绪有什么影响？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>文化提供情绪概念，也提供「什么时候、对谁、怎样表达」的脚本。</li>
+            <li>社会现实（social reality）：人们共同承认的分类会反过来塑造大脑的感知。</li>
+            <li>不同文化的「情绪边界」不同，体验与识别也随之不同。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 8 章</span><div class="chap-t">所有情绪的本质是什么？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>情绪不是「东西」，而是「过程」：大脑对身体预算的概念化。</li>
+            <li>「情绪」与「认知」不是两套系统：它们共用预测、概念与身体预算的机制。</li>
+            <li>结论：情绪是「意义建构」的一种。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 9 章</span><div class="chap-t">如何掌控情绪？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>调节情绪不是「压住」，而是改变预测：换情境、换概念、换解释。</li>
+            <li>「情绪调节」的三种入口：身体（呼吸、睡眠、运动）、环境、概念（重新命名）。</li>
+            <li>这些方法之所以有效，是因为情绪本来就是建构的。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 10 章</span><div class="chap-t">情绪波动会导致疾病吗？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>长期身体预算失衡（慢性压力、睡眠不足、孤独）会增加疾病风险。</li>
+            <li>情绪不是「心理小事」，它与心血管、免疫、代谢健康相连。</li>
+            <li>「情绪专家」式的调节，有实际的健康价值。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 11 章</span><div class="chap-t">情绪失控，就可以激情杀人？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>法律中的「激情犯罪」假设：情绪是失控的、不可抗的。</li>
+            <li>建构论说：情绪不是「失控」，而是大脑在当时做出的解释与行动准备。</li>
+            <li>这对「情绪识别」技术（读脸判情绪）也提出质疑：没有固定指纹，就没有可靠读法。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 12 章</span><div class="chap-t">动物也有情绪吗？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>如果情绪需要「概念」，动物有没有情绪概念？</li>
+            <li>作者的回答：动物有情感（affect）与身体预算，但是否有「情绪」取决于它是否有类似的概念系统。</li>
+            <li>这条边界仍在争论中。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这本书的证据主要来自「元分析 + 实验 + 跨文化研究」，但它同时是论战性写作：作者明确站在「建构论」一边，对手是「基本情绪论」。<b>若只读四章，读第 1 章（拆指纹）、第 2 章（立建构）、第 5 章（情绪粒度）、第 11 章（法律与 AI 应用）；想检验它的软肋，可对照基本情绪论学者（如 Ekman 一派）的回应。</b></div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>情绪建构、身体预算、内感受、预测加工、情绪概念、情绪粒度</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">情绪建构（constructed emotion）</div><p>情绪不是被触发的固定反应，而是大脑用概念对身体感受与情境做出的解释。<b>「建构」不是说情绪是假的，而是说它是大脑主动生成的。</b></p></div>
+        <div class="concept"><div class="ct">身体预算（body budget）</div><p>大脑像财务管家一样，持续预测并调配身体的能量、水分、盐分与氧气。情绪与「身体预算」的盈亏密切相关： 预算失衡，情绪就容易失控。</p></div>
+        <div class="concept"><div class="ct">内感受（interoception）</div><p>大脑对身体内部状态（心跳、呼吸、肠胃、体温）的感知。它是情绪体验的原材料：大脑先有「身体感觉」，再用概念给它命名。</p></div>
+        <div class="concept"><div class="ct">预测加工（predictive processing）</div><p>大脑不是被动接收信息，而是不断预测外界与身体状态，再用感官输入修正预测。情绪是这套预测机制的一部分。</p></div>
+        <div class="concept"><div class="ct">情绪概念（emotion concepts）</div><p>文化教给你的「情绪分类」：什么算愤怒、什么算羞耻、什么算「有点烦」。概念越细，体验与识别越精确——这就是「情绪粒度」。</p></div>
+        <div class="concept"><div class="ct">情绪粒度（emotional granularity）</div><p>用更精细的概念区分情绪体验的能力。粒度越高，越不容易「一团火」式地爆发，也越能做出细致的情境判断。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>两种情绪观 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最值得记下来的一页：<b>「传统基本情绪观」与「情绪建构论」到底差在哪儿？</b>下表并排列出，并附版本与关键信息速查。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>传统基本情绪观</th><th>情绪建构论（本书）</th></tr></thead>
+          <tbody>
+            <tr><td>情绪来源</td><td>进化写好的基本模块，被情境触发</td><td>大脑用概念对身体感受与情境的解释</td></tr>
+            <tr><td>是否有「指纹」</td><td>每种情绪有独特的面部表情、生理与脑区</td><td>没有固定指纹；同情绪在不同情境差异极大</td></tr>
+            <tr><td>跨文化普遍性</td><td>基本情绪普遍，表情可全球识别</td><td>概念是文化习得的；边界与体验因文化而异</td></tr>
+            <tr><td>身体的作用</td><td>情绪的身体反应是「输出」</td><td>身体预算是「输入」，内感受是原材料</td></tr>
+            <tr><td>情绪与认知</td><td>两套系统，情绪常与理性对立</td><td>共用预测、概念与身体预算机制</td></tr>
+            <tr><td>如何改变情绪</td><td>控制、压抑、发泄</td><td>换情境、换概念、调身体；提高情绪粒度</td></tr>
+            <tr><td>典型应用</td><td>情绪识别、基本情绪训练</td><td>情绪调节、健康教育、反思法律与 AI 的情绪识别</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（书中口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>Houghton Mifflin Harcourt，2017</td></tr>
+            <tr><td>中译本</td><td>周芳芳译，中信出版集团，2019 年 1 月，404 页，ISBN 9787508697857，68 元</td></tr>
+            <tr><td>全书结构</td><td>前言 + 12 章</td></tr>
+            <tr><td>核心概念</td><td>情绪建构、身体预算、内感受、预测加工、情绪概念、情绪粒度</td></tr>
+            <tr><td>作者关键年</td><td>1963 年生于多伦多；1986 年多伦多大学学士；1992 年滑铁卢大学博士；2010 年起任教东北大学</td></tr>
+            <tr><td>主要荣誉</td><td>NIH 院长先锋奖（2007）、美国艺术与科学院院士（2018）、古根海姆奖（2019）、APA 杰出科学贡献奖（2021）</td></tr>
+            <tr><td>主要争议</td><td>基本情绪论者不认同「无指纹」；「建构论是否可检验」也有争论</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>「没有指纹」不等于「情绪没有生理基础」。巴瑞特并不否认情绪伴随身体变化，她反对的是「每种情绪有一套固定、可单独识别的身体/神经签名」。<b>把本书读成「情绪是编出来的、可以随便改」也是误读：建构受身体预算、过去经验与文化概念的共同约束。</b></div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原版与中译目录所作的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>情绪不是被触发的反应，而是大脑用概念对身体感觉做出的解释。</q><cite>—— 全书核心命题（据第 2、8 章意译）</cite></div>
+      <div class="quote-box"><q>找不到「愤怒的身体」：同一种情绪在不同人身上可以有完全不同的生理反应。</q><cite>—— 第 1 章「情绪指纹是否存在」主旨（意译）</cite></div>
+      <div class="quote-box"><q>大脑像管家一样管理身体预算，情绪是它发出的信号。</q><cite>—— 第 2 章「身体预算」主旨（意译）</cite></div>
+      <div class="quote-box"><q>你能分辨的情绪概念越多，你的情绪生活就越精细。</q><cite>—— 第 5 章「情绪粒度」主旨（意译）</cite></div>
+      <div class="quote-box"><q>文化教你什么算愤怒、什么算羞耻，也教你什么时候该有什么情绪。</q><cite>—— 第 7 章「社会文化对情绪的影响」主旨（意译）</cite></div>
+      <div class="quote-box"><q>如果情绪没有固定指纹，靠读脸识别情绪的技术就站不住脚。</q><cite>—— 第 11 章「情绪失控与激情杀人」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《情绪》，<b>不必被神经科学术语吓住</b>；先抓住「没有指纹 → 预测与身体预算 → 概念建构」这条线，再用第 5、9、11 章看它如何落到生活。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（破旧）</b>：前言 + 第 1 章。先接受「基本情绪没有指纹」这一经验证据，再往下读；否则会觉得作者在「否定情绪」。</li>
+            <li><b>立新（建构）</b>：第 2、4、7、8 章。重点看「身体预算」「内感受」「概念」如何拼成情绪；可把第 6 章「预测」当作机制补充。</li>
+            <li><b>应用（生活与争论）</b>：第 5、9、10、11 章；再读第 12 章看动物情绪边界。与本馆《理性之谜》《认知工具》对读：三本书都在反对「大脑里有一套套天生模块」，但巴瑞特用「预测 + 概念」，梅西耶用「论辩模块」，海斯用「文化装配」。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本</b>：《情绪》，周芳芳译，中信出版集团 2019 年 1 月，404 页，ISBN 9787508697857，定价 68 元。</li>
+            <li><b>英文原版</b>：<i>How Emotions Are Made: The Secret Life of the Brain</i>, Houghton Mifflin Harcourt, 2017。</li>
+            <li><b>作者前作/后作</b>：《关于大脑的七个半课》（2020）。</li>
+            <li><b>延伸对读</b>：梅西耶与斯珀伯《理性之谜》；海斯《认知工具》；达马西奥《笛卡尔的错误》（情绪与身体预算的经典）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①「情绪没有指纹」的元分析结论受到基本情绪论者的反驳：批评认为元分析合并了不同实验范式，可能掩盖了真实的一致性；②「建构论」如何被证伪、概念如何测量，学界仍有争论；③ 书中对法律与 AI 情绪识别的批评带有政策立场，读者可分开看「机制主张」与「政策主张」。<b>把第 1 章的证据与第 2 章的理论分开评估，最容易看清这本书的位置。</b></div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">她把「情绪」从进化心理学的「基本模块」清单里拉了出来，重新放回大脑、身体与文化的互动中。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>2007</td><td>NIH 院长先锋奖</td><td>美国国立卫生研究院</td></tr>
+            <tr><td>2009</td><td>美国科学促进会会士</td><td>AAAS Fellow</td></tr>
+            <tr><td>2012</td><td>加拿大皇家学会会士</td><td>Royal Society of Canada</td></tr>
+            <tr><td>2017</td><td>《情绪》出版</td><td>Houghton Mifflin Harcourt</td></tr>
+            <tr><td>2018</td><td>美国艺术与科学院院士</td><td>同年获 APS 导师奖</td></tr>
+            <tr><td>2019</td><td>古根海姆奖；任 APS 主席</td><td>2019—2020 年任美国心理科学协会主席</td></tr>
+            <tr><td>2021</td><td>APA 杰出科学贡献奖</td><td>美国心理学会</td></tr>
+            <tr><td>2025</td><td>APS William James 会士奖</td><td>该奖表彰终身科学贡献</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「情绪建构论」的核心。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 巴瑞特反对的「传统情绪观」主要指什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 情绪是大脑用概念建构的</div><div class="q-opt" data-o="B">B. 每种基本情绪有固定的身体/神经指纹，被情境触发，跨文化普遍</div><div class="q-opt" data-o="C">C. 情绪受文化影响</div><div class="q-opt" data-o="D">D. 情绪与身体健康有关</div></div>
+        <div class="q-exp"><b>答案 B。</b>她反对「基本情绪 = 固定指纹 + 触发反应」的图景；她用元分析说明找不到这样的指纹（第 1 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 「身体预算」在书中指什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 一个人每天花多少钱</div><div class="q-opt" data-o="B">B. 大脑对体内能量、水分、盐分等资源的持续预测与调配</div><div class="q-opt" data-o="C">C. 情绪调节的训练方法</div><div class="q-opt" data-o="D">D. 身体对情绪的压抑</div></div>
+        <div class="q-exp"><b>答案 B。</b>大脑像财务管家一样管理身体资源；预算失衡与情绪体验、健康都有关（第 2、10 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 「情绪粒度」是什么意思？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 情绪有多强烈</div><div class="q-opt" data-o="B">B. 用多精细的概念区分情绪体验的能力</div><div class="q-opt" data-o="C">C. 情绪持续多长时间</div><div class="q-opt" data-o="D">D. 一个人能同时感受几种情绪</div></div>
+        <div class="q-exp"><b>答案 B。</b>粒度越高，越能分辨「有点失望」与「很挫败」的区别，也越能精确调节（第 5 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 按建构论，文化如何影响情绪？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 文化只影响情绪的表达，不影响体验</div><div class="q-opt" data-o="B">B. 文化提供情绪概念与表达脚本，从而塑造体验、识别与调节</div><div class="q-opt" data-o="C">C. 文化决定基本情绪的生理指纹</div><div class="q-opt" data-o="D">D. 文化对情绪没有影响</div></div>
+        <div class="q-exp"><b>答案 B。</b>情绪概念是文化习得的：语言、故事、教养告诉你「什么算愤怒、什么时候该害怕」，因此体验与识别都会因文化而异（第 3、7 章）。</div>
+      </div>
+      <div class="q-item" data-a="A">
+        <div class="q-q">5. 作者为什么批评「读脸识别情绪」的技术？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 因为情绪没有固定指纹，面部动作不能可靠对应情绪类别</div><div class="q-opt" data-o="B">B. 因为技术太贵</div><div class="q-opt" data-o="C">C. 因为动物也有情绪</div><div class="q-opt" data-o="D">D. 因为情绪只能靠语言表达</div></div>
+        <div class="q-exp"><b>答案 A。</b>第 1、11 章：同一张脸在不同文化/情境里可能被读成不同情绪，没有固定指纹，读脸判情绪就缺乏可靠基础。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键数字据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://lisafeldmanbarrett.com/about" target="_blank" rel="noopener">Lisa Feldman Barrett 官网 · About ↗</a></div><div class="s-d">现任职务、研究领域、主要著作与奖项。</div><span class="s-tag">作者主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://cos.northeastern.edu/wp-content/uploads/2016/08/Barrett.pdf" target="_blank" rel="noopener">东北大学 · Lisa Feldman Barrett CV ↗</a></div><div class="s-d">学历（1986 多伦多、1992 滑铁卢）、任教经历与奖项清单。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://book.cppinfo.cn/Encyclopedias/home/Index/3336861" target="_blank" rel="noopener">国家出版发行信息平台 ·《情绪》 ↗</a></div><div class="s-d">中译本出版社、译者、出版时间、ISBN、页数与目录。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Lisa_Feldman_Barrett" target="_blank" rel="noopener">Wikipedia · Lisa Feldman Barrett ↗</a></div><div class="s-d">生年出生地、学历、任职与「情绪建构论」概述。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/How_Emotions_Are_Made" target="_blank" rel="noopener">Wikipedia · How Emotions Are Made ↗</a></div><div class="s-d">英文原版出版信息与主要论点。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E6%83%85%E7%BB%AA/23359261" target="_blank" rel="noopener">百度百科 ·《情绪》 ↗</a></div><div class="s-d">中译本出版信息与「情绪建构论」提要。</div><span class="s-tag">内容核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=%22How+Emotions+Are+Made%22+review" target="_blank" rel="noopener">Google Scholar · 检索本书书评 ↗</a></div><div class="s-d">基本情绪论者的回应与学界对建构论的批评。</div><span class="s-tag">学术争论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以中信出版集团 2019 年版为准，英文原版为 Houghton Mifflin Harcourt 2017 年版。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：莉萨·费德曼·巴瑞特《情绪》（2017）结构化梳理，依据作者官网、东北大学 CV、国家出版发行信息平台及公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 从细菌到巴赫再回来</title>
+<meta name="description" content="丹尼尔·丹尼特《从细菌到巴赫再回来：心智的进化》精读专题：达尔文、图灵与休谟的三次推理倒置如何解释「无须理解也能胜任」，语言与模因如何把思维工具装进大脑，意识为何是进化的「用户错觉」；含作者年表、思想五幕、著作谱系、十五章细读、核心命题、对照表、短引文、阅读路径与版本、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F6F3FF!important;background-image:linear-gradient(135deg,#EDE9FE 0%,#FAF8FF 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#7E22CE,#4C1D95)!important}
+.hero-quote{border-left-color:#7E22CE!important}
+.eyebrow{color:#7E22CE!important;background:#7E22CE1A!important}
+.eyebrow i{background:#7E22CE!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书十五章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>三次倒置 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 书中章节结构、年代与奖项按 W. W. Norton 2017 年英文原版及中国纺织出版社·湛庐 2024 年中译本（冯文婧、郭瑞东译）的通行口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="cognitive-gadgets.html">认知工具 <span class="ar">↗</span></a>
+        <a href="darwins-unfinished-symphony.html">未完成的进化 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 心智的进化</div>
+        <h1>从细菌到巴赫再回来<span class="thin">DANIEL C. DENNETT · FROM BACTERIA TO BACH AND BACK · 2017</span></h1>
+        <div class="hero-meta"><span>作者 <b>丹尼尔·丹尼特（Daniel C. Dennett）</b></span><span>原版 <b>W. W. Norton &amp; Company · 2017</b></span><span>中译 <b>中国纺织出版社 · 湛庐 · 2024</b></span><span>结构 <b>3 部分 + 15 章 + 附录</b></span></div>
+        <div class="hero-quote">
+          「心智不是从天上掉下来的，也不是基因一口气写成的：它是自然选择、大脑与文化三个人手拉手，从「无须理解也能胜任」一路攒出来的。」
+          <em>——《从细菌到巴赫再回来》核心命题（据英文原版与中译本目录意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">细菌<br>巴赫</div>
+          <div class="bp-r">D. DENNETT · 2017</div>
+        </div>
+        <div class="cap">大历史精读专题<br>文化如何把心智装回大脑</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>从细菌到巴赫，中间没有一位「智能设计者」；自然选择能造出「无须理解也能胜任」的器官，图灵机能造出「无须理解也能胜任」的计算，而人类心智则是文化把一套套「思维工具」（最重要的载体是语言与模因）装进大脑之后，才出现的「理解」。</b></p>
+      <div class="tldr">
+        <h3>理解不是起点，而是「无须理解的胜任」层层堆出来的结果</h3>
+        <p>丹尼尔·丹尼特（Daniel C. Dennett，1942 年 3 月 28 日生于美国波士顿，2024 年 4 月 19 日逝世），哈佛大学哲学学士（1963），牛津大学哲学博士（1965，师从吉尔伯特·赖尔）；1971 年起任教于塔夫茨大学，长期任哲学教授并主持认知研究中心，是当代最有影响力的心灵哲学家与认知科学家之一，与道金斯、哈里斯、希钦斯并称「新无神论四骑士」。《从细菌到巴赫再回来》（英文原版 <i>From Bacteria to Bach and Back: The Evolution of Minds</i>，W. W. Norton，2017）是他晚年对「心智如何从无意识中产生」的总结，中译本 2024 年 2 月由中国纺织出版社·湛庐出版（冯文婧、郭瑞东译，548 页，169.9 元）。</p>
+        <p>书名就是路线图：<b>「从细菌到巴赫」是向前走——从单细胞到人类心智；「再回来」是往回看——一旦有了会理解的心智，我们才能反身理解「它是怎么来的」。</b>丹尼特把这条路线拆成三次「推理倒置」：达尔文把「设计需要设计者」倒过来，自然选择无须理解就能产出好像被设计的结果；图灵把「计算需要理解」倒过来，机器无须理解也能胜任复杂任务；休谟把「经验是直接给定的」倒过来，我们以为自己在看世界，其实一切都在大脑里被建构。</p>
+        <p>在这条路线里，<b>文化是最后一块拼图</b>：语言、词语、技术、制度都是「模因」——能在人与人之间复制、变异、选择的文化单位。它们像软件一样被安装进大脑，把原本只会做局部任务的神经元，训练成能「理解」、能「追问理由」的心智。所谓意识，丹尼特说，不是神秘的内在剧场，而是进化出来的「用户错觉」：界面简洁好用，底层却复杂无比。<b>这也解释了书名最后的警告：如果人类不珍视地球与同胞，「我们就会从巴赫回到细菌」。</b></p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 达尔文倒置</div><h4>无须理解，也能胜任</h4><p>自然选择没有目标、没有设计者，却能造出眼睛、翅膀与大脑这类「看起来像被设计」的东西。「胜任」不必以「理解」为前提——这是全书的第一块地基。</p></div>
+          <div class="tldr-card"><div class="n">02 · 图灵倒置</div><h4>机器也会「不用懂」地做事</h4><p>图灵机证明：只要步骤足够机械，复杂计算不需要操作者理解自己在算什么。丹尼特借此说明，大脑里绝大多数「聪明」也是无须理解的局部过程。</p></div>
+          <div class="tldr-card"><div class="n">03 · 休谟倒置</div><h4>意识是用户错觉</h4><p>我们经验到的颜色、甜味、自我，都是大脑建构出来的「界面」。意识之所以显得简单统一，正因为它把底层的复杂过程藏了起来。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>15</small> 章</div><div class="l">3 部分 + 15 章 + 附录</div></div>
+        <div class="stat"><div class="v">1942</div><div class="l">作者丹尼特出生于美国波士顿（2024 年逝世）</div></div>
+        <div class="stat"><div class="v"><small>2017</small></div><div class="l">W. W. Norton 英文原版</div></div>
+        <div class="stat"><div class="v"><small>2024</small></div><div class="l">中国纺织出版社·湛庐中译本（548 页）</div></div>
+        <div class="stat"><div class="v"><small>3</small> 次倒置</div><div class="l">达尔文、图灵、休谟</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从波士顿到塔夫茨：<b>他用五十多年时间，只做一件事——把「心智」放回自然世界。</b>生平据塔夫茨大学、丹尼特个人网站与公开传记资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1942</div><h4>3 月 28 日生于波士顿</h4><p>在美国新英格兰地区成长，后进入哈佛大学学习哲学。</p></div>
+        <div class="tl-i"><div class="yr">1963</div><h4>哈佛大学哲学学士</h4><p>本科期间对哲学与认知科学产生兴趣。</p></div>
+        <div class="tl-i"><div class="yr">1965</div><h4>牛津大学哲学博士</h4><p>师从吉尔伯特·赖尔（Gilbert Ryle），博士论文研究意图与意识；此后任加州大学欧文分校助理教授。</p></div>
+        <div class="tl-i"><div class="yr">1971</div><h4>转入塔夫茨大学</h4><p>此后在塔夫茨任教逾半个世纪，主持认知研究中心；1975 年任教授。</p></div>
+        <div class="tl-i"><div class="yr">1978</div><h4>《头脑风暴》</h4><p>论文集，开始系统阐述「意向立场」与功能主义。</p></div>
+        <div class="tl-i"><div class="yr">1987</div><h4>《意向立场》</h4><p>提出以「信念—欲望」解释系统行为的「意向立场」。</p></div>
+        <div class="tl-i"><div class="yr">1991</div><h4>《意识的解释》</h4><p>提出「多重草稿」模型，反对笛卡尔剧场，引发广泛争论。</p></div>
+        <div class="tl-i"><div class="yr">1995</div><h4>《达尔文的危险观念》</h4><p>系统阐述「无须理解的胜任」与「达尔文式推理倒置」。</p></div>
+        <div class="tl-i"><div class="yr">2001</div><h4>获让·尼科奖</h4><p>被普遍视为心智哲学领域的最高荣誉之一。</p></div>
+        <div class="tl-i"><div class="yr">2012</div><h4>获伊拉斯谟奖</h4><p>荷兰表彰其人文科学贡献。</p></div>
+        <div class="tl-i"><div class="yr">2013</div><h4>《直觉泵和其他思考工具》</h4><p>把哲学家常用的思想工具整理成册，成为畅销书。</p></div>
+        <div class="tl-i"><div class="yr">2017</div><h4>《从细菌到巴赫再回来》出版</h4><p>W. W. Norton；晚年心智哲学的总结。</p></div>
+        <div class="tl-i"><div class="yr">2024</div><h4>中译本出版；4 月 19 日逝世</h4><p>中国纺织出版社·湛庐 2 月推出中译本；丹尼特于 4 月 19 日去世，享年 82 岁。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">把半个世纪的哲学压成五幕：<b>从「心智是什么」，一路走到「心智是从哪里长出来的」。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">功能主义与意向立场（1969—1980s）</div><div class="flow-body">《内容与意识》《头脑风暴》《意向立场》：把心理状态看作功能角色，把「相信」「想要」当作可用的解释立场——为后来的进化叙事打下概念地基。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">意识的自然化（1990s）</div><div class="flow-body">《意识的解释》以「多重草稿」模型反对「笛卡尔剧场」；《达尔文的危险观念》提出「达尔文式推理倒置」，解释「无须理解也能胜任」。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">模因与文化进化（1990s—2000s）</div><div class="flow-body">把道金斯的「模因」拿来解释文化复制，又不断修正它与基因的类比：文化单位不像基因那样离散、保真，但这不等于文化不进化。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">宗教、自由意志与哲学普及（2003—2013）</div><div class="flow-body">《自由进化》《打破魔咒》《直觉泵和其他思考工具》：一边拆解「自由意志」「宗教」的直觉，一边把哲学工具交给普通读者。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">心智进化的总体解释（2017）</div><div class="flow-body">《从细菌到巴赫再回来》把进化、大脑、语言、模因与意识装进一个叙事：<b>理解是文化的产物，而文化本身也是进化的产物。</b></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">丹尼特的著作是一串连续的问题：<b>从「心灵是什么」到「意识如何解释」，再到「心智如何在文化里长出来」。</b>下表择要列专著，按初版年份排。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1969</td><td><b>Content and Consciousness</b></td><td>专著</td><td>Routledge；内容与意识的二分框架，丹尼特的第一本专著</td></tr>
+            <tr><td>1978</td><td><b>Brainstorms</b></td><td>论文集</td><td>MIT Press；意向立场、功能主义与「信念—欲望」解释</td></tr>
+            <tr><td>1987</td><td><b>The Intentional Stance</b></td><td>专著</td><td>MIT Press；「意向立场」的系统阐述</td></tr>
+            <tr><td>1991</td><td><b>Consciousness Explained</b></td><td>专著</td><td>Little, Brown；多重草稿模型与「笛卡尔剧场」批判</td></tr>
+            <tr><td>1995</td><td><b>Darwin's Dangerous Idea</b></td><td>专著</td><td>Simon &amp; Schuster；达尔文式推理倒置与「无须理解的胜任」</td></tr>
+            <tr><td>2003</td><td><b>Freedom Evolves</b></td><td>专著</td><td>Viking；自由意志的进化解释</td></tr>
+            <tr><td>2006</td><td><b>Breaking the Spell</b></td><td>专著</td><td>Viking；宗教作为文化现象的进化研究</td></tr>
+            <tr><td>2013</td><td><b>Intuition Pumps and Other Tools for Thinking</b></td><td>专著</td><td>W. W. Norton；中译《直觉泵和其他思考工具》</td></tr>
+            <tr><td>2017</td><td><b>From Bacteria to Bach and Back</b></td><td>专著</td><td>本页主角；W. W. Norton；中译 2024 年中国纺织出版社·湛庐</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>表中只列可交叉核对的主要专著；丹尼特另有大量论文、选集与合著（如与 Caruso 合著的《Just Deserts》）。《从细菌到巴赫再回来》可视为他一生线索的总汇：达尔文（1995）+ 意识（1991）+ 模因（1990s）+ 语言（2010s）。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书十五章细读</h2></div>
+      <p class="sec-sub">全书分三部分：<b>第一部分倒置我们的世界观（第 1—5 章），第二部分从演化到智能设计（第 6—13 章），第三部分把心智翻过来看（第 14—15 章）。</b>点开每张卡片看要点。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">从细菌到巴赫的心智之旅（导论）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>全书路线图：从单细胞到巴赫，再反身追问「这一切是怎么来的」。</li>
+            <li>「笛卡尔伤痕」与「笛卡尔引力」：我们多么容易被「心灵是独立实体」的直觉拉住。</li>
+            <li>预告三次推理倒置：达尔文、图灵、休谟。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">在细菌和巴赫之前</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>为什么以巴赫为题？巴赫的音乐是「智能设计」的里程碑，但它也依赖文化传承与既有规则。</li>
+            <li>先于智能设计的，是自然选择；先于理解的，是「无须理解的胜任」。</li>
+            <li>把「设计」拆成两种：有设计者的设计，与自然选择造成的「好像被设计」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">论理由的起源</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「为什么」有两种：how come（怎么来的）与 what for（为了什么）。</li>
+            <li>自然选择让「为什么」从「为了什么」退回到「怎么来的」；理由（reason）本身也可以有进化史。</li>
+            <li>从「理由」的演化，过渡到「理解」的演化。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">两次奇怪的推理倒置</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>达尔文的倒置：发明者之前先有发明？不——自然选择「先有结果，后有解释」。</li>
+            <li>图灵的倒置：计算不必以理解为前提，机械步骤也能产出智能行为。</li>
+            <li>两重倒置合起来，拆掉了「智能必须来自智能设计者」的成见。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 5 章</span><div class="chap-t">理解的演化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>动物是「被设计来应对环境」的系统；更高动物开始出现「领会」（comprehension）。</li>
+            <li>理解有程度之分：从感知—行动耦合，到预期、学习，再到人类式的反思。</li>
+            <li>关键：理解不是全有或全无，而是一层层叠出来的。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">什么是信息？</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>信息时代的核心问题：语义信息如何可能？</li>
+            <li>从「媒介即讯息」到「设计信息」的区分：基因、语言、书籍都承载信息。</li>
+            <li>把信息放回因果世界，而不是神秘化。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 7 章</span><div class="chap-t">达尔文空间：间奏</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>用「空间」来想演化：把不同谱系、不同机制放进同一张几何图。</li>
+            <li>文化进化是「倒置的达尔文空间」：它借用达尔文机制，又不同于基因进化。</li>
+            <li>为后面几章的文化分析提供工具。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 8 章</span><div class="chap-t">脑子做的脑子</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>大脑不是自顶向下的计算机，而是自底向上的「竞争与联盟」。</li>
+            <li>神经元像「骡子」「白蚁」：单个都不懂全局，合起来却能做大事。</li>
+            <li>大脑如何「拾取」环境中的可承担性（affordance）——这就是「胜任」的神经基础。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 9 章</span><div class="chap-t">词语在文化进化中的作用</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>词语是最成功的「模因」：它们复制、变异、被选择。</li>
+            <li>词语如何繁殖？通过使用、通过被引用、通过在教育中传递。</li>
+            <li>词语不只是交流工具，它们是「思维的把手」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 10 章</span><div class="chap-t">模因视角</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>从模因的视角看文化：不是「人使用文化」，而是「文化借人复制」。</li>
+            <li>模因有什么好处？它把文化变化看成变异—选择—保留的过程。</li>
+            <li>但模因不是基因：离散性、保真度与「位点」都不成立。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 11 章</span><div class="chap-t">模因有什么问题？反对与回应</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>五类反对：模因不存在、不离散、不保真、没有等位基因、无法预测。</li>
+            <li>作者的回应：这些批评针对的是「强模因论」，而弱版本的模因视角仍然有用。</li>
+            <li>文化进化不是拉马克式继承，而是多重机制叠加。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 12 章</span><div class="chap-t">语言的起源</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>先有鸡还是先有蛋：语言需要大脑，大脑也被语言改造。</li>
+            <li>语言不是一次「发明」，而是许多代「猜谜—协作—约定」的累积。</li>
+            <li>从手势、叫声到符号：语言起源的曲折路径。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 13 章</span><div class="chap-t">文化进化的演化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>文化进化本身也在进化：从模仿到教学，从口传到文字，从文字到印刷。</li>
+            <li>「智能设计」的时代：人类开始有意识地设计自己的文化环境。</li>
+            <li>把语言、模因与文化机制收拢成「文化进化」的总图。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 14 章</span><div class="chap-t">意识：进化来的用户错觉</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>意识不是「内在剧场」，而是大脑为自身生成的「用户界面」。</li>
+            <li>颜色、甜味、自我感：都是「用户错觉」——对于使用来说足够真实，对于本体论来说却不是终极实在。</li>
+            <li>休谟式倒置：我们把大脑的建构误当成了世界的直接给予。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 15 章</span><div class="chap-t">后智能设计时代</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>当理解本身成为设计对象：人工智能、基因编辑与自觉的文化工程。</li>
+            <li>我们理解的限度在哪里？「没有手」的智能体会是什么样？</li>
+            <li>结尾的告诫：如果人类不珍视地球与同胞，就会「从巴赫回到细菌」。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这不是一本「心智起源的实证科学报告」，而是哲学家的综合叙事：它的强项是把进化、计算、语言与意识串成一个可理解的故事，弱项是不少关键环节依赖「合理解释」而非可检验的数据。<b>若只读三章，读第 4 章（两次倒置）、第 10—11 章（模因与批评）、第 14 章（意识）；想检验它的软肋，可配合普适达尔文主义与模因论的争论一起读。</b></div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>无须理解的胜任、推理倒置、笛卡尔引力、模因、用户错觉、后智能设计</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">无须理解的胜任（competence without comprehension）</div><p>一个系统可以做出很有成效的行为，却完全不「懂」自己在做什么。自然选择、图灵机、神经网络都如此；丹尼特认为理解是「胜任」堆到足够高之后出现的新层次，而不是万物起点。</p></div>
+        <div class="concept"><div class="ct">推理倒置（strange inversion of reasoning）</div><p>达尔文把「先有设计者才有设计」倒过来；图灵把「先有理解才有计算」倒过来；休谟把「先有世界才有经验」倒过来。三次倒置共同拆掉「心智必须由更高智能设计」的直觉。</p></div>
+        <div class="concept"><div class="ct">笛卡尔引力（Cartesian gravity）</div><p>我们天然倾向于把心灵想成一个独立于身体、坐在「内在剧场」里看世界的实体。丹尼特说，这种直觉像引力一样拉着我们，连科学家也难挣脱。</p></div>
+        <div class="concept"><div class="ct">模因（memes）</div><p>文化中可复制、可变异的单位：词语、观念、技术、旋律。丹尼特承认模因不像基因那样离散、保真，但坚持「模因视角」能解释文化变迁中的选择过程。</p></div>
+        <div class="concept"><div class="ct">用户错觉（user-illusion）</div><p>意识像一个设计良好的软件界面：把底层复杂性隐藏起来，只呈现简洁、统一、可用的「我看到的」「我感到的」。它真实有效，但不是终极的形而上学实在。</p></div>
+        <div class="concept"><div class="ct">后智能设计（post-intelligent design）</div><p>当人类开始有意识地设计文化、语言、AI 乃至自身时，演化进入新阶段。丹尼特既乐观又警惕：理解越强，责任越大。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>三次倒置 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最值得记下来的一页：<b>三次「推理倒置」分别倒置了什么、又各自解释了什么？</b>下表并排列出，并附版本与关键信息速查。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>倒置</th><th>被倒置的直觉</th><th>倒置之后</th><th>解释的现象</th></tr></thead>
+          <tbody>
+            <tr><td>达尔文</td><td>「设计需要设计者」</td><td>自然选择无须理解，也能产出像被设计的结果</td><td>眼睛、翅膀、大脑等「设计感」的来源</td></tr>
+            <tr><td>图灵</td><td>「计算需要理解」</td><td>机械步骤无须理解，也能胜任复杂计算</td><td>人工智能、大脑的「局部胜任」</td></tr>
+            <tr><td>休谟</td><td>「经验是直接给定的」</td><td>我们经验到的世界是大脑建构的「用户界面」</td><td>颜色、甜味、自我感、意识的统一性</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（书中口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>W. W. Norton & Company，2017，xviii + 476 页</td></tr>
+            <tr><td>中译本</td><td>冯文婧、郭瑞东译，中国纺织出版社·湛庐，2024 年 2 月，548 页，ISBN 9787522910635，169.9 元</td></tr>
+            <tr><td>全书结构</td><td>3 部分 + 15 章 + 附录（背景）</td></tr>
+            <tr><td>三部分</td><td>倒置我们的世界／从演化到智能设计／把心智翻过来看</td></tr>
+            <tr><td>核心概念</td><td>无须理解的胜任、推理倒置、笛卡尔引力、模因、用户错觉</td></tr>
+            <tr><td>作者关键年</td><td>1942 年生于波士顿；1963 年哈佛学士；1965 年牛津博士；1971 年起任教塔夫茨</td></tr>
+            <tr><td>主要荣誉</td><td>让·尼科奖（2001）、伊拉斯谟奖（2012）；美国艺术与科学院院士</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>「模因」在本书里不是网络段子的意思，而是道金斯《自私的基因》末尾提出的文化复制单位。丹尼特对模因论做了大量限定：他承认文化传递不是高保真、离散的基因式复制，但仍坚持「变异—选择—保留」的视角有解释力。<b>把本书读成「模因科学」会错失重点；它的核心是「理解如何从无须理解的过程中长出来」。</b></div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原版与中译目录所作的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>自然选择不需要理解，也能造出好像被设计过的东西。</q><cite>—— 第 4 章「两次奇怪的推理倒置」主旨（意译）</cite></div>
+      <div class="quote-box"><q>机器可以胜任复杂任务，却完全不必理解自己在做什么。</q><cite>—— 第 4 章论图灵（意译）</cite></div>
+      <div class="quote-box"><q>我们以为自己在直接看世界，其实看到的是大脑为我们生成的界面。</q><cite>—— 第 14 章「意识：进化的用户错觉」主旨（意译）</cite></div>
+      <div class="quote-box"><q>词语是最成功的模因：它们借人复制，也改造了人的思维。</q><cite>—— 第 9 章「词语在文化进化中的作用」主旨（意译）</cite></div>
+      <div class="quote-box"><q>理解有程度之分：它不是开关，而是一层层堆起来的高台。</q><cite>—— 第 5 章「理解的演化」主旨（意译）</cite></div>
+      <div class="quote-box"><q>如果我们不珍视地球与同胞，就会从巴赫再退回细菌。</q><cite>—— 全书结尾喻意（据末章意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《从细菌到巴赫再回来》，<b>不必被哲学史细节吓住</b>；先抓住「三次倒置」与「无须理解的胜任」，再顺着模因、语言、意识三章往下读。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（框架）</b>：第 1、4 章 + 本页「三次倒置」对照表。先弄清达尔文、图灵、休谟各倒置了什么。</li>
+            <li><b>中段（文化）</b>：第 6—13 章较厚，可先读第 9—11 章（词语、模因、反对与回应）与第 12—13 章（语言起源、文化进化）；重点看作者如何用「文化进化」解释语言与思维工具。</li>
+            <li><b>收束（意识与警告）</b>：第 14—15 章；再与《认知工具》《未完成的进化》对读——丹尼特讲「文化把思维工具装进大脑」，海斯讲「认知工具在童年被装配」，拉兰德讲「文化驱动心智进化」，三人说的是同一件事的三种语言。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本</b>：《从细菌到巴赫再回来》，冯文婧、郭瑞东译，中国纺织出版社·湛庐，2024 年 2 月，548 页，ISBN 9787522910635，定价 169.9 元。</li>
+            <li><b>英文原版</b>：<i>From Bacteria to Bach and Back: The Evolution of Minds</i>, W. W. Norton &amp; Company, 2017。</li>
+            <li><b>作者前作</b>：《意识的解释》（1991）、《达尔文的危险观念》（1995）、《直觉泵和其他思考工具》（2013）。</li>
+            <li><b>延伸对读</b>：道金斯《自私的基因》（模因概念来源）；海斯《认知工具》；拉兰德《未完成的进化》；克里斯蒂安森与查特《语言游戏》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>① 模因论在学界争议很大：批评者认为文化传递不满足「复制子」条件，模因概念多余（第 11 章列出的反对意见值得细读）；② 「意识是用户错觉」是强主张，不少哲学家与神经科学家不接受这种取消论/幻觉论式的解释；③ 本书是哲学综合而非实证报告，很多环节是「合理叙事」而非「已证结论」。<b>把它当作一张地图，而不是一份实验报告。</b></div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">半个世纪的心灵哲学工作，让「自然化的心智」成为英语哲学的主流议题之一。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1969</td><td>《内容与意识》出版</td><td>Routledge；丹尼特的第一本专著</td></tr>
+            <tr><td>1987</td><td>《意向立场》</td><td>MIT Press</td></tr>
+            <tr><td>1991</td><td>《意识的解释》</td><td>Little, Brown；多重草稿模型</td></tr>
+            <tr><td>1995</td><td>《达尔文的危险观念》</td><td>Simon &amp; Schuster；达尔文式倒置</td></tr>
+            <tr><td>2001</td><td>获让·尼科奖</td><td>Jean Nicot Prize；心智哲学重要奖项</td></tr>
+            <tr><td>2012</td><td>获伊拉斯谟奖</td><td>荷兰伊拉斯谟奖，表彰人文贡献</td></tr>
+            <tr><td>2017</td><td>《从细菌到巴赫再回来》</td><td>W. W. Norton</td></tr>
+            <tr><td>2024</td><td>中译本出版；4 月 19 日逝世</td><td>中国纺织出版社·湛庐；享年 82 岁</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「三次倒置」与「无须理解的胜任」。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="A">
+        <div class="q-q">1. 「无须理解的胜任」是什么意思？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 一个系统不必理解自己在做什么，也能做出有成效的行为</div><div class="q-opt" data-o="B">B. 只有理解了才能胜任</div><div class="q-opt" data-o="C">C. 机器永远不会胜任任何任务</div><div class="q-opt" data-o="D">D. 理解是基因预装的</div></div>
+        <div class="q-exp"><b>答案 A。</b>自然选择、图灵机与大脑的许多局部过程都能「不必理解而胜任」；理解是后来叠上去的层次（第 4—5 章）。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">2. 下列哪一项不是丹尼特所说的「推理倒置」？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 达尔文：设计不需要设计者</div><div class="q-opt" data-o="B">B. 图灵：计算不需要理解</div><div class="q-opt" data-o="C">C. 休谟：经验是直接给予的</div><div class="q-opt" data-o="D">D. 休谟：经验是大脑建构的界面</div></div>
+        <div class="q-exp"><b>答案 C。</b>休谟的倒置恰恰是：我们以为经验直接给予，其实是大脑建构的「用户界面」；A、B、D 都是倒置后的说法（第 4、14 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 「笛卡尔引力」在书中指什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 一种物理力</div><div class="q-opt" data-o="B">B. 我们把心灵想成独立实体、坐在「内在剧场」里看世界的直觉倾向</div><div class="q-opt" data-o="C">C. 大脑神经元的电活动</div><div class="q-opt" data-o="D">D. 文化传播的吸引力</div></div>
+        <div class="q-exp"><b>答案 B。</b>笛卡尔把心灵与身体二分；丹尼特说这种直觉像引力一样拉着我们，连科学家也难挣脱（第 1、14 章）。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">4. 丹尼特对「模因」的态度是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 完全否定模因概念</div><div class="q-opt" data-o="B">B. 认为模因与基因完全一样，是离散、高保真的复制子</div><div class="q-opt" data-o="C">C. 承认模因不像基因那样离散保真，但认为「模因视角」仍有解释力</div><div class="q-opt" data-o="D">D. 认为文化不需要任何进化解释</div></div>
+        <div class="q-exp"><b>答案 C。</b>第 11 章列出五类批评并回应：他强调自己用的是弱版本的模因视角，文化进化是多机制叠加，不是拉马克式继承。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 「意识是进化的用户错觉」这一说法想表达什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 意识不存在，是幻觉</div><div class="q-opt" data-o="B">B. 意识像设计良好的界面：把底层复杂性藏起来，呈现简洁、统一的经验</div><div class="q-opt" data-o="C">C. 意识是灵魂的功能</div><div class="q-opt" data-o="D">D. 意识由语言直接决定</div></div>
+        <div class="q-exp"><b>答案 B。</b>丹尼特不是说意识「不真实」，而是说它像用户界面一样有效但非终极实在；颜色、甜味、自我感都是大脑建构的呈现（第 14 章）。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键数字据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Daniel_Dennett" target="_blank" rel="noopener">Wikipedia · Daniel Dennett ↗</a></div><div class="s-d">生卒年、学历、任职、主要著作与奖项。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/From_Bacteria_to_Bach_and_Back" target="_blank" rel="noopener">Wikipedia · From Bacteria to Bach and Back ↗</a></div><div class="s-d">英文原版出版信息与主题概述。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://product.dangdang.com/29694367.html" target="_blank" rel="noopener">当当 ·《从细菌到巴赫再回来》 ↗</a></div><div class="s-d">中译本出版社、译者、出版时间、页数、定价与目录。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E4%BB%8E%E7%BB%86%E8%8F%8C%E5%88%B0%E5%B7%B4%E8%B5%AB%E5%86%8D%E5%9B%9E%E6%9D%A5/64039179" target="_blank" rel="noopener">百度百科 ·《从细菌到巴赫再回来》 ↗</a></div><div class="s-d">中译本 ISBN、页数、目录与「三次倒置」提要。</div><span class="s-tag">内容核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://news.sciencenet.cn/sbhtmlnews/2024/5/379665.shtm" target="_blank" rel="noopener">科学网 · 与常识冲突的心智进化故事 ↗</a></div><div class="s-d">书评：达尔文、图灵、休谟三次推理倒置的解读。</div><span class="s-tag">书评参考</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Intuition_Pumps" target="_blank" rel="noopener">Wikipedia · Intuition Pumps ↗</a></div><div class="s-d">作者后期思想工具的脉络（与本书互文）。</div><span class="s-tag">背景核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Meme" target="_blank" rel="noopener">Wikipedia · Meme ↗</a></div><div class="s-d">模因概念的道金斯来源与学界争论。</div><span class="s-tag">概念背景</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以中国纺织出版社·湛庐 2024 年版为准，英文原版为 W. W. Norton 2017 年版。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：丹尼尔·丹尼特《从细菌到巴赫再回来》（2017）结构化梳理，依据公开传记、出版社信息与书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

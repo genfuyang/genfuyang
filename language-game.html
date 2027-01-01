@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 语言游戏</title>
+<meta name="description" content="莫滕·克里斯蒂安森与尼克·查特《语言游戏：即兴如何创造语言并改变世界》精读专题：语言不是基因预装的语言本能，而是人类在协作猜谜中即兴涌现的文化系统；含作者年表、思想五幕、著作谱系、八章细读、核心命题、语言本能与文化发明对照表、短引文、阅读路径与版本、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F0F9FF!important;background-image:linear-gradient(135deg,#E0F2FE 0%,#F7FCFF 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#0369A1,#0C4A6E)!important}
+.hero-quote{border-left-color:#0369A1!important}
+.eyebrow{color:#0369A1!important;background:#0369A11A!important}
+.eyebrow i{background:#0369A1!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书八章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>两种语言观 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 书中章节结构、年代与奖项按 Basic Books 2022 年英文原版及中信出版集团 2025 年中译本（肖志清译）的通行口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="cultural-origins.html">人类认知的文化起源 <span class="ar">↗</span></a>
+        <a href="cognitive-gadgets.html">认知工具 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 语言作为文化系统</div>
+        <h1>语言游戏<span class="thin">MORTEN H. CHRISTIANSEN &amp; NICK CHATER · THE LANGUAGE GAME · 2022</span></h1>
+        <div class="hero-meta"><span>作者 <b>莫滕·克里斯蒂安森、尼克·查特</b></span><span>原版 <b>Basic Books · 2022</b></span><span>中译 <b>中信出版集团 · 2025</b></span><span>结构 <b>前言 + 8 章 + 后记</b></span></div>
+        <div class="hero-quote">
+          「语言不是一套写在基因里的规则，而是一场持续了几万年的集体猜谜游戏：两个人在互动中即兴比划、猜测、修正，约定一旦被众人接受，就沉淀成了语言。」
+          <em>——《语言游戏》核心命题（据英文原版与中译本目录意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">语言<br>游戏</div>
+          <div class="bp-r">CHRISTIANSEN &amp; CHATER · 2022</div>
+        </div>
+        <div class="cap">大历史精读专题<br>语言是即兴猜谜的产物</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>语言不是乔姆斯基式的「普遍语法」、也不是平克式的「语言本能」；它是一场人类独有的协作猜谜游戏——在无数次「我猜你想说什么」的即兴互动里，约定被临时拼出、被重复固化、被代代传承，最终长成了七千种语言。</b></p>
+      <div class="tldr">
+        <h3>语言是人类即兴协作的文化发明，不是基因预装的本能</h3>
+        <p>莫滕·克里斯蒂安森（Morten H. Christiansen，1963 年生，丹麦认知科学家），爱丁堡大学认知科学博士（1995）；康奈尔大学心理学系 William R. Kenan Jr. 讲席教授、认知科学项目主任，丹麦奥胡斯大学传播与文化学院教授，哈斯金斯实验室高级科学家，圣塔菲研究所客座教授；2021 年当选丹麦皇家科学院外籍院士，2022 年当选挪威皇家科学与文学院外籍院士，2024 年获加州大学默塞德分校杰出认知科学家奖。尼克·查特（Nick Chater，1965 年 5 月 8 日生），剑桥大学三一学院实验心理学学士（1986），爱丁堡大学认知科学与心理学博士（1989）；曾任教于伦敦大学学院、爱丁堡大学、牛津大学，1996 年起任华威大学心理学教授，2005 年起任伦敦大学学院认知与决策科学教授，2010 年起任教于华威商学院；英国学术院院士，2023 年获认知科学学会终身成就奖（Rumelhart 奖）。两人合著《语言游戏》（英文原版 <i>The Language Game: How Improvisation Created Language and Changed the World</i>，Basic Books，2022），中译本 2025 年 7 月由中信出版集团出版（肖志清译，312 页，58 元）。</p>
+        <p>全书要挑战的是「语言本能」范式：乔姆斯基的普遍语法认为，语言能力是一套先天的、专门的语言模块；平克则把它写成《语言本能》。两位作者说：如果语言真是基因预装的器官，为什么七千种语言差异大到几乎找不到简单共性？为什么儿童学语言靠的是「猜」而不是「套规则」？为什么大语言模型能生成流畅句子，却似乎并不「理解」？<b>答案：语言不是生物器官，而是文化工具——它由人即兴创造、在互动中协商、靠文化进化传承。</b></p>
+        <p>他们的核心机制是「猜谜游戏」（charades）：说话者与听者不断猜测对方意图、试探共同约定，意义不是装在词里的「包裹」，而是在互动现场被临时拼出来的。这个过程受大脑的「现在或永不瓶颈」（Now-or-Never bottleneck）约束：我们必须在信息流过的瞬间就处理掉它，于是语言被塑造成短、快、按顺序、可预测的样子。语言结构因此不是「先天语法」，而是「大脑约束 + 文化传递」共同塑造的结果。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 猜谜游戏</div><h4>意义在互动中现拼</h4><p>说话不是把意义「打包」递给对方，而是双方在情境中不断猜、不断修正；约定一旦被重复，就固化成词与语法。</p></div>
+          <div class="tldr-card"><div class="n">02 · 现在或永不瓶颈</div><h4>大脑逼出了语言的样子</h4><p>工作记忆容量有限，信息必须立刻处理；语言于是变得短、快、按顺序、可预测——结构是约束的产物，不是先天规则的展开。</p></div>
+          <div class="tldr-card"><div class="n">03 · 文化进化</div><h4>语言不是生物器官</h4><p>七千种语言的多样性、方言的漂移、手语的诞生都说明：语言是文化系统，靠社会传递与变异演化，而不是基因规定的本能。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>8</small> 章</div><div class="l">前言 + 8 章 + 后记</div></div>
+        <div class="stat"><div class="v">1963</div><div class="l">克里斯蒂安森出生于丹麦</div></div>
+        <div class="stat"><div class="v"><small>2022</small></div><div class="l">Basic Books 英文原版</div></div>
+        <div class="stat"><div class="v"><small>2025</small></div><div class="l">中信出版集团中译本（312 页）</div></div>
+        <div class="stat"><div class="v"><small>7,000</small></div><div class="l">书中提及的世界语言数量级</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">两位作者，一个共同问题：<b>语言到底是被「进化写进大脑」的，还是被「文化造出来」的？</b>他们从 1990 年代开始合作，最终在《语言游戏》里给出回答。生平据康奈尔大学、华威商学院与公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1963</div><h4>克里斯蒂安森出生于丹麦</h4><p>后赴英国爱丁堡大学攻读认知科学。</p></div>
+        <div class="tl-i"><div class="yr">1965</div><h4>查特 5 月 8 日出生</h4><p>后进入剑桥大学三一学院学习实验心理学。</p></div>
+        <div class="tl-i"><div class="yr">1986</div><h4>查特获剑桥大学学士</h4><p>随后赴爱丁堡大学认知科学中心攻读博士。</p></div>
+        <div class="tl-i"><div class="yr">1989</div><h4>查特获爱丁堡大学博士</h4><p>先后在伦敦大学学院、爱丁堡大学、牛津大学任教。</p></div>
+        <div class="tl-i"><div class="yr">1995</div><h4>克里斯蒂安森获爱丁堡大学认知科学博士</h4><p>此后在华盛顿大学、南加州大学、南伊利诺伊大学任职，后转入康奈尔大学。</p></div>
+        <div class="tl-i"><div class="yr">1996</div><h4>查特任华威大学心理学教授</h4><p>2005 年任伦敦大学学院认知与决策科学教授，2010 年加入华威商学院。</p></div>
+        <div class="tl-i"><div class="yr">2001—2009</div><h4>两人合编系列著作</h4><p>《联结主义心理语言学》（2001）、《语言进化》（2003）、《语言共性》（2009）等，奠定合作基础。</p></div>
+        <div class="tl-i"><div class="yr">2016</div><h4>《创造语言》与「现在或永不瓶颈」</h4><p>MIT Press 出版《Creating Language》；同年提出「现在或永不瓶颈」目标论文。</p></div>
+        <div class="tl-i"><div class="yr">2021—2022</div><h4>两人分别当选院士</h4><p>克里斯蒂安森 2021 年当选丹麦皇家科学院外籍院士，2022 年当选挪威皇家科学与文学院外籍院士。</p></div>
+        <div class="tl-i"><div class="yr">2022</div><h4>《语言游戏》出版</h4><p>Basic Books；系统提出「语言是即兴猜谜的文化系统」。</p></div>
+        <div class="tl-i"><div class="yr">2023</div><h4>查特获 Rumelhart 奖</h4><p>认知科学学会终身成就奖。</p></div>
+        <div class="tl-i"><div class="yr">2025</div><h4>中译本出版</h4><p>肖志清译，中信出版集团 7 月，312 页，58 元。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">把两人的研究压成五幕：<b>从「语言是否由大脑塑造」，走到「语言是文化游戏」。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">联结主义与语言学习（1990s）</div><div class="flow-body">用神经网络模型研究语言习得：语言结构可以从一般学习机制中涌现，不必预设先天语法规则。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">语言进化与共性（2000s）</div><div class="flow-body">合编《语言进化》《语言共性》：把语言放回进化与文化传递的框架；提出「语言由大脑塑造」——《Language as Shaped by the Brain》（2008）。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">「现在或永不瓶颈」（2010s）</div><div class="flow-body">2016 年提出：工作记忆极有限，语言必须在信息流过的瞬间被处理；这一约束塑造了语言的短、快、顺序与可预测性。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">文化进化与实验（2010s）</div><div class="flow-body">用「传话游戏」（iterated learning）实验研究语言如何在代际传递中漂移、结构化；把语言当作文化系统来检验。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">《语言游戏》（2022）</div><div class="flow-body">把二十多年研究写成面向大众的书：语言是即兴猜谜的合作游戏，不是基因预装的本能；并讨论 AI 与语言的未来。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">两人各自与合作的著作，构成《语言游戏》的学术底稿：<b>从联结主义模型、语言进化，到「现在或永不」与实验文化进化。</b>下表择要列出。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>2001</td><td><b>Connectionist Psycholinguistics</b>（克里斯蒂安森编）</td><td>编著</td><td>Ablex；联结主义心理语言学</td></tr>
+            <tr><td>2003</td><td><b>Language Evolution</b>（克里斯蒂安森与 Kirby 编）</td><td>编著</td><td>Oxford University Press；语言进化的跨学科讨论</td></tr>
+            <tr><td>2008</td><td><b>Language as Shaped by the Brain</b>（克里斯蒂安森与查特）</td><td>论文</td><td>《行为与脑科学》目标论文；提出语言由一般认知约束塑造</td></tr>
+            <tr><td>2013</td><td><b>Cultural Evolution</b>（克里斯蒂安森与里克森编）</td><td>编著</td><td>MIT Press；社会、技术、语言与宗教的文化进化</td></tr>
+            <tr><td>2016</td><td><b>Creating Language</b>（克里斯蒂安森与查特）</td><td>专著</td><td>MIT Press；整合进化、习得与加工</td></tr>
+            <tr><td>2016</td><td>The Now-or-Never Bottleneck（克里斯蒂安森与查特）</td><td>论文</td><td>《行为与脑科学》目标论文；语言处理的瓶颈理论</td></tr>
+            <tr><td>2022</td><td><b>The Language Game</b>（克里斯蒂安森与查特）</td><td>专著</td><td>本页主角；Basic Books；中译 2025 年中信出版集团</td></tr>
+            <tr><td>2018</td><td><b>The Mind Is Flat</b>（查特）</td><td>专著</td><td>耶鲁大学出版社；中译《思维是平的》中信 2020</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>表中只列可交叉核对的主要图书与目标论文；两位作者另有大量实验论文与编著。读《语言游戏》时，可把 2008 年与 2016 年的两篇目标论文当作理论骨架，把《创造语言》当作学术版。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书八章细读</h2></div>
+      <p class="sec-sub">八章像一场逐步升级的论证：<b>第 1—3 章提出「语言是猜谜游戏」并拆掉「意义装在词里」的直觉，第 4—5 章讲语言秩序如何自发涌现、且与生物进化无关，第 6—8 章把语言放回学习、文化与大脑的循环</b>。点开每张卡片看要点。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">前言</span><div class="chap-t">改变世界的偶然发明</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言像氧气一样不可缺少，却几乎看不见。</li>
+            <li>全书要回答：语言是什么？它从哪来？它为何如此？</li>
+            <li>作者预告：语言不是本能，而是一场偶然开始、持续至今的游戏。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 1 章</span><div class="chap-t">语言是猜谜游戏</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>从「你画我猜」说起：两个人如何在没有任何共同规则的情况下，靠试错达成约定。</li>
+            <li>语言就是这种游戏：说话者在猜「对方会怎么理解」，听者在猜「对方想说什么」。</li>
+            <li>意义不是词语自带的属性，而是互动中临时达成的共识。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 2 章</span><div class="chap-t">语言的转瞬即逝</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「现在或永不瓶颈」：声音流过去就消失，大脑必须在瞬间处理。</li>
+            <li>因此语言必须短、快、按顺序、可预测；工作记忆的容量限制塑造了语法。</li>
+            <li>语言结构不是「规则书」，而是大脑在实时压力下找到的省力方案。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 3 章</span><div class="chap-t">不能承受的意义之轻</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>词义是「稀薄」的：一个词没有固定边界，每次使用都在微调。</li>
+            <li>意义依赖语境、共享背景与「我们大概在说什么」的默契。</li>
+            <li>这解释了为何翻译总有损失、为何语言总在漂移。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 4 章</span><div class="chap-t">混乱边缘的语言秩序</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言既不是完全混乱，也不是完全规则，而是在「有序与无序的边缘」自发涌现秩序。</li>
+            <li>从皮钦语、克里奥尔语到尼加拉瓜手语：秩序可以在没有「语法设计者」的情况下长出来。</li>
+            <li>自组织：局部互动的反复，积累成全局的结构。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 5 章</span><div class="chap-t">无关生物进化的语言进化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言的进化是文化进化，不是基因进化：变化速度、传播方式都不像生物性状。</li>
+            <li>批驳「语言基因」「普遍语法」：语言差异之大，难以用一套先天规则解释。</li>
+            <li>语言多样性（七千种）正是文化进化的产物，而非生物适应的结果。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 6 章</span><div class="chap-t">追随彼此的脚步</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言学习与社会互动：儿童在「猜—被纠正—再猜」中习得语言。</li>
+            <li>「传话游戏」实验：语言在代际传递中会系统性地漂移、变得更易学。</li>
+            <li>语言学习不是「套规则」，而是「参与一场正在进行的游戏」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 7 章</span><div class="chap-t">无限形式，美丽至极</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>七千种语言，差异之大超出「普遍语法」的想象。</li>
+            <li>但多样性并不杂乱：它们都是「同一游戏」在不同社群里的不同玩法。</li>
+            <li>语言多样性本身就是文化进化的证据。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 8 章</span><div class="chap-t">良性循环：大脑、文化和语言</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>大脑提供一般学习与记忆机制；文化提供传递与选择；语言在两者之间循环。</li>
+            <li>语言不是「大脑里长出来的器官」，而是「大脑与文化互相塑造」的产物。</li>
+            <li>「第八次转变」：语言是催化剂，让文化进化反过来改造大脑。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">后记</span><div class="chap-t">语言将引领我们走出奇点危机</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>大语言模型能生成流畅文本，但它不在互动的「现场」，难以真正参与猜谜游戏。</li>
+            <li>作者的判断：AI 的语言能力是「模仿」，人类语言则是「协作」。</li>
+            <li>语言游戏是人类最大的集体发明，也是我们面对 AI 时最该理解的能力。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>本书是论战性写作：对手是乔姆斯基、平克一系的「语言本能 / 普遍语法」。<b>若只读四章，读第 1、2、5、8 章</b>：分别对应「猜谜游戏」「现在或永不」「文化进化」「大脑—文化循环」。想检验它的软肋，可读乔姆斯基派与平克对「语言不是文化发明」的回应（如《语言本能》与《风格感觉》相关章节）。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>猜谜游戏、现在或永不瓶颈、意义稀薄、自组织、文化进化、共同约定</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">猜谜游戏（charades）</div><p>语言的核心比喻：双方在没有完整规则的情况下，靠猜测对方意图、即兴比划与修正来达成理解。语言不是编码—解码，而是协作解谜。</p></div>
+        <div class="concept"><div class="ct">现在或永不瓶颈（Now-or-Never bottleneck）</div><p>工作记忆极小、信息流极快，大脑必须「现在」就处理，否则就「永远」错过。语言因此被塑造成短、快、按顺序、可预测——语法是约束的产物。</p></div>
+        <div class="concept"><div class="ct">意义的稀薄</div><p>词语没有固定、完整的意义边界；每次使用都是一个新的、依赖语境的「临时约定」。这解释了翻译损失、语言漂移与歧义。</p></div>
+        <div class="concept"><div class="ct">自组织（self-organization）</div><p>没有设计者，语言也能从局部互动中长成有秩序的系统：皮钦语、克里奥尔语、尼加拉瓜手语都是证据。</p></div>
+        <div class="concept"><div class="ct">文化进化（cultural evolution）</div><p>语言的变异、传播与选择发生在社会之中，速度远快于基因；七千种语言的多样性正是文化进化的结果。</p></div>
+        <div class="concept"><div class="ct">共同约定（conventions）</div><p>语言规则不是「先天语法」，而是社群在长期互动中沉淀下来的约定；约定可以被协商、被改变、被代代传递。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>两种语言观 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最值得记下来的一页：<b>「语言本能」与「语言游戏」两种图景，差在哪儿？</b>下表并排列出，并附版本与关键信息速查。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>语言本能观（乔姆斯基／平克）</th><th>语言游戏观（本书）</th></tr></thead>
+          <tbody>
+            <tr><td>语言能力来源</td><td>先天、专门的语言模块与普遍语法</td><td>一般认知机制 + 社会互动 + 文化传递</td></tr>
+            <tr><td>意义在哪里</td><td>意义由词与句法决定，可编码</td><td>意义在互动中临时协商，依语境而变</td></tr>
+            <tr><td>语言多样性</td><td>底层普遍，表层差异</td><td>差异本身就是文化进化的产物</td></tr>
+            <tr><td>儿童如何习得</td><td>套用先天规则、参数设定</td><td>参与猜谜游戏、猜测—纠正—模仿</td></tr>
+            <tr><td>语言与大脑</td><td>语言器官预先存在</td><td>大脑约束塑造语言，语言反过来塑造大脑</td></tr>
+            <tr><td>AI 能否理解语言</td><td>若能掌握语法即可</td><td>不在互动现场就难以真正参与「游戏」</td></tr>
+            <tr><td>代表证据</td><td>普遍语法、语言基因、儿童学习速度</td><td>传话游戏实验、皮钦语/克里奥尔语、手语、认知瓶颈</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（书中口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>Basic Books，2022</td></tr>
+            <tr><td>中译本</td><td>肖志清译，中信出版集团，2025 年 7 月，312 页，ISBN 9787521778144，58 元</td></tr>
+            <tr><td>全书结构</td><td>前言 + 8 章 + 后记</td></tr>
+            <tr><td>核心概念</td><td>猜谜游戏、现在或永不瓶颈、意义稀薄、自组织、文化进化、共同约定</td></tr>
+            <tr><td>作者关键年</td><td>克里斯蒂安森 1963 年生、1995 年爱丁堡博士；查特 1965 年生、1989 年爱丁堡博士</td></tr>
+            <tr><td>代表奖项</td><td>查特 2023 年获 Rumelhart 奖；克里斯蒂安森 2021 年当选丹麦皇家科学院院士</td></tr>
+            <tr><td>主要争议</td><td>乔姆斯基派与平克对「语言非本能」的反驳；AI「理解」之争</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>「语言是文化发明」不等于「语言与基因无关」：作者承认人类有演化出来的学习、模仿、社会认知能力，这些能力让语言游戏成为可能；他们反对的是「一套专门的语言语法模块被基因预装」。<b>把本书读成「语言完全不受生物学约束」也是误读。</b></div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原版与中译目录所作的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>语言不是编码解码，而是一场持续的猜谜游戏。</q><cite>—— 第 1 章「语言是猜谜游戏」主旨（意译）</cite></div>
+      <div class="quote-box"><q>词语不携带完整意义；意义是在互动现场被临时拼出来的。</q><cite>—— 第 3 章「不能承受的意义之轻」主旨（意译）</cite></div>
+      <div class="quote-box"><q>大脑的「现在或永不」瓶颈，逼着语言变得短、快、有序。</q><cite>—— 第 2 章「语言的转瞬即逝」主旨（意译）</cite></div>
+      <div class="quote-box"><q>七千种语言的差异不是噪音，而是文化进化的证据。</q><cite>—— 第 5、7 章主旨（意译）</cite></div>
+      <div class="quote-box"><q>儿童不是「套规则」，而是「参与一场已经开始的游戏」。</q><cite>—— 第 6 章「追随彼此的脚步」主旨（意译）</cite></div>
+      <div class="quote-box"><q>AI 可以模仿语言，却难以真正参与这场需要共同在场的游戏。</q><cite>—— 后记「语言将引领我们走出奇点危机」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《语言游戏》，<b>不必先站队</b>；先抓住「猜谜游戏 → 瓶颈 → 文化进化」这条主线，再回头看作者如何反驳乔姆斯基与平克。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（比喻）</b>：前言 + 第 1 章。先接受「语言是猜谜游戏」这个核心比喻，后面的论证才好懂。</li>
+            <li><b>机制（瓶颈与进化）</b>：第 2、5、6 章。重点看「现在或永不瓶颈」如何解释语法、为何语言是文化进化、儿童如何在互动中学习；第 3—4 章讲意义与秩序，可随后补。</li>
+            <li><b>评估（争论）</b>：第 8 章 + 后记；再读平克《语言本能》与乔姆斯基相关论述，与本馆《人类认知的文化起源》《认知工具》对读——托马塞洛、海斯、克里斯蒂安森与查特都反对「先天语言模块」，但各自的替代方案不同。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本</b>：《语言游戏》，肖志清译，中信出版集团 2025 年 7 月，312 页，ISBN 9787521778144，定价 58 元。</li>
+            <li><b>英文原版</b>：<i>The Language Game: How Improvisation Created Language and Changed the World</i>, Basic Books, 2022。</li>
+            <li><b>作者相关</b>：《创造语言》（2016，MIT Press）；《思维是平的》（查特，2018；中译中信 2020）。</li>
+            <li><b>延伸对读</b>：托马塞洛《人类认知的文化起源》；海斯《认知工具》；平克《语言本能》（作为对立面）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>① 乔姆斯基派与平克认为，语言学习的速度、儿童创造性、语言普遍性都指向先天结构；本书的「文化游戏」解释能否覆盖这些证据，仍有争论；②「现在或永不瓶颈」是有影响力的理论，但它是否能解释全部句法结构，仍在检验中；③ 后记对 AI「不理解语言」的判断，带有 2022 年大模型爆发期的时代印记，宜与最新进展对读。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">它把「语言」从先天论的最后堡垒，重新拉回到文化与社会互动的领域：<b>语言进化研究从此很难绕开「文化进化」这一支。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1996</td><td>查特获英国心理学会 Spearman 奖章</td><td>早期生涯奖项</td></tr>
+            <tr><td>1997</td><td>查特获实验心理学会奖</td><td>Experimental Psychology Society Prize</td></tr>
+            <tr><td>2008</td><td>《语言由大脑塑造》目标论文</td><td>《行为与脑科学》；引发广泛讨论</td></tr>
+            <tr><td>2016</td><td>「现在或永不瓶颈」目标论文</td><td>与《创造语言》同年；语言处理的重要理论</td></tr>
+            <tr><td>2021</td><td>克里斯蒂安森当选丹麦皇家科学院外籍院士</td><td>Royal Danish Academy</td></tr>
+            <tr><td>2022</td><td>《语言游戏》出版</td><td>Basic Books；同年克里斯蒂安森当选挪威皇家科学与文学院外籍院士</td></tr>
+            <tr><td>2023</td><td>查特获 Rumelhart 奖</td><td>认知科学学会终身成就奖</td></tr>
+            <tr><td>2024</td><td>克里斯蒂安森获杰出认知科学家奖</td><td>加州大学默塞德分校</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「语言游戏」的核心。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 「语言是猜谜游戏」这个比喻想说明什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 语言是一套固定规则的编码系统</div><div class="q-opt" data-o="B">B. 语言的意义是在互动中临时协商、猜测与修正的</div><div class="q-opt" data-o="C">C. 语言是基因预装的本能</div><div class="q-opt" data-o="D">D. 语言只用于娱乐</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 1 章：说话者与听者互相猜意图，约定在反复互动中临时达成并固化；不是编码—解码。</div>
+      </div>
+      <div class="q-item" data-a="A">
+        <div class="q-q">2. 「现在或永不瓶颈」指的是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 大脑工作记忆极小，信息必须在流过的瞬间被处理</div><div class="q-opt" data-o="B">B. 语言必须在出生后几年内学会</div><div class="q-opt" data-o="C">C. 说话必须又快又短</div><div class="q-opt" data-o="D">D. 语言只能在线性顺序中表达</div></div>
+        <div class="q-exp"><b>答案 A。</b>第 2 章：信息流一旦过去就无法回放，大脑必须在当下处理；语言因此被塑造成短、快、按顺序、可预测。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 作者如何解释世界语言的多样性？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 基因差异导致语言差异</div><div class="q-opt" data-o="B">B. 语言是文化进化系统，差异是文化传递与变异的产物</div><div class="q-opt" data-o="C">C. 语言多样性是随机噪音</div><div class="q-opt" data-o="D">D. 所有语言底层完全一样，只是表层不同</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 5、7 章：七千种语言是文化进化的结果，不是生物适应；差异本身是证据，不是需要被抹平的噪音。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">4. 下列哪一项不是本书的主张？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 语言受一般认知机制约束</div><div class="q-opt" data-o="B">B. 语言结构可由社会互动与文化传递塑造</div><div class="q-opt" data-o="C">C. 语言能力来自先天的普遍语法</div><div class="q-opt" data-o="D">D. 儿童通过参与互动习得语言</div></div>
+        <div class="q-exp"><b>答案 C。</b>普遍语法是本书明确挑战的对象；A、B、D 分别对应「瓶颈」「文化进化」「猜谜游戏」三条主张。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 作者对当前大语言模型的判断更接近下列哪一项？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 只要参数够大，AI 就真正理解了语言</div><div class="q-opt" data-o="B">B. AI 能模仿语言，但不在互动现场，难以真正参与语言游戏</div><div class="q-opt" data-o="C">C. AI 与人类语言完全相同</div><div class="q-opt" data-o="D">D. 语言与 AI 无关</div></div>
+        <div class="q-exp"><b>答案 B。</b>后记：语言的根在共同在场的协作互动；模型可以生成流畅文本，却缺乏这种「现场性」。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键数字据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://as.cornell.edu/people/morten-h-christiansen" target="_blank" rel="noopener">康奈尔大学 · Morten H. Christiansen ↗</a></div><div class="s-d">现任教职（William R. Kenan Jr. 讲席教授）、研究领域与著作。</div><span class="s-tag">机构主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://wbs.ac.uk/about/person/nick-chater" target="_blank" rel="noopener">华威商学院 · Nick Chater ↗</a></div><div class="s-d">现任职务、研究领域、奖项（Rumelhart 奖等）与经历。</div><span class="s-tag">机构主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://book.cppinfo.cn/Encyclopedias/home/Index/4860635" target="_blank" rel="noopener">国家出版发行信息平台 ·《语言游戏》 ↗</a></div><div class="s-d">中译本出版社、译者、出版时间、ISBN、页数与目录。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Morten_H._Christiansen" target="_blank" rel="noopener">Wikipedia · Morten H. Christiansen ↗</a></div><div class="s-d">生年（1963）、1995 年爱丁堡博士、任职与院士。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Nick_Chater" target="_blank" rel="noopener">Wikipedia · Nick Chater ↗</a></div><div class="s-d">生年（1965）、学历、任教经历与奖项。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/The_Language_Game" target="_blank" rel="noopener">Wikipedia · The Language Game ↗</a></div><div class="s-d">英文原版出版信息与主要论点。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=%22The+Language+Game%22+Christiansen+Chater+review" target="_blank" rel="noopener">Google Scholar · 检索本书书评 ↗</a></div><div class="s-d">语言本能派与学界对「语言是文化发明」的回应。</div><span class="s-tag">学术争论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以中信出版集团 2025 年版为准，英文原版为 Basic Books 2022 年版。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：莫滕·克里斯蒂安森与尼克·查特《语言游戏》（2022）结构化梳理，依据康奈尔大学、华威商学院、国家出版发行信息平台及公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>
