@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 达尔文的危险思想</title>
+<meta name="description" content="丹尼尔·丹尼特《达尔文的危险思想》精读专题：万能酸、设计空间、天钩与起重机、达尔文普适性与模因——含作者年表、思想五幕、著作谱系、三部分十八章细读、核心命题、天钩/起重机对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#EFF6FF!important;background-image:linear-gradient(135deg,#DBEAFE 0%,#F8FBFF 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#1E40AF,#1E3A8A)!important}
+.hero-quote{border-left-color:#1E40AF!important}
+.eyebrow{color:#1E40AF!important;background:#1E40AF1A!important}
+.eyebrow i{background:#1E40AF!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>三部分十八章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>天钩 / 起重机 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 章节结构、出版信息按 Simon &amp; Schuster 1995 年原版与中信出版集团 2023 年中译本（张鹏瀚、赵庆源译，754 页）口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与中译目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="from-bacteria-to-bach.html">从细菌到巴赫再回来 <span class="ar">↗</span></a>
+        <a href="cultural-origins.html">人类认知的文化起源 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 达尔文思想的普适性</div>
+        <h1>达尔文的危险思想<span class="thin">DANIEL DENNETT · DARWIN'S DANGEROUS IDEA · 1995</span></h1>
+        <div class="hero-meta"><span>作者 <b>丹尼尔·丹尼特（Daniel Dennett）</b></span><span>原版 <b>Simon &amp; Schuster · 1995</b></span><span>中译 <b>中信出版集团 · 2023（张鹏瀚、赵庆源译）</b></span><span>结构 <b>3 部分 18 章</b></span></div>
+        <div class="hero-quote">
+          「达尔文的观念是一种万能酸：它侵蚀一切，也侵蚀那些想在演化之外为心灵、意义与道德保留「天钩」的解释。」
+          <em>——《达尔文的危险思想》全书主旨（据原书与中译意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">达尔文<br>思想</div>
+          <div class="bp-r">D. DENNETT · 1995</div>
+        </div>
+        <div class="cap">大历史精读专题<br>一个观念为何成了万能酸</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>达尔文发现的「无须理解的设计过程」是一种普适算法——自然选择不仅解释物种，也解释语言、文化、意义、道德与心智；任何声称「这里需要特殊创造」的解释，都是在偷偷安放一个「天钩」。</b></p>
+      <div class="tldr">
+        <h3>达尔文的思想是一种「万能酸」，也是一种「起重机」</h3>
+        <p>丹尼尔·克莱门特·丹尼特（Daniel Clement Dennett，1942 年 3 月 28 日生于波士顿，2024 年 4 月 19 日逝世）。哈佛大学学士（1963），牛津大学博士（1965，师从吉尔伯特·赖尔）；1965—1971 年任教于加州大学尔湾分校，1971 年起在塔夫茨大学任教，主持认知研究中心。他的研究横跨心灵哲学、科学哲学与生物学哲学，被媒体称为「达尔文的斗牛犬」。曾获让·尼科德奖（2001）、伊拉斯谟奖（2012）等。中译著作有《意识的解释》（1991）、《自由的进化》（2003）、《直觉泵》（2013）、《从细菌到巴赫再回来》（2017，本馆有页）等。</p>
+        <p>《达尔文的危险思想：演化与生命的意义》（1995，Simon &amp; Schuster）入围普利策奖与美国国家图书奖决选。全书分三部分十八章：<b>第一部分「从中间开始」</b>建立概念工具——自然选择是算法过程、生命之树、可能性空间（孟德尔图书馆）、「设计空间」；<b>第二部分「生物学中的达尔文式思想」</b>处理生物学内部争论——达尔文泵、生物学即工程学、适应论、间歇平衡与布尔吉斯页岩、拉马克与定向突变；<b>第三部分「心灵、意义、数学与道德」</b>把万能酸倒向人类领域——模因与文化起重机、语言与乔姆斯基、意义、意识、道德起源与道德设计。</p>
+        <p>核心隐喻有两组。第一组是<b>「万能酸」</b>：达尔文思想的腐蚀力无远弗届，它侵蚀「设计需要设计者」的直觉，让一切看似目的性的东西——眼睛、语言、意识、道德——变成「无须理解的设计」的累积结果。第二组是<b>「天钩」与「起重机」</b>：天钩是凭空把设计「吊」进世界的解释（上帝、灵魂、不可还原的心灵、量子魔法）；起重机是能利用已有基础逐层搭建的算法过程（自然选择、模因、语言、文化学习）。<b>丹尼特的结论：我们不需要天钩，因为可以有起重机；而「理解」本身就是一种被文化装进大脑的能力——这正与海斯、亨里奇的「文化装配认知」相接。</b></p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 万能酸</div><h4>达尔文思想侵蚀一切</h4><p>自然选择不只是生物学理论，而是一个算法式的设计过程；它一旦被接受，就会侵蚀所有需要「设计者」的解释。</p></div>
+          <div class="tldr-card"><div class="n">02 · 天钩 vs 起重机</div><h4>解释不能靠魔法</h4><p>天钩（skyhook）是白白吊起设计的解释；起重机（crane）是用已有基础逐层搭建的机械过程。达尔文的伟大在于给了我们起重机。</p></div>
+          <div class="tldr-card"><div class="n">03 · 文化起重机</div><h4>模因、语言与心智</h4><p>语言与模因像软件一样被文化安装进大脑：文化本身就是一台「起重机」，把会理解、会追问理由的心智训练出来。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>18</small> 章</div><div class="l">3 部分：从中间开始（6）· 生物学中的达尔文式思想（5）· 心灵、意义、数学与道德（7）</div></div>
+        <div class="stat"><div class="v">1995</div><div class="l">Simon &amp; Schuster 英文原版；入围普利策奖、美国国家图书奖决选</div></div>
+        <div class="stat"><div class="v"><small>2023</small></div><div class="l">中信出版集团中译本（张鹏瀚、赵庆源译，754 页）</div></div>
+        <div class="stat"><div class="v"><small>128</small> 元</div><div class="l">中译本定价；ISBN 978-7-5217-5046-1</div></div>
+        <div class="stat"><div class="v"><small>2</small> 组</div><div class="l">核心隐喻：万能酸 / 天钩与起重机</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从波士顿到塔夫茨：<b>他一生都在做同一件事——把「心灵」放进自然科学，却又不让它被粗暴地还原掉。</b>生平据塔夫茨大学、Erasmus Prize 与公开传记整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1942</div><h4>3 月 28 日生于波士顿</h4><p>在美国马萨诸塞州长大；少年时对科学与哲学同时着迷。</p></div>
+        <div class="tl-i"><div class="yr">1960—1963</div><h4>哈佛大学学士</h4><p>本科主修哲学，受奎因（W. V. O. Quine）影响；1963 年毕业。</p></div>
+        <div class="tl-i"><div class="yr">1965</div><h4>牛津大学博士</h4><p>师从吉尔伯特·赖尔（Gilbert Ryle），论文研究意图与心灵哲学。</p></div>
+        <div class="tl-i"><div class="yr">1965—1971</div><h4>加州大学尔湾分校</h4><p>任教于哲学系，与认知科学家群体建立联系。</p></div>
+        <div class="tl-i"><div class="yr">1971</div><h4>塔夫茨大学 · 认知研究中心</h4><p>在塔夫茨大学哲学系任教，创建并主持认知研究中心（Center for Cognitive Studies）。</p></div>
+        <div class="tl-i"><div class="yr">1984—1991</div><h4>《埃博房间》《意向立场》《意识的解释》</h4><p>研究自由意志、意向立场与意识；《意识的解释》进入《纽约时报》年度图书榜单。</p></div>
+        <div class="tl-i"><div class="yr">1995</div><h4>《达尔文的危险思想》出版</h4><p>Simon &amp; Schuster；入围普利策奖与美国国家图书奖决选。</p></div>
+        <div class="tl-i"><div class="yr">2001—2012</div><h4>让·尼科德奖 · 伊拉斯谟奖</h4><p>2001 年获让·尼科德奖（巴黎）；2012 年获伊拉斯谟奖（荷兰）。</p></div>
+        <div class="tl-i"><div class="yr">2017</div><h4>《从细菌到巴赫再回来》</h4><p>把《达尔文的危险思想》的心智—文化论点扩写成书；本馆已有专题页。</p></div>
+        <div class="tl-i"><div class="yr">2024</div><h4>4 月 19 日逝世</h4><p>在缅因州去世；学界与公众悼念其「改变哲学家角色」的影响力。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从意向立场，到意识的解释，再到达尔文思想的普遍化与世界观的收束。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">心灵哲学起步（1969—1984）</div><div class="flow-body">《内容与意识》《脑风暴》《埃博房间》：用意向立场与演化视角处理信念、内容、自由意志的问题。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">意向系统与意识（1987—1991）</div><div class="flow-body">《意向立场》《意识的解释》：心灵可以被当作「演化出来的信息处理系统」，但拒绝笛卡尔剧场。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">达尔文思想的普遍化（1995）</div><div class="flow-body">《达尔文的危险思想》：提出万能酸、设计空间、天钩/起重机，把自然选择从一个理论升格为一个「原则」。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">文化与语言的起重机（1995—2017）</div><div class="flow-body">模因论、语言与乔姆斯基的争论、意义与道德的演化解释；最终写成《从细菌到巴赫再回来》。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">公共哲学与宗教批评（2003—2024）</div><div class="flow-body">《自由的进化》《破除魔咒》《直觉泵》《我一直在思考》：把哲学写成公共对话，坚持自然主义。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">丹尼特著作二十余部，<b>《达尔文的危险思想》是他从「心灵哲学」转向「演化世界观」的枢纽。</b>下表择要列出主要专著。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1969</td><td><b>Content and Consciousness</b></td><td>专著</td><td>《内容与意识》；博士论文的扩展，内容与意识的二分框架</td></tr>
+            <tr><td>1978</td><td><b>Brainstorms</b></td><td>文集</td><td>《脑风暴》；意向立场、人工智能与心灵哲学的早期论文集</td></tr>
+            <tr><td>1984</td><td><b>Elbow Room</b></td><td>专著</td><td>《埃博房间》；自由意志与决定论的调和：我们有多少「回旋余地」</td></tr>
+            <tr><td>1987</td><td><b>The Intentional Stance</b></td><td>专著</td><td>《意向立场》；用「预测策略」解释信念与欲望</td></tr>
+            <tr><td>1991</td><td><b>Consciousness Explained</b></td><td>专著</td><td>《意识的解释》；多重草稿模型，反对笛卡尔剧场</td></tr>
+            <tr><td>1995</td><td><b>Darwin's Dangerous Idea</b></td><td>专著</td><td>本页主角；万能酸、设计空间、天钩/起重机</td></tr>
+            <tr><td>2003</td><td><b>Freedom Evolves</b></td><td>专著</td><td>《自由的进化》；自由意志如何从演化背景中长出来</td></tr>
+            <tr><td>2006</td><td><b>Breaking the Spell</b></td><td>专著</td><td>《破除魔咒》；把宗教当作自然现象来研究</td></tr>
+            <tr><td>2013</td><td><b>Intuition Pumps and Other Tools for Thinking</b></td><td>专著</td><td>《直觉泵》；一系列概念工具与思想实验</td></tr>
+            <tr><td>2017</td><td><b>From Bacteria to Bach and Back</b></td><td>专著</td><td>《从细菌到巴赫再回来》；本馆已有专题页</td></tr>
+            <tr><td>2023</td><td><b>I've Been Thinking</b></td><td>自传</td><td>《我一直在思考》；晚年自传与思想回顾</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>若先读《达尔文的危险思想》觉得抽象，可先读《直觉泵》（2013）里关于「天钩与起重机」「万能酸」的短章，或直接读《从细菌到巴赫再回来》看这些概念如何被拿到文化与心智上使用。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>三部分十八章细读</h2></div>
+      <p class="sec-sub">三部分是一条展开线：<b>第一部分造工具（设计空间、天钩与起重机），第二部分用它重读生物学（适应论、间隙平衡、拉马克之争），第三部分把万能酸倒向文化与心智（模因、语言、意义、意识、道德）。</b>每章只抓要点，先看标题再决定读哪章。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">告诉我为什么</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>开篇问题：为什么人类对「设计」如此敏感、总在寻找「是谁设计的」？达尔文的回答将重写这一直觉。</li>
+            <li>用洛克、休谟与「设计论证」铺陈背景：自然是否需要一个「设计者」？</li>
+            <li>作者宣告：本书要讨论的是一种「危险思想」引发的世界观震荡，而不只是生物学。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">一个观念的诞生</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>自然选择是一个<b>算法过程</b>：不需要理解、不需要设计师，只要有变异、遗传与差异繁殖，就会产生看似设计过的适应。</li>
+            <li>把「达尔文式算法」一般化：任何具备变异—复制—选择结构的系统都可能演化出「设计」。</li>
+            <li>回应「还是需要更高层次的设计者」的质疑：设计空间的观念将说明为何不必。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">万能酸</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>万能酸（universal acid）隐喻：达尔文思想一旦接受，会「腐蚀」一切旧式解释——上帝、灵魂、本质、意义。</li>
+            <li>设计积累原理：复杂设计从简单设计逐步累积，不需要从零跳出来的「天钩」。</li>
+            <li>天钩（skyhook）与起重机（crane）：前者是把设计凭空吊起的解释，后者是逐层搭建的机械过程；作者主张一切「看起来像天钩」的东西都可以被解释为起重机。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">生命之树</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>把生命之树从「比喻」变成「结构」：共同祖先、分支、灭绝与多样性。</li>
+            <li>回溯性加冕（retroactive coronation）：线粒体夏娃并非「第一个母亲」，而是被人类学叙事回溯性地「加冕」的共同祖先。</li>
+            <li>讨论人类学分类与基因证据：分类学是历史的产物，演化的树不是我们最初以为的样子。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 5 章</span><div class="chap-t">可能的与实有的</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>可能性空间：把所有可能的基因组设想为一个「孟德尔图书馆」，自然选择只是从中抽出很小的一部分。</li>
+            <li>基因组与生物体之间不是一一对应：环境、发育与表达让「同一种基因型」有不同表现。</li>
+            <li>自然化可能性（naturalizing possibility）：不去问「抽象上能否」，而是看「在自然的因果结构中是否实际可达」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">设计空间中的实有之线</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>设计空间（design space）：把一切可能的「设计」按维度排布；演化是在这个空间里漂移与上升。</li>
+            <li>漂移（drift）与吊升（lifting）：选择让谱系在空间中「爬坡」，但方向、路径与可及范围各有约束。</li>
+            <li>设计空间的统一性：从细菌到巴赫、从化石到文化，都可以看作同一个设计空间中的不同区域。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 7 章</span><div class="chap-t">备好达尔文泵</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>回到达尔文之前：为什么在达尔文之前，几乎所有人都认为生命需要设计者？</li>
+            <li>分子演化的机械细节（复制、变异、选择、漂变）如何构成「达尔文泵」——一台自动积累设计的装置。</li>
+            <li>永恒轮回（eternal recurrence）：演化并非必然走向人类或智能，但一旦条件具备，达尔文泵会重复运作。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 8 章</span><div class="chap-t">生物学即工程学</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>反向工程（reverse engineering）：面对一个生物系统，先问「它解决了什么问题」，再问「如何被造出来的」。</li>
+            <li>功能与具体规定：生物学中的「功能」不需要神秘的目的论，而是演化史与工程师视角下的功能解释。</li>
+            <li>「原罪」与意义的诞生：把「功能」与「意义」从神学中解放出来，改写成自然过程。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 9 章</span><div class="chap-t">搜寻质量</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>适应论（adaptationism）的力量与限度：把一切性状都当作适应，会忽略约束与偶然。</li>
+            <li>莱布尼茨范式：把世界当作「所有可能世界中最好的」，作者批评这种「选择」的论证。</li>
+            <li>有限条件下的下棋：自然选择不是全知全能的设计者，而是在约束下摸索；这解释了为什么演化产物是「凑合能用」而非「完美」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 10 章</span><div class="chap-t">雷龙真牛</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>适应论者常喊「狼来了」；古尔德与列万廷批评「适应论纲领」——作者既承认其警示，也反驳对适应论的过度否定。</li>
+            <li>拱肩（spandrels）与顿悟：有些结构并非适应，而是建筑式副产物。</li>
+            <li>间隙平衡（间断平衡）与布尔吉斯页岩：古尔德用它们反驳「演化渐进」与「必然进步」，丹尼特回应说这些证据并不否定适应论框架。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 11 章</span><div class="chap-t">个中争议</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「无害的异端」：审视那些看似挑战达尔文、实则被市场包装的替代理论。</li>
+            <li>拉马克、德日进与定向突变：为什么这些「更友好的替代」一再失败。</li>
+            <li>「何人得益」：分析反达尔文争论背后的修辞与宗教动机。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 12 章</span><div class="chap-t">文化的起重机</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>模因（meme）：文化复制子，从基因类推到观念、时尚与习俗。</li>
+            <li>模因像「寄生虫」一样入侵大脑，又成为文化累积的载体；语言是最强大的「模因传播装置」。</li>
+            <li>模因论能否成为一门科学？作者承认它的证据与机制仍不充分，但主张「模因」是一个有用的理论视角（后来他自己也修正了部分说法）。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 13 章</span><div class="chap-t">达尔文让我们失去理智</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言与智能的关系：语言不是「大脑变聪明后再装上去的软件」，而是能反过来塑造智能的东西。</li>
+            <li>「乔姆斯基对阵达尔文：四个名场面」：作者逐一反驳语言能力的「不可演化论」（如「语言是突然出现的」）。</li>
+            <li>「精彩的尝试」：吸收语言学与认知科学的中间立场，承认语言能力有生物基础，但不是「天钩」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 14 章</span><div class="chap-t">意义的演化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>「真正的意义」从哪来？作者的答案：不需要从天而降的语义，意义是使用、约定与演化出来的。</li>
+            <li>两个黑箱：意识的「难问题」与语义的起源，被他视为需要拆解而非崇拜的谜题。</li>
+            <li>「通往未来的安全通道」：在承认意义的自然主义的同时，不把「一切意义都是幻觉」作为结论。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 15 章</span><div class="chap-t">皇帝的新心灵，以及其他寓言故事</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>对这一类理论（如彭罗斯的《皇帝的新心灵》式主张）的批评：以量子不确定性或数学直觉来「拯救」心灵，是在偷渡天钩。</li>
+            <li>「石中剑」「东芝图书馆」「来自拉普兰的教训」：用寓言拆解「意识必须是特殊媒介」的论证。</li>
+            <li>作者的立场：意识不需要新的物理，它需要的是正确的计算与演化解释。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 16 章</span><div class="chap-t">论道德的起源</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>道德能自然化吗？作者反对把道德说成「纯粹幻觉」，也反对「道德来自神」。</li>
+            <li>尼采、伦理还原论与社会生物学：作者逐一辨别哪些解释是「贪婪的还原论」，哪些是真正有解释力的自然主义路径。</li>
+            <li>结论：道德情感可以被进化与文化建设理论解释，而不必贬低道德。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 17 章</span><div class="chap-t">重新设计道德</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>道德可以被自然化吗：「裁定竞赛」——在各种立场之间，用理性论证来裁断，而不是诉诸权威。</li>
+            <li>「道德急救手册」：在承认道德有自然基础之后，如何重新设计我们的伦理制度。</li>
+            <li>作者把道德视为一种「可被理性改进的产物」，而不是固定规则。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 18 章</span><div class="chap-t">一个理念的未来</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>以生物多样性颂收束：多样性本身是演化过程的产物，也应当被珍视。</li>
+            <li>「万能酸：轻拿轻放」：作者承认达尔文主义有被误用（社会达尔文主义、优生学）的危险，需要谨慎。</li>
+            <li>展望：达尔文思想的未来不在于统治一切，而在于不断被检验、修正与使用。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这本书体量大、论战多，<b>不是一本「达尔文生物学入门」</b>。建议不要逐页硬啃：先读第 3 章（万能酸/天钩与起重机）与第 12 章（文化的起重机），把两组隐喻吃透，再按自己的兴趣读第 13—17 章的具体论战。<b>要批判它，也才知道批什么：第 12 章的模因论与第 15 章对意识的处理，是全书争议最大的两处。</b></div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>万能酸、设计空间、天钩与起重机、达尔文泵、模因、文化起重机</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">万能酸（universal acid）</div><p>达尔文自然选择的思想具有腐蚀一切旧解释的力量；它不仅改写了生物学，也侵蚀「设计需要设计者」的直觉，延伸到理解、意义、道德与心灵。</p></div>
+        <div class="concept"><div class="ct">设计空间（design space）</div><p>把所有可能的设计按维度展开的空间。<b>演化是在这个空间中漂移、攀爬与受约束地探索</b>；生物、语言、文化都可以看作这个空间里的不同区域。</p></div>
+        <div class="concept"><div class="ct">天钩（skyhook）</div><p>把复杂设计「凭空吊进来」的解释：上帝、不可还原的心灵、量子意识、天赐的道德。丹尼特认为这些解释在逻辑上都是逃避。</p></div>
+        <div class="concept"><div class="ct">起重机（crane）</div><p>利用已有基础逐层搭建、不需要天钩的机械过程：自然选择是起重机，语言与文化学习是「文化起重机」，它们让设计可以在设计空间里被「吊升」。</p></div>
+        <div class="concept"><div class="ct">达尔文泵（Darwin's pump）</div><p>自然选择作为自动积累设计的装置：只要存在变异、复制与差异繁殖，泵就会把设计从简单推向复杂。</p></div>
+        <div class="concept"><div class="ct">模因（meme）</div><p>文化复制子——被模仿、传播并变异的文化单位。语言是最强大的「模因传播装置」；作者用模因把文化进化接到达尔文的普适框架上，但也承认模因论尚未成为成熟科学。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>天钩 / 起重机 · 对照表</h2></div>
+      <p class="sec-sub">这是读懂全书的钥匙：<b>任何「解释」都要被问一句——你这里是不是藏了一个天钩？</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>概念</th><th>是什么</th><th>在书中常对应</th><th>丹尼特的态度</th></tr></thead>
+          <tbody>
+            <tr><td>天钩（skyhook）</td><td>无需前提、凭空把复杂设计吊进世界的解释</td><td>神创、不可还原的心灵、量子直觉</td><td>应被消除：是一种「魔法式」解释</td></tr>
+            <tr><td>起重机（crane）</td><td>以已有结构为基础逐层搭建的机械过程</td><td>自然选择、语言、文化学习、模因</td><td>应被接受：可用算法解释</td></tr>
+            <tr><td>设计空间</td><td>所有可能设计的维空间</td><td>细菌、眼睛、语言、巴赫的赋格</td><td>统一框架：一切设计都在其中被「吊升」</td></tr>
+            <tr><td>万能酸</td><td>达尔文思想对旧解释的腐蚀力</td><td>上帝、灵魂、目的论、本质主义</td><td>接受它的侵蚀，但「轻拿轻放」</td></tr>
+            <tr><td>达尔文泵</td><td>变异—复制—选择的自动装置</td><td>分子演化、适应、寒武纪大爆发的生物结构</td><td>核心机制：无须设计师的设计来源</td></tr>
+            <tr><td>文化起重机</td><td>文化中的模因、语言与符号系统（如印刷、教学）</td><td>社会制度、知识积累、意识</td><td>文化不靠基因，也能造出会理解的心智</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>Darwin's Dangerous Idea: Evolution and the Meanings of Life, Simon &amp; Schuster, 1995</td></tr>
+            <tr><td>中译本</td><td>《达尔文的危险思想：演化与生命的意义》张鹏瀚、赵庆源译，中信出版集团 2023 年 1 月，754 页，ISBN 978-7-5217-5046-1，128 元</td></tr>
+            <tr><td>全书结构</td><td>3 部分 18 章：第一部分 1—6 章；第二部分 7—11 章；第三部分 12—18 章</td></tr>
+            <tr><td>主要荣誉</td><td>入围普利策奖、美国国家图书奖决选；入选《泰晤士报》年度图书等</td></tr>
+            <tr><td>作者获奖</td><td>让·尼科德奖（2001）、伊拉斯谟奖（2012）等</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>「天钩与起重机」（skyhook/crane）常被误读为「科学不允许一切高层级解释」；丹尼特本人明确说：<b>起重机可以很宏伟，但它不能是免费的午餐——它必须由更基础的过程搭建。</b>同样，「万能酸」不是「虚无主义」；他的立场是「自然的、演化的，但不必贬低人的价值」。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原文与中译目录的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>达尔文的思想是一种万能酸：它侵蚀每一种试图为设计保留免费午餐的解释。</q><cite>—— 第 3 章「万能酸」主旨（意译）</cite></div>
+      <div class="quote-box"><q>天钩是白吊设计的解释；起重机则是用已有的东西，一层层搭起来。</q><cite>—— 第 3 章「天钩与起重机」主旨（意译）</cite></div>
+      <div class="quote-box"><q>自然选择是一个算法过程：它不需要谁来理解，就能造出好像被理解过的东西。</q><cite>—— 第 2 章「一个观念的诞生」主旨（意译）</cite></div>
+      <div class="quote-box"><q>文化本身是一台起重机：模因和语言把会理解、会追问理由的心智吊起来。</q><cite>—— 第 12 章「文化的起重机」主旨（意译）</cite></div>
+      <div class="quote-box"><q>语言不是智能的装饰，而是它的工具：没有语言，就没有我们那种智能。</q><cite>—— 第 13 章「达尔文让我们失去理智」主旨（意译）</cite></div>
+      <div class="quote-box"><q>达尔文思想应当被「轻拿轻放」：它有巨大的解释力，也有被误用的危险。</q><cite>—— 第 18 章「一个理念的未来」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《达尔文的危险思想》，<b>不必从第 1 章开始逐页读</b>；这是一本论战式大书，跳读完全合法。先读第 3、12 章，再回到第 1—2 章补齐「设计空间」与「算法」的概念。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（两个隐喻）</b>：第 3 章 + 本页「天钩 / 起重机」对照表。抓住万能酸、天钩与起重机、设计空间；能用自己的话解释「为什么眼睛不需要上帝」就过关。</li>
+            <li><b>主干（生物学与文化）</b>：第 2、4、7 章看「达尔文泵」与生命之树；第 12、13 章看模因与语言。这是全书对「文化如何装配认知」最直接的一段。</li>
+            <li><b>延伸（争论与批判）</b>：第 15 章（批评彭罗斯等）、第 16—17 章（道德）可挑读；配合读古尔德《刺猬、狐狸与石头上的鸽爪》或《潘尊的拇指》 critique，理解适应论争议；对读《从细菌到巴赫再回来》《认知工具》。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本（推荐）</b>：《达尔文的危险思想：演化与生命的意义》，张鹏瀚、赵庆源译，中信出版集团 2023 年 1 月，754 页，ISBN 978-7-5217-5046-1。</li>
+            <li><b>英文原版</b>：<i>Darwin's Dangerous Idea: Evolution and the Meanings of Life</i>, Simon &amp; Schuster, 1995。</li>
+            <li><b>作者后续</b>：《从细菌到巴赫再回来》（2017；本馆有页）；《直觉泵》（2013）是这套概念工具的速查本。</li>
+            <li><b>延伸对读</b>：Gould &amp; Lewontin (1979)〈The Spandrels of San Marco〉；Dawkins《自私的基因》；海斯《认知工具》；亨里奇《人类成功统治地球的秘密》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①模因论被批评为「缺乏复制机制的硬证据」，作者后来也放弃了部分强主张（如模因的「复制保真度」）；②「文化起重机」与海斯的「认知工具」有交叠，但前者偏模因与计算，后者偏发展心理学与神经机制；③作者对古尔德（适应论批判）的论战、对彭罗斯的批评，被对方视为不公正的简读——读时要交叉核对；④「万能酸」常被误读为「科学主义」；作者实际把「设计空间」「起重机」看作让意义在自然中重新奠基的方式。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书重塑了公众与学界对「演化」的理解：<b>「达尔文普适性」从此成为跨学科争论的标准用语。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1995</td><td>《达尔文的危险思想》出版</td><td>Simon &amp; Schuster；进入普利策奖与美国国家图书奖决选</td></tr>
+            <tr><td>1996</td><td>「达尔文普适性」争论</td><td>被人类学、心理学、宗教研究广泛引用与反驳</td></tr>
+            <tr><td>2001</td><td>让·尼科德奖</td><td>巴黎；表彰其在认知科学哲学上的贡献</td></tr>
+            <tr><td>2012</td><td>伊拉斯谟奖</td><td>荷兰；表彰「对人类思想的重要贡献」</td></tr>
+            <tr><td>2017</td><td>《从细菌到巴赫再回来》</td><td>把本书的文化与心智主题扩展为专著</td></tr>
+            <tr><td>2024</td><td>作者逝世</td><td>学界与公众悼念</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「万能酸」「天钩与起重机」「文化起重机」三组概念。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 丹尼特所说的「天钩」（skyhook）指的是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 一种高能物理现象</div><div class="q-opt" data-o="B">B. 无需前提、凭空把复杂设计吊进世界的解释</div><div class="q-opt" data-o="C">C. 自然选择中的基因复制机制</div><div class="q-opt" data-o="D">D. 一种用来收集天体的工具</div></div>
+        <div class="q-exp"><b>答案 B。</b>天钩是逃避解释的解释（神创、不可还原的心灵等）；丹尼特主张用「起重机」逐层搭建来替代它。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 「达尔文泵」是什么意思？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 一条输油管道</div><div class="q-opt" data-o="B">B. 变异—复制—选择的自动装置，能无须设计师地积累设计</div><div class="q-opt" data-o="C">C. 一种用来筛选物种的实验仪器</div><div class="q-opt" data-o="D">D. 指代自然选择之外的性选择</div></div>
+        <div class="q-exp"><b>答案 B。</b>作者用「泵」比喻自然选择：只要基本条件具备，它就会自动把设计从简单推向复杂。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 在本书里，「设计空间」的主要作用是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 用来画物种的演化树</div><div class="q-opt" data-o="B">B. 把所有可能的「设计」放在一起，说明演化如何在其间漂移与「吊升」</div><div class="q-opt" data-o="C">C. 描述人类社会的市场</div><div class="q-opt" data-o="D">D. 证明上帝存在</div></div>
+        <div class="q-exp"><b>答案 B。</b>设计空间是把全部可能设计展开的框架；自然选择与漂变在其中探索，二者路径与约束不同。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 关于语言，丹尼特对乔姆斯基式主张的态度是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 完全接受语言是独立的先天模块</div><div class="q-opt" data-o="B">B. 反对语言能力不可演化，主张语言有演化基础、并可反过来塑造智能</div><div class="q-opt" data-o="C">C. 认为语言与智能毫无关系</div><div class="q-opt" data-o="D">D. 认为语言是上帝给的</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 13 章「达尔文让我们失去理智」中，丹尼特逐条反驳「语言突然出现、不可演化」的论证。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 下列哪一项最接近「文化的起重机」的含义？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 文化是独立于生物学的神秘领域</div><div class="q-opt" data-o="B">B. 模因、语言等文化系统像起重机一样，把本来不存在的高级心智能力「搭建」出来</div><div class="q-opt" data-o="C">C. 文化是被基因决定的</div><div class="q-opt" data-o="D">D. 文化只是社会习俗的总和</div></div>
+        <div class="q-exp"><b>答案 B。</b>文化不是天钩：它依靠已有的能力与外部符号逐层搭出语言、推理与理解。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">生平、著作、章节结构与版本信息据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Darwin%27s_Dangerous_Idea" target="_blank" rel="noopener">Wikipedia · Darwin's Dangerous Idea ↗</a></div><div class="s-d">出版信息、三部分十八章结构、主要概念与争议。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Daniel_Dennett" target="_blank" rel="noopener">Wikipedia · Daniel Dennett ↗</a></div><div class="s-d">生卒、学历、任职、主要著作与奖项。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E8%BE%BE%E5%B0%94%E6%96%87%E7%9A%84%E5%8D%B1%E9%99%A9%E6%80%9D%E6%83%B3/62704969" target="_blank" rel="noopener">百度百科 ·《达尔文的危险思想》 ↗</a></div><div class="s-d">中译本译者、出版社、目录与内容提要。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://opac.ouc.edu.cn/space/searchDetailLocal/maced1b9b947c7933a1f43483520816fb" target="_blank" rel="noopener">中国海洋大学图书馆 ·《达尔文的危险思想》 ↗</a></div><div class="s-d">中译本 ISBN、页数、定价与完整目录。</div><span class="s-tag">版本核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.tufts.edu/" target="_blank" rel="noopener">Tufts University · 官方与中心资料 ↗</a></div><div class="s-d">作者长期任教与认知研究中心信息（检索入口）。</div><span class="s-tag">机构主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=%22Darwin%27s+Dangerous+Idea%22+review" target="_blank" rel="noopener">Google Scholar · 检索书评 ↗</a></div><div class="s-d">学界对「万能酸」「模因论」与适应论论战的批评。</div><span class="s-tag">学术争论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以中信出版集团 2023 年版为准，英文引文以 Simon &amp; Schuster 1995 年版为参照。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：丹尼尔·丹尼特《达尔文的危险思想》（1995）结构化梳理，依据维基百科、百度百科、中国海洋大学图书馆馆藏与公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 思维与语言</title>
+<meta name="description" content="列夫·维果茨基《思维与语言》精读专题：文化-历史理论、心理工具与内化如何把社会互动变成个体心智；含作者年表、思想五幕、著作谱系、七章细读、核心命题、两种心理机能对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F5F3FF!important;background-image:linear-gradient(135deg,#EDE9FE 0%,#FCFAFF 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#6D28D9,#4C1D95)!important}
+.hero-quote{border-left-color:#6D28D9!important}
+.eyebrow{color:#6D28D9!important;background:#6D28D91A!important}
+.eyebrow i{background:#6D28D9!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书七章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>两种心理机能 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 章节结构、生卒年与版本按 1934 年俄文原版、1962/1986 年英译本及北京大学出版社 2010 年中译本（李维译）的通行口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="cognitive-gadgets.html">认知工具 <span class="ar">↗</span></a>
+        <a href="cultural-origins.html">人类认知的文化起源 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 文化-历史与心理工具</div>
+        <h1>思维与语言<span class="thin">L. S. VYGOTSKY · THOUGHT AND LANGUAGE · 1934</span></h1>
+        <div class="hero-meta"><span>作者 <b>列夫·维果茨基（Lev Vygotsky）</b></span><span>原版 <b>1934（俄文）· 1962（英译）</b></span><span>中译 <b>北京大学出版社 · 2010</b></span><span>结构 <b>7 章</b></span></div>
+        <div class="hero-quote">
+          「思维并不只是在词语里表达自己；思维是在词语中、通过词语才得以存在和生成的。」
+          <em>——《思维与语言》全书主旨（据英译本与中译意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">思维<br>语言</div>
+          <div class="bp-r">L. VYGOTSKY · 1934</div>
+        </div>
+        <div class="cap">大历史精读专题<br>心理工具如何造出高级心智</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>高级心理机能不是基因写好的成品，而是先在人与人的交往中以「人际过程」出现，再被个体用语言等「心理工具」内化；文化因此不只给你内容，还改造你思考的机制。</b></p>
+      <div class="tldr">
+        <h3>心智是被工具（符号）中介的：文化-历史理论的起点</h3>
+        <p>列夫·谢苗诺维奇·维果茨基（Лев Семёнович Выготский，1896 年 11 月 17 日生于今白俄罗斯奥尔沙，1934 年 6 月 11 日病逝于莫斯科，年仅 37 岁）。1913 年入莫斯科大学法律系，后转入心理学；1924 年在列宁格勒学术会议上以《意识作为行为心理学的问题》引起注意，随后进入莫斯科心理学研究所，与鲁利亚、列昂捷耶夫一起开创「文化-历史学派」。《思维与语言》（俄文原版 1934；英译 1962 年 MIT Press，1986 年修订版）是他生命最后一年完成的整合之作，中译本由李维翻译，初版收入浙江教育出版社「20 世纪心理学通览」（1997），2010 年 11 月由北京大学出版社重出（184 页）。</p>
+        <p>全书要回答两个问题：<b>① 思维与语言是什么关系？② 儿童怎样获得那些只有人类才有的、高级的心理机能？</b>维果茨基的答案都不是「成熟后自然长出」，也不是「行为主义的刺激—反应联结」。他提出：人不像动物那样直接作用于环境，而是制造并使用<b>工具</b>；人不只有劳动工具，还有<b>心理工具</b>——语言、符号、数字、记忆术、地图。工具在改造外部世界，心理工具在改造自己的心智：它们把「刺激—反应」的原始通路复杂化为「刺激—工具—反应」，于是人获得了有意注意、逻辑记忆、概念思维与计划意志。</p>
+        <p>关键推论是<b>内化</b>（interiorization）：一切高级心理机能都是「两次登场」——先作为人与人之间的社会关系、互动过程出现，再被个体吸收、变成内部的心理过程。<b>「语言」正是最重要的中介：它先在交往中作为交换信息的手段，后来变成内部言语，成为思维的结构。</b>这是「认知被文化装配」最早的现代版本，也是 80 年后海斯《认知工具》要继承、改写的问题。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 两次登场</div><h4>先人际，后个体内化</h4><p>一切高级心理机能都先在人际互动中出现，再由个体内化为自己的心理过程；社会关系不是背景，是心智的直接来源。</p></div>
+          <div class="tldr-card"><div class="n">02 · 心理工具</div><h4>语言是心灵的工具</h4><p>劳动工具改造自然，心理工具改造心智：语言、符号与计数工具把直接的刺激—反应变成被中介的、可控制的行动。</p></div>
+          <div class="tldr-card"><div class="n">03 · 词义即思维单位</div><h4>思维与言语合而又分</h4><p>思维与言语各有自己的发生史，在「词义」处汇合；词义不只是思维的外衣，而是概括与思维的真正单位。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>7</small> 章</div><div class="l">从问题与方法、两位对手，到概念与思维—言语关系</div></div>
+        <div class="stat"><div class="v">1896</div><div class="l">维果茨基生于今白俄罗斯奥尔沙；1934 年病逝</div></div>
+        <div class="stat"><div class="v"><small>1934</small></div><div class="l">俄文原版出版；1962 年英译，1986 年修订</div></div>
+        <div class="stat"><div class="v"><small>2010</small></div><div class="l">北京大学出版社中译本（李维译，184 页）</div></div>
+        <div class="stat"><div class="v"><small>37</small> 岁</div><div class="l">去世年龄；著作此后长期被禁，1956 年才重版</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">37 年的一生，留下一个学派：<b>他的问题不是「儿童知道了什么」，而是「儿童怎样获得一种只有文化才能赋予的心理能力」。</b>生平据莫斯科心理研究所、国际维果茨基文献与公开传记整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1896</div><h4>11 月 17 日生于奥尔沙</h4><p>今属白俄罗斯；少年时期在戈梅利度过，接受犹太中学校与人文教育。</p></div>
+        <div class="tl-i"><div class="yr">1913—1917</div><h4>莫斯科大学法律系</h4><p>同时修读心理学与哲学；1917 年毕业后在戈梅利任教、写作。</p></div>
+        <div class="tl-i"><div class="yr">1924</div><h4>进入莫斯科心理学研究所</h4><p>在列宁格勒会议上发表《意识作为行为心理学的问题》，受到所长科尔尼洛夫注意，随后到莫斯科工作。</p></div>
+        <div class="tl-i"><div class="yr">1925</div><h4>《艺术心理学》完成</h4><p>受形式主义与精神分析影响，研究艺术作为「情感的社会技术」；同年因肺结核第一次严重发病。</p></div>
+        <div class="tl-i"><div class="yr">1926—1930</div><h4>文化-历史理论成形</h4><p>与鲁利亚、列昂捷耶夫合作；提出高级心理机能的「文化起源」与「内化」命题，开设缺陷学课程。</p></div>
+        <div class="tl-i"><div class="yr">1930—1931</div><h4>中亚田野考察</h4><p>与鲁利亚赴乌兹别克斯坦，研究文化变迁对认知（分类、推理、记忆）的影响，这是他最接近「经验检验」的工作。</p></div>
+        <div class="tl-i"><div class="yr">1934</div><h4>《思维与语言》出版 · 6 月 11 日病逝</h4><p>在病中完成并修订全书；书出版后数月去世，葬于莫斯科。</p></div>
+        <div class="tl-i"><div class="yr">1936—1956</div><h4>著作被禁与重版</h4><p>1936 年 7 月有关心理学的决议将多种测验与著作封禁，维果茨基被批判为「文化历史论者」；1956 年苏联重印其著作，1956 年后国际影响才逐步展开。</p></div>
+        <div class="tl-i"><div class="yr">1962</div><h4>英译本出版</h4><p>Thought and Language 由汉夫曼与瓦卡尔译出（MIT Press）；1986 年科祖林修订英译本。</p></div>
+        <div class="tl-i"><div class="yr">1978</div><h4>《社会中的心智》</h4><p>后人据其 1920—30 年代文稿编成 Mind in Society（Harvard University Press），在英语世界产生影响。</p></div>
+        <div class="tl-i"><div class="yr">1997</div><h4>第一个中译本</h4><p>《思维与语言》李维译，浙江教育出版社（20 世纪心理学通览）。</p></div>
+        <div class="tl-i"><div class="yr">2010</div><h4>中译本重出</h4><p>北京大学出版社（西方心理学名著译丛），184 页，ISBN 9787301179437。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从艺术与意识，到文化-历史理论，再到一部关于语言与思维关系的收束之作。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">艺术与意识（1915—1924）</div><div class="flow-body">研究文学、戏剧与艺术结构，完成《艺术心理学》；兴趣从「意义如何被形式承载」转向「意识如何被社会互动塑造」。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--indigo)">文化-历史理论（1924—1930）</div><div class="flow-body">提出高级心理机能的起源：先在人际，后在个体；用工具—符号的类比解释意识的历史性；批判反射学与格式塔。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">缺陷学与实践场（1920s—1930s）</div><div class="flow-body">研究聋、盲、智力障碍儿童，提出「缺陷的补偿」「教学应走在发展前面」等实践命题；这些源自临床的经验成为他的理论底色。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">《思维与语言》（1934）</div><div class="flow-body">以「词义」为分析单元，处理思维与言语的发生、概念的形成、日常概念与科学概念的分野；批评皮亚杰与斯特恩。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">身后学派（1956— ）</div><div class="flow-body">1956 年重版后激活苏联；1962 年英译后进入西方，1980 年代发展为「活动理论」与「文化-历史心理学」多个支流。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">维果茨基的著作以论文与讲义为主，<b>《思维与语言》是唯一由他本人在生前完成并定稿的长篇专著。</b>下表择要列出主要文本与中译，按年代排。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1925</td><td><b>The Psychology of Art</b></td><td>专著</td><td>《艺术心理学》；中译有上海文艺等其他版本，出处以俄文原著为准</td></tr>
+            <tr><td>1930</td><td><b>Ape, Primitive Man, and Child</b></td><td>专论</td><td>与鲁利亚合著；比较类人猿、原始人与儿童的心理，勾勒文化起源的叙事</td></tr>
+            <tr><td>1931</td><td><b>The History of the Development of Higher Mental Functions</b></td><td>专著</td><td>文化-历史理论最系统的展开，1980 年代后据手稿整理出版</td></tr>
+            <tr><td>1934</td><td><b>Thought and Language</b></td><td>专著</td><td>本页主角；俄文原版 1934，英译 1962，中译《思维与语言》</td></tr>
+            <tr><td>1934</td><td><b>The Problem of Age</b></td><td>讲义</td><td>发展分期与「最近发展区」思想的重要文本</td></tr>
+            <tr><td>1978</td><td><b>Mind in Society</b></td><td>文集</td><td>后人据手稿编成全英文选集；收入「最近发展区」等条目</td></tr>
+            <tr><td>1987—1999</td><td><b>The Collected Works</b></td><td>全集</td><td>Plenum 出版六卷集；另有《教育心理学》等课堂讲稿</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>读《思维与语言》时容易把它当「心理学史课文」。它其实是一部论战性的书：对手是当时占主流的反射学、行为主义、格式塔与皮亚杰的发生认识论。把它当作「对旧范式的回应」来读，每一章的问题意识才清楚。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书七章细读</h2></div>
+      <p class="sec-sub">七章走一条收网式论证：<b>第 1 章立方法，第 2—3 章清场（批判皮亚杰与斯特恩），第 4 章讲发生，第 5—6 章讲概念，第 7 章把思维与言语合上。</b>点开卡片看每章要点。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">问题与方法</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>开篇立论：思维与言语的关系不能在「两个孤立的系统」之间找联系，必须找到一个「不可再分的分析单元」。</li>
+            <li>作者选定的单元是<b>词义</b>（word meaning）：它既是词的、也是思想的，是「思维与语言」的联结点。</li>
+            <li>批评两类方法：把整体拆成元素再拼回去（化学式分析）与把心理学还原为反射（反射学）；主张「单位分析」。</li>
+            <li>反对用内省与纯思辨研究意识，也反对把意识直接排除在心理学之外。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">皮亚杰关于儿童语言和思维的理论</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>皮亚杰把儿童的自我中心言语看作「从自我向社会化」的过渡，维果茨基认为正好相反：<b>言语的社会化早已存在，自我中心言语是外部的社会言语走向内部的中途</b>。</li>
+            <li>作者重做皮亚杰的实验：给儿童难题、团体活动时，自我中心言语显著增加——说明它不是「语言发展滞后」，而在帮助解决困难。</li>
+            <li>结论：自我中心言语的功能是自我调节，最终变成内部言语；这为第 7 章「思维与言语」布好了线。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 3 章</span><div class="chap-t">斯特恩的语言发展理论</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>批判斯特恩把语言发展的起点理解为「儿童与生俱来的意向性」，把语言看作内在思维的直接外化。</li>
+            <li>维果茨基强调语言的社会交往起源：儿童最先用声音与他人沟通，意义与思想在交往中才建构起来。</li>
+            <li>与第 2 章合看：两位对手都预设「个体先有内在心智，再向外表达」，作者要论证的恰恰是「外在的交往先于内在的心智」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">思维和言语的发生之源</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>从种系发生与个体发生两条线比较：动物也有类语言的声音与情绪表达，但没有意义的词和概念。</li>
+            <li>思维与言语各有其发生历程：先有「前言语的思维」，也有「前思维的言语」，二者在儿童某一时刻汇合。</li>
+            <li>发生学的关键不是「谁先谁后」，而是<b>语言获得了符号意义，思维获得了工具</b>——汇合之后，语言成了思维的手段。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 5 章</span><div class="chap-t">概念形成的实验研究</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>概念不是「抽象共相」或「简单联结」的产物，而是复杂的符号系统，是「词」在使用中被赋予概括功能的结果。</li>
+            <li>整理了概念形成的阶段：混合堆、复合（联想型/集合型等）、假概念、真概念；儿童的思维先走复合路线，再进入真正的概念。</li>
+            <li>引入「日常概念」（自下而上、经验性）与「科学概念」（自上而下、系统性）的分野，为第 6 章做铺垫。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">童年期科学概念的发展</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>科学概念的学习不是靠「讲定义」，而是要在儿童已有的日常概念上找到生成空间。</li>
+            <li>作者把「教学—发展」关系看作本书最重要的问题之一，提出<b>教学要走在发展前面</b>，由此引出「最近发展区」：儿童在他人帮助下能做到的，比单独能做到的更能说明其发展潜力。</li>
+            <li>科学概念向下走（从抽象系统到具体经验），日常概念向上走（从经验到概括），两条路线在课堂里相遇。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 7 章</span><div class="chap-t">思维与言语</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>从「词义」出发，讨论词义如何随意识的不同层次而变：词义不是固定的指称，而是概括与交际的统一。</li>
+            <li>分析内言语的「谓词性」「省略性」：内部言语不是「少说了几个词」，而是思维本身的形式。</li>
+            <li>结论：思维与言语不是两个并列的「能力」，而是同一过程的两面——思维不只是在言语中表达，它是在言语中生成。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>本书最容易被误读为「语言决定思维」（语言相对论）。维果茨基要说的不是「语言决定你想到什么内容」，而是<b>语言作为工具中介了思维的形式</b>；他没有否认非言语的实践、情感与动觉思维，只是把「高级心理机能」放在文化与符号交往的脉络里。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>文化-历史理论、心理工具、内化、高级心理机能、词义、最近发展区</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">文化-历史理论（cultural-historical theory）</div><p>人的高级心理机能（有意注意、逻辑记忆、概念思维、计划）不能由生物成熟单独解释，而要从<b>社会交往与文化历史的脉络</b>中寻找起源。这是「文化把心智装配起来」的早期版本。</p></div>
+        <div class="concept"><div class="ct">心理工具（psychological tools）</div><p>语言、符号、计数、书写、地图等被用来<b>改造自身心智</b>的媒介。劳动工具外在地改造自然，心理工具内在地改造行为；二者都让人类的行动摆脱直接的刺激—反应。</p></div>
+        <div class="concept"><div class="ct">内化（interiorization）</div><p>一切高级心理机能「先在人际、后在个体」：社会关系先在两个人之间发生，再被吸收为个体的内部机制。它不是简单「照抄」，而是经过使用与重构。</p></div>
+        <div class="concept"><div class="ct">高级心理机能（higher mental functions）</div><p>与「低级机能」（感觉、直接记忆、本能冲动）相对：它们被符号中介、可被有意控制、有社会起源；在有文化的地方可以「重演」在一个人身上。</p></div>
+        <div class="concept"><div class="ct">词义（word meaning）</div><p>维果茨基用来联结思维与语言的「单位」：它既是语言符号的意义，也是概括与思维的细胞。词义不是固定的，随意识层次与情境而变。</p></div>
+        <div class="concept"><div class="ct">最近发展区（zone of proximal development）</div><p>儿童独自能达到的水平与在他人帮助下能达到的水平之间的差距。<b>教学若只针对已有水平，就浪费了发展；教学应走在发展前面。</b>这个概念本身不是「一句口号」，而是「教学—发展关系」问题的答案。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>两种心理机能 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最基本的区分：<b>哪些心理能力是人和其他动物共享的，哪些是被文化历史造出来的？</b>下表并排，再附版本速查。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>低级心理机能（自然的）</th><th>高级心理机能（文化的）</th></tr></thead>
+          <tbody>
+            <tr><td>来源</td><td>生物进化与个体成熟</td><td>社会交往、文化历史与符号工具</td></tr>
+            <tr><td>结构</td><td>直接的「刺激—反应」</td><td>被符号中介的「刺激—工具—反应」</td></tr>
+            <tr><td>典型例子</td><td>无意注意、机械记忆、冲动性意志</td><td>有意注意、逻辑记忆、概念思维、计划性意志</td></tr>
+            <tr><td>个体发育</td><td>随神经发育自然展开</td><td>先在人际出现，再由个体内化</td></tr>
+            <tr><td>控制程度</td><td>更多受情境支配</td><td>可被自我有意识地调节</td></tr>
+            <tr><td>对应理论</td><td>反射学、行为主义</td><td>文化-历史理论（本书）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>俄文原版</td><td>1934 年，Мышление и речь；作者在 1934 年 6 月 11 日病逝</td></tr>
+            <tr><td>英译本</td><td>Thought and Language, 1962, MIT Press（汉夫曼、瓦卡尔译）；1986 年科祖林修订本</td></tr>
+            <tr><td>中译本</td><td>《思维与语言》李维译，北京大学出版社 2010 年 11 月，184 页，ISBN 9787301179437；另有浙江教育出版社 1997 年版</td></tr>
+            <tr><td>全书结构</td><td>7 章：方法—皮亚杰—斯特恩—发生之源—概念形成—科学概念—思维与言语</td></tr>
+            <tr><td>关键概念</td><td>心理工具、内化、高级心理机能、词义、最近发展区、教学与发展</td></tr>
+            <tr><td>相关文集</td><td>Mind in Society（1978）；The Collected Works（1987—1999，六卷）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>「内化」并不等于「社会决定论到了就必定发生」。维果茨基承认个体的主动性与生物基础，他强调的只是：<b>高级机能的结构必须放到「一个被文化工具中介的人」身上才能解释</b>；也正因此，他才会去研究盲童、聋童与缺陷儿童的「补偿」。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英译本与中译目录的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>一切高级心理机能都是先在人与人之间作为心理间关系出现，然后才在儿童内部成为心理内关系。</q><cite>—— 文化-历史理论的核心命题（意译）</cite></div>
+      <div class="quote-box"><q>思维不只是自己在说话，它是在词中生成的。</q><cite>—— 第 7 章「思维与言语」主旨（意译）</cite></div>
+      <div class="quote-box"><q>儿童在他人帮助下能达到的，比他在独立状态下能达到的，更能说明他的发展。</q><cite>—— 第 6 章「最近发展区」主旨（意译）</cite></div>
+      <div class="quote-box"><q>自我中心言语不是社会化的失败，而是社会言语转向内部的中途站。</q><cite>—— 第 2 章「皮亚杰理论」主旨（意译）</cite></div>
+      <div class="quote-box"><q>词义是思维的细胞，也是语言与思想的联结点。</q><cite>—— 第 1 章「问题与方法」主旨（意译）</cite></div>
+      <div class="quote-box"><q>教学如果只跟着发展走，就永远落后于发展。</q><cite>—— 第 6 章「教学与发展」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《思维与语言》，<b>不必把每一场论战当作今天的清醒知识</b>；先抓住「心理工具 → 内化 → 高级心理机能」这条线，再回头看他如何批皮亚杰与斯特恩。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（抓住主张）</b>：先读第 1 章与第 7 章，弄清「思维不是在言语中表达，而是在言语中生成」的意思；可先看本页「两种心理机能」对照表。</li>
+            <li><b>清场（理解对手）</b>：第 2—3 章分别对阵皮亚杰与斯特恩，重点看「自我中心言语」之争——这是把内化说清楚的最短入口。</li>
+            <li><b>纵深（概念与发展）</b>：第 5—6 章看概念形成与科学概念，把「最近发展区」理解成一种教学—发展关系，而不是一句教育口号；可与《认知工具》第 2—3 章对读，看 80 年后海斯如何改写「内化」。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本（推荐）</b>：《思维与语言》，李维译，北京大学出版社 2010 年 11 月（西方心理学名著译丛），184 页，ISBN 9787301179437。</li>
+            <li><b>较早中译</b>：《思维与语言》，李维译，浙江教育出版社 1997 年 9 月（20 世纪心理学通览）。</li>
+            <li><b>英文译本</b>：<i>Thought and Language</i>, trans. E. Hanfmann & G. Vakar, MIT Press, 1962；revised ed. A. Kozulin, 1986。</li>
+            <li><b>延伸对读</b>：《社会中的心智》（Mind in Society, 1978）；海斯《认知工具》；托马塞洛《人类认知的文化起源》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①「最近发展区」在教育学被广泛使用，但本书是纲领式讨论，与后来教育测量式的「脚手架」并不完全等同；②维果茨基对皮亚杰的批评部分基于其 1920—30 年代的早期文本，不宜当作对皮亚杰全部工作的评判；③「文化—历史」是否足以解释人类认知的全部独特性，后来被演化心理学（把认知差别归为进化模块）与文化进化论（如 Boyd &amp; Richerson、Henrich）分别挑战；④把本书读成「语言决定思维」是对它的最大误读。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书成立一个学派：<b>「文化-历史心理学」与后来的「活动理论」，都从他的概念出发。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1934</td><td>《思维与语言》出版</td><td>数月后作者病逝；书与其名字在苏联随后被长期批判</td></tr>
+            <tr><td>1956</td><td>苏联重版著作</td><td>解冻后重印《思维与语言》等，文化-历史学派重新被承认</td></tr>
+            <tr><td>1962</td><td>英译本出版</td><td>MIT Press；英语世界开始阅读维果茨基</td></tr>
+            <tr><td>1978</td><td>《社会中的心智》</td><td>后人编成英文文集，推动西方的「最近发展区」与活动理论讨论</td></tr>
+            <tr><td>1980s—1990s</td><td>活动理论与文化-历史心理学</td><td>列昂捷耶夫的活动理论、恩格斯托姆的活动系统、科尔与韦尔奇的文化中介研究</td></tr>
+            <tr><td>1997/2010</td><td>中译出版/重出</td><td>浙江教育出版社 1997；北京大学出版社 2010</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「心理工具—内化—高级机能」这条线。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 维果茨基认为，高级心理机能最初出现在哪里？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 基因编码的脑区里</div><div class="q-opt" data-o="B">B. 个体与人的社会交往之中，先作为人际关系出现，再被内化</div><div class="q-opt" data-o="C">C. 儿童与环境的刺激—反应联结里</div><div class="q-opt" data-o="D">D. 成熟后自然展开</div></div>
+        <div class="q-exp"><b>答案 B。</b>「两次登场」：高级功能先作为人与人的互动出现，再变成个体内部的心理过程；这是文化-历史理论的核心。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 维果茨基所说的「心理工具」主要指什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 石器与火</div><div class="q-opt" data-o="B">B. 语言、符号、计数、记忆术等被用来调节自身行为的工具</div><div class="q-opt" data-o="C">C. 脑中的专门模块</div><div class="q-opt" data-o="D">D. 强化与惩罚</div></div>
+        <div class="q-exp"><b>答案 B。</b>劳动工具作用于外部世界，心理工具作用于自己的心智；语言是最重要的心理工具。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 关于儿童的「自我中心言语」，维果茨基与皮亚杰的分歧是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 皮亚杰认为它是内化后的产物，维果茨基认为它只是自言自语</div><div class="q-opt" data-o="B">B. 维果茨基认为它是从外部社会言语走向内部的中途，皮亚杰认为它是自我中心思维的表现</div><div class="q-opt" data-o="C">C. 两人都认为是语言能力不足</div><div class="q-opt" data-o="D">D. 两人都认为它与解决困难无关</div></div>
+        <div class="q-exp"><b>答案 B。</b>作者用困难任务中自我中心言语增加的证据说明：它在自我调节中起作用，是内化的过渡形态（第 2 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 「最近发展区」指的是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 儿童已经完全掌握的能力</div><div class="q-opt" data-o="B">B. 儿童独立能达到的水平与在他人帮助下能达到的水平之间的差距</div><div class="q-opt" data-o="C">C. 大脑的发育关键期</div><div class="q-opt" data-o="D">D. 同伴之间的竞争范围</div></div>
+        <div class="q-exp"><b>答案 B。</b>它的理论意义是：教学应走在发展前面；超出已有水平的帮助正在激活尚未成熟的功能（第 6 章）。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">5. 下列哪一项是本书对「思维与语言关系」的主张？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 思维先于语言，语言只是思维的外衣</div><div class="q-opt" data-o="B">B. 语言决定思维的全部内容</div><div class="q-opt" data-o="C">C. 思维不是在言语中表达，而是在言语中生成；二者以词义为联结点</div><div class="q-opt" data-o="D">D. 思维与语言是两个完全独立、互不相干的系统</div></div>
+        <div class="q-exp"><b>答案 C。</b>作者既反对「语言只是外衣」，也反对简单的语言决定论；他主张通过「词义」这一单位来看思维与言语的内在联系（第 1、7 章）。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键概念据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://book.cppinfo.cn/Encyclopedias/home/index?id=3239607" target="_blank" rel="noopener">国家出版发行信息平台 ·《思维与语言》 ↗</a></div><div class="s-d">中译本出版社、译者、出版时间、ISBN、页数与完整目录。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.baidu.com/item/%E6%80%9D%E7%BB%B4%E4%B8%8E%E8%AF%AD%E8%A8%80/9471405" target="_blank" rel="noopener">百度百科 ·《思维与语言》 ↗</a></div><div class="s-d">中译本出版历史、七章目录与内容提要。</div><span class="s-tag">内容核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://baike.sogou.com/v74916115.htm" target="_blank" rel="noopener">搜狗百科 ·《思维与语言》 ↗</a></div><div class="s-d">李维译、北京大学出版社 2010 年 11 月版本的书目信息。</div><span class="s-tag">版本核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Lev_Vygotsky" target="_blank" rel="noopener">Wikipedia · Lev Vygotsky ↗</a></div><div class="s-d">生卒、教育背景、任职与「文化-历史理论」的交叉核对。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Thought_and_Language" target="_blank" rel="noopener">Wikipedia · Thought and Language ↗</a></div><div class="s-d">俄文原版、1962/1986 英译本与全书主题。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.marxists.org/archive/vygotsky/" target="_blank" rel="noopener">Marxists Internet Archive · Vygotsky Archive ↗</a></div><div class="s-d">可检索的作者文章与英文译本的公开档案。</div><span class="s-tag">文献档案</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=%22Thought+and+Language%22+Vygotsky+review" target="_blank" rel="noopener">Google Scholar · 检索本书书评 ↗</a></div><div class="s-d">学界对「内化」「最近发展区」的引用、应用与批评。</div><span class="s-tag">学术争论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以北京大学出版社 2010 年版为准，英文引文以 1962/1986 年英译本为参照。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：列夫·维果茨基《思维与语言》（1934）结构化梳理，依据国家出版发行信息平台、北京大学出版社、维基百科与公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

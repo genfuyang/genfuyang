@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 人类的由来</title>
+<meta name="description" content="查尔斯·达尔文《人类的由来》精读专题：人类从低级类型传下、社会本能如何长成道德、性选择如何塑造人类——含作者年表、思想五幕、著作谱系、三篇二十一章细读、核心命题、自然选择/性选择/社会本能对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#FEFCE8!important;background-image:linear-gradient(135deg,#FEF08A 0%,#FFFDF5 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#854D0E,#713F12)!important}
+.hero-quote{border-left-color:#854D0E!important}
+.eyebrow{color:#854D0E!important;background:#854D0E1A!important}
+.eyebrow i{background:#854D0E!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书三篇二十一章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>三种力量 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 篇章结构与书目按 1871 年 John Murray 初版及商务印书馆汉译世界学术名著 1983 年潘光旦、胡寿文译本（2009 分科本、2011 重印）口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与中译目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="selfish-gene.html">自私的基因 <span class="ar">↗</span></a>
+        <a href="secret-of-our-success.html">人类成功统治地球的秘密 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 社会本能与道德演化</div>
+        <h1>人类的由来<span class="thin">CHARLES DARWIN · THE DESCENT OF MAN · 1871</span></h1>
+        <div class="hero-meta"><span>作者 <b>查尔斯·达尔文（Charles Darwin）</b></span><span>原版 <b>John Murray · 1871（两卷）</b></span><span>中译 <b>商务印书馆 · 1983（潘光旦、胡寿文译）</b></span><span>结构 <b>3 篇 21 章</b></span></div>
+        <div class="hero-quote">
+          「人是从某些低级类型传下来的；而人之为人的理智与道德，是在群体生活、模仿与相互帮助中被一代代推上去的。」
+          <em>——《人类的由来》核心论证（据原书与中译意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">人类<br>由来</div>
+          <div class="bp-r">C. DARWIN · 1871</div>
+        </div>
+        <div class="cap">大历史精读专题<br>社会本能如何长成道德</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>人类不是特殊创造物，而是从某类低级动物传下来的一个物种；人类的理智、语言与道德并非神赐，而是社会本能、模仿能力与群体生活长期相互作用的结果。</b>它第一次把「人成为人」放进自然史。</p>
+      <div class="tldr">
+        <h3>把人类放回自然史：道德情感是社会本能的延伸</h3>
+        <p>查尔斯·罗伯特·达尔文（Charles Robert Darwin，1809 年 2 月 12 日生于英格兰什鲁斯伯里，1882 年 4 月 19 日逝于肯特郡唐恩宅）。1831—1836 年乘「贝格尔号」环球考察；1859 年出版《物种起源》；1871 年 2 月 24 日出版《人类的由来与性选择》（<i>The Descent of Man, and Selection in Relation to Sex</i>，John Murray，两卷）。此后 1872 年《人与动物的情感表达》、1881 年《腐殖土与蚯蚓》相继问世。他用「性选择」（第二性征、雄性竞争、雌性选择）补上自然选择解释不了的孔雀尾、鹿角与人类审美，也用「社会本能」解释道德感的起源。</p>
+        <p>全书三篇二十一章。第一篇（第 1—7 章）回答：<b>人是不是从某种低级类型传下来的？</b>达尔文以比较解剖、胚胎发育、痕迹器官、返祖现象举证，并逐项比较人与低等动物的心理能力（本能、注意、记忆、模仿、想象、推理），结论是差异在程度而不在种类。第二篇（第 8—18 章）系统展开<b>性选择</b>：从昆虫、鱼类、鸟类到哺乳类，雄性第二性征与求偶炫耀如何在雌性选择与雄性竞争下演化。第三篇（第 19—21 章）回到人类：人的第二性征、心理差异与全书总述。</p>
+        <p>对「文化如何装配心智」这条线，本书最有用的部分是第 3—5 章：达尔文把动物的模仿、好奇心、社会本能与同情心视为人类理智与道德的<b>前身</b>；他写道，<b>道德感的基础是「社会本能 + 同情 + 群体赞誉与谴责」</b>，并用「具有更多合作成员的部落彼此竞争会占上风」解释群体层面的道德演化。这是后来「群体选择」「文化—基因协同进化」「集体头脑」一系反复回到的源头（尽管其论证方式带有鲜明的 19 世纪特征）。</p>
+        <p><b>必须同时说明的局限：</b>本书第七章「论人的种族」把人类划分为等级高低，第二十章对男女心理差异的判断带有维多利亚时代的性别偏见。这些内容已被现代遗传学与人类学否定，读时应把它们当作「科学史上的错误」来批判，而不是当作证据。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 共同祖先</div><h4>人是一个物种，不是特殊创造</h4><p>比较解剖、胚胎、痕迹器官与返祖现象都指向：人类与类人猿有共同祖先，差异是逐渐累积的。</p></div>
+          <div class="tldr-card"><div class="n">02 · 社会本能</div><h4>道德感的自然基础</h4><p>群居动物的同情、互帮、服从群体规范的本能，经「群体赞许/谴责」的强化，成为人类道德情感的土壤。</p></div>
+          <div class="tldr-card"><div class="n">03 · 性选择</div><h4>第二性征的演化机制</h4><p>自然选择之外的另一种选择：雄性竞争、雌性选择、炫耀与审美，解释了孔雀尾、鹿角、鸣唱，也解释了人类的部分差异。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>21</small> 章</div><div class="l">三篇：人类的由来（7）· 性选择（11）· 性选择与人类（3）</div></div>
+        <div class="stat"><div class="v">1871</div><div class="l">2 月 24 日 John Murray 初版，两卷</div></div>
+        <div class="stat"><div class="v"><small>1871</small></div><div class="l">同年出版；1874 年第二版增删</div></div>
+        <div class="stat"><div class="v"><small>1983</small></div><div class="l">商务印书馆中译本（潘光旦、胡寿文译，上下册）</div></div>
+        <div class="stat"><div class="v"><small>987</small> 页</div><div class="l">商务印书馆汉译名著版正文约 987 页（2009 分科本）</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从什鲁斯伯里到唐恩宅：<b>一个本可做乡绅的人，用搭船与写信把「人从哪里来」变成了自然科学问题。</b>生平据达尔文在线（Darwin Online）与剑桥大学达尔文信件项目整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1809</div><h4>2 月 12 日生于什鲁斯伯里</h4><p>父亲罗伯特·达尔文医生；母亲苏珊·韦奇伍德在 1817 年去世。</p></div>
+        <div class="tl-i"><div class="yr">1825—1828</div><h4>爱丁堡大学医学 → 剑桥大学</h4><p>医学未竟；在剑桥转向博物学，结识亨斯洛，获推荐登上贝格尔号。</p></div>
+        <div class="tl-i"><div class="yr">1831—1836</div><h4>贝格尔号环球考察</h4><p>五年间在南美、加拉帕戈斯群岛等地采集与观察，奠定其演化思想的事实基础。</p></div>
+        <div class="tl-i"><div class="yr">1839</div><h4>《贝格尔号之旅》出版 · 与表妹艾玛结婚</h4><p>同年当选皇家学会会员；婚后迁居伦敦，1842 年移居肯特郡唐恩宅。</p></div>
+        <div class="tl-i"><div class="yr">1859</div><h4>《物种起源》出版</h4><p>提出自然选择；首版当日售罄，成为生物学分水岭。</p></div>
+        <div class="tl-i"><div class="yr">1871</div><h4>《人类的由来与性选择》出版</h4><p>2 月 24 日，John Murray，两卷；把人类纳入演化的自然史，并系统论述性选择。</p></div>
+        <div class="tl-i"><div class="yr">1872</div><h4>《人与动物的情感表达》</h4><p>用演化视角研究表情；被视为情绪研究的先驱之一。</p></div>
+        <div class="tl-i"><div class="yr">1881</div><h4>《腐殖土与蚯蚓》出版</h4><p>晚年研究生态与土壤；靠十五年后才被承认的蚯蚓著作收尾。</p></div>
+        <div class="tl-i"><div class="yr">1882</div><h4>4 月 19 日逝世</h4><p>葬于威斯敏斯特教堂，与牛顿等并列。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从旅行博物学，到自然选择，再到人类由来与性选择，最后是表情与土壤。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">旅行与观察（1831—1839）</div><div class="flow-body">贝格尔号五年考察；注意到南美化石、加拉帕戈斯雀与岛屿物种的分布差异，开始怀疑物种固定。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">成熟与静默（1839—1858）</div><div class="flow-body">在唐恩宅坚持观察、通信与做实验；用「群体选择」解释人类道德的思路此时已在笔记中酝酿。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">《物种起源》（1859）</div><div class="flow-body">自然选择作为「无须设计者的设计」登场：变异、遗传、生存竞争与分化。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">《人类的由来》（1871）</div><div class="flow-body">把人类纳入同一机制：共同祖先、社会本能、性选择、道德感；面对华莱士「人类理智需要特殊创造」的挑战作出回应。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">晚年：表情与土壤（1872—1882）</div><div class="flow-body">从表情的跨文化比较到蚯蚓对土壤的改造，晚年的工作把演化视角延伸到日常与生态。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">达尔文著作可分四段：<b>旅行记与地质学、物种理论、人类与表情、植物与土壤。</b>《人类的由来》是「物种理论」向人类自身的延伸。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1839</td><td><b>Journal of Researches</b></td><td>旅行记</td><td>《贝格尔号之旅》；后改名为《一个自然学家的贝格尔号之旅》</td></tr>
+            <tr><td>1859</td><td><b>On the Origin of Species</b></td><td>专著</td><td>《物种起源》；自然选择与共同祖先理论</td></tr>
+            <tr><td>1862</td><td><b>Fertilisation of Orchids</b></td><td>专著</td><td>兰科植物与自然选择证据的经典研究</td></tr>
+            <tr><td>1868</td><td><b>The Variation of Animals and Plants under Domestication</b></td><td>专著</td><td>人工选择、遗传与变异的系统研究</td></tr>
+            <tr><td>1871</td><td><b>The Descent of Man, and Selection in Relation to Sex</b></td><td>专著</td><td>本页主角；两卷，三篇二十一章</td></tr>
+            <tr><td>1872</td><td><b>The Expression of the Emotions in Man and Animals</b></td><td>专著</td><td>比较表情；中译《人与动物的情感表达》</td></tr>
+            <tr><td>1881</td><td><b>The Formation of Vegetable Mould, through the Action of Worms</b></td><td>专著</td><td>蚯蚓与生态系统；他的最后一本书</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>《人类的由来》之后，达尔文又有多部著作处理植物、遗传与生态，但《人类的由来》在思想史上最特殊：它把「人」从神学与哲学的专属对象改写成「一个受演化规律约束的物种」，从此人类学、心理学与伦理学都必须面对自然史。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书三篇二十一章细读</h2></div>
+      <p class="sec-sub">三篇：<b>第一篇（1—7 章）证明人类如何从低级类型传下；第二篇（8—18 章）展开性选择；第三篇（19—21 章）回到人类的第二性征与总述。</b>点开每张卡片看要点。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">人类从某些低级类型诞降而来的证据</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>比较解剖学：与类人猿同源的结构、肌肉与骨骼；胚胎发育早期的相似。</li>
+            <li>痕迹器官与返祖现象：尾骨、盲肠、体毛、多乳现象——都是「共同祖先」的残留证据。</li>
+            <li>结论：人类并非特创，而是哺乳类中一支分支；本问题的证据与其他物种的演化证据是连续的。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">关于人类是怎样从某种低级类型发展而来的</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>用变异、遗传与生存竞争解释人类适应：直立、脑量、手的灵巧都可在选择下逐步形成。</li>
+            <li>回应华莱士：华莱士认为「野蛮人的大脑超出生存所需」，必由更高智力介入；达尔文主张自然选择 + 群体生活同样能解释。</li>
+            <li>承认我们「还看不全」的环节：不必预设上帝，也不必假装每个细节已解决。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">人类和低等动物在心理能力方面的比较（一）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>动物拥有低级的理智：注意、好奇、模仿、记忆、想象与一定的推理能力；不是「本能机器」。</li>
+            <li>达尔文比较人与高等哺乳动物的情感与社会行为（爱抚、嫉妒、同情、羞耻），主张差异是程度性的。</li>
+            <li>研究路径：把动物行为视为人类心理的「前身」；这种方法后来被比较心理学继承，也常被批评为拟人化。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">人类和低等动物在心理能力方面的比较（二）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言：动物有自然的声音与「类语言」的交流，但人类语言的特征是可把声音与概念结合、形成命题。</li>
+            <li>模仿：达尔文特别看重模仿能力，认为它对人类获得语言能力帮助极大；生殖选择与性选择也作用于语言。</li>
+            <li>审美感、好奇、崇敬等情感有动物雏形；但婚姻制度、宗教等复杂制度需要文化历史解释。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 5 章</span><div class="chap-t">理智与道德能力在原始与文明时代的发展</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>道德感的基础：<b>社会本能</b>（群居动物对同伴的同情与互助）经记忆、同情、语言与「群体赞许/谴责」的塑造。</li>
+            <li>群体层面：具有更多「勇敢、忠诚、合作」成员的部落会胜过其他部落，这些品质在群体间竞争中被保留。</li>
+            <li>文明推进：道德范围由部落扩到民族、人类与动物；达尔文承认这是一个慢而可倒退的过程。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">关于人类的亲缘关系和谱系</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>把人类放回哺乳动物谱系：从类人猿到人，其间有过渡类型；地理分布也支持共同起源。</li>
+            <li>提出「人是从某种已灭绝的类猿动物传下」的判断，并指出与现生猿类的亲缘最近。</li>
+            <li>同时承认化石记录有缺口；他期待未来发现过渡化石（后来被直立人等补上）。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--slate)">第 7 章</span><div class="chap-t">论人的种族</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>19 世纪的「人种」分类与「文明等级」叙述：将世界人群划为不同种族，并把差异归为「先天」。</li>
+            <li>他的论证依赖当时的种族分类学与殖民时代数据；其部分表述带有「野蛮人 vs 文明人」的进步主义偏见。</li>
+            <li><b>批判性阅读：</b>现代遗传学表明「人种」不是生物学意义的离散范畴；本章是科学史上的错误，不能作为现代种族观依据。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 8 章</span><div class="chap-t">性选择的若干原理</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>性选择与自然选择的区分：前者因繁殖优势而非生存优势而选中某些性状。</li>
+            <li>两种形式：雄性之间的竞争（战斗、角、獠牙）与雌性对雄性的选择（羽色、鸣唱、炫耀）。</li>
+            <li>性选择为什么在搞清之前「看起来不自然」：因为代价（醒目羽色招来捕食者）。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 9—12 章</span><div class="chap-t">较低等动物到鱼类、两栖、爬行的第二性征</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>从环节动物、甲壳类到昆虫：雄性争斗、色彩、气味；昆虫鸣叫与求偶。</li>
+            <li>鱼类：鳍、色斑、求偶；两栖与爬行：角、冠、争斗。</li>
+            <li>共同模式：性选择在低等动物中已广泛存在，说明「选择者」（尤其雌性）与「展示者」的配对所有生命层级的普遍性。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 13—16 章</span><div class="chap-t">鸟类的第二性征</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>羽色、鸣唱、婚羽、求偶场——鸟类的第二性征最为丰富，也是性选择最清楚的证据。</li>
+            <li>雌性选择与「审美」：达尔文认为雌性对声音、色彩与姿态的偏好是一种美感的雏形，这是本书最具争议的理论主张之一。</li>
+            <li>稳定化选择与性选择的拉锯：炫耀性状为何没有无限夸张？反对假说：自然选择的代价、配偶质量与变异性。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 17—18 章</span><div class="chap-t">哺乳类的第二性征</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>角、獠牙、鬃毛、体量与争斗：雄性间竞争的典型；雄性气味腺与发声也可受性选择塑造。</li>
+            <li>雌性选择在哺乳类中同样存在，但普遍程度低于鸟类；社会结构与配偶制度的差异影响其作用强度。</li>
+            <li>从哺乳类过渡到人类：人类的第二性征性选择将在第三篇展开。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 19 章</span><div class="chap-t">人类的第二性征</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>人类的两性差异：体格、声音、毛发分布、皮肤等，达尔文用性选择逐一解释。</li>
+            <li>也承认「无直接用处」的特征（如胡须）需要性选择来解释；这是性选择强有力的证据来源。</li>
+            <li>对现代读者：这里的解释已过时，但「性选择塑造人类」的问题被后来的进化心理学重新提出。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 20 章</span><div class="chap-t">人类的第二性征（续）</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>心理性征：达尔文认为男女在观察、推理、情感与审美上的差异来自性选择。</li>
+            <li><b>批判：</b>这些判断反映 19 世纪性别偏见，缺乏可靠证据；现代研究不支持其大部分结论。</li>
+            <li>值得保留的问题意识：性选择如何塑造人类的心理特征？这仍是演化心理学争论的焦点。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 21 章</span><div class="chap-t">全书总述与结论</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>重申人类从低级类型传下，并总结理智、道德与语言如何从动物心理演化而来。</li>
+            <li>道德、宗教与文明并非「反演化」，而是社会本能在文化历史条件下的扩展。</li>
+            <li>承认本书许多细节「将是错的」，但相信性选择与演化视角会被后来的学者接受。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--slate)">补论</span><div class="chap-t">性选择与猿猴的关系</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>补充比较：猿猴的性选择与第二性征如何解释人类的某些性状。</li>
+            <li>这一补论回应「人类性状为何不同于其他猿类」的疑问，也是人猿比较的材料。</li>
+            <li>原文把这部分作为补充，不是正文第 22 章。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>全书取材于 19 世纪的比较解剖、民族志与鸟类观察，带着明显的时代局限（第七章的种族论、第二十章的性别论）。<b>正确的读法</b>是把它当作「提出正确问题」的书：人类如何从共同祖先演化而来、道德情感如何自然化、性选择如何作用——而不是当作现代遗传学或人类学教材；这也是达尔文自己的期待：他预感「许多结论会被证明是错的」。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>共同祖先、社会本能、同情、群体选择、性选择、第二性征</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">共同祖先（common descent）</div><p>人类与类人猿来自共同的祖先群体，而非分别被创造。达尔文用比较解剖、胚胎、痕迹器官与返祖现象构造证据链，把人类纳入生命之树。</p></div>
+        <div class="concept"><div class="ct">社会本能（social instincts）</div><p>群居动物对同伴的亲近、同情与互助倾向。达尔文把它们当作<b>道德感的生物学底座</b>：道德不是从天而降的诫命，而是社会本能在复杂心智与社会规范中的延长。</p></div>
+        <div class="concept"><div class="ct">同情（sympathy）</div><p>对他人痛苦与处境的感同身受，是社会本能的核心成分；达尔文认为它最初只对亲属与同群，后来在道德教育中逐步扩展到「一切人」。</p></div>
+        <div class="concept"><div class="ct">群体选择（between-group selection）</div><p>达尔文在第 5 章提出：部落之中「勇敢、忠诚、愿为同伴牺牲」的人越多，部落越能生存；差异可能来自群体间竞争。这一设想在 20 世纪被重新讨论，也是现代文化小组选择理论的远祖。</p></div>
+        <div class="concept"><div class="ct">性选择（sexual selection）</div><p>由繁殖机会（而非生存机会）驱动的选择：雄性竞争与雌性选择。它解释了自然选择难以解释的夸张第二性征，如孔雀尾、鹿角、鸟鸣与人类的某些特征。</p></div>
+        <div class="concept"><div class="ct">第二性征（secondary sexual characters）</div><p>两性共有的性状中，与性腺、性功能无直接关系的差异（羽色、叫声、角、体毛、声音）。它们因性选择而演化，是达尔文第二篇的核心对象。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>三种力量 · 对照表</h2></div>
+      <p class="sec-sub">读《人类的由来》必须分清达尔文同时使用的三套选择力：<b>自然选择、性选择、社会（群体）选择</b>——它们作用的单位、后果与争议各不相同。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>自然选择</th><th>性选择</th><th>社会/群体选择（第 5 章）</th></tr></thead>
+          <tbody>
+            <tr><td>选择的依据</td><td>生存与繁殖成功（资源、避敌、觅食）</td><td>配偶获得（异性竞技、选择与展示）</td><td>群体之间在生存与合作上的优势</td></tr>
+            <tr><td>作用的单位</td><td>个体（及其家族）</td><td>个体（尤其雄性）</td><td>群体/部落层面（达尔文的设想）</td></tr>
+            <tr><td>典型后果</td><td>适应环境的变化</td><td>夸张的第二性征与求偶行为</td><td>合作、忠诚、利他等群体有益的品质</td></tr>
+            <tr><td>代价与风险</td><td>被竞争的其它性状被淘汰</td><td>炫耀性状可招来捕食者</td><td>个体利他者可能被「搭便车」者利用</td></tr>
+            <tr><td>现代争议</td><td>已被现代演化理论吸收</td><td>基因视角下被重新解释（配偶选择 vs 雄性竞争）</td><td>群体选择的范围与强度被重新度量；文化群体选择更受重视</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>The Descent of Man, and Selection in Relation to Sex, John Murray, 1871，两卷；1874 年第二版</td></tr>
+            <tr><td>中译本</td><td>《人类的由来》潘光旦、胡寿文译，商务印书馆，1983 年 4 月（汉译世界学术名著丛书）；后收入 2009 年分科本（987 页，ISBN 9787100023948）</td></tr>
+            <tr><td>全书结构</td><td>三篇二十一章：第一篇 1—7 章，第二篇 8—18 章，第三篇 19—21 章；补论「性选择与猿猴的关系」</td></tr>
+            <tr><td>主要版本问题</td><td>初版与第二版、现代版（如 Ekman 编本）章节与附录略有不同；中译据第二版</td></tr>
+            <tr><td>相关名篇</td><td>《物种起源》(1859)；《人与动物的情感表达》(1872)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>「群体的善」与「个体的善」在达尔文那里没有完全区分清楚；本书第 5 章的群体选择论证是直觉性的。要把这个问题当作<b>开放的演化生物学问题</b>，而不是直接套用「道德来自群体选择」的结论。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原文与中译目录的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>人类是某个低级类型的后代，这已是无可争辩的事实。</q><cite>—— 第一篇核心结论（意译）</cite></div>
+      <div class="quote-box"><q>道德感的基础，首先是社会本能，其次是同情，以及群体的赞许与谴责。</q><cite>—— 第 5 章「道德能力的发展」主旨（意译）</cite></div>
+      <div class="quote-box"><q>一个部落如果拥有更多勇敢、忠诚而愿意互助的成员，就会在竞争中胜过别的部落。</q><cite>—— 第 5 章「群体选择」主旨（意译）</cite></div>
+      <div class="quote-box"><q>看到野生动物在天然状态下求偶时，我不能不相信它们也在欣赏雌性的美。</q><cite>—— 第 13—16 章「鸟类性选择」主旨（意译）</cite></div>
+      <div class="quote-box"><q>在变异与遗传之上，生存竞争让「设计」无须设计者而出现。</q><cite>—— 全书承接《物种起源》的基本原理（意译）</cite></div>
+      <div class="quote-box"><q>我预感本书许多结论将被证明是错的——首次处理如此宏大的问题，几乎在所难免。</q><cite>—— 1874 年第二版序言（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《人类的由来》，<b>不要被两卷 21 章的体量吓退</b>：真正对当代讨论最有用的是第 3—5 章与第 8 章；性选择部分（8—18）可按自己的兴趣跳读。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（主线）</b>：读第 1—2 章（共同祖先）与第 21 章（总述）；先看本页「三种力量」对照表，知道达尔文在同时用哪几套机制。</li>
+            <li><b>核心（道德与心智）</b>：第 3—5 章逐章读。重点看「社会本能 + 同情 + 群体赞许/谴责」如何被用来解释道德感，以及群体竞争如何论证。</li>
+            <li><b>选读（性选择与批判）</b>：第 8 章原理 + 第 13—16 章鸟类 + 第 19—20 章人类；同时用本页提醒批判第 7 章（种族）与第 20 章（性别）。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本（推荐）</b>：《人类的由来》上下册，潘光旦、胡寿文译，商务印书馆（汉译世界学术名著丛书），1983 年；2009 年分科本（哲学）987 页，ISBN 9787100023948；2011 年重印 ISBN 978-7-100-07899-3。</li>
+            <li><b>英文原版</b>：<i>The Descent of Man, and Selection in Relation to Sex</i>, John Murray, 1871（两卷）；1874 second edition。</li>
+            <li><b>电子文本</b>：Darwin Online 收录 1871 初版、1874 第二版与校订文本。</li>
+            <li><b>延伸对读</b>：《物种起源》（1859）；《人与动物的情感表达》（1872）；当代对群体选择与道德演化的讨论（如《人性中的善良天使》《人类成功统治地球的秘密》）。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①第 7 章「论人的种族」与第 20 章「人类第二性征」包含已被否定的种族主义与性别偏见，不要把它们当成科学结论；②性选择中的「雌性审美」解释在 20 世纪受到挑战（如 Fisher 的性选择 runaway 模型、Hrdy 对雌性选择的重新强调）；③群体选择论证不严谨，后来被个体选择视角（如 Williams 1966）批评，又被「文化群体选择」（Boyd &amp; Richerson、Henrich）重新区分；④中译本包含潘、胡的译后记与译名对照表，可作为查证术语的辅助。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书把人类拽进自然史：<b>此后所有关于「人性从哪来」的讨论，都必须在演化框架内回答。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1871</td><td>《人类的由来》出版</td><td>John Murray，两卷；同年 2 月 24 日首版</td></tr>
+            <tr><td>1874</td><td>第二版增订</td><td>增加补论与回应，达尔文称「许多细节可能是错的」</td></tr>
+            <tr><td>1872</td><td>《人与动物的情感表达》</td><td>比较表情研究，情绪演化研究的先声</td></tr>
+            <tr><td>20 世纪</td><td>现代综合与行为学</td><td>群体选择、亲属选择、性选择理论均回到本书的问题</td></tr>
+            <tr><td>1975—1976</td><td>《社会生物学》《自私的基因》</td><td>Wilson 与 Dawkins 把道德与行为纳入基因视角，直接与达尔文对话</td></tr>
+            <tr><td>1983</td><td>首个中文全译</td><td>商务印书馆，潘光旦、胡寿文译</td></tr>
+            <tr><td>2009</td><td>达尔文诞辰 200 周年</td><td>《人类的由来》重新成为公众讨论演化与道德的热点</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「共同祖先—社会本能—性选择」这三条主线。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 达尔文在《人类的由来》中论证人类是从哪里来的？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 上帝单独创造</div><div class="q-opt" data-o="B">B. 某种已灭绝的、与猿类相近的低级类型</div><div class="q-opt" data-o="C">C. 鱼类直接演化而来</div><div class="q-opt" data-o="D">D. 外星生命</div></div>
+        <div class="q-exp"><b>答案 B。</b>达尔文指出人类是某个低级类型的后代，并用比较解剖、胚胎、痕迹器官与返祖现象举证（第一篇）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 达尔文认为道德感的「生物学基础」是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 理性计算</div><div class="q-opt" data-o="B">B. 社会本能（同情、互助）与群体赞许/谴责</div><div class="q-opt" data-o="C">C. 宗教诫命</div><div class="q-opt" data-o="D">D. 语言本能</div></div>
+        <div class="q-exp"><b>答案 B。</b>道德感从社会本能和同情出发，经群体赞许与谴责、习惯与教育扩展为普遍的道德规则（第 5 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 达尔文提出「性选择」主要是为了解释什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 物种灭绝</div><div class="q-opt" data-o="B">B. 自然选择无法解释的夸张第二性征与求偶行为</div><div class="q-opt" data-o="C">C. 遗传变异的原因</div><div class="q-opt" data-o="D">D. 地理分布</div></div>
+        <div class="q-exp"><b>答案 B。</b>雄竞与雌选可以解释孔雀尾、鹿角、鸟鸣等「看起来会招来捕食者」的性状（第二篇）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 下列哪一项是本书带有时代局限、已被否定的内容？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 人类有共同祖先</div><div class="q-opt" data-o="B">B. 第 7 章把人划分为高低不同的「种族」</div><div class="q-opt" data-o="C">C. 道德感有社会本能基础</div><div class="q-opt" data-o="D">D. 性选择在鸟类中存在</div></div>
+        <div class="q-exp"><b>答案 B。</b>第 7 章的人种等级论已现代遗传学否定；现代人类学与遗传学认为「人种」不是离散生物范畴。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 第 5 章论证「群体选择」的逻辑是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 个体总为自己利益行动</div><div class="q-opt" data-o="B">B. 拥有更多勇敢、忠诚、合作成员的部落在部落竞争中更容易取胜</div><div class="q-opt" data-o="C">C. 基因突变决定道德</div><div class="q-opt" data-o="D">D. 文明必然线性进步</div></div>
+        <div class="q-exp"><b>答案 B。</b>达尔文以此解释群体有益品质的保留；该论证在当时是直觉性的，后来被更严格地讨论与批评。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、篇章结构、版本信息据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://www.cp.com.cn/book/7-100-02394-7_43.html" target="_blank" rel="noopener">商务印书馆 ·《人类的由来》（上下） ↗</a></div><div class="s-d">中译本译者、版次、三编二十一章完整目录与内容简介。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://search.worldcat.org/search?q=Descent+of+Man+Darwin+1871" target="_blank" rel="noopener">WorldCat · The Descent of Man 相关书目 ↗</a></div><div class="s-d">1871 初版、1874 第二版与各国译本的馆藏记录（检索用）。</div><span class="s-tag">版本核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/The_Descent_of_Man" target="_blank" rel="noopener">Wikipedia · The Descent of Man ↗</a></div><div class="s-d">初版与第二版、篇章结构与历史争议。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Charles_Darwin" target="_blank" rel="noopener">Wikipedia · Charles Darwin ↗</a></div><div class="s-d">生卒、贝格尔号考察与主要著作年表。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://darwin-online.org.uk/" target="_blank" rel="noopener">Darwin Online ↗</a></div><div class="s-d">达尔文著作的权威电子文本与书信档案；可查 1871/1874 版原文。</div><span class="s-tag">原始文本</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.baike.baidu.com/item/%E4%BA%BA%E7%B1%BB%E7%9A%84%E7%94%B1%E6%9D%A5%E5%8F%8A%E6%80%A7%E9%80%89%E6%8B%A9/1874472" target="_blank" rel="noopener">百度百科 ·《人类的由来及性选择》 ↗</a></div><div class="s-d">三编章节、出版背景与主要论点提要。</div><span class="s-tag">内容核对</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以商务印书馆 1983 年版为准，英文引文以 1871 年初版/1874 年第二版为参照。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：查尔斯·达尔文《人类的由来》（1871）结构化梳理，依据商务印书馆、Darwin Online、维基百科及公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

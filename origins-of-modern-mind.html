@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 现代心智的起源</title>
+<meta name="description" content="梅林·唐纳德《现代心智的起源》精读专题：情景文化、模仿文化、神话文化、理论文化四次表征跃迁如何把灵长类大脑改造成混合心智——含作者年表、思想五幕、著作谱系、九章细读、核心命题、四阶段对照表、短引文、阅读路径与版本、影响、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#FDF4FF!important;background-image:linear-gradient(135deg,#FAE8FF 0%,#FFFBFE 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#A21CAF,#86198F)!important}
+.hero-quote{border-left-color:#A21CAF!important}
+.eyebrow{color:#A21CAF!important;background:#A21CAF1A!important}
+.eyebrow i{background:#A21CAF!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书九章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>四次跃迁 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 章节结构、生年与履历按 Harvard University Press 1991 年原版（413 页）及女王大学、凯斯西储大学公开资料整理；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="cognitive-gadgets.html">认知工具 <span class="ar">↗</span></a>
+        <a href="cultural-origins.html">人类认知的文化起源 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 大脑与文化的共生</div>
+        <h1>现代心智的起源<span class="thin">MERLIN DONALD · ORIGINS OF THE MODERN MIND · 1991</span></h1>
+        <div class="hero-meta"><span>作者 <b>梅林·唐纳德（Merlin Donald）</b></span><span>原版 <b>Harvard University Press · 1991</b></span><span>结构 <b>9 章</b></span><span>中译 <b>暂无通行简中译本</b></span></div>
+        <div class="hero-quote">
+          「人脑并不是独自想出了文化；恰恰相反，文化用外部符号重新设计了大脑——现代心智是生物脑与符号系统共生的混合体。」
+          <em>——《现代心智的起源》全书主旨（据原书与 1993 年作者 Précis 意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">心智<br>跃迁</div>
+          <div class="bp-r">M. DONALD · 1991</div>
+        </div>
+        <div class="cap">大历史精读专题<br>大脑与文化如何共生</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>人类心智不是一次「长出一个大脑」的结果，而是经历了四次表征方式的跃迁——情景、模仿、神话、理论；每一次都靠一个新的外部系统重组了内部认知，最后形成「生物脑 + 外部符号」的混合心智。</b></p>
+      <div class="tldr">
+        <h3>认知演化不是「大脑变大」，而是「表征系统换轨」</h3>
+        <p>梅林·威尔弗雷德·唐纳德（Merlin Wilfred Donald，1939 年 11 月 17 日生于加拿大蒙特利尔）是一位神经心理学家：麦吉尔大学神经心理学博士（1968），曾在那鲁大学医学院与西黑文退伍军人医院做研究，1972 年起在安大略省金斯顿的女王大学任教（2002—2005 年任心理学系主任），2005 年成为俄亥俄州凯斯西储大学认知科学系创始主任，现为女王大学与凯斯西储大学荣休教授。他的研究从脑电生理与临床神经心理学出发，最后转向「人类认知如何起源」这一大问题。《现代心智的起源：文化与人认知演化的三个阶段》（Harvard University Press，1991，413 页）是这一转向的集成之作；没有通行简体中文译本。</p>
+        <p>全书要回答：<b>「心智如何获得它那种无与伦比的力量？」</b>唐纳德的回答不是「某一种语言基因」或「更大的脑容量」，而是<b>表征系统的更替</b>。他把人类认知分四个阶段：① 类人猿的<b>情景文化</b>（episodic culture）——只有情境中的事件记忆，离了「此时此地」就无从检索；② 人属早期（直立人）的<b>模仿文化</b>（mimetic culture）——能用身体动作、声音、表情把事件重新演出来，形成非语言的公共表征；③ 智人的<b>神话文化</b>（mythic culture）——语言把表征组织成叙事、谱系与概念系统，社会记忆能跨代保存；④ 文字发明后的<b>理论文化</b>（theoretic culture）——书写把记忆外置，形成「外部符号存储」，使精确推理、数学与科学成为可能。</p>
+        <p>唐纳德最重要的理论主张是<b>「大脑与文化的共生」</b>：人脑是被设计来「在文化中运作」的器官，如果不在复杂的符号网络里养育，它无法实现自身的设计潜能。因此他把现代心智称为<b>「混合心智」</b>——一半是生物硬件的脑，一半是外部的符号网络。<b>这一主张与维果茨基的「心理工具」、托马塞洛的「文化学习」、海斯的「认知工具」构成了同一条谱系</b>，也直接推动了后来考古学中的「物质的认知生命」与「认知考古学」。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 情景文化</div><h4>只有「此刻此地」</h4><p>灵长类的心智被锁定在此时此刻的具体事件里：能记忆、能应对，却难以脱离当下情境去检索、重组与讲述。</p></div>
+          <div class="tldr-card"><div class="n">02 · 模仿文化</div><h4>把事件「演出来」</h4><p>直立人发展出用身体动作、姿态与声音重新表征事件的能力——仪式、舞蹈、技艺示范；这是语言之前的公共表征系统。</p></div>
+          <div class="tldr-card"><div class="n">03 · 神话—理论</div><h4>语言叙事，书写外置</h4><p>语言把经验组织为神话与谱系；文字再度把记忆搬到身体之外，形成「外部符号存储」，理论文化由此开始。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>9</small> 章</div><div class="l">从「为什么需要认知演化理论」到「意识与不确定性」</div></div>
+        <div class="stat"><div class="v"><small>4</small> 阶段</div><div class="l">情景 → 模仿 → 神话 → 理论（四重表征跃迁）</div></div>
+        <div class="stat"><div class="v">1939</div><div class="l">作者生于蒙特利尔；1968 年获麦吉尔大学神经心理学博士</div></div>
+        <div class="stat"><div class="v"><small>413</small> 页</div><div class="l">Harvard University Press，1991；ISBN 0-674-64483-2（精装）</div></div>
+        <div class="stat"><div class="v"><small>1993</small></div><div class="l">《行为与脑科学》刊出作者 Précis 与十余篇同行评论</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从脑电生理到「心智如何起源」：<b>他先是一个临床神经心理学家，后来成为「大脑—文化共生」最有力的鼓吹者。</b>生平据女王大学心理学系人物页与公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1939</div><h4>11 月 17 日生于蒙特利尔</h4><p>在加拿大成长与受教育；后来也以诗人身份发表作品。</p></div>
+        <div class="tl-i"><div class="yr">1960—1962</div><h4>洛约拉学院学士 · 渥太华大学硕士</h4><p>在蒙特利尔洛约拉学院（今康考迪亚大学）获学士，后于渥太华大学获硕士。</p></div>
+        <div class="tl-i"><div class="yr">1968</div><h4>麦吉尔大学神经心理学博士</h4><p>在麦吉尔完成博士论文；随后赴耶鲁大学医学院做博士后（约两年）。</p></div>
+        <div class="tl-i"><div class="yr">1970s</div><h4>西黑文退伍军人医院 · 临床神经心理学</h4><p>任研究神经心理学家，研究脑损伤与认知障碍；后又任耶鲁医学院神经学助理教授。</p></div>
+        <div class="tl-i"><div class="yr">1972</div><h4>入职女王大学</h4><p>在皇后大学心理学系任教；后来兼任教育、精神医学等院系，2002—2005 年任心理学系主任。</p></div>
+        <div class="tl-i"><div class="yr">1991</div><h4>《现代心智的起源》出版</h4><p>Harvard University Press，413 页；提出情景—模仿—神话—理论的四阶段理论。</p></div>
+        <div class="tl-i"><div class="yr">1993</div><h4>BBS 靶文与同行评论</h4><p>《行为与脑科学》刊出其 Précis 与多学科评论，成为认知考古学、语言学与人文学科争论的焦点。</p></div>
+        <div class="tl-i"><div class="yr">1994—1996</div><h4>Killam 研究奖学金</h4><p>加拿大 Killam 研究奖学金；1984 年当选加拿大心理学会会士，1995 年当选加拿大皇家学会会士。</p></div>
+        <div class="tl-i"><div class="yr">2001</div><h4>《心灵何其稀有》出版</h4><p>A Mind So Rare（Norton）：把「混合心智」扩展为意识理论，强调意识的文化性。</p></div>
+        <div class="tl-i"><div class="yr">2005</div><h4>凯斯西储大学 · 认知科学系创系主任</h4><p>在俄亥俄州凯斯西储大学创建认知科学系并任首任主任；此后兼任荣休教授。</p></div>
+        <div class="tl-i"><div class="yr">2006—2016</div><h4>荣誉与访问</h4><p>2006 年当选世界艺术与科学学院院士；2010 年发表「外显化革命」论文；2016 年任瑞典高等研究院研究员。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">五幕：<b>从临床脑科学，到认知演化理论，再到「大脑—文化共生」的哲学命题。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">神经心理学时期（1968—1985）</div><div class="flow-body">研究脑损伤、电生理与临床认知；这段经历让他相信「认知不能只由脑硬件解释」。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">认知演化的理论建构（1985—1991）</div><div class="flow-body">吸收古人类学、语言起源与比较心理学，提出「三次表征跃迁」；《现代心智的起源》是其总纲。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">BBS 争论与跨学科影响（1993—1999）</div><div class="flow-body">靶文引发多学科评论；1997 年剑桥大学为其思想举行会议，考古学家伦福儒给予高度评价（「最连贯的陈述」）。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">混合心智与意识（2001）</div><div class="flow-body">《心灵何其稀有》把「大脑—文化共生」推进为意识理论：意识是大脑与符号网络互动的产物。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">技术生态与认知未来（2005— ）</div><div class="flow-body">研究外部符号存储、新媒体与「认知生态」；警告人类正在改变自己的认知环境，其后果被低估。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">唐纳德著作不多，但本本围绕同一问题：<b>「心智怎样在文化与技术中被重塑」。</b>下表列出主要专著与关键论文。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1991</td><td><b>Origins of the Modern Mind</b></td><td>专著</td><td>本页主角；Harvard University Press，413 页；四阶段认知演化论</td></tr>
+            <tr><td>1993</td><td><b>Précis of Origins of the Modern Mind</b></td><td>论文</td><td>《行为与脑科学》靶文，附多学科同行评论</td></tr>
+            <tr><td>2001</td><td><b>A Mind So Rare</b></td><td>专著</td><td>Norton；意识与「混合心智」的理论扩展</td></tr>
+            <tr><td>2004</td><td><b>The definition of human nature</b></td><td>论文</td><td>〈The New Brain Sciences〉中的一章：从神经生物学角度看人性</td></tr>
+            <tr><td>2007</td><td><b>The slow process: A hypothetical cognitive adaptation for distributed cognitive networks</b></td><td>论文</td><td>《Journal of Physiology-Paris》；分布式认知网络的慢适应</td></tr>
+            <tr><td>2010</td><td><b>The Exographic Revolution: Neuropsychological Sequelae</b></td><td>论文</td><td>〈The Cognitive Life of Things〉一章：外部符号存储的认知后果</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>《现代心智的起源》与《心灵何其稀有》两本互为表里：前者回答「认知的阶段从哪来」，后者回答「意识为什么需要文化」。若只读一本，选 1991 这本；若还想读第二本，读 2001 年那本。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书九章细读</h2></div>
+      <p class="sec-sub">九章可分为三层：<b>第 1—4 章定理论、演化史与年代框架；第 5—8 章依次讲四个文化阶段；第 9 章收束到意识与不确定性。</b>点开每张卡片看要点。</p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">认知演化理论的必要性</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>问题：为什么需要一门「认知演化」的理论，而不能只靠古人类学、脑容量或认知心理学？</li>
+            <li>作者反对「纯计算主义」：把心智当作通用信息处理装置，无法解释人类认知特有的文化性。</li>
+            <li>方法提纲：把「外在文化」（工具、符号、仪式）与「脑」放在同一个演化框架里看。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">达尔文命题</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>重述达尔文：人类心智能力与动物心智之间是连续演化，而不是质的断裂。</li>
+            <li>但达尔文的连续性叙事缺少「文化如何反过来改造心智」的环节——这正是作者要补上的。</li>
+            <li>由此提出「大脑—文化共演化」：文化不是演化的结果，而是认知演化的参与者。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">韦尼克机器：语言作为脑系统</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>以韦尼克（Wernicke）的失语症模型为起点，说明语言如何依赖特定的神经结构，以及这些结构的层级性。</li>
+            <li>作者论证：语言不是一个独立的「语言芯片」，而是一个大尺度的、垂直整合的脑系统——理解、产生、命名、复述各有不同损伤模式。</li>
+            <li>为下一步做铺垫：语言系统是由更古老的注意、记忆与运动控制系统「重组」出来的。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">解剖与文化变迁的年代学</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>把更新世的人属化石与考古记录对应起来：脑容量变化、工具技术、用火、营地与迁徙。</li>
+            <li>作者强调「年代学的错位」：某些文化变化（如石器技术）先于或快于脑容量的变化，这提示文化可以「先跑」在生物学前面。</li>
+            <li>由此确立全书的时间骨架：情景（更早）→ 模仿（约人属早期）→ 神话（智人）→ 理论（文字后）。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 5 章</span><div class="chap-t">灵长类认知：情景文化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>情景文化（episodic culture）的定义：以「事件」为单位的记忆，依赖即时的情境线索；离开了情境就难以提取与重组。</li>
+            <li>类人猿的认知能力强（社会智力、工具、联盟），但缺少把事件「外化」的公共符号系统。</li>
+            <li>对照：人的心智不是从空白开始的，它从「活在事件里」的灵长类心智演化而来。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">第一次跃迁：从情景到模仿文化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>模仿（mimesis）不是简单模仿（mimicry）：它是有意识、可重复、可修改的「重演」——用身体、声音与姿态把事件重新呈现出来。</li>
+            <li>模仿文化的产物：仪式、舞蹈、技艺示范、社会角色的演练；它让知识第一次成为「公共的、可教的」。</li>
+            <li>作者以古人类学与比较心理学支持：直立人的脑与体态变化、工具制造的传承，都指向这一跃迁。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 7 章</span><div class="chap-t">第二次跃迁：从模仿到神话文化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言登场：把模仿文化的表征升级为可递归、可组合的符号系统；神话是「口述文化的记忆装置」。</li>
+            <li>神话的功能：保存谱系、规范、因果解释与共同历史，让群体规模突破「面对面」的限制。</li>
+            <li>作者强调：语言不是「取代」模仿，而是与模仿、手势、情境共同组成一个垂直整合的交流系统。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 8 章</span><div class="chap-t">第三次跃迁：外部符号存储与理论文化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>书写把记忆搬到外部：文字、表格、档案、地图、算盘都是「外部符号存储」（external symbolic storage）。</li>
+            <li>外部存储改变了认知架构：人们不再靠脑记，而是读写、检索、比对、推理；「理论文化」由此可能。</li>
+            <li>作者称之为「认知生态」的改变——对人脑而言，外部符号不是辅助工具，而是认知系统的一部分。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 9 章</span><div class="chap-t">意识与不确定性</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>收束到意识问题：如果心智是「脑 + 文化」的混合体，那么意识也不能只在脑内寻找。</li>
+            <li>「意识」不是一台内部剧场，而是被文化网络、注意力与外部符号支架起来的反思能力。</li>
+            <li>作者承认演化叙事有不确定性：证据残缺、阶段之间的过渡有解释空间，但他认为「大脑—文化共生」这一方向比「基因决定」更站得住。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这是一本「神经心理学家的史前史」，不是考古学年代手册。它的强项是把心理学、神经学、古人类学与语言起源拼成一条理论线，弱项是年代细节与考古证据的细密核对。<b>读时不要纠结「模仿文化起始于哪个化石年代」；要抓住的是「表征系统的更替」这个解释装置。</b></div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>情景文化、模仿文化、神话文化、理论文化、外部符号存储、混合心智</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">情景文化（episodic culture）</div><p>类人猿与更早祖先的文化形态：以「此刻此地的事件」为认知单位，依赖情境线索的记忆系统；能应对现场，但难以脱离现场去重组与讲述。</p></div>
+        <div class="concept"><div class="ct">模仿文化（mimetic culture）</div><p>第一次跃迁的产物：用身体动作、姿态、声音与表情把事件<b>重演</b>出来，形成公共的、可重复的非语言表征。它不是替代语言，而是语言的前置系统。</p></div>
+        <div class="concept"><div class="ct">神话文化（mythic culture）</div><p>第二次跃迁：语言把经验组织成叙事、谱系与概念系统；口述神话是群体的「外部记忆」，让大规模社会成为可能。</p></div>
+        <div class="concept"><div class="ct">理论文化（theoretic culture）</div><p>第三次跃迁：书写与符号系统把记忆外置，形成「外部符号存储」；推演、计算、法律、科学与历史学由此诞生。</p></div>
+        <div class="concept"><div class="ct">外部符号存储（external symbolic storage）</div><p>文字、印刷、数字、地图、档案等外在于身体的信息载体。<b>它不是工具，而是认知系统的一部分</b>：人的记忆被它改写，思维借助它运行。</p></div>
+        <div class="concept"><div class="ct">混合心智（hybrid mind）</div><p>现代心智 = 生物脑 + 文化符号网络。作者把它称为「共生」：人脑只有在复杂的符号文化中才能实现其设计潜能——这是全书最核心的哲学命题。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>四次跃迁 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最值得背下来的一页：<b>四阶段不是「越来越聪明」的阶梯，而是四种不同的表征体制。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>文化阶段</th><th>核心表征</th><th>记忆与知识</th><th>认知的边界被什么打开</th></tr></thead>
+          <tbody>
+            <tr><td>情景文化（episodic）</td><td>情境中的事件重演（当下）</td><td>依赖现场线索；离境难提取</td><td>—（类人猿及更早祖先）</td></tr>
+            <tr><td>模仿文化（mimetic）</td><td>身体动作、声音、姿态的重演</td><td>可重复、可示范、可公共观看</td><td>知识第一次「脱离个体」而存在</td></tr>
+            <tr><td>神话文化（mythic）</td><td>语言、叙事、谱系、概念</td><td>口述传统与集体记忆</td><td>跨代际、跨群体的规范与因果解释</td></tr>
+            <tr><td>理论文化（theoretic）</td><td>文字、数字、图表、档案</td><td>外部符号存储与读写检索</td><td>精确推理、积累性科学与复杂制度</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（通行版本口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>Origins of the Modern Mind: Three Stages in the Evolution of Culture and Cognition, Harvard University Press, 1991</td></tr>
+            <tr><td>页数与 ISBN</td><td>viii + 413 页；ISBN 0-674-64483-2（精装）、0-674-64484-0（平装）</td></tr>
+            <tr><td>全书结构</td><td>9 章：认知演化理论—达尔文命题—韦尼克机器—年代学—情景文化—模仿—神话—外部符号与理论文化—意识</td></tr>
+            <tr><td>后续专著</td><td>A Mind So Rare（Norton, 2001）；相关论文包括 The slow process（2007）、The Exographic Revolution（2010）</td></tr>
+            <tr><td>中译情况</td><td>据检索暂无通行简体中文全译本；可参考原版或剑桥《认知与物质文化》文集</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>「三阶段」在原书副标题中是三个阶段跃迁（模仿、神话、理论）；有些二手资料把「情景文化」算作第四阶段，或把「理论文化」与「外部符号存储」拆开算。本页采用原书章节顺序，将「情景文化」列为第 5 章的起点阶段、三次跃迁为第 6—8 章，以便与原书目录严格对应。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原文与 1993 年 Précis 的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>人类心智并不是在一个孤立的头脑里长出来的，而是在大脑与文化的共生中形成的。</q><cite>—— 全书核心命题（意译）</cite></div>
+      <div class="quote-box"><q>模仿把事件从「正在发生」变成「可以被重新演出来」——这是知识成为公共财产的第一步。</q><cite>—— 第 6 章「模仿文化」主旨（意译）</cite></div>
+      <div class="quote-box"><q>神话是口述社会的记忆装置；它保存的不仅是故事，还有共同体的规范与谱系。</q><cite>—— 第 7 章「神话文化」主旨（意译）</cite></div>
+      <div class="quote-box"><q>文字把记忆搬到身体之外；从那一刻起，人的大脑开始用一种新的方式运行。</q><cite>—— 第 8 章「外部符号存储」主旨（意译）</cite></div>
+      <div class="quote-box"><q>现代心智是一个混合体：一半是生物学的脑，一半是文化的符号网络。</q><cite>—— 第 9 章「意识与不确定性」主旨（意译）</cite></div>
+      <div class="quote-box"><q>大脑无法在文化之外实现它的设计潜能；它生来就是为了在符号网络中运作。</q><cite>—— 据 Renfrew 在 1997 年剑桥会议文集导言中的引述（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《现代心智的起源》，<b>不要把它当作「人类演化史」来读</b>；它是一本关于「表征如何改变心智」的理论书。建议先读第 1、5、8 章，再回头补 6、7 章。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（总纲）</b>：第 1 章 + 第 9 章 + 本页「四次跃迁」对照表。先弄清作者要反对什么（纯计算主义、纯基因决定论）与主张什么（表征跃迁、混合心智）。</li>
+            <li><b>主干（跃迁）</b>：第 5—8 章。重点区分「情景—模仿—神话—理论」四阶段各自的表征方式，以及每一跃迁「打开了什么新可能」。</li>
+            <li><b>深化（争论）</b>：读第 3—4 章看「韦尼克机器」与年代学；再读《行为与脑科学》的同行评论，看考古学家与语言学家对「模仿先于语言」「外部符号存储说」的批评；对读《认知工具》看海斯如何把「文化工具」改写成「认知工具」。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>英文原版（必备）</b>：<i>Origins of the Modern Mind: Three Stages in the Evolution of Culture and Cognition</i>, Harvard University Press, 1991（viii + 413 页；精装 ISBN 0-674-64483-2，平装 ISBN 0-674-64484-0）。</li>
+            <li><b>中译情况</b>：据检索暂无通行简体中文全译本；如需中文入门，可先读本馆《认知工具》《人类认知的文化起源》与《基因之外》了解背景。</li>
+            <li><b>作者自己写的导读</b>：Donald (1993), “Précis of Origins of the Modern Mind,” <i>Behavioral and Brain Sciences</i> 16(4)（附开放同行评论）。</li>
+            <li><b>延伸对读</b>：Donald《A Mind So Rare》（2001）；Renfrew &amp; Scarre 编《Cognition and Material Culture》（1998）；海斯《认知工具》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>①「模仿—神话—理论」的三阶段是理想类型，实际考古记录中的过渡远比模型复杂，作者本人也承认年代学有不确定性；②「外部符号存储重塑认知」受到过认知考古学与文化进化研究者的修正（他们更强调物质载体、实践与学习机制）；③「模仿先于语言」与乔姆斯基式「语言先天论」直接冲突，语言学界的反对意见很强；④不要把唐纳德的阶段说成「每种文化都要依次经过的单线进化」——他说的是人类物种层面的认知史。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一本书改变了认知科学与考古学的对话方式：<b>「大脑—文化共生」成为解释人类认知起源的标准候选之一。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1991</td><td>《现代心智的起源》出版</td><td>Harvard University Press；提出三阶段跃迁与混合心智</td></tr>
+            <tr><td>1993</td><td>BBS 靶文与评论</td><td>《行为与脑科学》专号讨论，成为跨学科争论焦点</td></tr>
+            <tr><td>1997</td><td>剑桥会议致敬</td><td>会议（后编成《认知与物质文化》）专门讨论其思想；考古学家伦福儒称其「最连贯的陈述」</td></tr>
+            <tr><td>2001</td><td>《心灵何其稀有》</td><td>Norton；把混合心智推进为意识理论</td></tr>
+            <tr><td>2005</td><td>凯斯西储大学认知科学系</td><td>创建该系并任创始主任，推动认知科学与文化的交叉</td></tr>
+            <tr><td>2010</td><td>「外显化革命」论文</td><td>讨论数字时代外部存储对人脑的长期影响</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否分清了四个表征阶段与「混合心智」的主张。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="C">
+        <div class="q-q">1. 按照唐纳德的阶段划分，第三次跃迁是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 从情景文化到模仿文化</div><div class="q-opt" data-o="B">B. 从模仿文化到神话文化</div><div class="q-opt" data-o="C">C. 从神话文化到理论文化（外部符号存储）</div><div class="q-opt" data-o="D">D. 从理论文化到数字文化</div></div>
+        <div class="q-exp"><b>答案 C。</b>第一次：情景→模仿；第二次：模仿→神话；第三次：神话/口述→理论文化（书写与外部符号存储）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 「情景文化」的核心局限是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 不能感知外部世界</div><div class="q-opt" data-o="B">B. 记忆依赖当下的情境线索，难以脱离现场提取与重组</div><div class="q-opt" data-o="C">C. 完全没有社会互动</div><div class="q-opt" data-o="D">D. 不能制造工具</div></div>
+        <div class="q-exp"><b>答案 B。</b>情景文化不是「没有记忆」，而是记忆被绑在事件与情境中；模仿与语言正是让表征脱离情境的机制。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 唐纳德所说的「混合心智」是指？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 左脑与右脑的合作</div><div class="q-opt" data-o="B">B. 生物脑与外部符号网络（文化）的共生</div><div class="q-opt" data-o="C">C. 个体与群体的合作</div><div class="q-opt" data-o="D">D. 理性与情感的混合</div></div>
+        <div class="q-exp"><b>答案 B。</b>现代心智 = 生物硬件的脑 + 文化的符号网络；人脑必须在文化中才能实现其潜能。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 关于「模仿文化」，下列哪项最接近作者的意思？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 对他人动作的机械复制（mimicry）</div><div class="q-opt" data-o="B">B. 用身体、姿态与声音对事件进行有意识的、可重复的「重演」</div><div class="q-opt" data-o="C">C. 通过语言讲述过去</div><div class="q-opt" data-o="D">D. 写在纸上的符号记录</div></div>
+        <div class="q-exp"><b>答案 B。</b>作者区分 mimicry 与 mimesis：后者是自觉、可修改、可示范的重演，构成公共表征系统。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">5. 作者认为，导致人类认知演化的主要动力是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 单纯的脑容量增加</div><div class="q-opt" data-o="B">B. 自然选择下的某种语言基因</div><div class="q-opt" data-o="C">C. 表征系统的更替、以及大脑与文化的共同适应</div><div class="q-opt" data-o="D">D. 农业出现后的经济需求</div></div>
+        <div class="q-exp"><b>答案 C。</b>作者反对单一基因或单一大脑假说，主张「表征系统的跃迁 + 大脑—文化共适应」逐层打开新的认知可能。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">生年、履历、章节结构与书目信息据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://queensu.ca/psychology/people/merlin-donald" target="_blank" rel="noopener">Queen's University · Merlin Donald 人物页 ↗</a></div><div class="s-d">教育、任职、著作（Origins of the Modern Mind, A Mind So Rare）与学术主张。</div><span class="s-tag">作者主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://queensu.ca/psychology/people/past-department-heads" target="_blank" rel="noopener">Queen's University · 前系主任一览 ↗</a></div><div class="s-d">在 Queen's 自 1972 年任教、2002—2005 年任系主任等履历。</div><span class="s-tag">履历核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://search-library.ucsd.edu/discovery/fulldisplay/alma991004312879706535/01UCS_SDI:UCSD" target="_blank" rel="noopener">UCSD 图书馆 · Origins of the Modern Mind ↗</a></div><div class="s-d">书目信息、413 页、ISBN 与九章目录。</div><span class="s-tag">目录主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://books.google.com/books?q=Origins+of+the+Modern+Mind+Donald" target="_blank" rel="noopener">Google Books · Origins of the Modern Mind（检索） ↗</a></div><div class="s-d">书目信息与部分预览（检索用）。</div><span class="s-tag">书目检索</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://pages.ucsd.edu/~johnson/COGS184/6Donald93.pdf" target="_blank" rel="noopener">《行为与脑科学》1993 年 Précis 与评论 ↗</a></div><div class="s-d">作者自述三阶段理论与多位评论者的批评（含 Arbib 的评论）。</div><span class="s-tag">学术争论</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Merlin_Donald" target="_blank" rel="noopener">Wikipedia · Merlin Donald ↗</a></div><div class="s-d">生年、学历、任职、著作与学术主张的交叉核对。</div><span class="s-tag">生平核对</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。英文引文以 Harvard University Press 1991 年版与 1993 年 BBS Précis 为参照。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：梅林·唐纳德《现代心智的起源》（1991）结构化梳理，依据女王大学、UCSD 图书馆、BBS 1993 年 Précis 及公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>
