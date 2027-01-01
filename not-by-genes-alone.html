@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 基因之外</title>
+<meta name="description" content="里克森与博伊德《基因之外：文化如何改变人类演化》精读专题：文化是与基因并行的第二套遗传系统；双重继承理论、文化群体选择、传播偏向、部落社会本能与适应不良的文化；含作者年表、思想五幕、著作谱系、七章细读、对照表、短引文、阅读路径与自测。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F5F5FD!important;background-image:linear-gradient(135deg,#E8E8FB 0%,#F7F7FE 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#4338CA,#1E1B4B)!important}
+.hero-quote{border-left-color:#4338CA!important}
+.eyebrow{color:#4338CA!important;background:#4338CA1A!important}
+.eyebrow i{background:#4338CA!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书七章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>双重继承 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 书中数字、章节结构按 University of Chicago Press 2005 年英文原版与浙江大学出版社·启真馆中译本的通行口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="darwins-unfinished-symphony.html">未完成的进化 <span class="ar">↗</span></a>
+        <a href="weirdest-people.html">西方文化的特立独行 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 双重继承理论</div>
+        <h1>基因之外<span class="thin">RICHERSON & BOYD · NOT BY GENES ALONE: HOW CULTURE TRANSFORMED HUMAN EVOLUTION · 2005</span></h1>
+        <div class="hero-meta"><span>作者 <b>彼得·里克森（Peter J. Richerson）／罗伯特·博伊德（Robert Boyd）</b></span><span>原版 <b>University of Chicago Press · 2005</b></span><span>中译 <b>浙江大学出版社·启真馆 · 2017</b></span><span>结构 <b>7 章</b></span></div>
+        <div class="hero-quote">
+          「文化不是基因的仆人，而是与基因并行的第二套遗传系统。」
+          <em>——《基因之外》核心命题（据全书导言意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">基因<br>之外</div>
+          <div class="bp-r">RICHERSON·BOYD 2005</div>
+        </div>
+        <div class="cap">大历史精读专题<br>文化如何改变人类演化</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>文化是通过社会学习传递的信息，它能变异、能累积、能跨代传承，因此本身就是一套「遗传系统」；人类演化是「双重继承」（文化 + 基因）的结果——文化常常先变，基因随后跟上，而群体之间的文化差异还会驱动「文化群体选择」。</b></p>
+      <div class="tldr">
+        <h3>文化是与基因并行的第二套遗传系统</h3>
+        <p>彼得·里克森（Peter J. Richerson，1943 年 10 月 11 日生）与罗伯特·博伊德（Robert Boyd，1948 年 2 月 11 日生于旧金山）是「双重继承理论」（Dual Inheritance Theory, DIT）的两位奠基人。里克森是加州大学戴维斯分校环境科学与政策系杰出荣休教授：1965 年获 UC Davis 昆虫学学士，1969 年获该校动物学（湖沼学）博士，1983—2006 年任教授，2009 年起荣休；他首先是位湖沼学家，研究过太浩湖、提提卡卡湖与克利尔湖。博伊德则从 UCSD 物理学学士（1970）转向 UC Davis 生态学博士（1975），曾任教于杜克、埃默里，1989 年起任 UCLA 人类学系教授。两人自 1970 年代中期在戴维斯开始合作，1985 年出版《Culture and the Evolutionary Process》，该书 1989 年获 J. I. Staley Prize；《基因之外》（英文原版 <i>Not by Genes Alone: How Culture Transformed Human Evolution</i>，University of Chicago Press，2005）是他们对这一理论的集成与大众化表达，全书 7 章，中译本由浙江大学出版社·启真馆于 2017 年出版（陈姝、吴楠译）。</p>
+        <p>全书的论证结构像一个三段论：<b>① 文化是至关重要的；② 文化是存在的；③ 文化会演化</b>——所以文化会适应，也会适应不良，并且与基因共同演化。最关键的论点是：文化不是「基因的仆人」或「聪明的副产品」，而是<b>一套与基因并行的遗传系统</b>：文化信息在人群中被变异、被选择（自然选择、文化选择、群体选择）、被偏向性传播（从众、声望、模型偏向），也会随机漂变。因此，要解释人类，不能只有基因的解释；要解释人类合作，也不能只有亲缘选择与互惠利他——还需补上一块「部落社会本能」：在文化群体选择下演化出的一种既对内合作、又对外排他的心理倾向。</p>
+        <p>全书最后落在第 7 章的标题上：「除了在演化视角下，文化的一切都说不通」——这句仿杜布赞斯基名句的标题，是他们对社会科学的核心主张。需要提醒的是：文化群体选择是否必要、文化传播偏向如何测量、「适应不良的文化」如何判断，仍是活跃的争论点；本书出版于 2005 年，此后文化进化研究（如亨里奇、舒尔茨等人的工作）已有大推进，宜对读。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 双重继承</div><h4>两套系统，不是一套</h4><p>基因通过生殖传，文化通过社会学习传：两套系统各有变异、选择与传递，彼此互为因果。人类是「双重继承」的产物，不能只用基因解释。</p></div>
+          <div class="tldr-card"><div class="n">02 · 文化群体选择</div><h4>合作在群体之间被选择</h4><p>亲缘选择解释家人，互惠利他解释交易；但大规模合作还需要文化群体选择——合作规范在群体间扩散或被淘汰，塑造出「部落社会本能」。</p></div>
+          <div class="tldr-card"><div class="n">03 · 会适应，也会适应不良</div><h4>文化不总是最优</h4><p>文化确实帮助人适应（地方知识、工具），但也会带来低生育率、资源过度开发等适应失衡——文化进化不是自动走向「更好」。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>7</small> 章</div><div class="l">从「文化至关重要」到「演化之光」的七章论证</div></div>
+        <div class="stat"><div class="v">1985</div><div class="l">两人奠基作《Culture and the Evolutionary Process》出版</div></div>
+        <div class="stat"><div class="v">2005</div><div class="l">University of Chicago Press 英文原版；2017 年中译本</div></div>
+        <div class="stat"><div class="v"><small>3</small> 偏向</div><div class="l">从众、声望、模型（文化传播偏向）</div></div>
+        <div class="stat"><div class="v"><small>2009—2011</small></div><div class="l">里克森任人类行为与进化协会（HBES）主席</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">一段横跨湖沼学、生态学与人类学的合作：<b>里克森从湖泊做起，博伊德从物理学转生态学，两人在戴维斯相遇，用演化模型重写了「文化」的位置。</b>生平据 UC Davis、UCLA 与公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1943</div><h4>10 月 11 日 · 彼得·里克森出生</h4><p>此后在加州大学戴维斯分校完成本科、博士并长期任教。</p></div>
+        <div class="tl-i"><div class="yr">1948</div><h4>2 月 11 日 · 罗伯特·博伊德生于旧金山</h4><p>1970 年获 UCSD 物理学学士，后转向生态学。</p></div>
+        <div class="tl-i"><div class="yr">1965</div><h4>里克森获 UC Davis 昆虫学 BSc</h4><p>1969 年获该校动物学（湖沼学）博士。</p></div>
+        <div class="tl-i"><div class="yr">1969—1970s</div><h4>湖沼学与生态学研究</h4><p>里克森研究太浩湖、提提卡卡湖与克利尔湖等湖泊的生态与营养循环。</p></div>
+        <div class="tl-i"><div class="yr">1970</div><h4>博伊德获 UCSD 物理学 BA</h4><p>1975 年获 UC Davis 生态学博士。</p></div>
+        <div class="tl-i"><div class="yr">1970s</div><h4>两人在 UC Davis 开始合作</h4><p>把数学建模与田野生态学带入「文化如何演化」的问题。</p></div>
+        <div class="tl-i"><div class="yr">1975</div><h4>博伊德获 UC Davis 生态学 PhD</h4><p>此后曾任教于杜克大学、埃默里大学。</p></div>
+        <div class="tl-i"><div class="yr">1984</div><h4>里克森获 Guggenheim Fellowship</h4><p>John Simon Guggenheim Memorial Foundation 资助。</p></div>
+        <div class="tl-i"><div class="yr">1985</div><h4>《Culture and the Evolutionary Process》出版</h4><p>双重继承理论（DIT）奠基作；1989 年获 J. I. Staley Prize。</p></div>
+        <div class="tl-i"><div class="yr">1988—89</div><h4>博伊德获 Guggenheim Fellowship</h4><p>同年入职 UCLA 人类学系。</p></div>
+        <div class="tl-i"><div class="yr">1989</div><h4>《Culture and the Evolutionary Process》获 J. I. Staley Prize</h4><p>美国人类学研究的重要奖项。</p></div>
+        <div class="tl-i"><div class="yr">1989—</div><h4>博伊德在 UCLA 人类学系任教</h4><p>任教授，培养文化进化研究的新一代学者。</p></div>
+        <div class="tl-i"><div class="yr">2005</div><h4>《基因之外》出版</h4><p>University of Chicago Press；7 章；两人理论的集大成之作。</p></div>
+        <div class="tl-i"><div class="yr">2007</div><h4>里克森当选 AAAS Fellow</h4><p>美国科学促进会院士。</p></div>
+        <div class="tl-i"><div class="yr">2009</div><h4>里克森荣休</h4><p>UC Davis 环境科学与政策系杰出荣休教授（1983—2006 年任教授）；2009—2011 年任人类行为与进化协会（HBES）主席。</p></div>
+        <div class="tl-i"><div class="yr">2017</div><h4>中译本《基因之外》出版</h4><p>陈姝、吴楠译，浙江大学出版社·启真馆「跨学科社会科学译丛」，精装 375 页，ISBN 978-7-308-16838-0。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">把近半个世纪的合作压成五幕：<b>从湖泊生态到文化方程，再到「部落社会本能」。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">从湖泊到人类（1960s—1970s）</div><div class="flow-body">里克森是湖沼学家，研究湖泊的生态与演化；博伊德从物理学转入生态学。两人都习惯<b>用模型说话</b>——这让他们后来敢于把「文化」写成可计算的方程。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">文化进化的数学模型（1970s—1985）</div><div class="flow-body">把群体遗传学与对策论搬到文化问题：文化变异、传播、选择、漂变如何建模？1985 年《Culture and the Evolutionary Process》给出第一套系统答案。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">文化群体选择与传播偏向（1980s—1990s）</div><div class="flow-body">论证群体间文化差异可以被「群体选择」筛选；同时识别从众、声望、模型等传播偏向——文化不是自由飘散，而是有方向地传播。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">部落社会本能（1990s—2005）</div><div class="flow-body">为什么人类能与陌生人大规模合作？在亲缘选择、互惠利他之外，补上文化群体选择塑造的「部落社会本能」：对内合作、对外排他。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">双重继承与当代回响（2005— ）</div><div class="flow-body">《基因之外》把理论写成面向跨学科读者的宣言；此后亨里奇、舒尔茨等人的 WEIRD 研究、文化进化实验与大数据，把这条路推向新阶段。</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">两人合著与主编的图书，是文化进化研究的「标准书目」。<b>下表择要列 6 种，按初版年份排</b>；论文与文集从略。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1985</td><td><b>Culture and the Evolutionary Process</b></td><td>专著（两人合著）</td><td>University of Chicago Press；双重继承理论奠基作；1989 年获 J. I. Staley Prize</td></tr>
+            <tr><td>2004</td><td><b>Foundations of Human Sociality</b></td><td>编著（博伊德等合编）</td><td>Oxford University Press；跨文化博弈实验的经典文集（Henrich, Boyd 等合编）</td></tr>
+            <tr><td>2005</td><td><b>Not by Genes Alone: How Culture Transformed Human Evolution</b></td><td>专著（两人合著）</td><td>本页主角；University of Chicago Press</td></tr>
+            <tr><td>2005</td><td><b>The Origin and Evolution of Cultures</b></td><td>论文集（两人合著）</td><td>Oxford University Press；重要论文结集</td></tr>
+            <tr><td>2013</td><td><b>Cultural Evolution: Society, Technology, Language, and Religion</b></td><td>编著（里克森与 Christiansen 合编）</td><td>MIT Press；2010 年代文化进化研究的前沿综述</td></tr>
+            <tr><td>2017</td><td>《基因之外：文化如何改变人类演化》</td><td>中译</td><td>陈姝、吴楠译，浙江大学出版社·启真馆「跨学科社会科学译丛」；精装 375 页，ISBN 978-7-308-16838-0，69 元</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>两人还发表大量期刊论文与评论（文化群体选择、传播偏向、部落社会本能等），表中从略。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书七章细读</h2></div>
+      <p class="sec-sub">七章是一条递进的论证链：<b>文化至关重要（1）→ 文化存在（2）→ 文化演化（3）→ 文化适应（4）→ 文化适应不良（5）→ 基因与文化协同（6）→ 演化之光（7）。</b></p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">第 1 章</span><div class="chap-t">文化是至关重要的</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>人类的生态适应几乎全靠文化：工具、火、词汇、气候知识、合作规范。</li>
+            <li>把文化当作「锦上添花」的装饰，就无法解释人类为何能占据几乎全部陆地生境。</li>
+            <li>本章立论：不谈文化，就谈不上解释人类。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 2 章</span><div class="chap-t">文化是存在的</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>文化不是「云里雾里」的观念，而是可测量、可传承的信息：词汇、技艺、规范、宗教、审美。</li>
+            <li>它像基因一样有变异、有传递，因此是真实的存在，而不是学者的虚构。</li>
+            <li>作者偏好用「文化变体」（cultural variants）而非「模因」，以强调可观察的传播单位。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 3 章</span><div class="chap-t">文化会演化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>文化进化的机制：自然选择、文化选择（个体偏好）、群体选择、传播偏向（从众、声望、模型）、随机漂变。</li>
+            <li>文化进化可以是累积的、有方向的——不靠基因突变，也能「进化」。</li>
+            <li>文化传播的「偏向」是本书最常被引用的工具：从众让人学多数，声望让人学成功者，模型让人学「该学的人」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 4 章</span><div class="chap-t">文化是一种适应性</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>文化帮助人类适应多样环境：地方知识、工具传统、合作规范。</li>
+            <li>「双重继承」为何在演化上划算：环境变化快时，文化比基因更快调参。</li>
+            <li>群体间文化差异，让「文化群体选择」有东西可选——这是大规模合作的前提。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--red)">第 5 章</span><div class="chap-t">文化会适应不良</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>文化不是自动向善：资源过度开发、低生育率、现代社会的「人口转型」都是适应失衡的例子。</li>
+            <li>「文化进化是盲目的」：它不保证团体或个体更幸福，也不保证可持续。</li>
+            <li>这一章是对「文化＝进步」的解毒剂，也是作者最常被引用的警告。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 6 章</span><div class="chap-t">文化和基因共同演化</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>文化先改变环境与行为，改变的选择压力再筛选基因——乳糖耐受等是通行例子。</li>
+            <li>基因的变化又反过来影响文化（如消化能力改变了饮食习惯），形成反馈回路。</li>
+            <li>结论：基因与文化不是两支各行其是的军队，而是互相塑造的两股力量。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 7 章</span><div class="chap-t">文化在演化视角下才有意义</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>标题仿杜布赞斯基名句：「除了在演化视角下，文化的一切都说不通。」</li>
+            <li>批评社会科学把「文化」当作不可分析的例外，也批评生物学把文化当作无关变量。</li>
+            <li>呼吁把人类学、社会学、心理学与演化理论接起来——这是 DIT 的纲领。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>本书是「论证书」而非「案例书」：每一章先给命题，再用模型、实验与跨学科证据支撑。<b>第 5 章的「适应不良」与第 4 章的「适应性」要对照读</b>——作者既不说文化万能，也不说文化必然有害。另注意：作者用「文化变体」而非「模因」，不是措辞偏好，而是方法论选择：他们关注可测量的传播单位与偏向。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>双重继承、第二套遗传系统、传播偏向、文化群体选择、部落社会本能、适应不良的文化</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">双重继承理论（DIT）</div><p>人类演化由两套继承系统共同驱动：<b>基因</b>通过生殖传递，<b>文化</b>通过社会学习传递。两套系统各有变异、选择与传递，且互为因果；只讲基因或只讲文化，都解释不了人类。</p></div>
+        <div class="concept"><div class="ct">文化作为第二套遗传系统</div><p>文化信息不是「环境背景」，而是像基因一样可复制、可变异、可被选择的实体。它不是基因的仆人，也不是聪明的副产品，而是与基因并行的系统。</p></div>
+        <div class="concept"><div class="ct">传播偏向（transmission biases）</div><p>文化传播不是均匀的：<b>从众偏向</b>（学多数人）、<b>声望偏向</b>（学被尊敬的人）、<b>模型偏向</b>（学「该学的人」，如长辈、专家）。偏向决定了哪些文化变体更容易留下。</p></div>
+        <div class="concept"><div class="ct">文化群体选择</div><p>群体之间的文化差异，会被群体存亡、扩张与迁移所筛选：合作规范更有效的群体更容易存续或扩散。它补上了亲缘选择与互惠利他解释不了的「大规模陌生人合作」。</p></div>
+        <div class="concept"><div class="ct">部落社会本能</div><p>在文化群体选择下演化出的心理倾向：<b>对群体内合作、对群体外排他</b>。它解释了人类为何既能与陌生人建立信任，又极易陷入族群对立与仇外。</p></div>
+        <div class="concept"><div class="ct">适应不良的文化</div><p>文化也会带到失衡：资源过度开发、现代低生育率等。作者强调文化进化是盲目的——它不保证更幸福、更健康、更可持续，也不保证「进步」。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>双重继承 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最值得记下来的一页：<b>基因与文化两套系统到底差在哪？</b>下表并列两者，再附版本、作者与关键年速查。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>基因系统</th><th>文化系统</th></tr></thead>
+          <tbody>
+            <tr><td>传递载体</td><td>DNA</td><td>大脑、言语、文字、器物、行为示范</td></tr>
+            <tr><td>传递途径</td><td>生殖（亲子）</td><td>社会学习（观察、模仿、教学、语言）</td></tr>
+            <tr><td>变异来源</td><td>突变、重组</td><td>创新、误传、借用、重组</td></tr>
+            <tr><td>选择者</td><td>自然选择、性选择</td><td>自然选择、文化选择、群体选择、传播偏向</td></tr>
+            <tr><td>传递单位</td><td>基因</td><td>文化变体（cultural variants）</td></tr>
+            <tr><td>保真度</td><td>极高</td><td>较低，但可累积、可修正、可快速改进</td></tr>
+            <tr><td>变化速度</td><td>以代计、数百年计</td><td>可在一代甚至一次教学内改变</td></tr>
+            <tr><td>偏差</td><td>随机突变、漂变</td><td>从众、声望、模型等系统性偏向</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（书中口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>University of Chicago Press，2005，ix + 332 页，ISBN 9780226712123</td></tr>
+            <tr><td>中译本</td><td>陈姝、吴楠译，浙江大学出版社·启真馆「跨学科社会科学译丛」，2017 年 6 月，精装 375 页，ISBN 978-7-308-16838-0，69 元</td></tr>
+            <tr><td>全书结构</td><td>7 章</td></tr>
+            <tr><td>里克森</td><td>1943 年 10 月 11 日生；UC Davis 昆虫学 BSc 1965、动物学（湖沼学）PhD 1969；1983—2006 年教授，2009 年荣休</td></tr>
+            <tr><td>博伊德</td><td>1948 年 2 月 11 日生于旧金山；UCSD 物理学 BA 1970；UC Davis 生态学 PhD 1975；1989 年起 UCLA 人类学系教授</td></tr>
+            <tr><td>奠基作</td><td>1985 年《Culture and the Evolutionary Process》（1989 年获 J. I. Staley Prize）</td></tr>
+            <tr><td>学术身份</td><td>里克森：2007 年 AAAS Fellow，2009—2011 年 HBES 主席；两人均获 Guggenheim Fellowship</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>两套系统并非「互不相干」；作者强调它们持续互动（基因—文化协同进化）。<b>「文化群体选择」是否必要、文化进化的单位是什么，学界仍有争论</b>；不要把 DIT 当作唯一的文化进化理论——它是最早系统化、也最常被引用的那一个。</div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原版与中译目录所作的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>除了在演化视角下，文化的一切都说不通。</q><cite>—— 第 7 章标题（仿杜布赞斯基名句）</cite></div>
+      <div class="quote-box"><q>文化是存在的：它是可以测量、可以建模、可以传承的信息。</q><cite>—— 第 2 章主旨（意译）</cite></div>
+      <div class="quote-box"><q>文化会演化，也会适应；但它同样会适应不良。</q><cite>—— 第 3—5 章主旨（意译）</cite></div>
+      <div class="quote-box"><q>人类不是仅靠基因，也不只是一块白板；我们是双重继承的产物。</q><cite>—— 全书主旨（意译）</cite></div>
+      <div class="quote-box"><q>基因与文化共同演化：谁也不能单独解释我们。</q><cite>—— 第 6 章主旨（意译）</cite></div>
+      <div class="quote-box"><q>文化群体选择让合作规范能在群体之间被选择。</q><cite>—— 第 4 章主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《基因之外》，<b>先读第 1、2 章把「文化是真实存在、会演化的系统」立住</b>，再读第 3—5 章机制，最后进入第 6、7 章与争论。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（定义）</b>：第 1、2 章 + 本页「双重继承」对照表。抓住一个判断：文化不是基因的影子，而是第二套遗传系统。</li>
+            <li><b>机制（三章）</b>：第 3 章「文化会演化」→ 第 4 章「文化是一种适应性」→ 第 5 章「文化会适应不良」。重点掌握传播偏向（从众、声望、模型）与文化群体选择。</li>
+            <li><b>辩论（第 6、7 章）</b>：基因—文化协同进化与「演化视角下的文化」；再与<b>《未完成的进化》</b>（文化驱动）、<b>《西方文化的特立独行如何形成繁荣世界》</b>（WEIRD 与教会婚姻制度）对读，能看清 DIT 如何被后来者继承与推进。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本</b>：《基因之外：文化如何改变人类演化》，陈姝、吴楠译，浙江大学出版社·启真馆「跨学科社会科学译丛」，2017 年 6 月，精装 375 页，ISBN 978-7-308-16838-0，定价 69 元。</li>
+            <li><b>英文原版</b>：<i>Not by Genes Alone: How Culture Transformed Human Evolution</i>, University of Chicago Press, 2005，ix + 332 页，ISBN 9780226712123。</li>
+            <li><b>前史</b>：<i>Culture and the Evolutionary Process</i>（1985，University of Chicago Press）；<i>The Origin and Evolution of Cultures</i>（2005，Oxford University Press）。</li>
+            <li><b>延伸</b>：<i>Cultural Evolution</i>（2013，里克森与 Christiansen 合编，MIT Press）；亨里奇《人类成功统治地球的秘密》《西方文化的特立独行如何形成繁荣世界》。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒：</b>① 本书的「文化」是广义的：词汇、技艺、规范、宗教、审美皆属之，不限于「文艺」；② 文化群体选择是书中最受争议的一环——它与遗传群体选择的关系、群体标记如何维持，学者意见不一；③ 书中的数据与案例成于 2005 年，此后文化进化研究在方法（大数据、田野实验）与案例（WEIRD 心理学、宗教）上大幅推进，本书宜作为「理论的起点」而非「最新进展」来读。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">DIT 已成为文化进化研究的标准框架之一；<b>从人类学到经济学、从心理学到宗教研究，都能看到这本书的影子。</b></p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>1984</td><td>里克森获 Guggenheim Fellowship</td><td>John Simon Guggenheim Memorial Foundation</td></tr>
+            <tr><td>1985</td><td>《Culture and the Evolutionary Process》出版</td><td>双重继承理论奠基作</td></tr>
+            <tr><td>1988—89</td><td>博伊德获 Guggenheim Fellowship</td><td>同年入职 UCLA 人类学系</td></tr>
+            <tr><td>1989</td><td>《Culture and the Evolutionary Process》获 J. I. Staley Prize</td><td>美国人类学研究的重要奖项</td></tr>
+            <tr><td>2005</td><td>《Not by Genes Alone》出版</td><td>University of Chicago Press</td></tr>
+            <tr><td>2007</td><td>里克森当选 AAAS Fellow</td><td>American Association for the Advancement of Science</td></tr>
+            <tr><td>2009—2011</td><td>里克森任人类行为与进化协会（HBES）主席</td><td>Human Behavior and Evolution Society</td></tr>
+            <tr><td>2013</td><td>《Cultural Evolution》出版</td><td>与 Christiansen 合编，MIT Press</td></tr>
+            <tr><td>2017</td><td>中译本《基因之外》出版</td><td>浙江大学出版社·启真馆</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否掌握了「两套遗传系统」的框架。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="B">
+        <div class="q-q">1. 「双重继承理论」（DIT）指的是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 文化由基因决定，基因是唯一的继承系统</div><div class="q-opt" data-o="B">B. 基因与文化是两套并行的继承系统，共同塑造人类演化</div><div class="q-opt" data-o="C">C. 人类继承了父母的经济地位与基因</div><div class="q-opt" data-o="D">D. 文化只靠书本传承</div></div>
+        <div class="q-exp"><b>答案 B。</b>基因通过生殖传递，文化通过社会学习传递；两套系统各有变异、选择与传递，并且互为因果（第 1、6 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 为什么作者说文化是「第二套遗传系统」？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 因为文化写在 DNA 里</div><div class="q-opt" data-o="B">B. 因为文化信息通过社会学习传递，可变异、可累积、可跨代传承</div><div class="q-opt" data-o="C">C. 因为文化只能由父母传给子女</div><div class="q-opt" data-o="D">D. 因为文化不会变化</div></div>
+        <div class="q-exp"><b>答案 B。</b>文化变体像基因一样有复制、变异与差异保留；它的「遗传」走的是社会学习通道，而不是生殖通道（第 2、3 章）。</div>
+      </div>
+      <div class="q-item" data-a="A">
+        <div class="q-q">3. 下列哪一组是书中列举的三种「传播偏向」？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 从众、声望、模型</div><div class="q-opt" data-o="B">B. 突变、重组、漂变</div><div class="q-opt" data-o="C">C. 亲缘、互惠、群体</div><div class="q-opt" data-o="D">D. 感觉、知觉、记忆</div></div>
+        <div class="q-exp"><b>答案 A。</b>从众偏向（学多数）、声望偏向（学被尊敬者）、模型偏向（学「该学的人」）——它们决定哪些文化变体更容易被保留（第 3 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">4. 「文化会适应不良」可以用下列哪个例子说明？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 人类学会了用火</div><div class="q-opt" data-o="B">B. 现代社会的低生育率与资源过度开发</div><div class="q-opt" data-o="C">C. 农民掌握节气知识</div><div class="q-opt" data-o="D">D. 儿童学会语言</div></div>
+        <div class="q-exp"><b>答案 B。</b>文化进化是盲目的：它既能带来适应（工具、地方知识），也能导致低生育率、资源透支等失衡（第 5 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 「部落社会本能」指的是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 人类天生只爱自己的家人</div><div class="q-opt" data-o="B">B. 在亲缘选择与互惠利他之外，由文化群体选择塑造的「对内合作、对外排他」倾向</div><div class="q-opt" data-o="C">C. 人类天生厌恶一切陌生人</div><div class="q-opt" data-o="D">D. 部落之间从不发生合作</div></div>
+        <div class="q-exp"><b>答案 B。</b>亲缘选择解释家人，互惠利他解释交易；但大规模合作还需要文化群体选择——它同时带来对内合作与对外排他（第 4 章）。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键数字据以下公开资料整理，<b>个别细节（如作者获奖年份、页数）在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://book.cppinfo.cn/Encyclopedias/home/Index/3169550" target="_blank" rel="noopener">国家出版发行信息平台 ·《基因之外》 ↗</a></div><div class="s-d">中译本出版社、译者、出版时间、ISBN 与目录。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://search.worldcat.org/search?q=Not+by+Genes+Alone" target="_blank" rel="noopener">WorldCat · 检索 Not by Genes Alone ↗</a></div><div class="s-d">英文原版出版社、出版年、页数与 ISBN 的书目记录。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Dual_inheritance_theory" target="_blank" rel="noopener">Wikipedia · Dual inheritance theory ↗</a></div><div class="s-d">双重继承理论、传播偏向、文化群体选择与部落社会本能的定义与脉络。</div><span class="s-tag">概念核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Peter_Richerson" target="_blank" rel="noopener">Wikipedia · Peter Richerson ↗</a></div><div class="s-d">生年、学位、UC Davis 任职、Guggenheim 与 AAAS 等荣誉、HBES 主席。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Robert_Boyd_(anthropologist)" target="_blank" rel="noopener">Wikipedia · Robert Boyd（anthropologist） ↗</a></div><div class="s-d">生年、UCSD 与 UC Davis 学位、UCLA 任职与合著书目。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=Not+by+Genes+Alone+Richerson+Boyd+review" target="_blank" rel="noopener">Google Scholar · 检索本书书评 ↗</a></div><div class="s-d">学界对文化群体选择、传播偏向与本书论证的评论。</div><span class="s-tag">学术讨论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以浙江大学出版社·启真馆 2017 年版为准，英文原版为 University of Chicago Press 2005 年版。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：彼得·里克森、罗伯特·博伊德《基因之外：文化如何改变人类演化》（2005）结构化梳理，依据 University of Chicago Press、国家出版发行信息平台及公开传记资料整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 认知工具</title>
+<meta name="description" content="塞西莉亚·海斯《认知工具：文化进化心理学》精读专题：模仿、心智解读、语言不是基因预装的成品，而是童年由文化装配的认知工具；含作者年表、思想五幕、著作谱系、全书九章细读、核心命题、两类装备对照表、短引文、阅读路径与版本、自测与资料来源。">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --azure:#1B365D; --azure-soft:#E8EFFA;
+  --steel:#3F628C; --steel-soft:#E9EFF6;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --red:#1D4ED8; --red-soft:#EFF6FF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --umber:#92400E; --umber-soft:#FFFBEB;
+  --plum:#4338CA; --plum-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --amber:#D97706; --amber-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+.wrap{display:flex;max-width:1440px;margin:0 auto}
+.side{width:248px;flex:0 0 248px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--line);padding:30px 20px 40px;background:#F5F4F0}
+.side::-webkit-scrollbar{width:5px}.side::-webkit-scrollbar-thumb{background:var(--line2);border-radius:3px}
+.main{flex:1;min-width:0;padding:0 0 100px}
+
+.brand{display:flex;align-items:center;gap:11px;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.brand-mark{width:38px;height:38px;border-radius:9px;background:var(--azure);display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+.brand-mark svg{width:22px;height:22px}
+.brand-t{font-family:var(--serif);font-size:16px;font-weight:700;letter-spacing:.5px;line-height:1.25}
+.brand-s{font-size:11px;color:var(--muted);letter-spacing:.4px}
+.nav-lbl{font-size:10px;font-weight:700;letter-spacing:1.6px;color:var(--muted);text-transform:uppercase;margin:22px 0 9px;padding-left:10px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;font-size:13px;color:var(--sub);transition:.15s;margin-bottom:2px}
+.nav a:hover{background:var(--azure-soft);color:var(--azure)}
+.nav a.on{background:var(--azure);color:#fff;font-weight:600}
+.nav .num{font-family:var(--serif);font-size:11px;opacity:.7;width:20px;flex:0 0 20px}
+.nav a.on .num{opacity:1}
+.side-foot{margin-top:28px;padding:14px 12px;border:1px solid var(--line);border-radius:9px;background:var(--paper);font-size:13px;color:var(--sub);line-height:1.65}
+.side-foot b{color:var(--ink)}
+.side-links{display:flex;flex-direction:column;gap:7px;margin-top:12px}
+.side-links a{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:12px;color:var(--sub);transition:.15s}
+.side-links a:hover{border-color:var(--azure);color:var(--azure);background:var(--azure-soft)}
+.side-links a span.ar{font-size:11px;opacity:.6}
+
+.hero{display:flex;align-items:center;gap:56px;padding:64px 64px 60px;background:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%);border-bottom:1px solid var(--line)}
+.hero-in{flex:1;min-width:0;max-width:720px}
+.hero-cover{flex:0 0 208px;width:208px;text-align:center;position:relative}
+.hero-cover .bookplate{width:100%;height:286px;border-radius:4px;background:linear-gradient(160deg,#14294B,#B45309);box-shadow:0 14px 30px rgba(31,36,33,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFFBEB;padding:22px;border:1px solid rgba(31,36,33,.15)}
+.hero-cover .bookplate .bp-v{font-family:var(--serif);font-size:13px;letter-spacing:5px;opacity:.8;margin-bottom:18px}
+.hero-cover .bookplate .bp-t{font-family:var(--serif);font-size:28px;font-weight:800;line-height:1.45;letter-spacing:2px}
+.hero-cover .bookplate .bp-r{font-size:11px;letter-spacing:2px;opacity:.75;margin-top:26px;border-top:1px solid rgba(247,241,225,.4);padding-top:12px}
+.hero-cover .cap{font-size:11px;color:var(--muted);margin-top:11px;letter-spacing:.3px;line-height:1.5}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:700;letter-spacing:1.4px;color:var(--azure);background:rgba(27,54,93,.1);padding:6px 13px;border-radius:20px;margin-bottom:22px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--azure);display:inline-block}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,4.6vw,58px);line-height:1.16;letter-spacing:.5px;font-weight:800}
+.hero h1 .thin{display:block;font-size:clamp(14px,1.7vw,18px);font-weight:400;color:var(--sub);letter-spacing:1.5px;margin-top:14px;line-height:1.6}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14.5px;color:var(--sub)}
+.hero-meta span{display:inline-flex;align-items:center;gap:6px}
+.hero-meta b{color:var(--ink)}
+.hero-quote{margin-top:34px;padding:20px 24px;border-left:3px solid var(--azure);background:rgba(255,255,255,.72);border-radius:0 10px 10px 0;max-width:660px;font-family:var(--serif);font-size:18px;line-height:1.8;color:var(--ink)}
+.hero-quote em{display:block;font-style:normal;font-family:var(--sans);font-size:12px;color:var(--muted);margin-top:8px}
+
+.sec{padding:56px 64px;max-width:1120px}
+.sec+.sec{border-top:1px solid var(--line)}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sec-h .k{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:2px;color:var(--azure)}
+.sec h2{font-family:var(--serif);font-size:30px;font-weight:800;letter-spacing:.5px;line-height:1.3}
+.sec-sub{color:var(--sub);font-size:15.5px;margin-bottom:28px;max-width:820px}
+.sec-sub b{color:var(--ink)}
+
+.tldr{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tldr:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--azure)}
+.tldr h3{font-family:var(--serif);font-size:19px;margin-bottom:14px}
+.tldr p{color:var(--sub);margin-bottom:16px}
+.tldr p strong{color:var(--ink)}
+.tldr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.tldr-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.tldr-card .n{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:1px;color:var(--azure);margin-bottom:6px}
+.tldr-card h4{font-size:14.5px;margin-bottom:6px}
+.tldr-card p{font-size:14.3px;line-height:1.65;margin:0}
+
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 16px;text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--azure);line-height:1.2}
+.stat .v small{font-size:14px;font-weight:600}
+.stat .l{font-size:11.5px;color:var(--sub);margin-top:6px;line-height:1.45}
+
+.tl{position:relative;margin-top:20px;padding-left:26px}
+.tl:before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line2)}
+.tl-i{position:relative;margin-bottom:18px}
+.tl-i:before{content:"";position:absolute;left:-24px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--azure);border:2px solid var(--paper);box-shadow:0 0 0 1px var(--azure)}
+.tl-i .yr{font-family:var(--serif);font-size:13px;font-weight:800;color:var(--azure)}
+.tl-i h4{font-size:14.5px;margin:2px 0 3px}
+.tl-i p{font-size:14.3px;color:var(--sub);line-height:1.65}
+.tl-i p b{color:var(--ink)}
+
+.flow{display:flex;flex-direction:column;gap:0;margin-top:18px}
+.flow-row{display:flex;align-items:stretch;gap:14px;margin-bottom:10px}
+.flow-tag{flex:0 0 150px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:12.5px;text-align:center;padding:10px 6px;letter-spacing:.3px;line-height:1.45}
+.flow-body{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:12px 16px;font-size:14.5px;color:var(--sub);line-height:1.7;display:flex;align-items:center}
+.flow-body b{color:var(--ink)}
+.flow-arrow{text-align:center;color:var(--muted);font-size:16px;line-height:1;margin:-4px 0 6px 158px}
+
+.chapters{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chap{background:var(--paper);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.18s}
+.chap:hover{border-color:var(--line2);box-shadow:var(--shadow)}
+.chap-h{display:flex;gap:12px;align-items:flex-start;padding:15px 17px;cursor:pointer;user-select:none}
+.chap-no{font-family:var(--serif);font-size:11px;font-weight:700;color:#fff;padding:3px 7px;border-radius:5px;flex:0 0 auto;margin-top:2px;white-space:nowrap}
+.chap-t{flex:1;font-size:14.5px;font-weight:700;line-height:1.45}
+.chap-arrow{font-size:12px;color:var(--muted);transition:.2s;flex:0 0 auto;margin-top:4px}
+.chap.open .chap-arrow{transform:rotate(90deg)}
+.chap-b{display:none;padding:0 17px 16px 49px;font-size:14.5px;color:var(--sub);line-height:1.75;border-top:1px dashed var(--line)}
+.chap.open .chap-b{display:block;padding-top:12px}
+.chap-b ul{list-style:none}
+.chap-b li{position:relative;padding-left:14px;margin-bottom:6px}
+.chap-b li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.chap-b li b{color:var(--ink)}
+
+.tbl-wrap{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+th{background:#F8FAFC;font-weight:700;color:var(--ink);font-size:13.5px;letter-spacing:.3px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td b{color:var(--ink)}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;white-space:nowrap}
+.tag.t{background:var(--teal-soft);color:var(--teal)}
+.tag.o{background:var(--ochre-soft);color:var(--ochre)}
+.tag.u{background:var(--azure-soft);color:var(--azure)}
+.tag.v{background:var(--plum-soft);color:var(--plum)}
+.tag.g{background:var(--gold-soft);color:var(--gold)}
+
+.concepts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.concept{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--azure);border-radius:10px;padding:16px 18px}
+.concept .ct{font-family:var(--serif);font-size:15px;font-weight:800;margin-bottom:6px}
+.concept p{font-size:14.3px;color:var(--sub);line-height:1.7}
+.concept p b{color:var(--ink)}
+
+.quote-box{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px;position:relative}
+.quote-box q{display:block;font-family:var(--serif);font-size:17.5px;line-height:1.85;color:var(--ink);quotes:none}
+.quote-box cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:8px}
+.quote-box:before{content:"“";position:absolute;left:10px;top:6px;font-family:var(--serif);font-size:40px;line-height:1;color:var(--line2)}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h3{font-family:var(--serif);font-size:17px;margin-bottom:10px}
+.card p,.card li{font-size:14.5px;color:var(--sub);line-height:1.75}
+.card ul{list-style:none;margin-top:8px}
+.card li{position:relative;padding-left:15px;margin-bottom:7px}
+.card li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--azure)}
+.card li b{color:var(--ink)}
+
+.q-item{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-bottom:12px}
+.q-q{font-size:15.5px;font-weight:700;margin-bottom:12px;line-height:1.6}
+.q-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q-opt{font-size:14.3px;padding:10px 13px;border:1px solid var(--line);border-radius:8px;cursor:pointer;transition:.15s;color:var(--sub);background:var(--paper)}
+.q-opt:hover{border-color:var(--azure);background:var(--azure-soft)}
+.q-opt.right{background:#E7F3E8;border-color:#8FBF97;color:#1F5C2E;font-weight:700}
+.q-opt.wrong{background:var(--red-soft);border-color:#FDBA74;color:var(--red)}
+.q-exp{display:none;margin-top:11px;padding:10px 13px;background:var(--bg);border-radius:7px;font-size:14px;color:var(--sub);line-height:1.7}
+.q-exp.show{display:block}
+.q-exp b{color:var(--ink)}
+.qScore{margin-top:14px;padding:13px 18px;border-radius:9px;background:var(--azure-soft);color:var(--azure);font-weight:700;font-size:13.5px;display:none}
+.qScore.show{display:block}
+
+.src-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.src-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:15px 18px}
+.src-card .s-t{font-size:14.2px;font-weight:700;color:var(--brand);margin-bottom:5px}
+.src-card .s-t a{color:var(--accent);text-decoration:none}
+.src-card .s-t a:hover{text-decoration:underline}
+.src-card .s-d{font-size:12.8px;color:var(--sub);line-height:1.6}
+.src-card .s-tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:5px;background:var(--gold-soft);color:var(--gold);margin-top:8px}
+
+.callout{background:var(--azure-soft);border:1px solid #BFDBFE;border-left:4px solid var(--azure);border-radius:10px;padding:14px 18px;margin-top:16px;font-size:14.3px;color:var(--sub);line-height:1.75}
+.callout b{color:var(--ink)}
+.callout.gold{background:var(--gold-soft);border-color:#FDE68A;border-left-color:#D97706}
+
+.foot{border-top:1px solid var(--line);padding:34px 64px;background:#F8FAFC;color:var(--sub);font-size:13.5px;line-height:1.8}
+.foot .ff{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;max-width:1120px}
+.foot b{color:var(--ink)}
+.foot a{color:var(--azure);font-weight:700}
+
+@media(max-width:1100px){
+  .hero{flex-direction:column;align-items:flex-start;gap:32px}
+  .hero-cover{margin:0 auto}
+  .grid2,.concepts,.chapters,.tldr-grid,.q-opts{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:860px){
+  .wrap{flex-direction:column}
+  .side{width:100%;flex:0 0 auto;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:20px}
+  .side-foot,.side-links{display:none}
+  .hero,.sec,.foot{padding-left:24px;padding-right:24px}
+  .flow-tag{flex-basis:104px}
+  .flow-arrow{margin-left:112px}
+  .src-list{grid-template-columns:1fr}
+}
+
+  .site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+  .site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+  .site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+  .site-nav a.nav-link.active{background:#1B365D;color:#fff}
+  .site-nav .spacer{flex:1}
+  .site-nav .badge{font-size:11px;color:#5B6B7F}
+
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+}
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+.hero{background-color:#F4F8FF!important;background-image:linear-gradient(135deg,#E6EFFC 0%,#F4F8FF 55%,#FFFFFF 100%)!important}
+</style>
+<!-- /木铎配色体系 -->
+
+<style id="book-accent">
+.hero{background-color:#F1F9FB!important;background-image:linear-gradient(135deg,#DDF2F7 0%,#F2FAFC 55%,#FFFFFF 100%)!important}
+.hero-cover .bookplate{background:linear-gradient(160deg,#0E7490,#0B3B57)!important}
+.hero-quote{border-left-color:#0E7490!important}
+.eyebrow{color:#0E7490!important;background:#0E74901A!important}
+.eyebrow i{background:#0E7490!important}
+.hero-cover .bookplate .bp-r{letter-spacing:1px!important}
+</style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link active" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <aside class="side">
+    <a href="books.html" class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M5 3c0 6 14 6 14 12S5 21 5 21"/><path d="M19 3c0 6-14 6-14 12s14 6 14 6"/><path d="M7 7h10M7 17h10M8.5 11h7M8.5 13h7" stroke-width="1.3"/></svg></div>
+      <div><div class="brand-t">木铎读书馆</div><div class="brand-s">返回总览 ↗</div></div>
+    </a>
+    <div class="nav-lbl">本页目录</div>
+    <nav class="nav">
+      <a href="#tldr" data-t="tldr"><span class="num">00</span>核心结论 · TL;DR</a>
+      <a href="#life" data-t="life"><span class="num">01</span>作者年表</a>
+      <a href="#acts" data-t="acts"><span class="num">02</span>思想五幕</a>
+      <a href="#works" data-t="works"><span class="num">03</span>著作谱系</a>
+      <a href="#chapters" data-t="chapters"><span class="num">04</span>全书九章细读</a>
+      <a href="#themes" data-t="themes"><span class="num">05</span>核心命题与关键词</a>
+      <a href="#figures" data-t="figures"><span class="num">06</span>两类装备 · 对照表</a>
+      <a href="#quotes" data-t="quotes"><span class="num">07</span>短引文选读</a>
+      <a href="#reading" data-t="reading"><span class="num">08</span>阅读路径与版本</a>
+      <a href="#legacy" data-t="legacy"><span class="num">09</span>荣誉与影响</a>
+      <a href="#quiz" data-t="quiz"><span class="num">10</span>自测</a>
+      <a href="#sources" data-t="sources"><span class="num">11</span>资料来源</a>
+    </nav>
+    <div class="side-foot">
+      <b>出处标注约定</b><br>
+      <span class="tag u">数据</span> 书中数字、章节结构按 Harvard University Press 2018 年英文原版与中信出版集团中译本（2019／2021）的通行口径；<span class="tag g">引文</span> 短引文均标出处，标「意译」者为据原文与目录的概述式短句，仅作导览。
+      <div class="side-links">
+        <a href="energy-civilization.html">能量与文明 <span class="ar">↗</span></a>
+        <a href="secret-of-our-success.html">人类成功统治地球的秘密 <span class="ar">↗</span></a>
+        <a href="books.html">书目总览 <span class="ar">↗</span></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+        <header class="hero">
+      <div class="hero-in">
+        <div class="eyebrow"><i></i>木铎读书馆 · 人类大历史与演化 · 文化进化心理学</div>
+        <h1>认知工具<span class="thin">CECILIA HEYES · COGNITIVE GADGETS: THE CULTURAL EVOLUTION OF THINKING · 2018</span></h1>
+        <div class="hero-meta"><span>作者 <b>塞西莉亚·海斯（Cecilia Heyes）</b></span><span>原版 <b>Harvard University Press（Belknap Press）· 2018</b></span><span>中译 <b>中信出版集团 · 2019（2021 新版）</b></span><span>结构 <b>导论 + 9 章</b></span></div>
+        <div class="hero-quote">
+          「模仿、心智解读、语言这些让我们成为人的认知能力，不是基因预装的成品，而是童年里由文化一点点装配出来的工具。」
+          <em>——《认知工具》核心命题（据英文版导言意译）</em>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <div class="bookplate">
+          <div class="bp-v">木铎读书馆</div>
+          <div class="bp-t">认知<br>工具</div>
+          <div class="bp-r">CECILIA HEYES · 2018</div>
+        </div>
+        <div class="cap">大历史精读专题<br>文化如何装配人类心智</div>
+      </div>
+    </header>
+
+    <section class="sec" id="tldr">
+      <div class="sec-h"><span class="k">00</span><h2>核心结论 · TL;DR</h2></div>
+      <p class="sec-sub">一句话抓住这本书：<b>人类与黑猩猩的新生儿差别极小；真正让我们不同的，是童年里由社会互动「装配」起来的认知工具——模仿、心智解读、语言，以及支撑它们的文化学习机制；这些工具靠文化进化代代相传，而不是基因一次性写好的。</b></p>
+      <div class="tldr">
+        <h3>认知机制是文化进化的产物，而不是基因预装的成品</h3>
+        <p>塞西莉亚·海斯（Cecilia Heyes，1960 年 3 月 6 日生于英国），伦敦大学学院（UCL）心理学本科（1981）与博士（1984），曾任 UCL 心理学教授（2000—2008），2008 年起任牛津大学心理学教授、万灵学院（All Souls College）高级研究研究员，UCL 荣誉教授；英国学术院院士（心理学 2010、哲学 2015）、认知科学学会院士（2019），2018—2020 年任英国实验心理学会主席。《认知工具》（英文原版 <i>Cognitive Gadgets: The Cultural Evolution of Thinking</i>，Harvard University Press／Belknap Press，2018）由导论与 9 章构成，中译本 2019 年由中信出版集团出版（2021 年收入「见识丛书」第 51 种）。</p>
+        <p>全书的靶子很明确：主流观点认为，人类独有的认知能力是「基因预装」的——进化写进了基因组，到发育的时候自动展开；海斯提出「第三种答案」：<b>出生时我们只带一套「启动装备」（starter kit）——情感与动机、注意、联想学习这些简单机制；而模仿、心智解读、语言这些复杂的「认知工具」，是在童年通过社会互动、借助文化学会的</b>。因此它们可以像工具一样被改进、被传递、被重新装配——这就是她主张的「文化进化心理学」。她并不否认基因，但坚持：<b>基因给的是学习的能力与动机，而不是认知的内容与现成机制。</b></p>
+        <p>她也直接处理了两个「明星机制」：模仿不是镜像神经元的简单读出，而是通过联想学习建立起来的技能；心智解读则更像「阅读」——大脑先被文化训练成「读」文字，才学会「读」人心。这套框架在 2019 年引来 Nichols、Moll 与 Mackey 的公开批评（认为其进化论概念使用混乱、误述 Tomasello 学派与 Boyd–Richerson–Henrich 的文化进化理论、忽视联合注意），争论至今仍是读这本书最好的入口。</p>
+        <div class="tldr-grid">
+          <div class="tldr-card"><div class="n">01 · 两类装备</div><h4>启动装备 vs 认知工具</h4><p>基因给的是「启动装备」：情感与动机、注意、联想学习——简单、通用、出生即备；文化装配的是「认知工具」：模仿、心智解读、语言——复杂、专用、可改进。</p></div>
+          <div class="tldr-card"><div class="n">02 · 装配而非继承</div><h4>新生儿之间，差别没有那么大</h4><p>人类新生儿与黑猩猩新生儿的「出厂配置」差异甚微；人类之所以成为人，是因为每个儿童都被上一代「重新装配」了一遍——认知差异是发育中长出来的。</p></div>
+          <div class="tldr-card"><div class="n">03 · 文化进化心理学</div><h4>把「文化进化」装进心理学</h4><p>认知工具也有变异、选择与传递：文化学习产生新工具，社会选择筛出好用的，教学与模仿让它们跨代保真——这就是海斯主张的「文化进化心理学」。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="v"><small>9</small> 章</div><div class="l">正文九章（另有导论）：问题、装备、学习、模仿、心智解读、语言、理论</div></div>
+        <div class="stat"><div class="v">1960</div><div class="l">作者塞西莉亚·海斯出生于英国</div></div>
+        <div class="stat"><div class="v"><small>2018</small></div><div class="l">Harvard University Press（Belknap Press）英文原版</div></div>
+        <div class="stat"><div class="v"><small>2019</small></div><div class="l">中信出版集团中译本初版；2021 年「见识丛书 51」</div></div>
+        <div class="stat"><div class="v"><small>2</small> 类装备</div><div class="l">启动装备（基因给）／认知工具（文化装配）</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="life">
+      <div class="sec-h"><span class="k">01</span><h2>作者年表</h2></div>
+      <p class="sec-sub">从 UCL 的实验心理学家到牛津的「文化进化心理学」倡导者：<b>她的学术轨迹，就是一条从「模仿的机制」一路追问到「认知从哪儿来」的路。</b>生平据牛津大学心理学系、个人主页等公开资料整理。</p>
+      <div class="tl">
+        <div class="tl-i"><div class="yr">1960</div><h4>3 月 6 日出生于英国</h4><p>此后在英国接受心理学训练，长期从事实验心理学与认知科学研究。</p></div>
+        <div class="tl-i"><div class="yr">1981</div><h4>伦敦大学学院（UCL）心理学 BSc</h4><p>在 UCL 完成本科，进入实验心理学与动物学习研究传统。</p></div>
+        <div class="tl-i"><div class="yr">1984</div><h4>UCL 心理学 PhD</h4><p>早期研究聚焦动物与人类的社会学习、模仿与认知比较。</p></div>
+        <div class="tl-i"><div class="yr">1980s—1990s</div><h4>从「模仿」切入认知机制</h4><p>与 Galef 等合作编辑《Social Learning in Animals》（1996）；问题意识逐渐清晰：模仿不是反射，而是可以被分解的学习机制。</p></div>
+        <div class="tl-i"><div class="yr">2000—2008</div><h4>UCL 心理学教授</h4><p>在伦敦大学学院任教授，主持社会学习、模仿与心智解读研究。</p></div>
+        <div class="tl-i"><div class="yr">2008</div><h4>转入牛津大学</h4><p>任牛津大学心理学教授、万灵学院（All Souls College）高级研究研究员；后为 UCL 荣誉教授。</p></div>
+        <div class="tl-i"><div class="yr">2010</div><h4>当选英国学术院院士（心理学）</h4><p>Fellow of the British Academy。</p></div>
+        <div class="tl-i"><div class="yr">2015</div><h4>英国学术院院士（哲学）</h4><p>跨心理学与哲学的认可——她的问题本来就横跨两面。</p></div>
+        <div class="tl-i"><div class="yr">2016</div><h4>获牛津大学理学博士（DSc）</h4><p>高等博士学位，表彰其研究贡献。</p></div>
+        <div class="tl-i"><div class="yr">2018</div><h4>《认知工具》出版</h4><p>Harvard University Press（Belknap Press），提出「认知工具」与「文化进化心理学」。</p></div>
+        <div class="tl-i"><div class="yr">2018—2020</div><h4>英国实验心理学会（EPS）主席</h4><p>英国实验心理学界的重要学术组织。</p></div>
+        <div class="tl-i"><div class="yr">2019</div><h4>中译本出版；当选认知科学学会院士</h4><p>李宸、肖应婷译，中信出版集团；同年当选 Cognitive Science Society Fellow。</p></div>
+        <div class="tl-i"><div class="yr">2021</div><h4>中译「见识丛书 51」新版</h4><p>中信出版集团 4 月版，ISBN 9787521706000，271 页，定价 68 元。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="acts">
+      <div class="sec-h"><span class="k">02</span><h2>思想五幕</h2></div>
+      <p class="sec-sub">把三十余年的研究压成五幕：<b>从「动物会不会模仿」，一路问到「人的认知机制从哪儿来」。</b></p>
+      <div class="flow">
+        <div class="flow-row"><div class="flow-tag" style="background:var(--azure)">动物学习与模仿（1980s）</div><div class="flow-body">在实验心理学传统里研究动物与人类的社会学习：模仿、观察学习、刺激—联结。<b>关键直觉：模仿不必以「理解意图」为前提，它可以是联想学习的结果。</b></div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--steel)">文化与认知的比较（1990s）</div><div class="flow-body">编辑《Social Learning in Animals》（1996），把鱼、鸟、灵长类的社会学习放进同一张地图；同时追问：动物有「文化」吗？人类的差别究竟在哪？</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--ochre)">挑战「基因预装」论（2000s）</div><div class="flow-body">在 UCL 与牛津期间逐条处理人类认知的「天生论」证据：新生儿模仿、心智解读模块、语言本能——提出它们都可以用一般学习机制加文化输入来解释。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--teal)">认知工具论成型（2010s—2018）</div><div class="flow-body">把「启动装备」与「认知工具」区分开，提出「文化进化心理学」；2018 年《认知工具》系统发表，明确对标「进化心理学」的先天模块叙事。</div></div>
+        <div class="flow-arrow">↓</div>
+        <div class="flow-row"><div class="flow-tag" style="background:var(--plum)">争论与推进（2019— ）</div><div class="flow-body">2019 年 Nichols、Moll 与 Mackey 发表书评提出三点批评；海斯与同行继续围绕「文化群体选择」「联合注意」「遗传同化」等议题辩论，<b>这本书因此成为文化进化心理学的一场公开压力测试。</b></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="works">
+      <div class="sec-h"><span class="k">03</span><h2>著作谱系</h2></div>
+      <p class="sec-sub">海斯的著作以论文与编著为主，<b>《认知工具》是她面向跨学科读者的总结性专著。</b>下表择要列编著与专著，按初版年份排；论文从略。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>书名（原版）</th><th>类别</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>1996</td><td><b>Social Learning in Animals: The Roots of Culture</b></td><td>编著</td><td>与 Bennett G. Galef 合编，Academic Press；动物社会学习研究的奠基性论文集</td></tr>
+            <tr><td>2000</td><td><b>The Evolution of Cognition</b></td><td>编著</td><td>与 Ludwig Huber 合编，MIT Press；比较认知与演化的跨学科讨论</td></tr>
+            <tr><td>2010s</td><td>模仿、文化学习、心智解读系列论文</td><td>论文</td><td>把模仿、过度模仿、心智解读拆成可检验的学习机制（篇目以期刊为准）</td></tr>
+            <tr><td>2018</td><td><b>Cognitive Gadgets: The Cultural Evolution of Thinking</b></td><td>专著</td><td>本页主角；Harvard University Press（Belknap Press）</td></tr>
+            <tr><td>2019</td><td>《认知工具：文化进化心理学》</td><td>中译</td><td>李宸、肖应婷译，中信出版集团 7 月初版</td></tr>
+            <tr><td>2021</td><td>《认知工具》（见识丛书 51）</td><td>中译新版</td><td>中信出版集团 4 月，ISBN 9787521706000，271 页</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout"><b>说明：</b>表中仅列可交叉核对的图书条目；作者的期刊论文数量多、主题分散（模仿、心智解读、社会学习、文化进化），不宜在此穷举，读原著各章注释即是最快的入口。</div>
+    </section>
+
+    <section class="sec" id="chapters">
+      <div class="sec-h"><span class="k">04</span><h2>全书九章细读</h2></div>
+      <p class="sec-sub">全书由「导论 + 9 章」构成：前两章立问题与框架，第 3—5 章交代「启动装备」与文化学习，第 6—8 章逐一拆解模仿、心智解读、语言，第 9 章收束为「文化进化心理学」。<b>点开每张卡片看要点。</b></p>
+      <div class="chapters">
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--azure)">导论</span><div class="chap-t">心智的工具箱</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>一本书要回答的问题：为什么人类的心智如此特别？</li>
+            <li>「认知工具」的比喻：工具不是天生的器官，而是被制造、改进、传递的物件。</li>
+            <li>全书路线图：先破「基因预装」的默认答案，再逐件装配。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--steel)">第 1 章</span><div class="chap-t">一个问题的不同答案</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>同一问题（人的认知从哪儿来）至少有三种答案：先天论（基因预装）、后天论（白板加强化）、文化论（文化装配）。</li>
+            <li>作者主张「第三种」：不是折中，而是把<b>机制本身</b>交给文化进化来解释。</li>
+            <li>关键区分：认知的「内容」是学来的，这没人反对；争论在于认知的「机制」是不是也学来的。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--ochre)">第 2 章</span><div class="chap-t">与生俱来、后天养育和文化影响</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>三种信息与两条路径：生物学信息（基因）与文化信息（社会传递）。</li>
+            <li>文化进化的三个要件：变异、选择与保留、传递；文化信息也能「遗传」给下一代。</li>
+            <li>「认知机制的文化进化」：机制本身可以像文化内容一样被传递与改造。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--teal)">第 3 章</span><div class="chap-t">启动装备</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>出生即备的简单机制：情感与动机（什么算奖赏、什么算威胁）、注意（往哪里看）、认知（联想学习的基本规则）。</li>
+            <li>它们像一套通用「小马达」：数量不多、领域不专，但足以支撑后续学习。</li>
+            <li>黑猩猩与人类共享大部分启动装备——差异不在「出厂配置」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--red)">第 4 章</span><div class="chap-t">文化学习</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>社会学习的多种形式：观察、模仿、局部增强、刺激增强、教学……</li>
+            <li>文化学习不只是「抄答案」，还包含「学怎么学」——学习偏向本身就是文化传递的一部分。</li>
+            <li>文化学习让个体不必重新发明，代价是可能学错——于是需要「选择性」。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--indigo)">第 5 章</span><div class="chap-t">选择性社会学习</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>学谁、学什么、何时学：从众偏向、声望偏向、成功者偏向、模型偏向。</li>
+            <li>选择性不是缺陷，而是社会学习能稳定运行的前提——否则会被错误信息淹没。</li>
+            <li>它为文化群体层面的「筛选」提供了微观基础。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--plum)">第 6 章</span><div class="chap-t">模仿：通过联想进行模仿</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>核心论点：模仿是一套<b>联想学习</b>机制——把看到的动作，与自己做这个动作时的体感、结果联结起来。</li>
+            <li>镜像神经元常被当作「天生会模仿」的证据，作者认为它最多是「相关」，不是模仿的必要原因。</li>
+            <li>模仿因此可被经验塑造、可被教学改进——这正是「认知工具」的样板。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--amber)">第 7 章</span><div class="chap-t">心智解读：像阅读一样的读心</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>把心智解读类比为「阅读印刷品」：文字是文化发明，大脑学会「读」它；同理，读心也是被文化「装置」起来的。</li>
+            <li>语言、故事、假装游戏、教养中的「你猜他怎么想」提供了训练材料。</li>
+            <li>结论：心智解读不是天生模块，而是文化装配的认知工具。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--moss)">第 8 章</span><div class="chap-t">语言：城里的两场比赛</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>语言是生物进化与文化进化的「双赛道」：既有发声与听觉的生理基础，也有文化传递的词汇、语法与语用。</li>
+            <li>语法结构如何在代际传递中被「拉平」「精炼」——文化进化本身能解释部分语言普遍性。</li>
+            <li>语言又反过来喂养其他认知工具：心智解读、叙事、规范学习。</li>
+          </ul></div>
+        </div>
+        <div class="chap">
+          <div class="chap-h"><span class="chap-no" style="background:var(--umber)">第 9 章</span><div class="chap-t">文化进化心理学</div><span class="chap-arrow">▸</span></div>
+          <div class="chap-b"><ul>
+            <li>把前述内容收成一套研究纲领：<b>文化群体选择</b>、文化<b>遗传</b>（cultural inheritance）、<b>遗传同化</b>（genetic assimilation）与人性。</li>
+            <li>「文化进化心理学」与「进化心理学」的分工：后者问「哪些是基因写好的」，前者问「文化如何把人装配成现在这样」。</li>
+            <li>作者的态度：不否认生物学，反对的是把一切社会认知差异都归给基因。</li>
+          </ul></div>
+        </div>
+      </div>
+      <div class="callout"><b>读前提醒：</b>这是一本「论证型」而非「资料型」的书——它的力量在论证结构（区分启动装备与认知工具、把机制交给文化学习解释），而不在实验数据的堆叠。<b>若你只读两章，读第 1 章与第 9 章；若想检验它的软肋，读第 6、7 章时同时翻 Nichols 等人的书评。</b>书中对「镜像神经元」与「天生模块」的处理属强主张，学界并未接受为定论。</div>
+    </section>
+
+    <section class="sec" id="themes">
+      <div class="sec-h"><span class="k">05</span><h2>核心命题与关键词</h2></div>
+      <p class="sec-sub">记住六组词：<b>认知工具、启动装备、文化装配、选择性社会学习、联想式模仿、文化进化心理学</b>。</p>
+      <div class="concepts">
+        <div class="concept"><div class="ct">认知工具（cognitive gadgets）</div><p>指模仿、心智解读、语言这类复杂认知机制。<b>「工具」二字是全书立场</b>：工具不是器官，是造出来、用出来的——因而可以被文化改进与代际传递。</p></div>
+        <div class="concept"><div class="ct">启动装备（starter kit）</div><p>出生时就有的简单机制：情感与动机系统（什么算奖赏）、注意偏好、联想学习规则。它是「零件」，不是成品认知；人与黑猩猩在这套装备上差别不大。</p></div>
+        <div class="concept"><div class="ct">文化装配（cultural assembly）</div><p>认知工具不是「长」出来的，是在发育中<b>被社会互动装配</b>出来的：被教、被看、被纠正、被鼓励。装配论把「先天—后天」之争改写成「哪些零件 + 什么装配流程」。</p></div>
+        <div class="concept"><div class="ct">选择性社会学习</div><p>个体并非见到什么学什么：从众（学多数）、声望（学被尊敬者）、成功（学结果好者）。选择性让文化传递在个体层面就带上「筛选器」。</p></div>
+        <div class="concept"><div class="ct">联想式模仿</div><p>模仿的机制是联想学习：把「看见的动作」与「自己动作的体感与结果」联结起来。它独立于「理解意图」，因而可以解释婴儿、动物乃至成人无意识的模仿——也是镜像神经元不能垄断模仿的原因。</p></div>
+        <div class="concept"><div class="ct">文化进化心理学</div><p>作者为这门研究主张的名字：研究认知机制如何由文化进化产生、又如何通过社会学习传递。它不否认基因，但把解释重心从「基因预装」移到「文化装配」。</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="figures">
+      <div class="sec-h"><span class="k">06</span><h2>两类装备 · 对照表</h2></div>
+      <p class="sec-sub">这是全书最值得记下来的一页：<b>「启动装备」与「认知工具」到底差在哪儿？</b>下表把两种装备与两条传承路径并排列出，并附章节与版本速查。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>维度</th><th>启动装备（starter kit）</th><th>认知工具（cognitive gadgets）</th></tr></thead>
+          <tbody>
+            <tr><td>来源</td><td>生物学信息（基因）</td><td>文化信息（社会传递）</td></tr>
+            <tr><td>出现</td><td>出生即备，发育中相对稳定</td><td>童年被装配，可被教学改进</td></tr>
+            <tr><td>内容</td><td>情感与动机、注意、联想学习</td><td>模仿、心智解读、语言（及其支持机制）</td></tr>
+            <tr><td>数量与专用性</td><td>少、通用</td><td>多、专用、复杂</td></tr>
+            <tr><td>个体差异</td><td>人与黑猩猩高度相似</td><td>人类远高于黑猩猩，且人群间不同</td></tr>
+            <tr><td>传递方式</td><td>遗传进化</td><td>文化进化：社会学习、教学、模仿、语言</td></tr>
+            <tr><td>典型证据</td><td>奖赏回路、注意偏好、联想学习</td><td>模仿的联想机制、读心的「阅读」类比、语言的代际精炼</td></tr>
+            <tr><td>可修改性</td><td>改写要经许多代基因变化</td><td>再装配与改进可发生在一两代甚至一次教学内</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>项目</th><th>信息（书中口径）</th></tr></thead>
+          <tbody>
+            <tr><td>英文原版</td><td>Harvard University Press（Belknap Press），2018</td></tr>
+            <tr><td>中译初版</td><td>李宸、肖应婷译，中信出版集团，2019 年 7 月</td></tr>
+            <tr><td>中译新版</td><td>中信出版集团「见识丛书 51」，2021 年 4 月，ISBN 9787521706000，271 页，68 元</td></tr>
+            <tr><td>全书结构</td><td>导论 + 9 章</td></tr>
+            <tr><td>核心区分</td><td>启动装备（基因）／认知工具（文化）</td></tr>
+            <tr><td>作者关键年</td><td>1960 年生于英国；1981 年 UCL BSc；1984 年 PhD；2008 年赴牛津</td></tr>
+            <tr><td>学术认可</td><td>英国学术院院士（2010、2015）；认知科学学会院士（2019）</td></tr>
+            <tr><td>主要争论</td><td>2019 年 Nichols、Moll 与 Mackey 书评提出三点批评（见「阅读提醒」）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout gold"><b>口径说明：</b>表中的「两条路径」是作者为论证清晰而作的分析区分，并非说基因与文化互不相干——她明确承认基因提供了学习能力与动机基础，也承认文化进化与基因进化会「协同」。<b>把本书读成「一切靠后天」会错失重点；它的主张是「机制的来源」而非「内容的学习」。</b></div>
+    </section>
+
+    <section class="sec" id="quotes">
+      <div class="sec-h"><span class="k">07</span><h2>短引文选读</h2></div>
+      <p class="sec-sub">只取短句，均标注出处；<b>标「意译」者为据英文原版与中译目录所作的概述式短句，非逐字原译</b>；版权归权利人所有，仅作学习导览。</p>
+      <div class="quote-box"><q>认知机制不是基因的礼物，而是文化进化给每一代人的工具。</q><cite>—— 全书核心命题（据英文版导言意译）</cite></div>
+      <div class="quote-box"><q>我们出生时只带一套小小的启动装备，剩下的工具都是在童年里装配的。</q><cite>—— 第 3 章「启动装备」主旨（意译）</cite></div>
+      <div class="quote-box"><q>模仿，是通过联想学习实现的。</q><cite>—— 第 6 章「模仿：通过联想进行模仿」主旨（意译）</cite></div>
+      <div class="quote-box"><q>心智解读就像阅读印刷品：大脑先学会读字，才学会读心。</q><cite>—— 第 7 章「心智解读」类比（意译）</cite></div>
+      <div class="quote-box"><q>语言在两条赛道上同时进化：一条是基因，一条是文化。</q><cite>—— 第 8 章「语言：城里的两场比赛」主旨（意译）</cite></div>
+      <div class="quote-box"><q>文化进化心理学的任务，是解释人如何被文化装配成人。</q><cite>—— 第 9 章「文化进化心理学」主旨（意译）</cite></div>
+    </section>
+
+    <section class="sec" id="reading">
+      <div class="sec-h"><span class="k">08</span><h2>阅读路径与版本</h2></div>
+      <p class="sec-sub">第一次读《认知工具》，<b>不必逐章抠实验</b>；先抓住「启动装备／认知工具」这一对区分，再顺着模仿、心智解读、语言三件工具往下读。</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>三步读法</h3>
+          <ul>
+            <li><b>入门（框架）</b>：导论 + 第 1、2 章 + 本页「两类装备」对照表。先把「机制来自文化进化」这一主张说清楚，再去读细节。</li>
+            <li><b>机制（三件工具）</b>：第 4、5 章交代文化学习与选择性社会学习，第 6—8 章依次拆模仿、心智解读、语言；重点看作者如何用「联想学习」替代「天生模块」解释每一种工具。</li>
+            <li><b>评估（对话）</b>：第 9 章 + 2019 年 Nichols、Moll 与 Mackey 的书评；再与本馆<b>《人类成功统治地球的秘密》</b>（文化学习机制）、<b>《基因之外》</b>（文化进化与双重继承）对读——海斯与亨里奇、里克森—博伊德的分歧，正是文化进化研究的当代前沿。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>常见版本（供检索）</h3>
+          <ul>
+            <li><b>中译本</b>：《认知工具：文化进化心理学》，李宸、肖应婷译，中信出版集团 2019 年 7 月初版；2021 年 4 月「见识丛书 51」版，ISBN 9787521706000，271 页，定价 68 元。</li>
+            <li><b>英文原版</b>：<i>Cognitive Gadgets: The Cultural Evolution of Thinking</i>, Harvard University Press（Belknap Press）, 2018。</li>
+            <li><b>作者相关编著</b>：<i>Social Learning in Animals</i>（1996，与 Galef 合编）；<i>The Evolution of Cognition</i>（2000，与 Huber 合编）。</li>
+            <li><b>延伸对读</b>：亨里奇《人类成功统治地球的秘密》；里克森、博伊德《基因之外》；托马塞洛（Michael Tomasello）关于联合注意与共享意图的著作。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="callout gold"><b>阅读提醒与争议：</b>2019 年 Nichols、Moll 与 Mackey 发表书评，提出三点主要批评：① 书中对「进化」「自然选择」等概念的使用前后不一，把文化进化与基因进化混用；② 对 Tomasello 小组与 Boyd–Richerson–Henrich 文化进化理论的转述有误（把「文化学习机制」与「文化群体选择」简化成对立）；③ 低估了「联合注意」「共享意图」等早期社会认知发展的事实。海斯的支持者则认为，她的贡献在于<b>提出可检验的替代框架</b>，而非否认所有先天成分——读时把「强主张」与「可检验假设」分开，收获更大。</div>
+    </section>
+
+    <section class="sec" id="legacy">
+      <div class="sec-h"><span class="k">09</span><h2>荣誉与影响</h2></div>
+      <p class="sec-sub">一部面向跨学科读者的「小书」，却在文化进化、发展心理学与认知科学之间持续引发讨论。</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>年份</th><th>荣誉 / 事件</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td>2010</td><td>当选英国学术院院士（心理学）</td><td>Fellow of the British Academy</td></tr>
+            <tr><td>2015</td><td>英国学术院院士（哲学）</td><td>跨学科认可</td></tr>
+            <tr><td>2016</td><td>牛津大学理学博士（DSc）</td><td>高等博士学位</td></tr>
+            <tr><td>2018</td><td>《认知工具》出版</td><td>Harvard University Press（Belknap Press）</td></tr>
+            <tr><td>2018—2020</td><td>英国实验心理学会主席</td><td>Experimental Psychology Society</td></tr>
+            <tr><td>2019</td><td>当选认知科学学会院士</td><td>Cognitive Science Society Fellow</td></tr>
+            <tr><td>2019</td><td>中译本出版；书评批评引发讨论</td><td>中信出版集团；Nichols、Moll 与 Mackey 书评</td></tr>
+            <tr><td>2021</td><td>中译「见识丛书 51」新版</td><td>中信出版集团，ISBN 9787521706000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec" id="quiz">
+      <div class="sec-h"><span class="k">10</span><h2>自测</h2></div>
+      <p class="sec-sub">五道题，检验你是否抓住了「启动装备／认知工具」的分野。<b>点击选项会即时显示对错与解释。</b></p>
+      <div class="q-item" data-a="A">
+        <div class="q-q">1. 「启动装备」（starter kit）指的是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 出生时即备的简单机制：情感与动机、注意、联想学习</div><div class="q-opt" data-o="B">B. 模仿、心智解读、语言等复杂认知工具</div><div class="q-opt" data-o="C">C. 人类独有的语言本能</div><div class="q-opt" data-o="D">D. 指童年习得的所有文化内容</div></div>
+        <div class="q-exp"><b>答案 A。</b>启动装备是「零件」：情感与动机、注意、联想学习规则，人与黑猩猩共享大部分；认知工具才是文化装配出来的成品（第 3 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">2. 海斯认为「模仿」的机制是什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 镜像神经元直接读出的运动指令</div><div class="q-opt" data-o="B">B. 通过联想学习，把看到的动作与自己的动作体感、结果联结起来</div><div class="q-opt" data-o="C">C. 与生俱来的心智解读模块</div><div class="q-opt" data-o="D">D. 靠语言指令逐句翻译</div></div>
+        <div class="q-exp"><b>答案 B。</b>她把模仿视为一套联想学习机制：看到动作，与自己做动作的感觉、结果配对；镜像神经元活动最多与模仿相关，并不构成「天生会模仿」的证据（第 6 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">3. 书中把「心智解读」类比成什么？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 像照镜子一样映出别人的想法</div><div class="q-opt" data-o="B">B. 像阅读印刷品一样，是文化装置出来的「读心」技能</div><div class="q-opt" data-o="C">C. 像嗅觉一样，是本能反应</div><div class="q-opt" data-o="D">D. 像计算一样，是逻辑推理</div></div>
+        <div class="q-exp"><b>答案 B。</b>文字是文化发明，大脑学会「读」它；心智解读同样借语言、故事、假装游戏等文化材料装上——这是第 7 章的核心类比。</div>
+      </div>
+      <div class="q-item" data-a="C">
+        <div class="q-q">4. 海斯对「先天论 vs 后天论」的立场是？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 完全支持后天论：人出生时是一块白板</div><div class="q-opt" data-o="B">B. 支持先天论：认知模块由基因写定</div><div class="q-opt" data-o="C">C. 走第三条路：基因给启动装备，认知机制本身由文化进化装配</div><div class="q-opt" data-o="D">D. 认为这个问题无法讨论</div></div>
+        <div class="q-exp"><b>答案 C。</b>她否定「白板」也否定「全预装」：出生时有简单的启动装备，但模仿、心智解读、语言这些机制来自文化学习与传递——即「文化进化心理学」（第 1、9 章）。</div>
+      </div>
+      <div class="q-item" data-a="B">
+        <div class="q-q">5. 2019 年 Nichols、Moll 与 Mackey 的书评主要批评了哪一点？</div>
+        <div class="q-opts"><div class="q-opt" data-o="A">A. 作者没有引用达尔文</div><div class="q-opt" data-o="B">B. 进化论概念使用混乱、误述 Tomasello 与 Boyd–Richerson–Henrich 的理论，并忽视联合注意</div><div class="q-opt" data-o="C">C. 书中没有任何实验数据</div><div class="q-opt" data-o="D">D. 作者否认文化的作用</div></div>
+        <div class="q-exp"><b>答案 B。</b>三点批评分别是：进化论使用前后不一；对 Tomasello 学派与文化进化理论的转述有误；忽视联合注意、共享意图等早期社会认知证据。这也是评估本书最好的入口。</div>
+      </div>
+      <div class="qScore" id="qScore"></div>
+    </section>
+
+    <section class="sec" id="sources">
+      <div class="sec-h"><span class="k">11</span><h2>资料来源</h2></div>
+      <p class="sec-sub">作者生平、著作年月、章节结构与关键数字据以下公开资料整理，<b>个别细节在不同资料间略有出入，页内取可交叉核对的主流表述</b>；引文均节录，不转载全文。</p>
+      <div class="src-list">
+        <div class="src-card"><div class="s-t"><a href="https://www.asc.ox.ac.uk/person/professor-cecilia-heyes" target="_blank" rel="noopener">牛津大学心理学系 · Cecilia Heyes 页面 ↗</a></div><div class="s-d">作者现任职务（心理学教授、万灵学院高级研究研究员）、研究方向与发表信息。</div><span class="s-tag">机构主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://users.ox.ac.uk/~ascch/" target="_blank" rel="noopener">Cecilia Heyes 个人主页 ↗</a></div><div class="s-d">研究主题（模仿、心智解读、元认知、社会学习）、著作与实验资源。</div><span class="s-tag">作者主页</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://book.cppinfo.cn/Encyclopedias/home/index?id=3823199" target="_blank" rel="noopener">国家出版发行信息平台 ·《认知工具》 ↗</a></div><div class="s-d">中译本出版社、译者、出版时间、ISBN、页数与定价。</div><span class="s-tag">中译本信息</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://www.hup.harvard.edu/search?q=Cognitive+Gadgets" target="_blank" rel="noopener">Harvard University Press · 检索 Cognitive Gadgets ↗</a></div><div class="s-d">英文原版书名、出版社（Belknap Press）与出版年。</div><span class="s-tag">书目主源</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Cecilia_Heyes" target="_blank" rel="noopener">Wikipedia · Cecilia Heyes ↗</a></div><div class="s-d">生年、学位（UCL 1981／1984）、任职、院士与学会职务的交叉核对。</div><span class="s-tag">生平核对</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://en.wikipedia.org/wiki/Dual_inheritance_theory" target="_blank" rel="noopener">Wikipedia · Dual inheritance theory ↗</a></div><div class="s-d">文化进化、文化群体选择与遗传同化等概念的背景（用于「争论」一节）。</div><span class="s-tag">概念背景</span></div>
+        <div class="src-card"><div class="s-t"><a href="https://scholar.google.com/scholar?q=Cognitive+Gadgets+Nichols+Moll+Mackey+review" target="_blank" rel="noopener">Google Scholar · 检索本书书评 ↗</a></div><div class="s-d">2019 年 Nichols、Moll 与 Mackey 对本书的批评（概念混用、误述文化进化理论、忽视联合注意）。</div><span class="s-tag">学术争论</span></div>
+      </div>
+      <div class="callout"><b>版权声明：</b>本页为编者据公开资料整理的学习导览，非原著全文；所引短句均标注出处，标「意译」者为概述而非逐字翻译，版权归原权利人所有。中译文字以中信出版集团 2019／2021 年版为准，英文原版为 Harvard University Press（Belknap Press）2018 年版。</div>
+    </section>
+    <footer class="foot">
+      <div class="ff">
+        <div>本页为木铎读书馆「人类大历史与演化」类专题：塞西莉亚·海斯《认知工具：文化进化心理学》（2018）结构化梳理，依据牛津大学心理学系、作者主页、国家出版发行信息平台及公开书评整理，用于学习导览，不替代原著阅读。</div>
+        <div><a href="books.html">返回木铎读书馆 ↗</a></div>
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:1px solid #E2E8F0;font-size:13.5px;color:#5B6B7F">丁未年 · 木铎 署 ｜ <a href="index.html" style="color:#0E7490;text-decoration:none;font-weight:600">← 返回 2027 知行历</a></div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+(function(){
+  document.querySelectorAll('.chap-h').forEach(function(h){
+    h.addEventListener('click',function(){ h.parentElement.classList.toggle('open'); });
+  });
+  var links = Array.from(document.querySelectorAll('.nav a[data-t]'));
+  var targets = links.map(function(a){ return document.getElementById(a.dataset.t); });
+  function syncNav(){
+    var pos = window.scrollY + 140, active = targets[0];
+    for(var i=0;i<targets.length;i++){
+      if(targets[i] && targets[i].offsetTop <= pos) active = targets[i];
+    }
+    links.forEach(function(a){ a.classList.toggle('on', a.dataset.t === (active && active.id)); });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true}); syncNav();
+  var items = Array.from(document.querySelectorAll('.q-item'));
+  var answered = 0, correct = 0;
+  items.forEach(function(it){
+    it.querySelectorAll('.q-opt').forEach(function(opt){
+      opt.addEventListener('click',function(){
+        if(it.dataset.done) return;
+        it.dataset.done = '1'; answered++;
+        var ok = opt.dataset.o === it.dataset.a;
+        if(ok) correct++;
+        it.querySelectorAll('.q-opt').forEach(function(o){
+          if(o.dataset.o === it.dataset.a) o.classList.add('right');
+          else if(o === opt) o.classList.add('wrong');
+        });
+        it.querySelector('.q-exp').classList.add('show');
+        var sc = document.getElementById('qScore');
+        sc.classList.add('show');
+        sc.textContent = '已答 ' + answered + '/' + items.length + ' · 当前答对 ' + correct + ' 题' + (answered===items.length ? ' —— ' + (correct===items.length ? '全对，这一本你已经拿下了。' : '再翻翻对应章节，把标红的点补齐。') : '');
+      });
+    });
+  });
+})();
+</script>
+
+<!-- BACK TO TOP -->
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;color:#0E7490;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(31,36,33,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s,background .18s,border-color .18s,color .18s;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#0E7490;color:#FFFFFF;border-color:#0E7490}
+.bt-arr{font-size:17px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;letter-spacing:.5px;font-weight:600}
+@media(max-width:600px){.bt-btn{right:14px;bottom:16px;width:42px;height:42px}}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var b=document.getElementById("backTop");
+  if(!b) return;
+  function onScroll(){ if(window.scrollY>360) b.classList.add("show"); else b.classList.remove("show"); }
+  window.addEventListener("scroll",onScroll,{passive:true}); onScroll();
+  b.addEventListener("click",function(){
+    if("scrollBehavior" in document.documentElement.style){ window.scrollTo({top:0,behavior:"smooth"}); }
+    else { window.scrollTo(0,0); }
+  });
+})();
+</script>
+
+</body>
+</html>
