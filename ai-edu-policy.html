@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>木铎的 2027 知行历 · 人工智能与教育、学习政策文本汇编</title>
+<meta name="description" content="系统汇编中国、国际组织及其他国家发布的人工智能与教育、学习政策文本共 25 份，逐条列出官方与核验来源，并分析每份文本的主要内容，服务国家社科基金后期资助专著《人智协同学习的失效机制与修复》的政策语境。">
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --ink:#1E293B; --sub:#475569; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --teal:#0E7490; --teal-soft:#ECFEFF;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --moss:#047857; --moss-soft:#ECFDF5;
+  --gold:#B45309; --gold-soft:#FFFBEB;
+  --serif:"Noto Serif SC","Songti SC","STSong",Georgia,serif;
+  --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(31,36,33,.04),0 8px 28px rgba(31,36,33,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:148px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.78;font-size:16.5px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.site-nav{position:sticky;top:0;z-index:99;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #E2E8F0;padding:10px 24px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.site-nav .brand{font-weight:760;color:#1B365D;font-size:14px;margin-right:14px}
+.site-nav a.nav-link{text-decoration:none;color:#475569;font-size:12.5px;font-weight:600;padding:6px 13px;border-radius:8px}
+.site-nav a.nav-link:hover{background:#f0f6ff;color:#2563eb}
+.site-nav a.nav-link.active{background:#1B365D;color:#fff}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11px;color:#5B6B7F}
+.wrap{max-width:1160px;margin:0 auto;padding:26px 24px 100px}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:34px 38px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 70%)}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;background:rgba(255,255,255,.14);padding:5px 13px;border-radius:20px;margin-bottom:14px}
+.hero-eyebrow i{width:7px;height:7px;border-radius:50%;background:#ffd88a;display:inline-block}
+.hero h1{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin-bottom:6px}
+.hero .sub{font-size:15px;color:rgba(255,255,255,.86);margin-bottom:14px}
+.hero .sign{font-size:12px;color:rgba(255,255,255,.62);letter-spacing:.08em;margin-top:4px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero-meta span{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:9px;padding:8px 14px;font-size:12.5px}
+.hero-meta b{color:#ffd88a}
+.tldr{border-left:4px solid var(--cinnabar);background:#EFF6FF;border-radius:0 12px 12px 0;padding:16px 20px;margin-top:20px;font-size:15.4px;line-height:1.85}
+.tldr .k{display:inline-block;background:var(--cinnabar);color:#fff;font-size:11px;padding:2px 9px;border-radius:5px;margin-right:9px;font-weight:700}
+section{margin-top:34px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line2);padding-bottom:10px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:800;color:var(--cinnabar);background:var(--cinnabar-soft);padding:3px 9px;border-radius:6px;letter-spacing:.05em}
+.sec-head h2{font-family:var(--serif);font-size:21px;font-weight:800}
+.sec-head .hint{font-size:12.5px;color:var(--muted);margin-left:auto}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:20px 22px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.stat{text-align:center}
+.stat .v{font-family:var(--serif);font-size:26px;font-weight:800;color:var(--cinnabar);line-height:1.2}
+.stat .l{font-size:12.5px;color:var(--sub);margin-top:5px}
+.stat .n{font-size:11.5px;color:var(--muted);margin-top:3px}
+.pill{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;font-weight:700;white-space:nowrap}
+.jumpmap{position:sticky;top:46px;z-index:90;display:flex;align-items:center;gap:4px;overflow-x:auto;white-space:nowrap;background:var(--paper);border:1px solid var(--line2);border-radius:11px;padding:7px 10px;box-shadow:var(--shadow);margin:16px 0 0;scrollbar-width:thin}
+.jumpmap .jm-label{font-size:11.5px;font-weight:800;color:var(--cinnabar);letter-spacing:.06em;padding-right:10px;margin-right:4px;border-right:1px solid var(--line);flex:none}
+.jumpmap a.jm{font-size:13px;font-weight:650;color:var(--sub);padding:5px 11px;border-radius:7px;transition:.15s;flex:none}
+.jumpmap a.jm:hover{background:var(--indigo-soft);color:var(--indigo)}
+.jumpmap a.jm.on{background:var(--indigo);color:#fff}
+@media(max-width:640px){.jumpmap .jm-label{display:none}}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f4f1ea;color:var(--sub);font-weight:700;font-size:13px;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+.chart-box{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:18px 20px;box-shadow:var(--shadow)}
+.chart-box .ct{font-family:var(--serif);font-size:15.5px;font-weight:800;margin-bottom:4px}
+.chart-box .cs{font-size:12px;color:var(--muted);margin-bottom:10px}
+.chart{width:100%;height:330px}
+.fallback{display:none;font-size:13px;color:var(--sub);margin-top:8px;line-height:1.7}
+.dim-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:18px 20px;margin-bottom:14px}
+.dim-head{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin-bottom:13px}
+.dim-no{font-family:var(--serif);font-size:13px;font-weight:800;color:#fff;background:var(--indigo);padding:3px 10px;border-radius:7px}
+.dim-head h3{font-family:var(--serif);font-size:17.5px;font-weight:800;flex:1;min-width:150px}
+.dim-lv{font-size:11.5px;font-weight:750;padding:3px 10px;border-radius:20px;white-space:nowrap}
+.risk-hi{background:var(--cinnabar-soft);color:var(--cinnabar)}
+.risk-mid{background:var(--gold-soft);color:var(--gold)}
+.risk-pos{background:var(--moss-soft);color:var(--moss)}
+.dim-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:760px){.dim-grid{grid-template-columns:1fr}}
+.dim-box{border-radius:10px;padding:12px 15px;font-size:14.2px;line-height:1.78}
+.dim-box.pos{background:var(--moss-soft);border-left:3px solid var(--moss)}
+.dim-box.neg{background:var(--cinnabar-soft);border-left:3px solid var(--cinnabar)}
+.dim-bt{font-size:12px;font-weight:800;letter-spacing:.05em;margin-bottom:4px}
+.dim-box.pos .dim-bt{color:var(--moss)}
+.dim-box.neg .dim-bt{color:var(--cinnabar)}
+.dim-data{font-size:13.8px;color:var(--sub);margin-top:11px;padding-top:10px;border-top:1px dashed var(--line)}
+.dim-data b{color:var(--ink)}
+.dim-cites{margin-top:8px;font-size:12px;color:var(--muted)}
+.cite-chip{display:inline-block;font-size:11px;font-weight:700;color:var(--indigo);background:var(--indigo-soft);padding:1px 6px;border-radius:5px;margin-right:4px;text-decoration:none}
+.cite-chip:hover{background:var(--indigo);color:#fff}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:16px}
+.fbtn{cursor:pointer;font-family:inherit;font-size:13px;font-weight:700;color:var(--sub);background:var(--paper);border:1px solid var(--line2);padding:7px 13px;border-radius:9px;transition:.15s}
+.fbtn:hover{border-color:var(--cinnabar);color:var(--cinnabar)}
+.fbtn.active{background:var(--cinnabar);color:#fff;border-color:var(--cinnabar)}
+.fbtn span{font-size:11px;opacity:.75;margin-left:3px}
+.ref-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+@media(max-width:860px){.ref-list{grid-template-columns:1fr}}
+.ref-item{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:15px 18px;box-shadow:var(--shadow);scroll-margin-top:148px}
+.ref-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.ref-no{font-family:var(--serif);font-size:12px;font-weight:800;color:var(--muted)}
+.ref-cat{font-size:11px;font-weight:750;padding:2px 9px;border-radius:20px}
+.ref-date{font-size:11.5px;color:var(--muted);margin-left:auto}
+.ref-title{font-family:var(--serif);font-size:15.5px;font-weight:800;line-height:1.5;margin-bottom:5px}
+.ref-org{font-size:12.2px;color:var(--sub);margin-bottom:8px}
+.ref-tags{color:var(--muted)}
+.ref-sum{font-size:13.6px;color:var(--sub);line-height:1.78;margin-bottom:10px}
+.ref-link{display:inline-block;font-size:12.5px;font-weight:750;color:var(--teal);border:1px solid #c9dedc;background:var(--teal-soft);padding:4px 11px;border-radius:7px;transition:.15s}
+.ref-link:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.verdict{background:linear-gradient(135deg,#F5F9FF,#FFFBEB);border:1px solid var(--line2);border-left:4px solid var(--cinnabar);border-radius:0 13px 13px 0;padding:20px 24px}
+.verdict h3{font-family:var(--serif);font-size:18px;font-weight:800;margin-bottom:10px;color:var(--cinnabar)}
+.verdict p{font-size:15px;line-height:1.88;margin-bottom:10px}
+.verdict .mu{font-size:13px;color:var(--muted);margin-top:6px}
+.foot{margin-top:46px;padding-top:20px;border-top:1px solid var(--line2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+.foot b{color:var(--sub)}
+.note{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.75}
+@media print{.jumpmap,.filters,.ref-link{display:none!important}.ref-item,.dim-card{break-inside:avoid}}
+</style>
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style id="muduo-logo-nav">
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:12px;padding:2px 0;text-decoration:none;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{background:transparent!important;text-decoration:none}
+.brand-logo{width:28px;height:28px;border-radius:7px;display:block;flex:0 0 28px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:11.5px;font-weight:600;opacity:.78;padding-left:8px;border-left:1px solid rgba(128,128,128,.3)}
+@media(max-width:760px){.site-nav .brand.nav-brand{margin-right:2px}.nav-brand-sub{display:none}}
+</style>
+
+
+
+
+<!-- 木铎配色体系：主色藏青蓝 + 互补色琥珀金 + 辅助青靛绿 -->
+<style id="muduo-color-system">
+:root{
+  /* 中性色阶：纯白阅读纸面 + 高对比深 slate 文字（全部 >= 5.4:1） */
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F; --muted:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  /* 主色 Primary：藏青 + 学术蓝 */
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  /* 相反色 Complement：琥珀金（与蓝 180° 互补） */
+  --gold:#B45309; --gold-soft:#FFFBEB; --ochre:#B45309; --ochre-soft:#FEF3C7;
+  --amber:#D97706; --amber-soft:#FFFBEB; --umber:#92400E; --umber-soft:#FEF3C7;
+  /* 辅助色 Secondary：青蓝 / 天蓝 / 松绿 / 靛蓝 / 蓝紫 */
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --olive:#0F766E; --olive-soft:#F0FDFA;
+  --indigo:#4338CA; --indigo-soft:#EEF2FF; --violet:#4F46E5; --violet-soft:#EEF2FF;
+  --plum:#4338CA; --plum-soft:#EEF2FF; --cosmos:#1E3A5F; --cosmos-soft:#E8EFFA;
+  /* 原朱砂/砖红/酒红语义统一收归主色学术蓝 */
+  --cinnabar:#1D4ED8; --cinnabar-soft:#EFF6FF;
+  --red:#1D4ED8; --red-soft:#EFF6FF; --wine:#1E40AF; --wine-soft:#E8EEFB; --berry:#4338CA; --berry-soft:#EEF2FF;
+  --slate:#475569; --slate-soft:#F1F5F9; --orange:#C2410C; --orange-soft:#FFF7ED; --steel:#475569; --steel-soft:#F1F5F9;
+  /* 首页警示/进度语义 */
+  --up:#C2410C; --down:#1D4ED8; --warn:#B45309; --warn-soft:#FFFBEB;
+}
+
+/* 顶部导航统一主色 */
+.site-nav a.nav-link{color:#475569;border-radius:8px}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important}
+.site-nav a.nav-link.active,
+.site-nav a.nav-link.active:hover{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .badge{font-size:11px;color:#5B6B7F;background:#F1F5F9;border:1px solid #E2E8F0}
+/* 正文强调、编号、按钮主色 */
+.sec-num{color:#1D4ED8!important;background:#EFF6FF!important}
+.btn.primary{background:#1D4ED8!important;border-color:#1D4ED8!important;color:#FFFFFF!important}
+.btn.primary:hover{background:#1B365D!important;border-color:#1B365D!important}
+/* 金句 / 引用块使用互补琥珀浅底 + 深琥珀字，冷暖平衡 */
+.q-opt.wrong{background:#FFF7ED!important;border-color:#FDBA74!important;color:#C2410C!important}
+blockquote{background:#FFFBEB!important;border-left:4px solid #D97706!important;color:#1E293B}
+/* 回顶按钮 */
+.bt-btn{color:#1D4ED8!important;border-color:#CBD5E1!important;background:#FFFFFF}
+.bt-btn:hover{background:#1D4ED8!important;color:#FFFFFF!important;border-color:#1D4ED8!important}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important;color:#FFFFFF}
+.hero .lead,.hero .sub{color:rgba(255,255,255,.88)!important}
+.hero .creed,.hero .gold{color:#FCD34D!important}
+.cd.urgent{background:rgba(217,119,6,.26)!important;border-color:rgba(252,211,77,.55)!important}
+.chapter-head{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+.risk-neg{color:#C2410C!important}
+</style>
+<!-- /木铎配色体系 -->
+</head>
+<style id="policy-extra">
+.pol-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);padding:18px 21px;margin-bottom:14px;scroll-margin-top:150px;border-left:4px solid var(--accent)}
+.pol-card.g-cn{border-left-color:#1D4ED8}.pol-card.g-intl{border-left-color:#0E7490}.pol-card.g-other{border-left-color:#B45309}
+.pol-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:9px}
+.pol-no{font-family:var(--serif);font-size:12px;font-weight:800;color:#fff;background:#1B365D;padding:2px 9px;border-radius:6px}
+.pol-grp{font-size:11px;font-weight:750;padding:2px 9px;border-radius:20px}
+.pol-grp.g-cn{background:#EFF6FF;color:#1D4ED8}.pol-grp.g-intl{background:#ECFEFF;color:#0E7490}.pol-grp.g-other{background:#FFFBEB;color:#B45309}
+.pol-yr{font-size:12px;font-weight:750;color:var(--sub)}
+.pol-lvl{font-size:11px;color:var(--muted);margin-left:auto}
+.pol-title{font-family:var(--serif);font-size:17px;font-weight:800;line-height:1.5;margin-bottom:3px}
+.pol-orig{font-size:12.5px;color:var(--muted);font-style:italic;margin-bottom:8px}
+.pol-org{font-size:13px;color:var(--sub);margin-bottom:9px}
+.pol-org b,.pol-content b,.pol-dialog b{color:var(--ink)}
+.pol-content{font-size:14.3px;color:var(--sub);line-height:1.85}
+.pol-dialog{font-size:13.4px;color:#1E3A5F;background:#F1F5F9;border-left:3px solid #94A3B8;border-radius:0 8px 8px 0;padding:8px 12px;margin-top:10px;line-height:1.78}
+.pol-src{margin-top:11px;padding-top:9px;border-top:1px dashed var(--line)}
+.pol-src a{display:inline-block;font-size:12.5px;font-weight:750;color:var(--teal);background:var(--teal-soft);border:1px solid #c9dedc;padding:4px 11px;border-radius:7px;transition:.15s;text-decoration:none}
+.pol-src a:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.src-tbl td,.src-tbl th{font-size:13px}
+.src-tbl a{color:var(--accent);text-decoration:none;font-weight:650}
+.src-tbl a:hover{text-decoration:underline}
+.mono{font-family:"SFMono-Regular",Consolas,monospace}
+.cmp-line{font-size:14.5px;color:var(--sub);line-height:1.9;margin-bottom:9px}
+</style>
+<body>
+
+<nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link" href="banxue.html">木铎伴学</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link active" href="ai-edu-policy.html">AI 教育政策</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-eyebrow"><i></i>国家社科基金后期资助 · 政策语境专题 · 逐条可溯源</div>
+    <h1>人工智能与教育、学习政策文本汇编</h1>
+    <div class="sub">中国 · 国际组织 · 其他国家 —— 25 份权威政策文本的来源清单与主要内容分析</div>
+    <div class="sign">丁未年 · 木铎 辑 · 服务专著《人智协同学习的失效机制与修复》· 一级官方来源优先，二级来源明确标注</div>
+    <div class="hero-meta">
+      <span>收录文本 <b>25 份</b></span>
+      <span>中国 / 国际组织 / 其他国家 <b>5 / 8 / 12</b></span>
+      <span>时间跨度 <b>2019—2026</b></span>
+      <span>一级官方来源 <b>17 份</b></span>
+    </div>
+  </header>
+
+  <div class="tldr">
+    <span class="k">结论先行</span>
+    <b>全球 AI 教育政策已从「能否用」进入「如何既赋能又守住人的能动性」的第二阶段，而「防过度依赖、保独立判断」正是各国共识的焦点。</b>
+    中国以《「人工智能+教育」行动计划》（2026）形成最系统的顶层施工图，强调「育人为本、素养为先、应用导向、智能向善」，并首次将 AI 纳入教师资格考试；UNESCO 以《北京共识》（2019）与《生成式 AI 教育与研究应用指南》（2023）确立「赋能而非取代教师」「输出流畅不等于理解」的人文底线；OECD 与欧盟把「AI 素养」推向法定义务与 PISA 2029 测评；美、英、日、澳、新、韩等国则普遍收敛于「人在回路、教师把关、分学段使用、核心评估人类判断不可替代」。
+    <b>对本课题的意义：</b>政策层已把「依赖成瘾、算法霸权、信息茧房、代劳式使用」列为需治理的风险，但多数文本仍停留在「预防与规范」层面，尚未系统回答「协同仍持续、学习却已失效」的内生机制与修复路径——这正是《人智协同学习的失效机制与修复》的立论缺口与政策对话空间。
+  </div>
+
+  <nav class="jumpmap" aria-label="章节快速跳转">
+    <span class="jm-label">跳转到</span>
+    <a class="jm" href="#overview">00 速览</a>
+    <a class="jm" href="#cn">01 中国（5）</a>
+    <a class="jm" href="#intl">02 国际组织（8）</a>
+    <a class="jm" href="#other">03 其他国家（12）</a>
+    <a class="jm" href="#compare">04 横向比较</a>
+    <a class="jm" href="#sources">05 来源总表</a>
+  </nav>
+
+  <!-- 00 速览 -->
+  <section id="overview">
+    <div class="sec-head"><span class="sec-num">00</span><h2>收录速览</h2><span class="hint">口径：优先收录发布机构官方原文，权威转述明确标注为二级来源</span></div>
+    <div class="grid g4">
+      <div class="card stat"><div class="v">25</div><div class="l">政策文本总数</div><div class="n">覆盖国家、国际组织与区域</div></div>
+      <div class="card stat"><div class="v">5</div><div class="l">中国国家级文本</div><div class="n">2024—2026 密集出台</div></div>
+      <div class="card stat"><div class="v">8</div><div class="l">国际组织文本</div><div class="n">UNESCO / OECD / 欧盟</div></div>
+      <div class="card stat"><div class="v">12</div><div class="l">其他国家文本</div><div class="n">美英日澳韩新法爱等</div></div>
+    </div>
+    <p class="note">严谨口径：每份文本均在卡片底部给出「核验来源」链接，并在 05 节汇总为完整来源总表；标注「一级·官方原文」者指向发布机构官网或官方文献库，标注「二级·权威转述」者指向教育部直属机构、高校智库或权威媒体对原文的规范整理，点击可进一步溯源。政策会随时间修订，正式引用请以发布机构最新文本为准。</p>
+  </section>
+
+  <!-- 01 中国 -->
+  <section id="cn">
+    <div class="sec-head"><span class="sec-num">01</span><h2>中国 · 国家与部委级政策</h2><span class="hint">5 份 · 从专项通知到五部门行动计划</span></div>
+<article class="pol-card g-cn" id="pol-C1"><div class="pol-head"><span class="pol-no">C1</span><span class="pol-grp g-cn">中国</span><span class="pol-yr">2024</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《关于加强中小学人工智能教育的通知》</h3><div class="pol-orig">教基厅函〔2024〕32号</div><div class="pol-org"><b>发布机构：</b>教育部办公厅</div><div class="pol-content"><b>主要内容：</b>首次以专门文件部署中小学人工智能教育，提出「立德树人、以人为本、激发兴趣、统筹谋划」四项总体要求与六大任务：构建系统化课程体系、实施常态化教学与评价、开发普适化教学资源、建设泛在化教学环境、推动规模化教师供给、组织多样化交流活动。按学段分层：小学低年级侧重感知体验，小学高年级与初中侧重理解应用，高中侧重项目创作与前沿应用；明确「2030 年前在中小学基本普及人工智能教育」，并强调注重应用伦理、引导科学合理使用生成式人工智能工具。</div><div class="pol-dialog"><b>与本书对话：</b>国家层面第一次把「引导学生正确处理人与技术、社会的关系」写入政策，为本课题「代理权让渡与主体性保留」提供政策语境。</div><div class="pol-src"><a href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202412/t20241202_1165500.html" target="_blank" rel="noopener">核验来源：教育部政府门户网站 ↗</a></div></article>
+<article class="pol-card g-cn" id="pol-C2"><div class="pol-head"><span class="pol-no">C2</span><span class="pol-grp g-cn">中国</span><span class="pol-yr">2025</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《关于加快推进教育数字化的意见》</h3><div class="pol-orig">教办〔2025〕3号</div><div class="pol-org"><b>发布机构：</b>教育部等九部门</div><div class="pol-content"><b>主要内容：</b>以「集成化、智能化、国际化」为路径，设七部分二十二条，专设「全面推进智能化，促进人工智能助力教育变革」一章。提出加快建设人工智能教育大模型与多模态语料库、统筹推进大中小学人工智能教育一体化、建设「通用+特色」高校人工智能通识课程；通过智能学伴、数字导师探索人机协同教学新模式，实现大规模因材施教；同时要求制定师生数字素养标准和人工智能应用指引，建立「人工智能+教育」安全保障制度，规避信息茧房、算法霸权、依赖成瘾等问题。</div><div class="pol-dialog"><b>与本书对话：</b>「依赖成瘾」「算法霸权」被明确列为风险，与本书「失效机制」的问题意识直接呼应，是政策层对增益叙事的重要平衡。</div><div class="pol-src"><a href="https://www.gov.cn/zhengce/zhengceku/202504/content_7019045.htm" target="_blank" rel="noopener">核验来源：中国政府网 ↗</a></div></article>
+<article class="pol-card g-cn" id="pol-C3"><div class="pol-head"><span class="pol-no">C3</span><span class="pol-grp g-cn">中国</span><span class="pol-yr">2025</span><span class="pol-lvl">二级·权威报道</span></div><h3 class="pol-title">《中小学人工智能通识教育指南（2025年版）》《中小学生成式人工智能使用指南（2025年版）》</h3><div class="pol-orig">双指南</div><div class="pol-org"><b>发布机构：</b>教育部基础教育教学指导委员会</div><div class="pol-content"><b>主要内容：</b>《通识教育指南》以素养培育为核心，构建小学兴趣培养与基础认知、初中技术原理与基础应用、高中系统思维与创新实践的分层递进、螺旋上升体系，通过「课程重构、资源融通、评价创新、师资赋能」推动全域覆盖。《使用指南》秉持「应用为王、治理为基」，明确促进成长、辅助教学、支撑管理三类核心场景与分学段使用规范：小学禁止学生独自使用开放式内容生成功能，初中适度探索生成内容逻辑性分析，高中开展探究性学习；明确禁止直接复制 AI 生成内容作为作业或考试答案，要求建立工具「白名单」制度，防范过度依赖弱化独立思考。</div><div class="pol-dialog"><b>与本书对话：</b>「禁止代劳式使用 + 批判性思维训练 + 白名单」本质上是一套外部护栏设计，正是本书预防端「护栏制度化」的基础教育版本。</div><div class="pol-src"><a href="https://edu.people.com.cn/n1/2025/0513/c1006-40478610.html" target="_blank" rel="noopener">核验来源：人民网教育频道 ↗</a></div></article>
+<article class="pol-card g-cn" id="pol-C4"><div class="pol-head"><span class="pol-no">C4</span><span class="pol-grp g-cn">中国</span><span class="pol-yr">2025</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《关于深入实施「人工智能+」行动的意见》</h3><div class="pol-orig">国发〔2025〕11号</div><div class="pol-org"><b>发布机构：</b>国务院</div><div class="pol-content"><b>主要内容：</b>国家层面「人工智能+」的顶层纲领，设定 2027、2030、2035 三阶段目标（2027 年新一代智能终端与智能体应用普及率超 70%）。教育相关条款要求「把人工智能融入教育教学全要素、全过程，创新智能学伴、智能教师等人机协同教育教学新模式，推动育人从知识传授为重向能力提升为本转变」，并推进人工智能全学段教育和全社会通识教育、超常规构建领军人才培养新模式；同时明确防范模型黑箱、幻觉、算法歧视带来的风险，坚持包容审慎、分类分级治理。</div><div class="pol-dialog"><b>与本书对话：</b>「从知识传授为重向能力提升为本」为本书区分「绩效提升」与「真实习得」提供了国家政策的表述支点。</div><div class="pol-src"><a href="https://www.gov.cn/zhengce/content/202508/content_7037861.htm" target="_blank" rel="noopener">核验来源：中国政府网 ↗</a></div></article>
+<article class="pol-card g-cn" id="pol-C5"><div class="pol-head"><span class="pol-no">C5</span><span class="pol-grp g-cn">中国</span><span class="pol-yr">2026</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《「人工智能+教育」行动计划》</h3><div class="pol-orig">教科信〔2026〕1号</div><div class="pol-org"><b>发布机构：</b>教育部、国家发展改革委、工业和信息化部、科技部、国家数据局</div><div class="pol-content"><b>主要内容：</b>围绕「十五五」教育强国建设，分六部分十六条一体部署人才培养、应用创新、基础环境、生态建设，提出到 2030 年基本形成人工智能与教育深度融合格局。坚持「育人为本、素养为先、应用导向、智能向善」，构建全学段教育和全社会通识教育体系；研发智能学伴、智能教学系统、教育智能大脑与科学智能体；国家牵头建设教育智算服务平台、教育科研基础语料库与教育专用大模型；首次将人工智能纳入教师资格考试和认证内容，并专条要求防范「学术造假、应试内卷、泄露隐私」、强化人工智能进校园管理。</div><div class="pol-dialog"><b>与本书对话：</b>目前最系统的教育 AI 顶层施工图：「育人为本、智能向善」与「安全屏障」专条，构成本书讨论协同边界与失效预防的最新政策基线。</div><div class="pol-src"><a href="https://hudong.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html" target="_blank" rel="noopener">核验来源：教育部政府门户网站 ↗</a></div></article>
+  </section>
+
+  <!-- 02 国际组织 -->
+  <section id="intl">
+    <div class="sec-head"><span class="sec-num">02</span><h2>国际组织 · 全球规范与框架</h2><span class="hint">8 份 · UNESCO / OECD / 欧盟</span></div>
+<article class="pol-card g-intl" id="pol-I1"><div class="pol-head"><span class="pol-no">I1</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2019</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《北京共识——人工智能与教育》</h3><div class="pol-orig">Beijing Consensus on Artificial Intelligence and Education</div><div class="pol-org"><b>发布机构：</b>联合国教科文组织（UNESCO）</div><div class="pol-content"><b>主要内容：</b>全球首份为运用人工智能落实 2030 年教育议程（SDG 4）提供指导与建议的共识文件，由 2019 年 5 月北京国际人工智能与教育大会通过。强调人工智能开发应「为人所控、以人为本」，部署应服务于人并以增强人的能力为目的，设计应合乎伦理、避免歧视、公平、透明、可审核；提出规划教育人工智能政策、赋能而非取代教师、培养人工智能时代所需价值观与技能、促进公平包容、确保数据与算法伦理可审计等建议，明确「师生之间的人际互动应确保作为教育的核心」。</div><div class="pol-dialog"><b>与本书对话：</b>「赋能而非取代教师」「人际互动是教育核心」是本书「目标设定权与人的能动性」最经典的国际政策表述。</div><div class="pol-src"><a href="https://unesdoc.unesco.org/ark:/48223/pf0000368303" target="_blank" rel="noopener">核验来源：UNESCO 数字图书馆 ↗</a></div></article>
+<article class="pol-card g-intl" id="pol-I2"><div class="pol-head"><span class="pol-no">I2</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2023</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《生成式人工智能教育与研究应用指南》</h3><div class="pol-orig">Guidance for generative AI in education and research</div><div class="pol-org"><b>发布机构：</b>联合国教科文组织（UNESCO）</div><div class="pol-content"><b>主要内容：</b>UNESCO 首份面向教育与研究的生成式 AI 全球指南（2023 年 9 月发布，已有 9 种语言版本，2025 年出版中文版）。以人文主义方法评估生成式 AI 对人的能动性、包容、公平、性别平等、语言与文化多样性、多元表达的风险；提出政府监管关键步骤（强制保护数据隐私、考虑独立使用年龄限制）、供应商要求与教育机构验证流程；讨论「随机鹦鹉」式的语言模式模仿与输出流畅不等于经过现实论证，警示水印与检测工具证据不足，主张重新设计评价以关注复杂现实问题中的创造力与人的能力。</div><div class="pol-dialog"><b>与本书对话：</b>「输出流畅 ≠ 理解与验证」「AI 检测证据不足、须重设评价」直接支撑本书「监控钝化」与「独立表现锚点」的论证。</div><div class="pol-src"><a href="https://www.gcedclearinghouse.org/zh-hans/node/129341?language=ru" target="_blank" rel="noopener">核验来源：UNESCO 全球公民教育清查平台（ISBN 978-92-3-100612-8） ↗</a></div></article>
+<article class="pol-card g-intl" id="pol-I3"><div class="pol-head"><span class="pol-no">I3</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2024</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《教师人工智能能力框架》《学生人工智能能力框架》</h3><div class="pol-orig">AI Competency Framework for Teachers / for Students</div><div class="pol-org"><b>发布机构：</b>联合国教科文组织（UNESCO）</div><div class="pol-content"><b>主要内容：</b>2024 年数字学习周发布，承接 2019 年《北京共识》，界定师生在 AI 时代应具备的知识、技能、价值观与态度，共同以「以人为本、维护人的尊严、隐私与主观能动性」为基础。教师框架以五维度（以人为本观念、AI 伦理、AI 基础与应用、AI 与教学融合、AI 支持专业发展）× 三级进阶（获取、深化、创造）构成 15 个能力模块；学生框架以四维度 × 三进阶构成 12 个模块，培养负责任的使用者、共创者与公民，并强调批判性判断与公民责任。</div><div class="pol-dialog"><b>与本书对话：</b>把「人的主观能动性」设为能力框架的第一维度，为本书「代理权回授」提供了可操作的素养落点。</div><div class="pol-src"><a href="https://en.ichei.org/en/news/information/924.html" target="_blank" rel="noopener">核验来源：UNESCO 教育信息技术研究所（ICHEI） ↗</a></div></article>
+<article class="pol-card g-intl" id="pol-I4"><div class="pol-head"><span class="pol-no">I4</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2023</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《OECD 数字教育展望 2023：迈向有效的数字教育生态系统》</h3><div class="pol-orig">OECD Digital Education Outlook 2023</div><div class="pol-org"><b>发布机构：</b>经济合作与发展组织（OECD）</div><div class="pol-content"><b>主要内容：</b>主张各国应从「数字化（digitisation）」迈向「数字化转型（digital transformation）」，以有效、公平、可持续的方式使用 AI。基于 29 国调查指出：多数国家仍停留在数字化阶段，课堂中 AI 应用主要是通用生成式 AI 文本工具，自适应学习与智能辅导系统稀少；强调数字教育生态是「人机混合系统」，须平衡个性化效益与公平、数据隐私、数字资源质量等风险，并提出数字基础设施、治理与人的能力三类政策杠杆，多国已将「AI 素养」列为教师专业学习目标。</div><div class="pol-dialog"><b>与本书对话：</b>「人机混合系统」定位与「多数课堂仍停留于通用生成式 AI」的实证，为本书「无护栏自发环境」提供了现实基线。</div><div class="pol-src"><a href="https://www.oecd-ilibrary.org/education/oecd-digital-education-outlook-2023_2a73a245-en" target="_blank" rel="noopener">核验来源：OECD iLibrary ↗</a></div></article>
+<article class="pol-card g-intl" id="pol-I5"><div class="pol-head"><span class="pol-no">I5</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2020</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《数字教育行动计划（2021—2027）》</h3><div class="pol-orig">Digital Education Action Plan (2021–2027)</div><div class="pol-org"><b>发布机构：</b>欧盟委员会</div><div class="pol-content"><b>主要内容：</b>设两大战略优先：一是构建高性能数字教育生态系统（基础设施、连通性、数字胜任且有信心的教师、高质量内容与隐私伦理合规平台），二是提升数字时代技能与胜任力（从幼年起培养数字素养、计算教育、对 AI 等数据密集型技术的理解，并提升高级数字技能）。明确行动包括制定教与学中合乎伦理地使用 AI 与数据的指南、将 AI 与数字技能纳入欧洲数字胜任力框架、建立欧洲数字教育中心（2022）并通过「伊拉斯谟+」支持数字化转型。</div><div class="pol-dialog"><b>与本书对话：</b>为欧盟后续 AI 伦理指南、AI 法案第 4 条与中小学 AI 素养框架提供了母体框架。</div><div class="pol-src"><a href="https://ec.europa.eu/education/sites/default/files/document-library-docs/deap-factsheet-sept2020_en.pdf" target="_blank" rel="noopener">核验来源：欧盟委员会 ↗</a></div></article>
+<article class="pol-card g-intl" id="pol-I6"><div class="pol-head"><span class="pol-no">I6</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2024</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《人工智能法案》第 4 条（AI 素养义务）及配套伦理指南</h3><div class="pol-orig">EU AI Act, Article 4 / Ethical guidelines on AI and data in teaching and learning</div><div class="pol-org"><b>发布机构：</b>欧盟（EU）</div><div class="pol-content"><b>主要内容：</b>《人工智能法案》第 4 条要求部署者确保员工具备与其岗位相称的 AI 素养，教育部门据此推进 AI 素养框架与培训；配套的《教与学中合乎伦理地使用人工智能与数据指南》面向教师回应伦理与法律考量（该指南于 2026 年 9 月更新，并新增数字素养、数字教育内容、信息学四套指南）。法案按风险分级监管，禁止不可接受风险做法、对高风险系统设严格义务，同时强调透明度与人类监督。</div><div class="pol-dialog"><b>与本书对话：</b>以法律强制力落实「AI 素养 + 人类监督」，是政策从倡导走向合规约束的关键一步。</div><div class="pol-src"><a href="https://digital-strategy.ec.europa.eu/en/node/13629" target="_blank" rel="noopener">核验来源：欧盟委员会·欧洲数字战略 ↗</a></div></article>
+<article class="pol-card g-intl" id="pol-I7"><div class="pol-head"><span class="pol-no">I7</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2026</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《中小学人工智能素养框架》</h3><div class="pol-orig">AI Literacy Framework for Primary and Secondary Education</div><div class="pol-org"><b>发布机构：</b>欧盟委员会 × OECD</div><div class="pol-content"><b>主要内容：</b>2026 年 6 月由欧盟委员会与 OECD 合作发布，以全部欧盟官方语言提供，围绕「与 AI 互动、用 AI 创造、管理 AI、塑造 AI」四领域设置 19 项能力，为非约束性参考框架，支持教师、学校领导与教育主管部门营造安全、包容、合乎伦理与可信的数字教育环境，并将支撑 PISA 2029 的媒体与 AI 素养测评；配套提出 2027/2028 学年试点「AI 素养证书」，与 AI 法案第 4 条对齐。</div><div class="pol-dialog"><b>与本书对话：</b>把「管理 AI、塑造 AI」列为独立领域，与本书把「判断与决策留给人」的契约形成国际呼应。</div><div class="pol-src"><a href="https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy" target="_blank" rel="noopener">核验来源：欧盟委员会·欧洲数字战略 ↗</a></div></article>
+<article class="pol-card g-intl" id="pol-I8"><div class="pol-head"><span class="pol-no">I8</span><span class="pol-grp g-intl">国际组织</span><span class="pol-yr">2021</span><span class="pol-lvl">二级·权威转述</span></div><h3 class="pol-title">《人工智能伦理问题建议书》《一起重新构想我们的未来：为教育打造新的社会契约》</h3><div class="pol-orig">Recommendation on the Ethics of AI / Reimagining our futures together</div><div class="pol-org"><b>发布机构：</b>联合国教科文组织（UNESCO）等</div><div class="pol-content"><b>主要内容：</b>《人工智能伦理问题建议书》于 2021 年第 41 届大会通过，是《生成式人工智能教育与研究应用指南》的价值基础；《一起重新构想我们的未来》由「教育的未来」国际委员会于 2021 年 11 月发布，主张更新教育社会契约、重新定义人与技术的关系。二者共同构成 UNESCO「人工智能与学习的未来」项目（含学生与教师 AI 能力框架、生成式 AI 指南、K-12 AI 课程测绘）的规范底座，强调以人为本、人的能动性与教育作为公共善。</div><div class="pol-dialog"><b>与本书对话：</b>为本书「教育社会契约」与「人的能动性」层面的规范论证提供国际伦理坐标。</div><div class="pol-src"><a href="https://www.unesco.org/en/digital-education/ai-future-learning" target="_blank" rel="noopener">核验来源：UNESCO「人工智能与学习的未来」项目页 ↗</a></div></article>
+  </section>
+
+  <!-- 03 其他国家 -->
+  <section id="other">
+    <div class="sec-head"><span class="sec-num">03</span><h2>其他国家 · 国别政策与指南</h2><span class="hint">12 份 · 美英日澳韩新法爱等</span></div>
+<article class="pol-card g-other" id="pol-N1"><div class="pol-head"><span class="pol-no">N1</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2023</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《人工智能与教与学的未来：洞见与建议》</h3><div class="pol-orig">Artificial Intelligence and the Future of Teaching and Learning: Insights and Recommendations</div><div class="pol-org"><b>发布机构：</b>美国教育部教育技术办公室</div><div class="pol-content"><b>主要内容：</b>美国教育部首份 AI 教育报告，提出「以人为中心、促进公平、确保安全伦理有效、促进透明」四项政策基础与七条建议：确保「人在回路中（Humans in the Loop）」、使 AI 模型与共同教育愿景对齐、用现代学习原则设计 AI、增强对技术的信任、让教育工作者参与设计、研发聚焦情境与长尾学习者差异、制定专门教育指南与防护措施。强调「可检查、可解释、可覆盖（inspectable, explainable, overridable）」的 AI，教师始终位于教学回路中心。</div><div class="pol-dialog"><b>与本书对话：</b>「人在回路中 + 可覆盖」与本书「目标设定权」「独立初判制动」高度同构。</div><div class="pol-src"><a href="https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf" target="_blank" rel="noopener">核验来源：U.S. Department of Education ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N2"><div class="pol-head"><span class="pol-no">N2</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2024</span><span class="pol-lvl">二级·权威转述</span></div><h3 class="pol-title">《面向人工智能教育的设计：对开发者的简要指引》</h3><div class="pol-orig">Designing for AI Education: A Brief Guide for Developers</div><div class="pol-org"><b>发布机构：</b>美国教育部教育技术办公室</div><div class="pol-content"><b>主要内容：</b>为落实第 14110 号行政命令而发布的开发者指引，围绕五大核心政策建议：为教学而设计、提供可靠证据、强调公平与人权、确保安全与隐私、提倡透明与信任；每条分基本信息、核心问题、大致方向与参考资料四节，面向教育技术开发者提供可操作框架，与面向教育工作者的 2023 年报告形成「供需两侧」配套。</div><div class="pol-dialog"><b>与本书对话：</b>从「开发者侧」要求提供可靠证据与透明，对应本书对「过程不可穿透黑箱」的批判。</div><div class="pol-src"><a href="https://ciefr.pku.edu.cn/cbw/kyjb/4ddc1674673a464996b21e91f5ae8548.htm" target="_blank" rel="noopener">核验来源：北京大学中国教育财政科学研究所简报 ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N3"><div class="pol-head"><span class="pol-no">N3</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2025</span><span class="pol-lvl">二级·权威转述</span></div><h3 class="pol-title">《推进美国青少年人工智能教育》行政命令</h3><div class="pol-orig">Executive Order 14277</div><div class="pol-org"><b>发布机构：</b>美国白宫（第 14277 号行政命令）</div><div class="pol-content"><b>主要内容：</b>2025 年 4 月签署，将 AI 教育定性为「科教结合」议题，成立由白宫科技政策办公室主任任主席、教育部长/劳工部长/能源部长/NSF 主任等为成员的人工智能教育特别工作组，要求 90 天内提交「总统人工智能公开挑战赛」预案并在 12 个月内完赛，以公私协作推动中小学 AI 素养与师资培养。政策重心由联邦教育部教育技术处转向白宫统筹的跨部门机制。</div><div class="pol-dialog"><b>与本书对话：</b>体现美国联邦层面「去部门化、跨部门协同」的治理转向，可作中外治理结构比较样本。</div><div class="pol-src"><a href="https://ciefr.pku.edu.cn/cbw/kyjb/4ddc1674673a464996b21e91f5ae8548.htm" target="_blank" rel="noopener">核验来源：北京大学中国教育财政科学研究所简报 ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N4"><div class="pol-head"><span class="pol-no">N4</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2023</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《生成式人工智能在教育中的应用》</h3><div class="pol-orig">Generative artificial intelligence (AI) in education</div><div class="pol-org"><b>发布机构：</b>英国教育部（DfE）</div><div class="pol-content"><b>主要内容：</b>阐明 DfE 对生成式 AI 的立场，覆盖机会（减负、个性化反馈、资源生成）、有效使用、数据保护与知识产权、正式评估、面向未来的知识与技能。明确指出「拥有生成式 AI 不等于拥有长期记忆中的知识」，要写好提示并核验结果须先具备学科图式；AI 不能替代人类专家的判断与深厚学科知识，最终内容质量由制作者与机构负责，并要求学校审视作业与无监督学习政策。</div><div class="pol-dialog"><b>与本书对话：</b>「须有图式才能核验输出」几乎是本书「核心图式建构负荷不可卸载」的政策版表述。</div><div class="pol-src"><a href="https://www.gov.uk/government/publications/generative-artificial-intelligence-in-education" target="_blank" rel="noopener">核验来源：GOV.UK（2023-03 首发，2025-08 更新） ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N5"><div class="pol-head"><span class="pol-no">N5</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2025</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《生成式 AI：产品安全预期》</h3><div class="pol-orig">Generative AI: product safety expectations</div><div class="pol-org"><b>发布机构：</b>英国教育部（DfE）</div><div class="pol-content"><b>主要内容：</b>面向教育场景生成式 AI 产品与系统的安全标准，为教育技术开发商与供应商划定技术底线：优先「以儿童为中心」的设计、增强有害内容过滤、日志与报告程序，并明确要求产品不得将自身人格化、不得暗示情感、不得鼓励学生对 AI 产生情感依赖；2026 年 1 月更新新增认知发展、情感与社会发展、心理健康及操纵（manipulation）等标准。与《生成式人工智能在教育中的应用》配套，构成「三层过滤」的制度设计。</div><div class="pol-dialog"><b>与本书对话：</b>「不得人格化、不得鼓励情感依赖」直指人机关系中的代理权与情感系泊风险，是预防端护栏的细化样本。</div><div class="pol-src"><a href="https://www.gov.uk/government/publications/generative-ai-product-safety-expectations" target="_blank" rel="noopener">核验来源：GOV.UK（2025-01-22 首发，2026-01-19 更新） ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N6"><div class="pol-head"><span class="pol-no">N6</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2023 / 2024</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《初等中等教育中生成式 AI 利用指南》</h3><div class="pol-orig">Guideline for the Use of Generative AI in Elementary and Secondary Education（Ver.1.0 暂定→Ver.2.0）</div><div class="pol-org"><b>发布机构：</b>日本文部科学省（MEXT）</div><div class="pol-content"><b>主要内容：</b>2023 年 7 月先发「暂定版」（从有限度使用出发），2024 年 12 月发布 Ver.2.0，取消「限定使用」表述，改为「不一律禁止、也不强制使用，而是在研议后审慎使用」。核心理念为「以人为本的运用」与「结合生成式 AI 强化信息素养」，强调最终由人作判断并承担责任、教师作为学习专业人员的作用更加重要；分教职员校务场景与学生学习活动场景给出使用时点与检查清单，特别就小学生采取审慎立场、关注幻觉、过度依赖与拟人化误认，并允许把含错误与偏见的 AI 输出作为信息伦理教材。</div><div class="pol-dialog"><b>与本书对话：</b>「把错误输出用作教材」与本书「独立初判与核验训练」一致；取消「限定使用」则显示政策由防御转向素养培育。</div><div class="pol-src"><a href="https://www.mext.go.jp/content/20260330-mxt_shuukyo01-000030823_004.pdf" target="_blank" rel="noopener">核验来源：日本文部科学省（Ver.2.0，2024-12-26） ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N7"><div class="pol-head"><span class="pol-no">N7</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2023</span><span class="pol-lvl">一级·官方原文</span></div><h3 class="pol-title">《澳大利亚学校生成式人工智能框架》</h3><div class="pol-orig">Australian Framework for Generative Artificial Intelligence in Schools</div><div class="pol-org"><b>发布机构：</b>澳大利亚教育部（各州与领地教育部长）</div><div class="pol-content"><b>主要内容：</b>2023 年 10 月由全国学校 AI 特别工作组制定、全体教育部长同意，设六项原则与配套指导陈述：教学与学习、人与社会福祉、透明、公平、问责、隐私安全与保护。明确教师仍是课堂学科专家、决策控制权与问责保留在人，AI 工具须支持而非限制批判性思维与创造力，作业与评价须清晰说明允许/禁止使用方式，严格保护学生数据并禁止出售学生数据；2025 年 6 月完成首轮年度复核，认定框架有效预测了深度伪造等新兴风险。</div><div class="pol-dialog"><b>与本书对话：</b>「人类责任 + 可质疑（contestability）」与本书「问责与责任承担」形成跨国民间政策对照。</div><div class="pol-src"><a href="https://www.education.gov.au/download/17416/australian-framework-generative-artificial-intelligence-ai-schools/35400/australian-framework-generative-ai-schools/pdf" target="_blank" rel="noopener">核验来源：澳大利亚教育部 ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N8"><div class="pol-head"><span class="pol-no">N8</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2024</span><span class="pol-lvl">二级·权威转述</span></div><h3 class="pol-title">《助力教师引领课堂革命的自主教学改革支持方案》等系列文件</h3><div class="pol-orig">（《教师应用人工智能引领课堂革命——教育的数字化转型》等）</div><div class="pol-org"><b>发布机构：</b>韩国教育部</div><div class="pol-content"><b>主要内容：</b>2024 年出台系列政策构建「课堂革命框架」与「课堂革命能力框架」，计划到 2026 年前对 30 万名教师实施 AI 与数字教育培训、对 3.4 万名骨干教师专项强化培训，并为 1.2 万所学校提供专业咨询；另据中国教育学会综述，韩国在 2024—2026 年间投入约 1 万亿韩元为全体教师开展系统化培训，并开发 AI 数字教学资料。以大规模教师能力建设支撑课堂数字化。</div><div class="pol-dialog"><b>与本书对话：</b>与我国「教师智能素养提升工程」形成对照，凸显教师能力是各国共同瓶颈。</div><div class="pol-src"><a href="http://chisa.edu.cn/indepth/202609/t20260903_2111516853.html" target="_blank" rel="noopener">核验来源：神州学人网（教育部留学服务中心） ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N9"><div class="pol-head"><span class="pol-no">N9</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2023</span><span class="pol-lvl">二级·权威转述</span></div><h3 class="pol-title">《国家 AI 战略 2.0》及教育部《2030 年教育科技总体规划》《AI 教育道德框架》</h3><div class="pol-orig">National AI Strategy 2.0 / EdTech Masterplan 2030</div><div class="pol-org"><b>发布机构：</b>新加坡政府 / 教育部</div><div class="pol-content"><b>主要内容：</b>2023 年《国家 AI 战略 2.0》将 AI 提升为国家核心战略并融入「智慧国家 2.0」；教育部《2030 年教育科技总体规划》确立「负责任地使用 AI」原则，要求学生 AI 发展遵循「了解 AI—使用 AI—利用 AI 学习—超越 AI 学习」四递进层次，并制定《AI 教育道德框架》作为各级学校引入 AI 的行为准则；通过全国统一平台 SLS 部署自适应学习系统（ALS），按知识点掌握与认知准备状态动态生成个性化路径。强调学生掌握基础知识前不可独立使用生成式 AI。</div><div class="pol-dialog"><b>与本书对话：</b>「超越 AI 学习」与「先掌握基础再独立使用」正面回应了本书的核心关切：避免卸载替代核心能力建构。</div><div class="pol-src"><a href="https://edu.people.com.cn/BIG5/n1/2026/0528/c1006-40729032.html" target="_blank" rel="noopener">核验来源：人民网教育频道 ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N10"><div class="pol-head"><span class="pol-no">N10</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2025</span><span class="pol-lvl">二级·权威转述</span></div><h3 class="pol-title">高中 AI 必修课与「Pix 人工智能学习路径」</h3><div class="pol-orig">（2025 年秋季起初高中新增 AI 必修课）</div><div class="pol-org"><b>发布机构：</b>法国国民教育部</div><div class="pol-content"><b>主要内容：</b>采取「基础设施 + 素养路径」双轨策略：投入 2000 万欧元开发 AI 平台，为教师提供备课、作业批改与个性化评价工具；通过「Pix 人工智能学习路径」让师生系统学习提问技巧、模型原理与数据管理；自 2025 年秋季学期起在初高中新增以生成式 AI 为核心内容的 AI 必修课，教授如何借助大模型协助写作、练习语言并理解其生成原理。</div><div class="pol-dialog"><b>与本书对话：</b>把「理解生成原理」纳入必修，与新、英、日「先懂原理再使用」形成一致趋势。</div><div class="pol-src"><a href="https://www.cse.edu.cn/index/detail.html?category=41&id=4907&pid=59" target="_blank" rel="noopener">核验来源：中国教育学会 ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N11"><div class="pol-head"><span class="pol-no">N11</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2025</span><span class="pol-lvl">一级·官方原文（OECD 报告转引）</span></div><h3 class="pol-title">「AI Leap」国家计划</h3><div class="pol-orig">Estonia's national 'AI Leap' initiative</div><div class="pol-org"><b>发布机构：</b>爱沙尼亚政府</div><div class="pol-content"><b>主要内容：</b>2025 年启动的公私协作国家项目，联合 OpenAI、Anthropic 及本土企业，首阶段覆盖 2 万余名高中生与 3000 名教师，2026 年起扩展至 3.8 万名职业教育学生与 2000 名职教教师；课程兼顾 AI 工具使用、伦理与批判性思维，为低收入家庭学生提供免费笔记本、保障乡村接入，初始投资 320 万欧元、次年增至 600 万欧元。被 OECD 作为「包容性 AI 技能普及」的代表案例。</div><div class="pol-dialog"><b>与本书对话：</b>以「工具使用 + 伦理 + 批判性思维」三位一体并配套设备公平，体现技能政策中的公平维度。</div><div class="pol-src"><a href="https://www.oecd.org/en/publications/skills-in-the-ai-age_972bd15e-en/full-report/component-8.html" target="_blank" rel="noopener">核验来源：OECD《Skills in the AI age》 ↗</a></div></article>
+<article class="pol-card g-other" id="pol-N12"><div class="pol-head"><span class="pol-no">N12</span><span class="pol-grp g-other">其他国家</span><span class="pol-yr">2024—2025</span><span class="pol-lvl">二级·权威转述</span></div><h3 class="pol-title">教师 AI 素养与分阶段教学应用政策（多国综述）</h3><div class="pol-orig">（KMK 教师教育 AI 素养要求等）</div><div class="pol-org"><b>发布机构：</b>德国各州文教部长联席会议 / 巴西 / 印度等</div><div class="pol-content"><b>主要内容：</b>德国各州文教部长联席会议要求在教师资格培训、在职研修与专业发展各阶段嵌入 AI 素养课程，强调 AI 工具仅发挥教学辅助作用，且低年级学生须在教师监管下使用；巴西通过全国教师发展平台开设生成式 AI 微课与微证书，在《通用数据保护法》框架下提升模型局限、偏见识别与学术诚信素养；印度中央教育技术研究所开展「教育中的人工智能」教师培训并在卡纳塔克邦试点教师助手；加拿大阿尔伯塔省制定负责任使用框架，讨论偏见、公平与透明度。</div><div class="pol-dialog"><b>与本书对话：</b>多国共同收敛于「教师把关 + 分阶段使用 + 辅助不越位」，与英国「核心评估人类判断不可替代」一致。</div><div class="pol-src"><a href="https://www.cse.edu.cn/index/detail.html?category=41&id=4907&pid=59" target="_blank" rel="noopener">核验来源：中国教育学会 ↗</a></div></article>
+  </section>
+
+  <!-- 04 横向比较 -->
+  <section id="compare">
+    <div class="sec-head"><span class="sec-num">04</span><h2>横向比较与本书定位</h2><span class="hint">共同共识 · 治理重心 · 立论缺口</span></div>
+    <div class="card">
+      <table class="src-tbl">
+        <thead><tr><th>维度</th><th>主要共识</th><th>代表文本</th></tr></thead>
+        <tbody>
+          <tr><td><b>价值底线</b></td><td>以人为本、赋能而非取代教师，人际互动是教育核心，人的判断与责任不可替代</td><td>C5、I1、I3、N1、N4、N7</td></tr>
+          <tr><td><b>能力顺序</b></td><td>先掌握基础知识与图式，再独立使用 AI；「输出流畅 ≠ 理解与验证」</td><td>C3、I2、N4、N6、N9</td></tr>
+          <tr><td><b>护栏机制</b></td><td>人在回路、可解释可覆盖、分学段使用、白名单、核心评估禁用或人工把关、禁止人格化与情感依赖</td><td>C3、C5、I2、I6、N1、N5、N6、N7</td></tr>
+          <tr><td><b>教师与素养</b></td><td>教师智能素养纳入资格认证与全员培训；AI 素养成为课程与测评对象（PISA 2029）</td><td>C2、C5、I3、I7、N8、N10、N12</td></tr>
+          <tr><td><b>风险治理</b></td><td>明确点名依赖成瘾、算法霸权、信息茧房、学术造假、隐私泄露与公平鸿沟</td><td>C2、C4、C5、I2、I4、N7</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="verdict" style="margin-top:14px">
+      <h3>木铎判断：政策给的是「护栏」，本书补的是「失效机制与修复」</h3>
+      <p>把 25 份文本放在一起看，可以清楚看到一条演化主线：<b>2019—2021 年立价值底线（以人为本、教师不可替代）→ 2023—2024 年应对生成式 AI 冲击（验证、评价重设、分学段规范）→ 2025—2026 年进入系统施工与合规约束（专门行动计划、AI 素养 법定义务、教师资格纳入、产品安全标准）。</b></p>
+      <p>但政策文本的共同边界也恰恰在这里：它们主要回答「应当如何设计护栏、如何规范使用」，即<b>预防端</b>；对「在缺乏外部护栏的自发学习中，协同为何仍持续、而独立习得却已转亏」的<b>内生失效机制</b>，以及对「已滑入惯性者如何修复」，尚缺乏可检验的机制模型与证据。中国《关于加快推进教育数字化的意见》已把「依赖成瘾、算法霸权」写入风险清单，《「人工智能+教育」行动计划》亦要求持续开展人工智能社会实验、科学评估技术对教育的影响——这为本书命题乙（条件性失效存在）与命题丙（内生机制假说）提供了明确的政策接口与实证合法性。</p>
+      <p class="mu">口径说明：以上比较为基于所列公开文本的归纳性分析，不构成对任何政策效果的评价或预测；「与本书对话」为研究者视角的关联标注，非政策原文立场。</p>
+    </div>
+  </section>
+
+  <!-- 05 来源总表 -->
+  <section id="sources">
+    <div class="sec-head"><span class="sec-num">05</span><h2>全部文本来源总表</h2><span class="hint">25 份 · 按编号排列 · 逐条可点击溯源</span></div>
+    <div class="card" style="overflow-x:auto">
+      <table class="src-tbl">
+        <thead><tr><th>编号</th><th>政策文本</th><th>层级 · 发布机构</th><th>年份</th><th>核验来源</th></tr></thead>
+        <tbody>
+<tr><td class="mono">C1</td><td>《关于加强中小学人工智能教育的通知》</td><td>中国 · 教育部办公厅</td><td>2024</td><td><a href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202412/t20241202_1165500.html" target="_blank" rel="noopener">教育部政府门户网站 ↗</a></td></tr>
+<tr><td class="mono">C2</td><td>《关于加快推进教育数字化的意见》</td><td>中国 · 教育部等九部门</td><td>2025</td><td><a href="https://www.gov.cn/zhengce/zhengceku/202504/content_7019045.htm" target="_blank" rel="noopener">中国政府网 ↗</a></td></tr>
+<tr><td class="mono">C3</td><td>《中小学人工智能通识教育指南（2025年版）》《中小学生成式人工智能使用指南（2025年版）》</td><td>中国 · 教育部基础教育教学指导委员会</td><td>2025</td><td><a href="https://edu.people.com.cn/n1/2025/0513/c1006-40478610.html" target="_blank" rel="noopener">人民网教育频道 ↗</a></td></tr>
+<tr><td class="mono">C4</td><td>《关于深入实施「人工智能+」行动的意见》</td><td>中国 · 国务院</td><td>2025</td><td><a href="https://www.gov.cn/zhengce/content/202508/content_7037861.htm" target="_blank" rel="noopener">中国政府网 ↗</a></td></tr>
+<tr><td class="mono">C5</td><td>《「人工智能+教育」行动计划》</td><td>中国 · 教育部、国家发展改革委、工业和信息化部、科技部、国家数据局</td><td>2026</td><td><a href="https://hudong.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html" target="_blank" rel="noopener">教育部政府门户网站 ↗</a></td></tr>
+<tr><td class="mono">I1</td><td>《北京共识——人工智能与教育》</td><td>国际组织 · 联合国教科文组织（UNESCO）</td><td>2019</td><td><a href="https://unesdoc.unesco.org/ark:/48223/pf0000368303" target="_blank" rel="noopener">UNESCO 数字图书馆 ↗</a></td></tr>
+<tr><td class="mono">I2</td><td>《生成式人工智能教育与研究应用指南》</td><td>国际组织 · 联合国教科文组织（UNESCO）</td><td>2023</td><td><a href="https://www.gcedclearinghouse.org/zh-hans/node/129341?language=ru" target="_blank" rel="noopener">UNESCO 全球公民教育清查平台（ISBN 978-92-3-100612-8） ↗</a></td></tr>
+<tr><td class="mono">I3</td><td>《教师人工智能能力框架》《学生人工智能能力框架》</td><td>国际组织 · 联合国教科文组织（UNESCO）</td><td>2024</td><td><a href="https://en.ichei.org/en/news/information/924.html" target="_blank" rel="noopener">UNESCO 教育信息技术研究所（ICHEI） ↗</a></td></tr>
+<tr><td class="mono">I4</td><td>《OECD 数字教育展望 2023：迈向有效的数字教育生态系统》</td><td>国际组织 · 经济合作与发展组织（OECD）</td><td>2023</td><td><a href="https://www.oecd-ilibrary.org/education/oecd-digital-education-outlook-2023_2a73a245-en" target="_blank" rel="noopener">OECD iLibrary ↗</a></td></tr>
+<tr><td class="mono">I5</td><td>《数字教育行动计划（2021—2027）》</td><td>国际组织 · 欧盟委员会</td><td>2020</td><td><a href="https://ec.europa.eu/education/sites/default/files/document-library-docs/deap-factsheet-sept2020_en.pdf" target="_blank" rel="noopener">欧盟委员会 ↗</a></td></tr>
+<tr><td class="mono">I6</td><td>《人工智能法案》第 4 条（AI 素养义务）及配套伦理指南</td><td>国际组织 · 欧盟（EU）</td><td>2024</td><td><a href="https://digital-strategy.ec.europa.eu/en/node/13629" target="_blank" rel="noopener">欧盟委员会·欧洲数字战略 ↗</a></td></tr>
+<tr><td class="mono">I7</td><td>《中小学人工智能素养框架》</td><td>国际组织 · 欧盟委员会 × OECD</td><td>2026</td><td><a href="https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy" target="_blank" rel="noopener">欧盟委员会·欧洲数字战略 ↗</a></td></tr>
+<tr><td class="mono">I8</td><td>《人工智能伦理问题建议书》《一起重新构想我们的未来：为教育打造新的社会契约》</td><td>国际组织 · 联合国教科文组织（UNESCO）等</td><td>2021</td><td><a href="https://www.unesco.org/en/digital-education/ai-future-learning" target="_blank" rel="noopener">UNESCO「人工智能与学习的未来」项目页 ↗</a></td></tr>
+<tr><td class="mono">N1</td><td>《人工智能与教与学的未来：洞见与建议》</td><td>其他国家 · 美国教育部教育技术办公室</td><td>2023</td><td><a href="https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf" target="_blank" rel="noopener">U.S. Department of Education ↗</a></td></tr>
+<tr><td class="mono">N2</td><td>《面向人工智能教育的设计：对开发者的简要指引》</td><td>其他国家 · 美国教育部教育技术办公室</td><td>2024</td><td><a href="https://ciefr.pku.edu.cn/cbw/kyjb/4ddc1674673a464996b21e91f5ae8548.htm" target="_blank" rel="noopener">北京大学中国教育财政科学研究所简报 ↗</a></td></tr>
+<tr><td class="mono">N3</td><td>《推进美国青少年人工智能教育》行政命令</td><td>其他国家 · 美国白宫（第 14277 号行政命令）</td><td>2025</td><td><a href="https://ciefr.pku.edu.cn/cbw/kyjb/4ddc1674673a464996b21e91f5ae8548.htm" target="_blank" rel="noopener">北京大学中国教育财政科学研究所简报 ↗</a></td></tr>
+<tr><td class="mono">N4</td><td>《生成式人工智能在教育中的应用》</td><td>其他国家 · 英国教育部（DfE）</td><td>2023</td><td><a href="https://www.gov.uk/government/publications/generative-artificial-intelligence-in-education" target="_blank" rel="noopener">GOV.UK（2023-03 首发，2025-08 更新） ↗</a></td></tr>
+<tr><td class="mono">N5</td><td>《生成式 AI：产品安全预期》</td><td>其他国家 · 英国教育部（DfE）</td><td>2025</td><td><a href="https://www.gov.uk/government/publications/generative-ai-product-safety-expectations" target="_blank" rel="noopener">GOV.UK（2025-01-22 首发，2026-01-19 更新） ↗</a></td></tr>
+<tr><td class="mono">N6</td><td>《初等中等教育中生成式 AI 利用指南》</td><td>其他国家 · 日本文部科学省（MEXT）</td><td>2023 / 2024</td><td><a href="https://www.mext.go.jp/content/20260330-mxt_shuukyo01-000030823_004.pdf" target="_blank" rel="noopener">日本文部科学省（Ver.2.0，2024-12-26） ↗</a></td></tr>
+<tr><td class="mono">N7</td><td>《澳大利亚学校生成式人工智能框架》</td><td>其他国家 · 澳大利亚教育部（各州与领地教育部长）</td><td>2023</td><td><a href="https://www.education.gov.au/download/17416/australian-framework-generative-artificial-intelligence-ai-schools/35400/australian-framework-generative-ai-schools/pdf" target="_blank" rel="noopener">澳大利亚教育部 ↗</a></td></tr>
+<tr><td class="mono">N8</td><td>《助力教师引领课堂革命的自主教学改革支持方案》等系列文件</td><td>其他国家 · 韩国教育部</td><td>2024</td><td><a href="http://chisa.edu.cn/indepth/202609/t20260903_2111516853.html" target="_blank" rel="noopener">神州学人网（教育部留学服务中心） ↗</a></td></tr>
+<tr><td class="mono">N9</td><td>《国家 AI 战略 2.0》及教育部《2030 年教育科技总体规划》《AI 教育道德框架》</td><td>其他国家 · 新加坡政府 / 教育部</td><td>2023</td><td><a href="https://edu.people.com.cn/BIG5/n1/2026/0528/c1006-40729032.html" target="_blank" rel="noopener">人民网教育频道 ↗</a></td></tr>
+<tr><td class="mono">N10</td><td>高中 AI 必修课与「Pix 人工智能学习路径」</td><td>其他国家 · 法国国民教育部</td><td>2025</td><td><a href="https://www.cse.edu.cn/index/detail.html?category=41&id=4907&pid=59" target="_blank" rel="noopener">中国教育学会 ↗</a></td></tr>
+<tr><td class="mono">N11</td><td>「AI Leap」国家计划</td><td>其他国家 · 爱沙尼亚政府</td><td>2025</td><td><a href="https://www.oecd.org/en/publications/skills-in-the-ai-age_972bd15e-en/full-report/component-8.html" target="_blank" rel="noopener">OECD《Skills in the AI age》 ↗</a></td></tr>
+<tr><td class="mono">N12</td><td>教师 AI 素养与分阶段教学应用政策（多国综述）</td><td>其他国家 · 德国各州文教部长联席会议 / 巴西 / 印度等</td><td>2024—2025</td><td><a href="https://www.cse.edu.cn/index/detail.html?category=41&id=4907&pid=59" target="_blank" rel="noopener">中国教育学会 ↗</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span><b>木铎的 2027 知行历</b> · 国家社科基金后期资助项目专题 · 政策文本汇编</span>
+    <span><a href="nsfc.html#nsfc" style="color:var(--accent);font-weight:700">← 返回国家社科基金后期资助</a> ｜ 丁未年 · 木铎 署</span>
+  </footer>
+
+</div>
+</body>
+</html>
