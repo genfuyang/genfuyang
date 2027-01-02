@@ -298,17 +298,50 @@ html,body{overflow-x:clip}
 <section class="subj-band" id="s-phy"><div class="band-head" style="background:linear-gradient(135deg,#0E7490 0%,#0891B2 100%)"><span class="bn">PHY</span><h2>物理 · 圆周运动与万有引力</h2><span class="bh-sub">向心力 / 行星运动 / 万有引力定律及应用</span></div><div class="band-body"><div class="kpt" style="border-top:4px solid #0E7490">
 <div class="kpt-h"><span class="kn" style="background:#0E7490">P1</span><span class="kt">圆周运动：向心力与向心加速度</span><span class="klevel">必修二 · 核心</span></div>
 <div class="kpt-b">
-<div class="core"><b>核心结论：</b>匀速圆周运动<b>线速度大小不变、方向时刻改变</b>，是变速运动；向心加速度与向心力始终指向圆心，<b>只改变速度方向、不改变速度大小</b>。向心力是「效果力」，由某个实际力或几个力的合力／分力提供，不是额外新增的一种力。</div>
-<span class="lbl">详细讲解</span><div class="formula">
-① 描述量：线速度 <span class="hi">v = Δs/Δt</span>（方向沿切线）｜角速度 <span class="hi">ω = Δθ/Δt</span>（rad/s）｜周期 T｜频率 <span class="hi">f = 1/T</span><br>
-② 联系：<span class="hi">v = 2πr/T = ωr</span>，<span class="hi">ω = 2π/T = 2πf</span><br>
-③ 向心加速度：<span class="hi">a向 = v²/r = ω²r = 4π²r/T² = ωv</span>（方向始终指向圆心）<br>
-④ 向心力：<span class="hi">F向 = ma向 = mv²/r = mω²r = m4π²r/T²</span>
+<div class="core"><b>核心结论：</b>匀速圆周运动是<b>线速度大小不变、方向时刻改变</b>的变速运动；描述它的物理量有线速度 v、角速度 ω、周期 T、频率 f（转速 n），满足 <b>v = ωr = 2πr/T</b>。向心加速度 a向 = v²/r = ω²r 始终指向圆心，<b>只改变速度方向、不改变速度大小</b>；向心力 F向 = ma向 是「效果力」，由实际力或它们的合力／分力提供。</div>
+<span class="lbl">详细讲解</span><h3 class="sub-h">一、先弄清基本概念：什么是圆周运动</h3>
+<ul>
+<li><b>圆周运动：</b>运动轨迹是圆（或一段圆弧）的曲线运动，物体到圆心的距离始终等于半径 r。它是曲线运动的一种，速度方向始终<b>沿轨迹的切线方向</b>。</li>
+<li><b>匀速圆周运动：</b>线速度的<b>大小</b>（速率）保持不变、<b>方向</b>时刻改变的圆周运动。这里的「匀速」指速率不变，<b>不是速度不变</b>——速度是矢量，方向变了速度就变了。因此它是<b>变速运动</b>；又因为加速度方向不断改变，所以属于<b>变加速运动</b>。</li>
+<li><b>两个「快慢」要分清：</b>转得「快」可以指走过的弧长快（线速度 v 大），也可以指扫过的角度快（角速度 ω 大）。半径不同的点，v 不同，但 ω 可以相同。</li>
+</ul>
+
+<h3 class="sub-h">二、描述圆周运动的物理量</h3>
+<table>
+<thead><tr><th>物理量</th><th>符号</th><th>定义 / 公式</th><th>单位</th><th>方向与说明</th></tr></thead>
+<tbody>
+<tr><td>半径</td><td>r</td><td>圆心到轨迹的距离</td><td>m</td><td>标量；同一圆周上处处相等</td></tr>
+<tr><td>弧长</td><td>Δs</td><td>Δt 内通过的圆弧长度</td><td>m</td><td>标量</td></tr>
+<tr><td>圆心角（弧度）</td><td>Δθ</td><td>半径扫过的角度，Δθ = Δs/r</td><td>rad</td><td>π rad = 180°</td></tr>
+<tr><td>线速度</td><td>v</td><td>v = Δs/Δt</td><td>m/s</td><td>沿切线方向，时刻改变</td></tr>
+<tr><td>角速度</td><td>ω</td><td>ω = Δθ/Δt</td><td>rad/s</td><td>中学阶段取大小；同一圆周上各点相同</td></tr>
+<tr><td>周期</td><td>T</td><td>转一圈（360°）所用的时间</td><td>s</td><td>标量</td></tr>
+<tr><td>频率</td><td>f</td><td>f = 1/T，每秒转过的圈数</td><td>Hz</td><td>标量</td></tr>
+<tr><td>转速</td><td>n</td><td>单位时间转过的圈数</td><td>r/s 或 r/min</td><td>取 r/s 时 n = f</td></tr>
+</tbody>
+</table>
+<div class="formula">
+① 基本关系：<span class="hi">Δs = rΔθ</span>　<span class="hi">v = ωr</span>　<span class="hi">v = 2πr/T</span>　<span class="hi">ω = 2π/T = 2πf = 2πn</span>　<span class="hi">f = 1/T</span><br>
+② 传动模型的判据：<b>同轴转动</b>各点 <span class="hi">ω 相同</span>（v 与 r 成正比）；<b>皮带 / 齿轮不打滑</b>处 <span class="hi">v 大小相同</span>（ω 与 r 成反比）。
+</div>
+
+<h3 class="sub-h">三、今天的学习目标（学完请逐条自检）</h3>
+<ol>
+<li>能说出圆周运动、匀速圆周运动的定义，并判断匀速圆周运动属于<b>变速运动</b>，说清速度变在哪。</li>
+<li>能写出线速度 v、角速度 ω、周期 T、频率 f、转速 n 的定义式与单位，并熟练进行 <b>v = ωr、ω = 2π/T、f = 1/T</b> 之间的换算。</li>
+<li>能记住并理解向心加速度 <b>a向 = v²/r = ω²r = 4π²r/T²</b>，明确它<b>方向始终指向圆心</b>、只改变速度方向。</li>
+<li>能分析向心力的<b>来源</b>（找出沿半径方向的合力），用 <b>F向 = ma向</b> 计算圆锥摆、汽车过凸形桥、竖直平面圆周运动等问题。</li>
+</ol>
+
+<h3 class="sub-h">四、向心力与向心加速度</h3>
+<div class="formula">
+向心加速度：<span class="hi">a向 = v²/r = ω²r = 4π²r/T² = ωv</span>（方向始终指向圆心）<br>
+向心力：<span class="hi">F向 = ma向 = mv²/r = mω²r = m4π²r/T²</span>
 </div>
 <ul>
 <li><b>为什么是「变加速运动」：</b>匀速圆周运动中 a向 的<b>大小恒定</b>，但<b>方向随位置不断变化</b>，所以加速度矢量在变，速度矢量也在变。</li>
-<li><b>向心力的来源：</b>它只能由重力、弹力、摩擦力等性质力，或它们的合力／某个分力来「充当」。分析时先画受力图，再找<b>沿半径指向圆心的合力</b>令其等于 mv²/r。</li>
-<li><b>非匀速圆周运动：</b>合力的径向分量提供向心力（改变方向），切向分量改变速度大小；此时上式仍对瞬时速度成立。</li>
+<li><b>向心力的来源：</b>它按效果命名，不是性质力，只能由重力、弹力、摩擦力等实际力，或它们的合力／某个分力来「充当」。分析时先画受力图，再找<b>沿半径指向圆心的合力</b>，令其等于 mv²/r。</li>
+<li><b>非匀速圆周运动：</b>合力的径向分量提供向心力（改变方向），切向分量改变速度大小；上式对瞬时速度仍成立。</li>
 <li><b>易错提醒：</b>不要额外画一个「向心力」箭头；也不要以为「向心力大就一定转得快」——还要看半径与质量。</li>
 </ul>
 <span class="lbl ex">典型实例</span>
