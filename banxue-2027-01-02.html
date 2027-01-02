@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027-01-02 · 木铎伴学 · 每日知识点讲解</title>
+<meta name="description" content="木铎伴学 2027-01-02：高一物理（圆周运动向心力与向心加速度、行星运动、万有引力定律及应用）、化学（化学键）、生物（细胞的分子组成、ATP能量货币、酶与催化）、数学（新定义函数题建模）详细讲解、典型实例与自测题。">
+<meta name="theme-color" content="#1B365D">
+<link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+<link rel="apple-touch-icon" href="logo-mark.svg">
+<style>
+:root{
+  --bg:#F4F7FB; --paper:#FFFFFF; --card:#FFFFFF;
+  --ink:#1E293B; --sub:#475569; --mute:#5B6B7F;
+  --line:#E2E8F0; --line2:#CBD5E1;
+  --brand:#1B365D; --brand-dark:#14294B; --accent:#1D4ED8; --accent-soft:#EFF6FF;
+  --gold:#B45309; --gold-soft:#FFFBEB; --amber:#D97706; --amber-soft:#FFFBEB;
+  --teal:#0E7490; --teal-soft:#ECFEFF; --azure:#0369A1; --azure-soft:#F0F9FF;
+  --moss:#047857; --moss-soft:#ECFDF5; --indigo:#4338CA; --indigo-soft:#EEF2FF;
+  --orange:#C2410C; --orange-soft:#FFF7ED;
+  --shadow:0 6px 22px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;font-size:15.5px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:9px 26px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 1px 6px rgba(15,23,42,.03)}
+.site-nav .brand.nav-brand{display:inline-flex!important;align-items:center;gap:9px;margin-right:14px;padding:2px 0;color:var(--brand)!important;font-weight:780;font-size:15px;white-space:nowrap;line-height:1.2;border-bottom:none}
+.site-nav .brand.nav-brand:hover{text-decoration:none}
+.brand-logo{width:30px;height:30px;border-radius:7px;display:block;flex:0 0 30px}
+.nav-brand-text{display:inline-flex;align-items:baseline;gap:8px}
+.nav-brand-sub{font-size:12px;font-weight:600;opacity:.8;padding-left:8px;border-left:1px solid var(--line2)}
+.site-nav a.nav-link{color:#475569;font-size:13.5px;font-weight:650;padding:6px 12px;border-radius:8px;white-space:nowrap}
+.site-nav a.nav-link:hover{background:#EFF6FF!important;color:#1D4ED8!important;text-decoration:none}
+.site-nav a.nav-link.active{background:#1B365D!important;color:#FFFFFF!important}
+.site-nav .spacer{flex:1}
+.site-nav .badge{font-size:11.5px;color:var(--mute);background:#F1F5F9;border:1px solid var(--line);border-radius:20px;padding:2px 10px}
+.wrap{max-width:1220px;margin:0 auto;padding:24px 22px 70px}
+.hero{background:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%);color:#fff;border-radius:18px;padding:32px 36px 28px;box-shadow:var(--shadow);position:relative;overflow:hidden;margin-bottom:18px}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.11),transparent 70%);pointer-events:none}
+.hero-tag{display:inline-block;font-size:12.5px;letter-spacing:.08em;background:rgba(255,255,255,.15);padding:4px 12px;border-radius:20px;margin-bottom:12px;font-weight:600}
+.hero h1{font-size:33px;line-height:1.25;margin:0 0 10px;font-weight:780;letter-spacing:-.02em}
+.hero .lead{font-size:16px;color:rgba(255,255,255,.9);max-width:980px;line-height:1.8;margin:0}
+.hero .creed{margin-top:14px;color:#FCD34D;font-weight:650;font-size:15px}
+.hero-actions{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:2}
+.hero-actions a{display:inline-block;padding:7px 15px;border-radius:9px;font-size:13.5px;font-weight:650;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero-actions a.primary{background:#FCD34D;color:#1B365D;border-color:#FCD34D}
+.hero-actions a:hover{text-decoration:none;background:rgba(255,255,255,.24);color:#fff}
+.hero-actions a.primary:hover{background:#FDE68A;color:#14294B}
+.jumpbar{position:sticky;top:49px;z-index:45;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:12px;padding:8px 12px;margin-bottom:20px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;box-shadow:0 3px 12px rgba(15,23,42,.05)}
+.jumpbar .jb-label{font-size:12.5px;font-weight:750;color:var(--brand);margin:0 6px 0 4px}
+.jumpbar a{font-size:12.5px;font-weight:650;color:var(--sub);padding:4px 10px;border-radius:7px}
+.jumpbar a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
+.jumpbar a.on{background:var(--accent);color:#fff}
+.tldr{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;margin:14px 0 18px;line-height:1.85;font-size:15.5px;color:var(--ink);box-shadow:var(--shadow)}
+.tldr .k{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:750;padding:1px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.tldr.gold{border-left-color:var(--amber);background:#FFFCF5}
+.tldr.gold .k{background:var(--amber);color:#1B365D}
+section.sec{margin:26px 0}
+.sec-head{display:flex;align-items:baseline;gap:11px;margin:0 0 14px;padding-bottom:10px;border-bottom:2px solid var(--line);flex-wrap:wrap}
+.sec-num{font-size:15px;font-weight:780;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:7px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.sec-head h2{margin:0;font-size:22px;font-weight:760;color:var(--brand);letter-spacing:-.01em}
+.sec-head .hint{margin-left:auto;font-size:13px;color:var(--mute)}
+h3.sub-h{font-size:18px;font-weight:740;color:var(--brand);margin:22px 0 10px}
+h4{font-size:16px;font-weight:720;margin:14px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+ul,ol{margin:8px 0;padding-left:22px}
+li{margin:4px 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);margin-bottom:14px}
+.grid{display:grid;gap:14px}
+.grid > *{min-width:0}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.kpi .v{font-size:25px;font-weight:800;color:var(--accent);line-height:1.2;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.kpi.g .v{color:var(--gold)} .kpi.t .v{color:var(--teal)} .kpi.m .v{color:var(--moss)}
+.kpi .l{font-size:13.5px;font-weight:700;margin-top:6px;color:var(--ink)}
+.kpi .s{font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.55}
+.ct{font-size:16.5px;font-weight:740;color:var(--brand);margin:0 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cs{font-size:13px;color:var(--mute);margin-bottom:10px;line-height:1.65}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.tag.gold{background:#FEF3C7;color:#B45309} .tag.teal{background:#ECFEFF;color:#0E7490} .tag.moss{background:#ECFDF5;color:#047857}
+.tag.indigo{background:#EEF2FF;color:#4338CA} .tag.orange{background:#FFF7ED;color:#C2410C} .tag.gray{background:#F1F5F9;color:#475569}
+.badge-soft{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#F1F5F9;color:var(--sub);font-weight:650}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:14px;line-height:1.65}
+th{background:#F1F5F9;color:#1B365D;font-weight:750;text-align:left;padding:10px 11px;border-bottom:1px solid var(--line2);white-space:nowrap;font-size:13.5px}
+td{padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:#F8FAFC}
+tr.hl td{background:#EFF6FF!important}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.muted{color:var(--mute)} .sub{color:var(--sub)}
+.btn{display:inline-block;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:8px;padding:6px 14px;font:inherit;font-size:13px;font-weight:650;cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.gold{background:#FFFBEB;border-color:#FCD34D;color:#92400E}
+.btn.gold:hover{background:#FEF3C7;border-color:#D97706;color:#92400E}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 16px}
+.tab-btn{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:10px;padding:9px 15px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;transition:all .15s}
+.tab-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tab-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(27,54,93,.18)}
+.panel{display:none}
+.panel.on{display:block}
+.filter-pills{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.fp{border:1px solid var(--line2);background:#fff;color:var(--sub);border-radius:20px;padding:4px 12px;font:inherit;font-size:12.5px;font-weight:650;cursor:pointer}
+.fp.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.callout{background:var(--accent-soft);border:1px solid #BFDBFE;border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:12px 0;font-size:14.5px}
+.callout.gold{background:#FFFBEB;border-color:#FDE68A;border-left-color:#D97706}
+.callout.orange{background:#FFF7ED;border-color:#FED7AA;border-left-color:#C2410C}
+.callout.teal{background:#ECFEFF;border-color:#A5F3FC;border-left-color:#0891B2}
+blockquote{margin:12px 0;padding:11px 16px;background:#FFFBEB;border-left:4px solid #D97706;border-radius:0 10px 10px 0;color:var(--ink);font-weight:550}
+.flow{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:12px 0}
+.flow .step{flex:1;min-width:140px;background:#fff;border:1px solid var(--line2);border-top:4px solid var(--accent);border-radius:10px;padding:10px 12px}
+.flow .step.gold{border-top-color:var(--amber)}
+.flow .step .n{font-size:12px;font-weight:800;color:var(--accent);font-family:ui-monospace,monospace}
+.flow .step.gold .n{color:var(--gold)}
+.flow .step .t{font-size:15px;font-weight:750;margin:2px 0 4px}
+.flow .step .d{font-size:12.5px;color:var(--sub);line-height:1.55}
+.ck-item{display:flex;align-items:flex-start;gap:10px;padding:9px 10px;border-radius:9px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.65}
+.ck-item:last-child{border-bottom:none}
+.ck-item:hover{background:#F8FAFC}
+.ck-item input{margin-top:5px;width:16px;height:16px;accent-color:#1D4ED8;flex:0 0 16px;cursor:pointer}
+.ck-item.done label{text-decoration:line-through;color:var(--mute)}
+.ck-item label{cursor:pointer;flex:1}
+.pbar{height:8px;background:#E2E8F0;border-radius:99px;overflow:hidden;margin:8px 0}
+.pbar > i{display:block;height:100%;background:linear-gradient(90deg,#1D4ED8,#0E7490);border-radius:99px;transition:width .25s}
+.mat-lv{display:inline-block;min-width:42px;text-align:center;font-size:12.5px;font-weight:750;border-radius:6px;padding:2px 6px;cursor:pointer;border:none;font-family:inherit}
+.mat-3{background:#1D4ED8;color:#fff}.mat-2{background:#DBEAFE;color:#1E40AF}.mat-1{background:#FEF3C7;color:#92400E}
+.wk-row{cursor:pointer}
+.wk-row.selected td{background:#DBEAFE!important;border-top:1px solid #93C5FD;border-bottom:1px solid #93C5FD}
+.rng-row{display:grid;grid-template-columns:170px 1fr 48px;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.rng-row input[type=range]{width:100%;accent-color:#1D4ED8}
+.chart{width:100%;height:360px}
+.chart-lg{width:100%;height:420px}
+.fb{display:none;padding:14px;background:#F8FAFC;border:1px dashed var(--line2);border-radius:10px;color:var(--sub);font-size:13.5px}
+details.fold{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:10px;overflow:hidden}
+details.fold summary{cursor:pointer;padding:12px 16px;font-weight:720;color:var(--brand);background:#F8FAFC;list-style:none;display:flex;align-items:center;gap:8px}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::before{content:"▸";color:var(--accent);font-size:15px}
+details.fold[open] summary::before{content:"▾"}
+details.fold .fold-body{padding:14px 18px;border-top:1px solid var(--line)}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ref-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:0 3px 12px rgba(15,23,42,.04)}
+.ref-card .rc-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.ref-card .rc-title{font-size:15px;font-weight:730;color:var(--ink);line-height:1.45}
+.ref-card .rc-meta{font-size:12px;color:var(--mute);margin:4px 0 8px}
+.ref-card .rc-pts{font-size:13.5px;color:var(--sub);line-height:1.7}
+.foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+code.inline{background:#F1F5F9;border:1px solid var(--line);border-radius:5px;padding:0 5px;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#0F172A}
+@media(max-width:980px){
+  .g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ref-grid{grid-template-columns:1fr}
+  .jumpbar{position:static}
+}
+@media(max-width:640px){
+  body{font-size:15px}
+  .wrap{padding:16px 14px 60px}
+  .hero{padding:24px 20px}
+  .hero h1{font-size:26px}
+  .g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rng-row{grid-template-columns:1fr;gap:4px}
+  .site-nav{padding:8px 12px}
+  .nav-brand-sub{display:none}
+}
+@media print{
+  .site-nav,.jumpbar,.bt-btn,.tabs,.filter-pills,.btn{display:none!important}
+  .panel{display:block!important}
+  .hero{background:#fff!important;color:#000!important;border:1px solid #ccc}
+  .hero .lead,.hero .creed{color:#111!important}
+  body{background:#fff;font-size:12px}
+}
+</style>
+<style id="muduo-color-system">
+:root{--brand:#1B365D;--accent:#1D4ED8;--bg:#F4F7FB;--ink:#1E293B;--sub:#475569;--mute:#5B6B7F;--gold:#B45309;--amber:#D97706}
+.hero{background-color:#1B365D!important;background-image:linear-gradient(135deg,#14294B 0%,#1B365D 55%,#23508C 100%)!important}
+</style>
+<style>
+html,body{overflow-x:clip}
+#overview .kpis{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kpi.i .v{color:#4338CA}
+@media(max-width:980px){#overview .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.subj-head{display:flex;align-items:center;gap:13px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid var(--line2)}
+.subj-no{color:#fff;font-size:16px;font-weight:800;width:44px;height:44px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;flex:0 0 44px}
+.subj-title{flex:1;min-width:200px}
+.subj-title h3{font-size:24px;margin:0 0 3px;font-weight:800}
+.subj-title .cs{font-size:13px;color:var(--mute);margin:0}
+.subj-score{display:flex;align-items:baseline;gap:6px;border-radius:10px;padding:7px 14px;font-weight:800}
+.subj-score b{font-size:26px;line-height:1;font-family:ui-monospace,monospace}
+.subj-score span{font-size:12.5px;font-weight:650;opacity:.85}
+.subj-block{margin:16px 0 20px}
+.subj-block h4{font-size:16.5px;font-weight:780;color:var(--brand);margin:0 0 10px;padding-left:10px;border-left:4px solid var(--brand)}
+.subj .table-wrap{margin-top:0}
+.flow .step{border-top-color:var(--brand)}
+@media(max-width:640px){.subj-score b{font-size:22px}.subj-title h3{font-size:21px}}
+</style>
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(15,23,42,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,background .18s,color .18s}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.bt-arr{font-size:18px;line-height:1;font-weight:700}
+.bt-txt{font-size:10px;line-height:1;font-weight:600}
+</style>
+
+<style>
+html,body{overflow-x:clip}
+.daily-tag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.06em;background:rgba(255,255,255,.16);padding:4px 12px;border-radius:20px;margin-bottom:10px}
+.hero h1.date{font-size:40px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.01em;margin:0 0 6px}
+.hero .sub{font-size:17px;color:#FCD34D;font-weight:700;margin:0 0 12px}
+.hero .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.hero .badges span{font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:20px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28)}
+.subj-band{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:22px;background:#fff}
+.subj-band .band-head{padding:14px 20px;color:#fff;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.subj-band .band-head .bn{font-size:13px;font-weight:800;font-family:ui-monospace,monospace;background:rgba(255,255,255,.2);padding:3px 10px;border-radius:7px}
+.subj-band .band-head h2{margin:0;font-size:20px;font-weight:800}
+.subj-band .band-head .bh-sub{margin-left:auto;font-size:12.5px;opacity:.9;font-weight:600}
+.subj-band .band-body{padding:16px 20px 20px}
+.kpt{border:1px solid var(--line);border-radius:12px;margin-bottom:16px;overflow:hidden}
+.kpt:last-child{margin-bottom:0}
+.kpt-h{padding:11px 16px;background:#F8FAFC;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.kpt-h .kn{font-size:12px;font-weight:800;color:#fff;padding:2px 9px;border-radius:6px;font-family:ui-monospace,monospace}
+.kpt-h .kt{font-size:16.5px;font-weight:780;color:var(--brand)}
+.kpt-h .klevel{margin-left:auto;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:20px;background:#F1F5F9;color:#475569}
+.kpt-b{padding:14px 18px 16px}
+.core{background:#EFF6FF;border-left:4px solid #1D4ED8;border-radius:0 9px 9px 0;padding:10px 14px;margin:0 0 12px;font-size:14.5px;line-height:1.8}
+.core b{color:#1E40AF}
+.lbl{display:inline-block;font-size:12.5px;font-weight:800;color:var(--brand);padding:2px 9px;border-radius:6px;background:#EEF2FF;margin:6px 0 6px}
+.lbl.ex{background:#FEF3C7;color:#92400E}
+.lbl.qz{background:#ECFDF5;color:#047857}
+.formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#F1F5F9;border:1px solid var(--line);border-radius:8px;padding:9px 14px;margin:8px 0;font-size:14.5px;line-height:1.9;color:#0F172A;overflow-x:auto}
+.formula .hi{color:#1D4ED8;font-weight:800}
+.ex-box{background:#FFFBEB;border:1px solid #FDE68A;border-radius:10px;padding:11px 15px;margin:8px 0;font-size:14.5px;line-height:1.8}
+.ex-box b{color:#92400E}
+.qz-list{margin:8px 0 0}
+.qz{padding:10px 0;border-bottom:1px dashed var(--line)}
+.qz:last-child{border-bottom:none}
+.qz .qt{font-size:14.5px;font-weight:650;line-height:1.75}
+.qz .qo{font-size:14px;color:var(--sub);margin:5px 0 0;padding-left:4px;line-height:1.85}
+.qz details.fold{margin-top:8px;margin-bottom:0;background:#F8FAFC}
+.qz details.fold summary{font-size:13px;color:#047857;background:#ECFDF5;padding:7px 12px}
+.qz details.fold .fold-body{font-size:13.5px;line-height:1.8;color:var(--ink)}
+.ans-key{display:inline-block;background:#047857;color:#fff;font-size:12px;font-weight:800;padding:1px 8px;border-radius:6px;margin-right:6px}
+.mini-note{font-size:12.5px;color:var(--mute);margin-top:6px}
+.daily-actions{margin:14px 0 4px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+@media(max-width:640px){
+  .hero h1.date{font-size:30px}
+  .subj-band .band-head .bh-sub{margin-left:0}
+  .kpt-b,.subj-band .band-body{padding:12px 14px}
+}
+@media print{
+  .daily-actions,.jumpbar,.site-nav,.bt-btn{display:none!important}
+  .qz details.fold{display:block!important}
+  .qz details.fold .fold-body{display:block!important}
+}
+</style>
+
+</head>
+<body>
+<nav class="site-nav">
+    <a class="brand nav-brand" href="index.html" aria-label="木铎 2027 知行历首页"><img class="brand-logo" src="logo-mark.svg" alt="木铎" width="28" height="28"><span class="nav-brand-text">木铎<span class="nav-brand-sub">2027 知行历</span></span></a>
+    <a class="nav-link" href="index.html">2027 知行历</a>
+    <a class="nav-link" href="teaching.html">木铎教学</a>
+    <a class="nav-link" href="nsfc.html">木铎研究</a>
+    <a class="nav-link active" href="banxue.html">木铎伴学</a>
+    <a class="nav-link" href="books.html">木铎读书馆</a>
+    <a class="nav-link" href="fde.html">FDE</a>
+    <a class="nav-link" href="ai-impact.html">AI 影响评估</a>
+    <span class="spacer"></span>
+    <span class="badge">丁未年 · 木铎 署</span>
+</nav>
+<div class="wrap">
+<div class="jumpbar"><span class="jb-label">本页跳转</span><a href="#s-phy">物理</a><a href="#s-chem">化学</a><a href="#s-bio">生物</a><a href="#s-math">数学</a><a href="#back">返回伴学</a></div>
+<header class="hero">
+  <span class="daily-tag">木铎伴学 · 每日知识点精讲</span>
+  <h1 class="date">2027-01-02</h1>
+  <p class="sub">高一四科 · 详细讲解 + 典型实例 + 自测题（含解析）</p>
+  <p class="lead">今天陪孩子串讲<b>物理</b>「圆周运动（向心力、向心加速度）、行星的运动、万有引力定律及应用」、<b>化学</b>「化学键」、<b>生物</b>「细胞的分子组成、ATP 是能量货币、酶是生物催化剂」、<b>数学</b>「新定义函数题建模」。每科先给<b>核心结论</b>，再拆<b>详细讲解</b>与<b>典型实例</b>，最后配<b>自测题</b>（点开即见答案与解析），重在搭「可迁移的过程模型」，不堆零散结论。</p>
+  <div class="badges"><span>物理 · 3 个知识点</span><span>化学 · 1 个知识点</span><span>生物 · 3 个知识点</span><span>数学 · 1 个知识点</span><span>共 8 个知识点 · 24 道自测题</span></div>
+  <div class="hero-actions">
+    <a class="primary" href="#s-phy">从物理开始</a>
+    <a href="#s-chem">化学</a><a href="#s-bio">生物</a><a href="#s-math">数学</a>
+    <a href="banxue.html">← 返回木铎伴学</a>
+  </div>
+</header>
+<div class="tldr"><span class="k">今日主线</span>
+<b>四科同一套学法：先抓「谁提供／决定什么」，再搭可推导的链。</b>物理三条都归到<b>「合力提供向心力 / 万有引力提供向心力」</b>这一条母方程；化学抓住<b>「离子键 vs 共价键 → 化合物类型」</b>的判断树；生物沿<b>「分子组成 → 酶（催化）→ ATP（供能）」</b>串起代谢主线；数学用<b>四步法</b>把陌生定义翻译成熟悉模型。建议每科先让孩子口述核心结论，再独立做自测题，最后对解析归因。
+</div>
+<div class="daily-actions">
+  <button class="btn primary" id="toggleAll" type="button">一键展开全部解析</button>
+  <span class="mini-note">自测题答案默认折叠，点击「展开答案与解析」查看；也可一键展开／收起。</span>
+</div>
+<section class="subj-band" id="s-phy"><div class="band-head" style="background:linear-gradient(135deg,#0E7490 0%,#0891B2 100%)"><span class="bn">PHY</span><h2>物理 · 圆周运动与万有引力</h2><span class="bh-sub">向心力 / 行星运动 / 万有引力定律及应用</span></div><div class="band-body"><div class="kpt" style="border-top:4px solid #0E7490">
+<div class="kpt-h"><span class="kn" style="background:#0E7490">P1</span><span class="kt">圆周运动：向心力与向心加速度</span><span class="klevel">必修二 · 核心</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>匀速圆周运动<b>线速度大小不变、方向时刻改变</b>，是变速运动；向心加速度与向心力始终指向圆心，<b>只改变速度方向、不改变速度大小</b>。向心力是「效果力」，由某个实际力或几个力的合力／分力提供，不是额外新增的一种力。</div>
+<span class="lbl">详细讲解</span><div class="formula">
+① 描述量：线速度 <span class="hi">v = Δs/Δt</span>（方向沿切线）｜角速度 <span class="hi">ω = Δθ/Δt</span>（rad/s）｜周期 T｜频率 <span class="hi">f = 1/T</span><br>
+② 联系：<span class="hi">v = 2πr/T = ωr</span>，<span class="hi">ω = 2π/T = 2πf</span><br>
+③ 向心加速度：<span class="hi">a向 = v²/r = ω²r = 4π²r/T² = ωv</span>（方向始终指向圆心）<br>
+④ 向心力：<span class="hi">F向 = ma向 = mv²/r = mω²r = m4π²r/T²</span>
+</div>
+<ul>
+<li><b>为什么是「变加速运动」：</b>匀速圆周运动中 a向 的<b>大小恒定</b>，但<b>方向随位置不断变化</b>，所以加速度矢量在变，速度矢量也在变。</li>
+<li><b>向心力的来源：</b>它只能由重力、弹力、摩擦力等性质力，或它们的合力／某个分力来「充当」。分析时先画受力图，再找<b>沿半径指向圆心的合力</b>令其等于 mv²/r。</li>
+<li><b>非匀速圆周运动：</b>合力的径向分量提供向心力（改变方向），切向分量改变速度大小；此时上式仍对瞬时速度成立。</li>
+<li><b>易错提醒：</b>不要额外画一个「向心力」箭头；也不要以为「向心力大就一定转得快」——还要看半径与质量。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 圆锥摆</b>：长 L 的细绳与竖直方向夹角 θ，小球在水平面内匀速圆周。竖直方向平衡 F_T cosθ=mg，水平方向合力 F_T sinθ=mv²/r，且 r=L sinθ。两式相除得 <b>tanθ = v²/(gr)</b>，即 <b>v = √(gL sinθ·tanθ)</b>。向心力由<b>重力与拉力的合力</b>提供（不是拉力单独提供）。</div>
+<div class="ex-box"><b>例2 · 汽车过凸形桥顶</b>：mg − N = mv²/R，故 N = mg − mv²/R &lt; mg（失重）；当 v = √(gR) 时 N=0，为腾空临界。若过凹形桥底：N − mg = mv²/R，N &gt; mg（超重）。</div>
+<div class="ex-box"><b>例3 · 竖直平面轻绳模型</b>：最高点 mg + T = mv²/R，因 T≥0，得临界 <b>v ≥ √(gR)</b>；若是轻杆或管道模型，杆可支撑，最高点临界 <b>v ≥ 0</b>。</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">关于匀速圆周运动，下列说法正确的是（　）。</div>
+<div class="qo">A. 线速度不变　B. 向心加速度不变　C. 角速度不变　D. 向心力是恒力</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">C</span>线速度、向心加速度、向心力的<b>方向</b>都随位置改变，故 A、B、D 错；匀速圆周运动角速度大小与方向（垂直转动平面）均不变，选 <b>C</b>。</div></details></div>
+<div class="qz"><div class="qt">质量 m=2 kg 的物块随半径 R=0.5 m 的圆盘以 ω=2 rad/s 匀速转动，求它受到的向心力大小。</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">4 N</span>F向 = mω²R = 2 × 2² × 0.5 = <b>4 N</b>，方向沿半径指向圆心（由静摩擦力提供）。</div></details></div>
+<div class="qz"><div class="qt">汽车以速度 v 通过半径为 R 的凸形桥顶，恰好对桥面无压力，则 v = ?</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">√(gR)</span>N=0 时 mg = mv²/R，解得 <b>v = √(gR)</b>；再快就会腾空，故过桥需限速。</div></details></div>
+</div>
+</div></div>
+<div class="kpt" style="border-top:4px solid #0E7490">
+<div class="kpt-h"><span class="kn" style="background:#0E7490">P2</span><span class="kt">行星的运动：开普勒三大定律</span><span class="klevel">必修二 · 核心</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>行星绕太阳的运动不是匀速圆周，而是<b>椭圆轨道</b>：太阳位于一个焦点上；<b>近日点快、远日点慢</b>；所有行星的 <b>a³/T² = K 为定值</b>，且 K 只由中心天体决定。</div>
+<span class="lbl">详细讲解</span><div class="formula">
+开普勒第三定律：<span class="hi">a³ / T² = K</span>　（a 为椭圆轨道半长轴，T 为公转周期）
+</div>
+<ul>
+<li><b>第一定律（轨道定律）：</b>所有行星绕太阳运动的轨道都是椭圆，太阳处在椭圆的<b>一个焦点</b>上。椭圆长轴为 2a，焦距为 2c，偏心率 e = c/a。</li>
+<li><b>第二定律（面积定律）：</b>对任意一颗行星，它与太阳的连线在<b>相等时间内扫过相等的面积</b>。因此离太阳近时（近日点）连线短，要扫同样面积就得走得快 → <b>v近 &gt; v远</b>。</li>
+<li><b>第三定律（周期定律）：</b>所有行星 a³/T² 的比值都相等。<b>关键辨析：</b>K 与行星本身无关，<b>只与中心天体（此处为太阳）有关</b>；绕不同中心天体（如绕地球的卫星 vs 绕太阳的行星）K 值不同，不能混用。</li>
+<li><b>来龙去脉：</b>托勒密「地心说」→ 哥白尼「日心说」→ 第谷留下精密观测数据 → 开普勒从中归纳出三定律 → 牛顿由三定律推导出万有引力定律。这是一条「观测→归纳→解释」的科学史主线。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 哈雷彗星</b>：轨道偏心率很大（扁长椭圆），近日点在金星轨道以内、远日点越过海王星。由面积定律，它在<b>近日点速度极大、远日点速度极小</b>，周期约 76 年。</div>
+<div class="ex-box"><b>例2 · 火星公转周期</b>：地球半长轴 a₁=1 AU、T₁=1 年；火星 a₂≈1.52 AU。由 a₁³/T₁² = a₂³/T₂² 得 T₂ = T₁·√(a₂³/a₁³) = √(1.52³) ≈ <b>1.88 年</b>。</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">行星从远日点向近日点运动的过程中，其速度大小如何变化？</div>
+<div class="qo">A. 一直增大　B. 一直减小　C. 先增后减　D. 不变</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">A</span>由面积定律，连线变短时须加快才能保持等时扫等面积，故靠近太阳过程<b>速度一直增大</b>，近日点速度最大。</div></details></div>
+<div class="qz"><div class="qt">某行星轨道半长轴是地球的 4 倍，则它的公转周期是地球的（　）。</div>
+<div class="qo">A. 2 倍　B. 4 倍　C. 8 倍　D. 16 倍</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">C</span>a³/T²=K → T ∝ a^(3/2)，T/T地 = 4^(3/2) = <b>8</b> 倍。</div></details></div>
+<div class="qz"><div class="qt">开普勒第三定律中的常量 K 由什么决定？</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">只由中心天体决定</span>K 与环绕行星（或卫星）无关，<b>只由中心天体质量决定</b>；绕太阳与绕地球各自有不同的 K。</div></details></div>
+</div>
+</div></div>
+<div class="kpt" style="border-top:4px solid #0E7490">
+<div class="kpt-h"><span class="kn" style="background:#0E7490">P3</span><span class="kt">万有引力定律及应用</span><span class="klevel">必修二 · 压轴高频</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>任意两物体间 <b>F = Gm₁m₂/r²</b>；天体问题统一从「<b>万有引力提供向心力</b>」出发，可称量天体质量、求卫星速度周期、算宇宙速度；记住一条总口诀：<b>高轨低速大周期</b>。</div>
+<span class="lbl">详细讲解</span><div class="formula">
+万有引力定律：<span class="hi">F = G·m₁m₂ / r²</span>，G = 6.67×10⁻¹¹ N·m²/kg²（卡文迪许扭秤首次测出）<br>
+地表黄金代换：<span class="hi">GM = gR²</span>　（由 GMm/R² = mg 得）<br>
+环绕通用式：<span class="hi">GMm/r² = mv²/r = mω²r = m(4π²/T²)r = ma</span>
+</div>
+<ul>
+<li><b>适用条件：</b>两质点之间；质量分布均匀的球体可视为质量集中于<b>球心</b>（r 取球心距）；当 r→0 时物体不能视为质点，公式不再适用（F 不会趋于无穷）。</li>
+<li><b>应用一 · 称量天体质量：</b>① 已知表面重力加速度 g 与半径 R：<b>M = gR²/G</b>；② 已知卫星轨道半径 r 与周期 T：<b>M = 4π²r³/(GT²)</b>；若卫星近地（r≈R），还可求密度 <b>ρ = 3π/(GT²)</b>。</li>
+<li><b>应用二 · 卫星运动规律：</b>由通用式解得 <b>v = √(GM/r)</b>、<b>ω = √(GM/r³)</b>、<b>T = 2π√(r³/GM)</b>、<b>a = GM/r²</b>。可见 r 越大，v、ω、a 越小，T 越大 → <b>「高轨低速大周期」</b>。</li>
+<li><b>应用三 · 三种宇宙速度：</b>第一宇宙速度 <b>v₁ = √(GM/R) = √(gR) ≈ 7.9 km/s</b>（最小发射速度、也是最大环绕速度）；第二宇宙速度 11.2 km/s（脱离地球引力）；第三宇宙速度 16.7 km/s（脱离太阳系）。</li>
+<li><b>同步卫星：</b>周期 T=24 h、定点赤道上空相对地面静止，高度约 <b>3.6×10⁴ km</b>；各国同步卫星轨道高度、速度都相同（「同步」三定：定周期、定轨道平面、定高度）。</li>
+<li><b>变轨：</b>在圆轨道上点火<b>加速</b>做离心运动可升到高轨，<b>减速</b>做近心运动可降到低轨；稳定后高轨速度反而比低轨小。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 估算地球质量</b>：取 g=9.8 m/s²、R=6.4×10⁶ m、G=6.67×10⁻¹¹，M = gR²/G = 9.8×(6.4×10⁶)²/6.67×10⁻¹¹ ≈ <b>6.0×10²⁴ kg</b>。</div>
+<div class="ex-box"><b>例2 · 同步卫星高度</b>：由 T=24 h=86400 s，r = ∛(GMT²/4π²) ≈ 4.2×10⁷ m，减去地球半径 R≈6.4×10⁶ m，得 h ≈ <b>3.6×10⁷ m（约 3.6 万公里）</b>。</div>
+<div class="ex-box"><b>例3 · 双星系统</b>：两颗星绕共同质心以相同周期转动，间距 L。彼此万有引力提供各自向心力，且 <b>m₁r₁ = m₂r₂</b>、r₁+r₂=L，可推得 ω² = G(m₁+m₂)/L³。</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">两颗人造地球卫星的轨道半径之比 r₁ : r₂ = 1 : 4，则它们的线速度之比 v₁ : v₂ = ?</div>
+<div class="qo">A. 1 : 2　B. 2 : 1　C. 1 : 4　D. 4 : 1</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span>v = √(GM/r) ∝ 1/√r，故 v₁/v₂ = √(r₂/r₁) = √4 = <b>2 : 1</b>（轨道越高速度越小）。</div></details></div>
+<div class="qz"><div class="qt">第一宇宙速度 7.9 km/s 的含义是（　）。</div>
+<div class="qo">A. 卫星绕地球运行的最小速度　B. 发射人造地球卫星的最小发射速度　C. 卫星脱离地球的速度　D. 卫星在同步轨道的速度</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span>7.9 km/s 是<b>最小发射速度</b>，同时也是<b>最大环绕速度</b>（近地圆轨道）；环绕速度不可能超过它，故 A 错，C 为 11.2 km/s，D 约 3.07 km/s。</div></details></div>
+<div class="qz"><div class="qt">已知月球表面重力加速度 g月 = 1.6 m/s²、月球半径 R月 = 1.7×10⁶ m，求月球质量（G=6.67×10⁻¹¹）。</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">约 6.9×10²² kg</span>M = g月R月²/G = 1.6×(1.7×10⁶)²/6.67×10⁻¹¹ ≈ <b>6.9×10²² kg</b>（约为地球质量的 1/81）。</div></details></div>
+</div>
+</div></div></div></section>
+<section class="subj-band" id="s-chem"><div class="band-head" style="background:linear-gradient(135deg,#B45309 0%,#D97706 100%)"><span class="bn">CHEM</span><h2>化学 · 化学键</h2><span class="bh-sub">离子键 / 共价键 / 化合物类型判断</span></div><div class="band-body"><div class="kpt" style="border-top:4px solid #B45309">
+<div class="kpt-h"><span class="kn" style="background:#B45309">H1</span><span class="kt">化学键：离子键与共价键</span><span class="klevel">必修二 · 核心</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>化学键是<b>相邻原子（或离子）间强烈的相互作用</b>，主要分<b>离子键</b>与<b>共价键</b>。化学反应的实质就是<b>旧键断裂（吸热）与新键形成（放热）</b>；分子间作用力（氢键、范德华力）不属于化学键。</div>
+<span class="lbl">详细讲解</span><div class="formula">
+离子化合物 ⇔ 含离子键（强碱、大多数盐、活泼金属氧化物）<br>
+共价化合物 ⇔ 只含共价键（酸、非金属氧化物、非金属氢化物、多数有机物）
+</div>
+<ul>
+<li><b>离子键：</b>阴、阳离子间的<b>静电作用</b>（静电吸引与排斥达到平衡）；一般由<b>活泼金属（ⅠA、ⅡA）与活泼非金属（ⅥA、ⅦA）</b>形成，如 NaCl、MgO、NaOH、Na₂O₂、NH₄Cl。无方向性、无饱和性。</li>
+<li><b>共价键：</b>原子间通过<b>共用电子对</b>形成；一般由<b>非金属原子之间</b>形成，如 H₂、HCl、H₂O、NH₃、CO₂、CH₄。有方向性、饱和性。</li>
+<li><b>极性键 vs 非极性键：</b>不同种非金属原子间电子对偏移 → <b>极性键</b>（HCl、H₂O、CO₂）；同种非金属原子间电子对不偏移 → <b>非极性键</b>（H₂、O₂、N₂、Cl₂）。</li>
+<li><b>配位键（了解）：</b>共用电子对由一方单独提供，如 NH₄⁺ 中有一个 N—H 键由 N 提供孤电子对、H⁺ 提供空轨道形成。</li>
+<li><b>三条易错判断：</b>① <b>含离子键一定是离子化合物</b>；② <b>离子化合物中可同时含共价键</b>（NaOH 的 O—H、Na₂O₂ 的 O—O、NH₄Cl 的 N—H）；③ <b>共价化合物中绝不含离子键</b>；单质不含离子键（稀有气体单原子分子内无化学键）。</li>
+<li><b>电子式要点：</b>NaCl 写成 Na⁺[ :Cl: ]⁻；HCl 写成 H:Cl:；N₂ 写成 :N⋮⋮N:；CO₂ 写成 :O::C::O:；NaOH 中 Na⁺ 与 [ :O:H ]⁻ 以离子键结合、O—H 为共价键。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 判断键型</b>：NaOH 中 Na⁺ 与 OH⁻ 之间为<b>离子键</b>，OH⁻ 内部 O—H 为<b>极性共价键</b>，故 NaOH 是离子化合物。</div>
+<div class="ex-box"><b>例2 · Na₂O₂（过氧化钠）</b>：Na⁺ 与过氧根 O₂²⁻ 之间是<b>离子键</b>，O₂²⁻ 内部 O—O 是<b>非极性共价键</b>——它同时满足「含非极性键」与「离子化合物」，是高频考题。</div>
+<div class="ex-box"><b>例3 · 反应本质</b>：H₂ + Cl₂ → 2HCl，断裂 H—H 与 Cl—Cl 需要<b>吸收</b>能量，形成两个 H—Cl <b>放出</b>能量；放出的多于吸收的，故该反应放热。</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">下列物质中，既含离子键又含非极性共价键的是（　）。</div>
+<div class="qo">A. NaOH　B. MgCl₂　C. Na₂O₂　D. H₂O₂</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">C</span>Na₂O₂ 中 Na⁺ 与 O₂²⁻ 为离子键、O—O 为非极性共价键，选 <b>C</b>；A 含极性键，B 只含离子键，D 是共价化合物（含非极性 O—O 但无离子键）。</div></details></div>
+<div class="qz"><div class="qt">判断正误：「共价化合物中可能含有离子键」。（　）</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">错误</span>只要含离子键就一定是<b>离子化合物</b>，因此共价化合物中<b>不可能</b>含离子键。</div></details></div>
+<div class="qz"><div class="qt">化学反应中一定发生变化的是（　）。</div>
+<div class="qo">A. 分子种类　B. 原子种类　C. 化学键　D. 元素种类</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">C</span>化学反应实质是旧键断裂、新键形成，<b>化学键一定改变</b>；原子种类与元素种类不变（A 对有分子参与的反应成立，但离子反应无分子，故最普遍答案是 C）。</div></details></div>
+</div>
+</div></div></div></section>
+<section class="subj-band" id="s-bio"><div class="band-head" style="background:linear-gradient(135deg,#047857 0%,#059669 100%)"><span class="bn">BIO</span><h2>生物 · 分子组成与细胞代谢</h2><span class="bh-sub">细胞的分子组成 / ATP 能量货币 / 酶与催化</span></div><div class="band-body"><div class="kpt" style="border-top:4px solid #047857">
+<div class="kpt-h"><span class="kn" style="background:#047857">B1</span><span class="kt">细胞的分子组成</span><span class="klevel">必修一 · 基础主线</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>细胞由<b>水、无机盐、糖类、脂质、蛋白质、核酸</b>组成；<b>水是含量最多的化合物，蛋白质是含量最多的有机物</b>。理解生物大分子的主线是「<b>元素 → 单体 → 多聚体</b>」。</div>
+<span class="lbl">详细讲解</span><ul>
+<li><b>元素：</b>大量元素 C、H、O、N、P、S、K、Ca、Mg；微量元素 Fe、Mn、Zn、Cu、B、Mo（口诀「铁锰锌铜硼钼」）。<b>C 是最基本元素</b>，C、H、O、N 是基本元素。</li>
+<li><b>水：</b>含量最多（约 70%~90%）。<b>自由水</b>是良好溶剂、参与生化反应、运输物质；<b>结合水</b>是细胞结构成分。<b>自由水/结合水比值越高，代谢越旺盛；越低，抗寒抗旱等抗逆性越强</b>。</li>
+<li><b>无机盐：</b>大多以离子形式存在。维持渗透压与酸碱平衡（Na⁺、Cl⁻、HCO₃⁻）；参与构成复杂化合物（<b>Mg²⁺→叶绿素、Fe²⁺→血红蛋白、I⁻→甲状腺激素、Ca²⁺→骨骼牙齿</b>）；血钙过低会引起抽搐。</li>
+<li><b>糖类（C、H、O）：</b>单糖——葡萄糖、果糖、半乳糖（C₆H₁₂O₆），核糖 C₅H₁₀O₅（RNA）、脱氧核糖 C₅H₁₀O₄（DNA）；二糖——蔗糖、麦芽糖（植物），乳糖（动物）；多糖——淀粉、纤维素（植物），糖原（动物：肝糖原、肌糖原）。<b>还原糖</b>（葡萄糖、果糖、麦芽糖）与斐林试剂水浴加热生成<b>砖红色沉淀</b>。</li>
+<li><b>脂质（主要 C、H、O，磷脂另含 N、P）：</b>脂肪——细胞内良好<b>储能</b>物质，兼保温、缓冲减压（等质量脂肪含能量多于糖类，因 H 多 O 少）；磷脂——细胞膜及细胞器膜的主要成分；固醇——胆固醇、性激素、维生素 D（促进 Ca、P 吸收）。</li>
+<li><b>蛋白质（C、H、O、N，多含 S）：</b>基本单位为<b>氨基酸</b>（约 21 种，通式 R—CH(NH₂)—COOH），通过<b>脱水缩合</b>形成肽键（—CO—NH—）。<div class="formula">肽键数 = 脱去水分子数 = 氨基酸数 − 肽链数；每条肽链至少含 1 个游离氨基和 1 个游离羧基</div>结构多样性源于氨基酸的<b>种类、数目、排列顺序</b>及肽链<b>盘曲折叠的空间结构</b>；功能涵盖催化（酶）、运输（血红蛋白）、免疫（抗体）、结构（肌肉蛋白）、调节（胰岛素）。与<b>双缩脲试剂</b>呈<b>紫色</b>；高温使空间结构破坏而<b>变性</b>，但肽键不断裂。</li>
+<li><b>核酸（C、H、O、N、P）：</b>基本单位为<b>核苷酸</b>（磷酸 + 五碳糖 + 含氮碱基）。DNA 含脱氧核糖与 A、T、G、C，通常双链，主要在细胞核；RNA 含核糖与 A、U、G、C，通常单链，主要在细胞质。核酸是<b>携带遗传信息</b>的物质。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 脱水缩合计算</b>：某蛋白质由 100 个氨基酸形成 2 条肽链，则肽键数 = 脱去水分子数 = 100 − 2 = <b>98</b>；至少含游离氨基 <b>2</b> 个、羧基 <b>2</b> 个。</div>
+<div class="ex-box"><b>例2 · 特征元素</b>：叶绿素离不开 Mg、血红蛋白离不开 Fe、甲状腺激素含 I、DNA 含 P——做题常用「特征元素」反推化合物种类。</div>
+<div class="ex-box"><b>例3 · 还原糖鉴定选材</b>：选苹果汁或梨汁（还原糖丰富、颜色浅，不掩盖砖红色），加斐林试剂后须 <b>50~65℃ 水浴加热</b>。</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">关于细胞中水的叙述，错误的是（　）。</div>
+<div class="qo">A. 自由水可参与生化反应　B. 结合水是细胞结构成分　C. 自由水/结合水比值越高抗逆性越强　D. 水是含量最多的化合物</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">C</span>自由水/结合水比值<b>越高代谢越旺盛</b>，比值<b>越低抗逆性越强</b>，故 C 说反了。</div></details></div>
+<div class="qz"><div class="qt">血红蛋白和叶绿素分别含有的特征无机离子是（　）。</div>
+<div class="qo">A. Ca²⁺、Mg²⁺　B. Fe²⁺、Mg²⁺　C. Fe²⁺、I⁻　D. Na⁺、Fe²⁺</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span>血红蛋白含 <b>Fe²⁺</b>，叶绿素含 <b>Mg²⁺</b>，选 <b>B</b>。</div></details></div>
+<div class="qz"><div class="qt">由 51 个氨基酸形成 1 条肽链，共有多少个肽键、脱去多少分子水？</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">肽键 50 个，脱水 50 分子</span>肽键数 = 脱水数 = 氨基酸数 − 肽链数 = 51 − 1 = <b>50</b>。</div></details></div>
+</div>
+</div></div>
+<div class="kpt" style="border-top:4px solid #047857">
+<div class="kpt-h"><span class="kn" style="background:#047857">B2</span><span class="kt">ATP 是细胞的能量货币</span><span class="klevel">必修一 · 代谢枢纽</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>ATP 结构简式 <b>A—P~P~P</b>，<b>远离腺苷 A 的高能磷酸键</b>易水解释放能量；ATP 与 ADP 快速相互转化，是细胞生命活动的<b>直接能源物质</b>，含量少却转化极快、处于动态平衡。</div>
+<span class="lbl">详细讲解</span><div class="formula">
+ATP ⇌ ADP + Pi + 能量　（水解：ATP 水解酶；合成：ATP 合成酶）<br>
+结构简式：<span class="hi">A—P~P~P</span>　A = 腺苷（腺嘌呤 + 核糖），~ = 高能磷酸键
+</div>
+<ul>
+<li><b>结构：</b>ATP 即三磷酸腺苷，含 1 个腺苷、3 个磷酸基团、2 个高能磷酸键（「~」）、1 个普通化学键（「—」）。通常远离 A 的那个高能磷酸键先断裂。</li>
+<li><b>能量来源：</b>人与动物来自<b>呼吸作用</b>分解有机物；绿色植物来自<b>呼吸作用 + 光合作用光反应</b>。能量去路：主动运输、肌肉收缩、物质合成、生物电、发光、大脑思考等各项生命活动。</li>
+<li><b>「相互转化」不是可逆反应：</b>酶不同、场所不同、能量来源与去向不同，但<b>物质（ADP、Pi）可循环利用</b>。</li>
+<li><b>能源物质分工（高频辨析）：</b><b>ATP 是直接能源物质</b>，糖类是主要能源物质，脂肪是良好储能物质，太阳能是最终能量来源。细胞中 ATP <b>含量很少</b>，靠「转化极快」满足需求，并非大量储存。</li>
+<li><b>延伸：</b>ATP 脱去两个磷酸基团后成为腺嘌呤核糖核苷酸，可作为合成 RNA 的原料之一。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 萤火虫发光</b>：荧光素在荧光素酶催化下，由 ATP 水解释放的能量转化为光能——ATP 直接供能。</div>
+<div class="ex-box"><b>例2 · 主动运输</b>：小肠绒毛上皮细胞吸收葡萄糖／氨基酸、Na⁺-K⁺ 泵逆浓度梯度运输，均需消耗 ATP；而自由扩散、协助扩散不耗 ATP。</div>
+<div class="ex-box"><b>例3 · 剧烈运动</b>：肌肉细胞中 ATP 与 ADP 的转化速率大幅提高，但 ATP 含量仍维持相对稳定，体现「少量、快速、动态平衡」。</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">ATP 结构简式 A—P~P~P 中，远离 A 的高能磷酸键水解后生成的产物是（　）。</div>
+<div class="qo">A. AMP + Pi　B. ADP + Pi　C. 腺苷 + 3Pi　D. ADP + 2Pi</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span>断裂最外侧一个高能磷酸键，生成 <b>ADP + Pi 并释放能量</b>，选 B。</div></details></div>
+<div class="qz"><div class="qt">判断正误：「ATP 是细胞中唯一的能源物质，且在细胞内大量储存」。（　）</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">错误</span>两处都错：ATP 是<b>直接</b>能源物质但<b>不是唯一</b>能源物质（糖类、脂肪也供能）；ATP 含量<b>很少</b>，靠快速转化而非大量储存。</div></details></div>
+<div class="qz"><div class="qt">绿色植物细胞中合成 ATP 的能量可来自（　）。</div>
+<div class="qo">A. 仅呼吸作用　B. 仅光合作用　C. 呼吸作用与光合作用　D. 主动运输</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">C</span>绿色植物可通过<b>呼吸作用</b>和<b>光合作用光反应</b>合成 ATP，选 C；动物则仅靠呼吸作用。</div></details></div>
+</div>
+</div></div>
+<div class="kpt" style="border-top:4px solid #047857">
+<div class="kpt-h"><span class="kn" style="background:#047857">B3</span><span class="kt">酶是生物催化剂</span><span class="klevel">必修一 · 代谢核心</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>酶是<b>活细胞产生的具有催化作用的有机物</b>（绝大多数是蛋白质，少数是 RNA），通过<b>降低化学反应的活化能</b>起作用，具有<b>高效性、专一性、作用条件较温和</b>三大特性。</div>
+<span class="lbl">详细讲解</span><ul>
+<li><b>本质与来源：</b>活细胞产生；绝大多数是蛋白质，少数是 RNA（核酶）。<b>不提供能量、不改变化学平衡、反应前后自身性质和数量不变</b>。</li>
+<li><b>作用机理：</b><b>降低反应所需的活化能</b>，使反应更容易发生——这是与「加热／加压供能」的根本区别。</li>
+<li><b>三大特性：</b>① <b>高效性</b>：比无机催化剂效率高得多（过氧化氢酶 vs Fe³⁺）；② <b>专一性</b>：一种酶只催化一种或一类反应（淀粉酶只催化淀粉水解，不催化蔗糖）；③ <b>作用条件较温和</b>：有最适温度、最适 pH。</li>
+<li><b>温度／pH 影响（易错）：</b><b>高温、过酸、过碱</b>会破坏酶的空间结构使其<b>永久失活（变性）</b>；<b>低温只抑制活性、不破坏结构</b>，升温可恢复 → 故酶制剂宜<b>低温保存</b>。反应速率随温度、pH 呈「先升后降」的钟形曲线。</li>
+<li><b>其他影响因素：</b>底物浓度、酶浓度、抑制剂与激活剂。酶与无机催化剂的共同点：都降低活化能、都不改变平衡点。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 高效性实验</b>：两支试管各加等量 H₂O₂，分别加新鲜肝脏研磨液（含过氧化氢酶）与 FeCl₃ 溶液，前者气泡产生<b>快而多</b>，说明酶具有高效性。</div>
+<div class="ex-box"><b>例2 · 专一性实验</b>：淀粉酶分别作用于淀粉与蔗糖，只有淀粉组加斐林试剂水浴出现砖红色（产生还原糖），证明专一性。</div>
+<div class="ex-box"><b>例3 · 探究温度对酶活性的影响</b>：用淀粉酶 + 淀粉，<b>宜用碘液检测</b>（不宜用斐林试剂，因斐林需水浴加热会干扰设定温度）；探究 pH 则常用 H₂O₂ 酶。</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">酶具有高效性的根本原因是酶能（　）。</div>
+<div class="qo">A. 为反应提供能量　B. 降低化学反应的活化能　C. 改变反应平衡点　D. 提高反应物浓度</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span>酶通过<b>降低活化能</b>起催化作用，不供能、不改平衡点，选 B。</div></details></div>
+<div class="qz"><div class="qt">关于温度对酶活性影响的叙述，正确的是（　）。</div>
+<div class="qo">A. 低温使酶变性失活　B. 高温使酶失活且不可恢复　C. 温度越高酶活性越高　D. 酶的最适温度恒为 37℃</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span><b>高温</b>破坏酶空间结构导致永久失活；低温仅抑制活性可恢复；超过最适温度活性下降；不同酶最适温度不同，选 <b>B</b>。</div></details></div>
+<div class="qz"><div class="qt">能催化淀粉水解、却不能催化蔗糖水解，体现了酶的什么特性？</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">专一性</span>一种酶只能催化一种或一类化学反应，体现<b>专一性</b>。</div></details></div>
+</div>
+</div></div></div></section>
+<section class="subj-band" id="s-math"><div class="band-head" style="background:linear-gradient(135deg,#1D4ED8 0%,#1E40AF 100%)"><span class="bn">MATH</span><h2>数学 · 新定义函数题建模</h2><span class="bh-sub">即时定义 / 四步转化 / 回代检验</span></div><div class="band-body"><div class="kpt" style="border-top:4px solid #1D4ED8">
+<div class="kpt-h"><span class="kn" style="background:#1D4ED8">M1</span><span class="kt">新定义函数题建模</span><span class="klevel">函数主线 · 压轴常客</span></div>
+<div class="kpt-b">
+<div class="core"><b>核心结论：</b>新定义题「<b>起于陌生、落于熟悉</b>」：现场给出一个从未见过的符号、运算或性质，用<b>四步法</b>把它翻译成已学的函数、方程、不等式或集合模型。考的是<b>即时阅读理解与建模迁移</b>，不是超纲知识。</div>
+<span class="lbl">详细讲解</span><div class="formula">
+通法四步：① 咬文嚼字读定义 → ② 特值试探摸规律 → ③ 翻译转化建模型 → ④ 规范求解并回代检验
+</div>
+<ul>
+<li><b>命题特点：</b>题干即时定义新概念——<b>新运算</b>（a⊕b）、<b>新性质</b>（「和谐函数」「不动点」「闭函数」）、<b>新函数</b>（取整函数 [x]、符号函数 sgn x、max/min、距离函数），后续各小问都围绕这一定义展开，<b>答案必在已学知识范围内</b>。</li>
+<li><b>① 读定义：</b>圈出<b>定义对象、取值范围（定义域）、运算法则与限制条件</b>，尤其注意「任意」与「存在」、是否含等号。</li>
+<li><b>② 试特值：</b>先代入 0、1、−1 或特殊点试算，弄清「这个新东西到底怎么算」，再动手证明。</li>
+<li><b>③ 建模型：</b>把新定义改写成熟悉结构——分段函数、方程的根、不等式解集、集合关系、单调性／奇偶性，必要时<b>数形结合</b>；恒成立／存在性问题用<b>分离参数</b>转化。</li>
+<li><b>④ 回代验：</b>按常规模型求解后，<b>把结果代回原定义</b>检验是否全部满足，防止「只验证充分、漏了必要」或漏掉分段讨论。</li>
+<li><b>常见坑：</b>忽略定义域；把「对任意 x 成立」当成「存在 x 成立」；取整时弄错负数（如 [−1.3] = −2，不是 −1）。</li>
+</ul>
+<span class="lbl ex">典型实例</span>
+<div class="ex-box"><b>例1 · 新运算</b>：定义 a⊕b = a² − 2b。求 ① 2⊕3；② 若 x⊕2 = 5，求 x。<br>解：① 2² − 2×3 = 4 − 6 = <b>−2</b>；② x² − 4 = 5 → x² = 9 → <b>x = ±3</b>。（按定义直接代入即可）</div>
+<div class="ex-box"><b>例2 · 取整函数</b>：[x] 表示不超过 x 的最大整数（如 [2.7]=2，[−1.3]=−2）。解方程 [x] = 2x − 1。<br>解：令 n=[x]∈Z，则 n ≤ x &lt; n+1，且 2x−1 = n → x=(n+1)/2。代入得 n ≤ (n+1)/2 &lt; n+1 → −1 &lt; n ≤ 1 → n∈{0,1}。n=0 时 x=1/2，验 [0.5]=0=2×0.5−1 ✓；n=1 时 x=1，验 [1]=1=2×1−1 ✓。故 <b>x = 1/2 或 1</b>。</div>
+<div class="ex-box"><b>例3 · 新性质（不动点）</b>：若存在 x₀ 使 f(x₀)=x₀，称 x₀ 为 f(x) 的不动点。求 f(x)=x²−2 的不动点。<br>解：令 x²−2 = x → x²−x−2=0 → (x−2)(x+1)=0 → <b>x = 2 或 −1</b>。（「新名词」翻译成方程 f(x)=x）</div>
+<span class="lbl qz">自测题</span><div class="qz-list">
+<div class="qz"><div class="qt">定义新运算 a⊗b = 2a − b，则 3⊗(−1) = ?</div>
+<div class="qo">A. 5　B. 7　C. −5　D. −7</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span>代入定义：2×3 − (−1) = 6 + 1 = <b>7</b>，选 B。</div></details></div>
+<div class="qz"><div class="qt">设 [x] 为不超过 x 的最大整数，则 [−2.3] = ?</div>
+<div class="qo">A. −2　B. −3　C. 2　D. 3</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">B</span>「不超过 −2.3 的最大整数」是 <b>−3</b>（负数取整易错，不是 −2）。</div></details></div>
+<div class="qz"><div class="qt">称满足 f(−x) = f(x) 的函数为「偶对称函数」。已知 f(x) = x² + ax + 1 是偶对称函数，求 a 的值。</div>
+<details class="fold"><summary>展开答案与解析</summary><div class="fold-body"><span class="ans-key">a = 0</span>按新定义：f(−x) = x² − ax + 1，令其恒等于 f(x) = x² + ax + 1，即 −ax = ax 对任意 x 成立 → 2ax = 0 → <b>a = 0</b>。（新定义翻译成「偶函数」模型）</div></details></div>
+</div>
+</div></div></div></section>
+<div class="callout gold" id="back" style="margin-top:8px"><b>陪跑建议：</b>先让孩子<b>合上解析独立做</b>每知识点后的 3 道自测题，按「点状记忆 / 过程模型缺失 / 输出链路断裂」归因；错题隔天限时重做，正确率 ≥ 80% 再进入下一知识点。物理重点练「先画受力图、再列向心力方程」，数学重点练「读定义→翻译→回代」，生物重点默画「酶→ATP→代谢」过程图。</div>
+<div class="foot"><span><b>木铎</b> · 2027 知行历 ｜ 每日伴学知识点讲解，供家庭辅导参考</span><span>丁未年 木铎 署 · <a href="banxue.html">返回木铎伴学</a></span></div>
+</div>
+
+<style>
+.bt-btn{position:fixed;right:22px;bottom:26px;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:48px;height:48px;border-radius:50%;background:#fff;color:#1D4ED8;border:1px solid #CBD5E1;box-shadow:0 4px 16px rgba(15,23,42,.14);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,background .18s,color .18s}
+.bt-btn.show{opacity:1;visibility:visible;transform:translateY(0)}
+.bt-btn:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.bt-arr{font-size:18px;line-height:1;font-weight:700}.bt-txt{font-size:10px;line-height:1;font-weight:600}
+</style>
+<button id="backTop" class="bt-btn" type="button" aria-label="回到页面顶部" title="回到顶部"><span class="bt-arr">&#8593;</span><span class="bt-txt">顶部</span></button>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll(".jumpbar a[href^='#']"));
+  function onScroll(){
+    var pos=window.scrollY+150, cur=null;
+    links.forEach(function(a){var el=document.getElementById(a.getAttribute("href").slice(1));if(el&&el.offsetTop<=pos)cur=a;});
+    links.forEach(function(a){a.classList.toggle("on",a===cur);});
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+  var b=document.getElementById("backTop");
+  if(b){window.addEventListener("scroll",function(){if(window.scrollY>360)b.classList.add("show");else b.classList.remove("show");},{passive:true});
+    b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});}
+  var btn=document.getElementById("toggleAll");
+  if(btn){btn.addEventListener("click",function(){
+    var ds=[].slice.call(document.querySelectorAll("details.fold"));
+    var open=ds.some(function(d){return !d.open;});
+    ds.forEach(function(d){d.open=open;});
+    btn.textContent=open?"一键收起全部解析":"一键展开全部解析";
+  });}
+})();
+</script>
+</body>
+</html>
