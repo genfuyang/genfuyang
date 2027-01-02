@@ -237,6 +237,10 @@ html,body{overflow-x:clip}
 .formula .hi{color:#1D4ED8;font-weight:800}
 .ex-box{background:#FFFBEB;border:1px solid #FDE68A;border-radius:10px;padding:11px 15px;margin:8px 0;font-size:14.5px;line-height:1.8}
 .ex-box b{color:#92400E}
+.ex-box .est{display:block;width:-moz-fit-content;width:fit-content;max-width:100%;margin:11px 0 3px;font-size:12px;font-weight:800;color:#92400E;background:#FDE68A;border-radius:5px;padding:1px 8px;letter-spacing:.02em}
+.ex-box .ef{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#FFFFFF;border:1px solid #FDE68A;border-radius:7px;padding:7px 11px;margin:5px 0;font-size:13.5px;line-height:1.9;color:#0F172A;overflow-x:auto}
+.ex-box .ew{margin:8px 0 0;background:#FFF7F7;border-left:3px solid #DC2626;border-radius:0 6px 6px 0;padding:6px 10px;font-size:13.5px;line-height:1.78;color:#7F1D1D}
+.ex-box .ew b{color:#991B1B}
 .qz-list{margin:8px 0 0}
 .qz{padding:10px 0;border-bottom:1px dashed var(--line)}
 .qz:last-child{border-bottom:none}
@@ -345,9 +349,29 @@ html,body{overflow-x:clip}
 <li><b>易错提醒：</b>不要额外画一个「向心力」箭头；也不要以为「向心力大就一定转得快」——还要看半径与质量。</li>
 </ul>
 <span class="lbl ex">典型实例</span>
-<div class="ex-box"><b>例1 · 圆锥摆</b>：长 L 的细绳与竖直方向夹角 θ，小球在水平面内匀速圆周。竖直方向平衡 F_T cosθ=mg，水平方向合力 F_T sinθ=mv²/r，且 r=L sinθ。两式相除得 <b>tanθ = v²/(gr)</b>，即 <b>v = √(gL sinθ·tanθ)</b>。向心力由<b>重力与拉力的合力</b>提供（不是拉力单独提供）。</div>
-<div class="ex-box"><b>例2 · 汽车过凸形桥顶</b>：mg − N = mv²/R，故 N = mg − mv²/R &lt; mg（失重）；当 v = √(gR) 时 N=0，为腾空临界。若过凹形桥底：N − mg = mv²/R，N &gt; mg（超重）。</div>
-<div class="ex-box"><b>例3 · 竖直平面轻绳模型</b>：最高点 mg + T = mv²/R，因 T≥0，得临界 <b>v ≥ √(gR)</b>；若是轻杆或管道模型，杆可支撑，最高点临界 <b>v ≥ 0</b>。</div>
+<div class="ex-box"><b>例1 · 圆锥摆：从受力分析到向心力的完整推导</b>
+<div class="est">① 情境与已知</div>细绳长 L，上端固定于 O 点，下端系一小球，绳与竖直方向的夹角保持 θ 不变，小球在水平面内做匀速圆周运动。圆心 O′ 在 O 点正下方，轨迹半径 <b>r = L sinθ</b>，悬点到圆心的竖直高度 <b>h = L cosθ</b>。
+<div class="est">② 受力分析（小球只受两个力）</div>重力 <b>mg</b>（竖直向下）、绳拉力 <b>F_T</b>（沿绳指向悬点 O）。小球轨迹是水平面内的圆：竖直方向没有位移、没有加速度，合力为零；水平方向的合力指向圆心 O′，它就是<b>向心力</b>。
+<div class="est">③ 沿两个方向列方程</div><div class="ef">竖直方向（平衡）：F_T cosθ = mg<br>水平方向（径向）：F_T sinθ = m v² / r<br>几何关系：r = L sinθ　　向心加速度：a向 = v² / r</div>
+<div class="est">④ 解方程</div>两式相除消去 F_T：<div class="ef">(F_T sinθ) / (F_T cosθ) = (m v² / r) / (mg)<br>tanθ = v² / (g r)　⇒　<b>v = √(g r tanθ) = √(g L sinθ · tanθ)</b></div>
+再求角速度与周期：<div class="ef">ω = v / r = √(g tanθ / r) = √(g / (L cosθ))<br>T = 2π / ω = 2π√(L cosθ / g) = 2π√(h / g)</div>
+<div class="est">⑤ 结论与讨论</div>向心加速度 <b>a向 = g tanθ</b>；绳拉力 <b>F_T = mg / cosθ &gt; mg</b>。θ 越大（转得越快），h = L cosθ 越小、周期 T 越小；绳长 L 一定时，θ 只由角速度决定：cosθ = g / (ω²L)。
+<div class="ew"><b>易错：</b>向心力由<b>重力与拉力的合力</b>提供，不是拉力单独提供，也不能把 mg 与 F_T 直接相加当作向心力；竖直方向的力不提供向心力，别把「平衡方程」与「向心力方程」写在同一方向上。</div></div>
+<div class="ex-box"><b>例2 · 汽车过凸形桥顶与凹形桥底：失重与超重</b>
+<div class="est">① 情境</div>质量 m 的汽车以速度 v 通过半径为 R 的圆弧形桥面，求车对桥面的压力 N′。分别研究凸形桥最高点与凹形桥最低点。
+<div class="est">② 受力分析</div>竖直方向只受两个力：重力 <b>mg</b>（向下）、桥面支持力 <b>N</b>（向上）。向心加速度由合力指向圆心，先判断圆心在哪一侧，再决定取哪个方向为正。
+<div class="est">③ 凸形桥最高点（圆心在下方，a向 向下）</div>取向下为正：<div class="ef">mg − N = m v² / R　⇒　<b>N = mg − m v² / R &lt; mg</b></div>由牛顿第三定律，车对桥面的压力 <b>N′ = N &lt; mg</b>，汽车处于<b>失重</b>状态。
+临界情况：令 N = 0，得 <b>v = √(gR)</b>，此时重力恰好全部充当向心力；若 v ≥ √(gR)，车将脱离桥面腾空。所以过凸形桥必须限速 <b>v ≤ √(gR)</b>。
+<div class="est">④ 凹形桥最低点（圆心在上方，a向 向上）</div>取向上为正：<div class="ef">N − mg = m v² / R　⇒　<b>N = mg + m v² / R &gt; mg</b></div>车对桥面压力 <b>N′ = N &gt; mg</b>，处于<b>超重</b>状态；速度越大，压力越大，没有临界速度。
+<div class="est">⑤ 结论</div>凸形桥顶：N′ &lt; mg（失重），有腾空临界 v = √(gR)；凹形桥底：N′ &gt; mg（超重），无临界速度。两种情况下车对桥的压力都<b>不等于</b>重力 mg。
+<div class="ew"><b>易错：</b>不能写成「N = mg」；支持力 N 与车对桥的压力 N′ 是作用力与反作用力，问「车对桥的压力」时记得转换；临界条件是 N = 0，不是 v = 0。</div></div>
+<div class="ex-box"><b>例3 · 竖直平面内的圆周运动：轻绳模型与轻杆模型</b>
+<div class="est">① 情境与模型区分</div>小球在竖直平面内做圆周运动，半径 R，考察最高点的速度 v。约束分两类：<b>轻绳（或圆轨道内壁）</b>只能沿半径拉物体、不能推；<b>轻杆（或管道）</b>既能拉也能提供支持力。
+<div class="est">② 轻绳模型 · 最高点</div>受力：重力 mg（向下）、绳拉力 T（向下，指向圆心），合力提供向心力：<div class="ef">mg + T = m v² / R　⇒　T = m v² / R − mg</div>绳不能推球，要求 T ≥ 0：m v² / R ≥ mg，得 <b>v ≥ √(gR)</b>。临界 v = √(gR) 时 T = 0，重力恰好完全充当向心力；若 v &lt; √(gR)，小球在到达最高点前绳已松弛、脱离圆周轨道。
+<div class="est">③ 轻杆模型 · 最高点</div>杆既能拉也能支持，分三种情况：<div class="ef">v &gt; √(gR)：杆拉球，mg + T = m v² / R，T = m v² / R − mg<br>v = √(gR)：杆的作用力为 0，mg = m v² / R<br>0 ≤ v &lt; √(gR)：杆支持球，mg − F_N = m v² / R，F_N = mg − m v² / R</div>v = 0 时支持力 F_N = mg，小球恰好能过最高点。故轻杆 / 管道模型最高点临界条件为 <b>v ≥ 0</b>。
+<div class="est">④ 最低点与能量联系</div>最低点向心加速度向上：<div class="ef">T − mg = m v² / R　⇒　T = mg + m v² / R &gt; mg（拉力最大）</div>若轻绳模型恰好通过最高点（v顶 = √(gR)），由机械能守恒：<div class="ef">½ m v底² = ½ m v顶² + mg · 2R　⇒　v底 = √(5gR)<br>T底 = mg + m v底² / R = <b>6mg</b></div>
+<div class="est">⑤ 两模型对比</div><div class="ef">轻绳 / 内壁 / 凸桥外侧：最高点最小速度 √(gR)（重力恰好供向心力）<br>轻杆 / 管道：最高点最小速度 0（支持力可向上托住）<br>最低点（绳或杆）：速度越大拉力越大，无最小速度限制</div>
+<div class="ew"><b>易错：</b>先判断是「绳模型」还是「杆模型」；绳在最高点不能提供向上的支持力；用机械能守恒由最高点求最低点时，高度差是 2R（不是 R）。</div></div>
 <span class="lbl qz">自测题</span><div class="qz-list">
 <div class="qz"><div class="qt">关于匀速圆周运动，下列说法正确的是（　）。</div>
 <div class="qo">A. 线速度不变　B. 向心加速度不变　C. 角速度不变　D. 向心力是恒力</div>
